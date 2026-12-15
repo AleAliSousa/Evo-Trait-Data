@@ -1,0 +1,43 @@
+row,section,page,trait,value_printed,unit,"passage (verbatim, as printed)"
+1,Materials and methods,225,"n animals, stimulation",6,animals,sha256:3f3755c239e94b8f
+2,Materials and methods,225,"body weight, stimulation animals",3–5,kg,sha256:3f3755c239e94b8f
+3,Materials and methods,226,stimulation current ceiling,1.0,mA,sha256:14e238af2728107e
+4,Materials and methods,226,"n brains, histology",4,brains,sha256:3921a0d58717d1c6
+5,Materials and methods,226,"n animals, degeneration",13,animals,sha256:d396e9d988c86be4
+6,Materials and methods,226,"n lesions, presupraorbital cortex",5,animals,sha256:9e025ae3dc3dfdd2
+7,Materials and methods,227,"n lesions, postsupraorbital cortex",6,animals,sha256:3273646e026a76ad
+8,Materials and methods,227,"n lesions, temporal neocortex",1,animals,sha256:39d98950a3f803e1
+9,Materials and methods,227,"n lesions, caudal pole of neocortex",1,animals,sha256:73c348dfe3284e47
+10,Materials and methods,227,post-lesion survival,7–14,days,sha256:defa92b39d7d2fc2
+11,Results of stimulation studies,227,motor map: body parts represented (Fig. 2 codes),B; E; Ey; F; L1; L2; N; S; Sg; T,,sha256:07945f6aa324e3e3
+12,Results of stimulation studies,228,rostral boundary of somatic motor cortex,supraorbital sulcus,,sha256:8f9dbeb853f21a56
+13,Results of stimulation studies,228,motor eye fields location,presupraorbital cortex,,sha256:53bc4fb919e893d5
+14,Results of stimulation studies,228,forelimb movements elicited,extension of the “wrist” and abduction of the digits,,sha256:71e6463206601ef6
+15,Results of stimulation studies,228,hind-limb representation,medial side of the hemisphere,,sha256:18b41f8c36c13525
+16,Results of stimulation studies,228,laterality of motor responses,mainly contralateral,,sha256:fda93291b2a1a30e
+17,Results of stimulation studies,228,somatotopic boundaries,no sharp boundaries; overlap in all cases,,sha256:4941e166a9267187
+18,Results of stimulation studies,228,"threshold, lips/nose/tongue cortex",0.2,mA,sha256:9e39dc8e6813f844
+19,Results of stimulation studies,228,"threshold, forelimb and external ear areas",0.25–0.3,mA,sha256:97a6e7f4fcdbc134
+20,Results of stimulation studies,228,"threshold, caudal extremity cortex",0.5–0.7,mA,sha256:68528f16b3a279a0
+21,Results of stimulation studies,228,"threshold, eye fields",>0.7,mA,sha256:c0b106d7c4cbb87a
+22,Discussion,234,motor map: relative representation,"lips, tongue and snout disproportionately large; limb representation relatively small",,sha256:b8a3904473267be2
+23,Results of stimulation studies,228,supplementary motor area,no evidence,,sha256:adfcb823ddc7ac3d
+24,Histology of the cortex adjacent to the supraorbital sulcus,228,"internal granular layer width, presupraorbital cortex",250,µm,sha256:0231954fc14e301d
+25,Histology of the cortex adjacent to the supraorbital sulcus,228–230,"internal granular layer neuron diameter, presupraorbital cortex",up to 27,µm,sha256:6a4186fc430b82e9
+26,Histology of the cortex adjacent to the supraorbital sulcus,230,"cortical thickness, deep to supraorbital sulcus",0.5,mm,sha256:2f01f1e0777d5492
+27,Histology of the cortex adjacent to the supraorbital sulcus,230,"cortical thickness, presupraorbital cortex",1.5,mm,sha256:380da52597f60027
+28,Histology of the cortex adjacent to the supraorbital sulcus,230,"cortical thickness, postsupraorbital cortex",2,mm,sha256:380da52597f60027
+29,Histology of the cortex adjacent to the supraorbital sulcus,230,postsupraorbital (motor) cortex granularity,relatively agranular (particularly dorsally),,sha256:87b2db07a8c7a928
+30,Histology of the cortex adjacent to the supraorbital sulcus,230,"pyramidal cell size, face area (ventral postsupraorbital cortex)",approximately 25,µm,sha256:99c91ddcc2d4408c
+31,Histology of the cortex adjacent to the supraorbital sulcus,230,"pyramidal cell size, fore-limb area (dorsal postsupraorbital cortex)",around 35,µm,sha256:10b052a4416da7e7
+32,Histology of the cortex adjacent to the supraorbital sulcus,230,"largest pyramidal cells, limb area of motor cortex (deep layer V)",approximately 50,µm,sha256:074d52dbb5cee579
+33,Results of degeneration studies,230,CST caudal extent,rostral thoracic levels,,sha256:47fcc75ef083c655
+34,Results of degeneration studies,230,CST fibre calibre,very small and thinly myelinated (if at all),,sha256:bb28bfb1a59d69cb
+35,Results of degeneration studies,230,CST funicular course,contralateral ventral funiculus (most dorsal portion; intracommissural bundle); contralateral lateral funiculus,,sha256:48fd4ad5ea458a82
+36,Results of degeneration studies,230,CST ipsilateral fibres,a few,,sha256:d5ce836ee27f989a
+37,Results of degeneration studies,230,"CST termination, main (cervical)",medial laminae IV–VI,Rexed lamina,sha256:771473d0c4bcd7e9
+38,Results of degeneration studies,230,"CST termination, minor (cervical)",medial lamina III; lateral laminae V–VI,Rexed lamina,sha256:72e22e8aa7544c15
+39,Results of degeneration studies,230,CST fibres in laminae VII–VIII,a few at rostral cervical levels; not apparent in the cervical enlargement,Rexed lamina,sha256:7bd98a3c6772c29b
+40,Results of degeneration studies,230,CST from presupraorbital / caudal / ventrocaudal neocortex lesions,no discernible spinal degeneration,,sha256:cd0209e4fd33c42b
+41,Results of degeneration studies,230,behavioural effect of cortical lesions,no overt ambulatory deficits,,sha256:b5490654486bd85c
+42,Discussion,234,direct cortical projection to cranial nerve motor nuclei,absent (Harting and Martin 1970),,sha256:97ef11e27f01ff4b

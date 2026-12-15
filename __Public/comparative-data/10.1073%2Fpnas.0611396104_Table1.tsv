@@ -1,0 +1,8 @@
+"Species"	"Order"	"Common name"	"Number"	"Body mass, g"	"Body mass, g SD"	"Brain mass, g"	"Brain mass, g SD"	"Whole brain Neurons"	"Whole brain Neurons SD"	"Whole brain Other cells"	"Whole brain Other cells SD"
+"Tupaia glis"	"Scandentia"	"Tree shrew"	2	172.5	3.5	2.752	0.011	261400000		199650000	
+"Callithrix jacchus"	"Primata"	"Marmoset"	3	361	1.4	7.78	0.654	635800000	115730000	590740000	70810000
+"Otolemur garnettii"	"Primata"	"Galago"	3	946.7	102.6	10.15	0.06	936000000	115360000	666590000	63500000
+"Aotus trivirgatus"	"Primata"	"Owl monkey"	2	925	35.4	15.73		1468410000		1195130000	
+"Saimiri sciureus"	"Primata"	"Squirrel monkey"	2			30.216		3246430000		2075030000	
+"Sapajus apella"	"Primata"	"Capuchin monkey"	1	3340		52.208		3690520000		3297740000	
+"Macaca mulatta"	"Primata"	"Macaque monkey"	2	3900		87.346		6376160000		7162900000	

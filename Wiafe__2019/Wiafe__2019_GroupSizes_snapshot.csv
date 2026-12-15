@@ -1,0 +1,5 @@
+source_location,common_name_as_printed,scientific_name_as_printed,mean_group_size_as_printed,SE_as_printed,range_as_printed,verbatim_passage
+"Abstract, printed p. 13523 (PDF page 3)",Olive Baboon,Papio anubis,10.8,1.1,1-38,sha256:105c2d31a92cd517
+"Abstract, printed p. 13523 (PDF page 3)",Patas Monkey,Erythrocebus patas,12.2,3.3,1-35,sha256:105c2d31a92cd517
+"Abstract, printed p. 13523 (PDF page 3)",Green Monkey,Chlorocebus sabaeus,10.0,1.9,1-25,sha256:105c2d31a92cd517
+"Abstract, printed p. 13523 (PDF page 3)",White-thighed Colobus,Colobus vellerosus,six,,,sha256:d893d5710aeb0cd7

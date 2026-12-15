@@ -1,0 +1,130 @@
+Original_Term,Reference,Standardized_Term
+Species,HerculanoHouzel_etal_2013_Table1-a,Species
+n_animals,HerculanoHouzel_etal_2013_Table1-a,Sample_n
+SampleInfo,HerculanoHouzel_etal_2013_Table1-a,SampleInfo
+Infralimbic Neurons,HerculanoHouzel_etal_2013_Table1-a,Infralimbic_unilateral_N.n
+Infralimbic Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,Infralimbic_unilateral_N.n_SEM
+Infralimbic OtherCells,HerculanoHouzel_etal_2013_Table1-a,Infralimbic_unilateral_O.n
+Infralimbic OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,Infralimbic_unilateral_O.n_SEM
+Infralimbic Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,Infralimbic_unilateral_C.n
+Cingulate Neurons,HerculanoHouzel_etal_2013_Table1-a,Cingulate_unilateral_N.n
+Cingulate Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,Cingulate_unilateral_N.n_SEM
+Cingulate OtherCells,HerculanoHouzel_etal_2013_Table1-a,Cingulate_unilateral_O.n
+Cingulate OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,Cingulate_unilateral_O.n_SEM
+Cingulate Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,Cingulate_unilateral_C.n
+Retrosplenial Neurons,HerculanoHouzel_etal_2013_Table1-a,Retrosplenial_unilateral_N.n
+Retrosplenial Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,Retrosplenial_unilateral_N.n_SEM
+Retrosplenial OtherCells,HerculanoHouzel_etal_2013_Table1-a,Retrosplenial_unilateral_O.n
+Retrosplenial OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,Retrosplenial_unilateral_O.n_SEM
+Retrosplenial Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,Retrosplenial_unilateral_C.n
+Parietal Neurons,HerculanoHouzel_etal_2013_Table1-a,Parietal_unilateral_N.n
+Parietal Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,Parietal_unilateral_N.n_SEM
+Parietal OtherCells,HerculanoHouzel_etal_2013_Table1-a,Parietal_unilateral_O.n
+Parietal OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,Parietal_unilateral_O.n_SEM
+Parietal Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,Parietal_unilateral_C.n
+Motor Neurons,HerculanoHouzel_etal_2013_Table1-a,Motor_unilateral_N.n
+Motor Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,Motor_unilateral_N.n_SEM
+Motor OtherCells,HerculanoHouzel_etal_2013_Table1-a,Motor_unilateral_O.n
+Motor OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,Motor_unilateral_O.n_SEM
+Motor Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,Motor_unilateral_C.n
+Frontal Neurons,HerculanoHouzel_etal_2013_Table1-a,Frontal_unilateral_N.n
+Frontal Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,Frontal_unilateral_N.n_SEM
+Frontal OtherCells,HerculanoHouzel_etal_2013_Table1-a,Frontal_unilateral_O.n
+Frontal OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,Frontal_unilateral_O.n_SEM
+Frontal Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,Frontal_unilateral_C.n
+V2M Neurons,HerculanoHouzel_etal_2013_Table1-a,V2M_unilateral_N.n
+V2M Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,V2M_unilateral_N.n_SEM
+V2M OtherCells,HerculanoHouzel_etal_2013_Table1-a,V2M_unilateral_O.n
+V2M OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,V2M_unilateral_O.n_SEM
+V2M Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,V2M_unilateral_C.n
+V1 Neurons,HerculanoHouzel_etal_2013_Table1-a,V1_unilateral_N.n
+V1 Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,V1_unilateral_N.n_SEM
+V1 OtherCells,HerculanoHouzel_etal_2013_Table1-a,V1_unilateral_O.n
+V1 OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,V1_unilateral_O.n_SEM
+V1 Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,V1_unilateral_C.n
+V2L Neurons,HerculanoHouzel_etal_2013_Table1-a,V2L_unilateral_N.n
+V2L Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,V2L_unilateral_N.n_SEM
+V2L OtherCells,HerculanoHouzel_etal_2013_Table1-a,V2L_unilateral_O.n
+V2L OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,V2L_unilateral_O.n_SEM
+V2L Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,V2L_unilateral_C.n
+S1-limb Neurons,HerculanoHouzel_etal_2013_Table1-a,S1limb_unilateral_N.n
+S1-limb Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,S1limb_unilateral_N.n_SEM
+S1-limb OtherCells,HerculanoHouzel_etal_2013_Table1-a,S1limb_unilateral_O.n
+S1-limb OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,S1limb_unilateral_O.n_SEM
+S1-limb Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,S1limb_unilateral_C.n
+S1-face Neurons,HerculanoHouzel_etal_2013_Table1-a,S1face_unilateral_N.n
+S1-face Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,S1face_unilateral_N.n_SEM
+S1-face OtherCells,HerculanoHouzel_etal_2013_Table1-a,S1face_unilateral_O.n
+S1-face OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,S1face_unilateral_O.n_SEM
+S1-face Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,S1face_unilateral_C.n
+S2 Neurons,HerculanoHouzel_etal_2013_Table1-a,S2_unilateral_N.n
+S2 Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,S2_unilateral_N.n_SEM
+S2 OtherCells,HerculanoHouzel_etal_2013_Table1-a,S2_unilateral_O.n
+S2 OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,S2_unilateral_O.n_SEM
+S2 Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,S2_unilateral_C.n
+Auditory Neurons,HerculanoHouzel_etal_2013_Table1-a,Auditory_unilateral_N.n
+Auditory Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,Auditory_unilateral_N.n_SEM
+Auditory OtherCells,HerculanoHouzel_etal_2013_Table1-a,Auditory_unilateral_O.n
+Auditory OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,Auditory_unilateral_O.n_SEM
+Auditory Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,Auditory_unilateral_C.n
+Insula Neurons,HerculanoHouzel_etal_2013_Table1-a,Insula_unilateral_N.n
+Insula Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,Insula_unilateral_N.n_SEM
+Insula OtherCells,HerculanoHouzel_etal_2013_Table1-a,Insula_unilateral_O.n
+Insula OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,Insula_unilateral_O.n_SEM
+Insula Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,Insula_unilateral_C.n
+Orbital Neurons,HerculanoHouzel_etal_2013_Table1-a,Orbital_unilateral_N.n
+Orbital Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,Orbital_unilateral_N.n_SEM
+Orbital OtherCells,HerculanoHouzel_etal_2013_Table1-a,Orbital_unilateral_O.n
+Orbital OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,Orbital_unilateral_O.n_SEM
+Orbital Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,Orbital_unilateral_C.n
+Ectorhinal Neurons,HerculanoHouzel_etal_2013_Table1-a,Ectorhinal_unilateral_N.n
+Ectorhinal Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,Ectorhinal_unilateral_N.n_SEM
+Ectorhinal OtherCells,HerculanoHouzel_etal_2013_Table1-a,Ectorhinal_unilateral_O.n
+Ectorhinal OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,Ectorhinal_unilateral_O.n_SEM
+Ectorhinal Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,Ectorhinal_unilateral_C.n
+Entorhinal Neurons,HerculanoHouzel_etal_2013_Table1-a,EntorhinalCortex_unilateral_N.n
+Entorhinal Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,EntorhinalCortex_unilateral_N.n_SEM
+Entorhinal OtherCells,HerculanoHouzel_etal_2013_Table1-a,EntorhinalCortex_unilateral_O.n
+Entorhinal OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,EntorhinalCortex_unilateral_O.n_SEM
+Entorhinal Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,EntorhinalCortex_unilateral_C.n
+Piriform Neurons,HerculanoHouzel_etal_2013_Table1-a,Piriform_unilateral_N.n
+Piriform Neurons_SEM,HerculanoHouzel_etal_2013_Table1-a,Piriform_unilateral_N.n_SEM
+Piriform OtherCells,HerculanoHouzel_etal_2013_Table1-a,Piriform_unilateral_O.n
+Piriform OtherCells_SEM,HerculanoHouzel_etal_2013_Table1-a,Piriform_unilateral_O.n_SEM
+Piriform Cells (Neurons + OtherCells),HerculanoHouzel_etal_2013_Table1-a,Piriform_unilateral_C.n
+Infralimbic N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,Infralimbic_N.p.mm2
+Infralimbic N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,Infralimbic_N.p.mm3
+Cingulate N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,Cingulate_N.p.mm2
+Cingulate N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,Cingulate_N.p.mm3
+Retrosplenial N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,Retrosplenial_N.p.mm2
+Retrosplenial N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,Retrosplenial_N.p.mm3
+Parietal N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,Parietal_N.p.mm2
+Parietal N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,Parietal_N.p.mm3
+Motor N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,Motor_N.p.mm2
+Motor N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,Motor_N.p.mm3
+Frontal N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,Frontal_N.p.mm2
+Frontal N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,Frontal_N.p.mm3
+V2M N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,V2M_N.p.mm2
+V2M N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,V2M_N.p.mm3
+V1 N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,V1_N.p.mm2
+V1 N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,V1_N.p.mm3
+V2L N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,V2L_N.p.mm2
+V2L N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,V2L_N.p.mm3
+S1-limb N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,S1limb_N.p.mm2
+S1-limb N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,S1limb_N.p.mm3
+S1-face N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,S1face_N.p.mm2
+S1-face N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,S1face_N.p.mm3
+S2 N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,S2_N.p.mm2
+S2 N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,S2_N.p.mm3
+Auditory N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,Auditory_N.p.mm2
+Auditory N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,Auditory_N.p.mm3
+Insula N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,Insula_N.p.mm2
+Insula N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,Insula_N.p.mm3
+Orbital N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,Orbital_N.p.mm2
+Orbital N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,Orbital_N.p.mm3
+Ectorhinal N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,Ectorhinal_N.p.mm2
+Ectorhinal N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,Ectorhinal_N.p.mm3
+Entorhinal N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,EntorhinalCortex_N.p.mm2
+Entorhinal N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,EntorhinalCortex_N.p.mm3
+Piriform N_per_mm2,HerculanoHouzel_etal_2013_Table1-a,Piriform_N.p.mm2
+Piriform N_per_mm3,HerculanoHouzel_etal_2013_Table1-a,Piriform_N.p.mm3

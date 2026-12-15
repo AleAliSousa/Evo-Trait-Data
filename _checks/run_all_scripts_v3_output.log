@@ -1,0 +1,219 @@
+
+=== Python check: _tools/audit_folders.py ===
+$ /Library/Frameworks/Python.framework/Versions/3.9/bin/python3 _tools/audit_folders.py
+registry data rows: 1419
+
+====================================================================================================
+1) NO PDF OF THE PAPER
+====================================================================================================
+  Canteloup_etal_2013              files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Chatagny_etal_2013               files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Cochet_Vauclair_2012             files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Cubí_Llorente_2021              files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  DeMayPouliot_etal_2026           files=12  supp_pdf=2 frozen=6 derived=0 reg=1
+  Fleagle__2013                    files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Geissmann_etal_2000              files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Ha__2009                         files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Kappeler_Pereira_2003            files=6   supp_pdf=0 frozen=4 derived=0 reg=1
+  Lilak_Phillips_2008              files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Maille_etal_2013                 files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Meguerditchian_etal_2012         files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  MotesRodrigo_etal_2018           files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Nelson_Boeving_2015              files=0   supp_pdf=0 frozen=0 derived=0 reg=1
+  Nguyen__2003                     files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Nowak_1999                       files=97  supp_pdf=0 frozen=24 derived=12 reg=12
+  Nowak__1999                      files=0   supp_pdf=0 frozen=0 derived=0 reg=12
+  Padrell_etal_2019                files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Regaiolli_etal_2018              files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Ruppell__2013                    files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Schmitt_etal_2008                files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Schweitzer_etal_2007             files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Shiwa__1987                      files=6   supp_pdf=0 frozen=1 derived=2 reg=1
+  Spinozzi_etal_1998               files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Spoelstra__2021                  files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  VanRoosmalen_Klein_1988          files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Vauclair_etal_2005               files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Zhao_etal_2012                   files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  Zhao_etal_2016                   files=0   supp_pdf=0 frozen=0 derived=0 reg=0
+  out                              files=1   supp_pdf=0 frozen=1 derived=0 reg=0
+
+====================================================================================================
+2) NO FROZEN SOURCE DATA IN FOLDER
+====================================================================================================
+  AvelinodeSouza_etal_2026         files=1   derived=- reg=0 url=-
+  Canteloup_etal_2013              files=0   derived=- reg=0 url=-
+  Chatagny_etal_2013               files=0   derived=- reg=0 url=-
+  Cochet_Vauclair_2012             files=0   derived=- reg=0 url=-
+  Cubí_Llorente_2021              files=0   derived=- reg=0 url=-
+  Fleagle__2013                    files=0   derived=- reg=0 url=-
+  Geissmann_etal_2000              files=0   derived=- reg=0 url=-
+  Ha__2009                         files=0   derived=- reg=0 url=-
+  Hayssen_etal_1993                files=219 derived=['Hayssen_etal_1993_Perissodactyla.csv', 'Hayssen_etal_1993_Chiroptera.csv', 'Hayssen_etal_1993_LiteratureCited.csv', 'Hayssen_etal_1993_Lagomorpha.csv', 'Hayssen_etal_1993_Edentata.csv', 'Hayssen_etal_1993_pdf_slices.csv', 'Hayssen_etal_1993_Insectivora.csv', 'Hayssen_etal_1993_Marsupialia.csv', 'Hayssen_etal_1993_Pholidota.csv', 'Hayssen_etal_1993_contents.csv', 'Hayssen_etal_1993_Cetacea.csv', 'Hayssen_etal_1993_Macroscelidea.csv', 'Hayssen_etal_1993_Carnivora.csv', 'Hayssen_etal_1993_Sirenia.csv', 'Hayssen_etal_1993_Primates.csv', 'Hayssen_etal_1993_Artiodactyla.csv', 'Hayssen_etal_1993_Tubulidentata.csv', 'Hayssen_etal_1993_Monotremata.csv', 'Hayssen_etal_1993_Dermoptera.csv', 'Hayssen_etal_1993_Rodentia.csv', 'Hayssen_etal_1993_Proboscidea.csv', 'Hayssen_etal_1993_Scandentia.csv', 'Hayssen_etal_1993_Hyracoidea.csv'] reg=21 url=-
+  Kuzawa_etal_2014                 files=11  derived=['Kuzawa_etal_2014_source.json', 'Kuzawa_etal_2014_FigureS1bc.csv', 'Kuzawa_etal_2014_FigureS1bc_adult_lines.csv'] reg=0 url=-
+  Lilak_Phillips_2008              files=0   derived=- reg=0 url=-
+  Maille_etal_2013                 files=0   derived=- reg=0 url=-
+  MangoldWirz__1966                files=17  derived=['MangoldWirz__1966_TableII_source.tsv', 'MangoldWirz__1966_TableI_source.tsv', 'MangoldWirz__1966_TableI.csv', 'MangoldWirz__1966_TableII.csv', 'comparison/MangoldWirz__1966_downstream_provenance_audit.csv', 'comparison/MangoldWirz__1966_neocortex_ratio_comparison.csv', 'comparison/MangoldWirz__1966_regional_index_proportion_long.csv'] reg=2 url=-
+  Mayer_etal_2019                  files=6   derived=['Mayer_etal_2019_Fig6.csv', 'Mayer_etal_2019_Fig6_pdf_transcription.csv'] reg=1 url=-
+  Meguerditchian_etal_2012         files=0   derived=- reg=0 url=-
+  Melchionna_etal_2020_brain_shape files=10  derived=['Melchionna_etal_2020_brain_shape_DATA_registry_row.xlsx', 'Melchionna_etal_2020_brain_shape_DATA.csv'] reg=2 url=-
+  MotesRodrigo_etal_2018           files=0   derived=- reg=0 url=-
+  Nelson_Boeving_2015              files=0   derived=- reg=1 url=-
+  Nguyen__2003                     files=0   derived=- reg=0 url=-
+  Nowak__1999                      files=0   derived=- reg=12 url=-
+  Padrell_etal_2019                files=0   derived=- reg=0 url=-
+  Regaiolli_etal_2018              files=0   derived=- reg=0 url=-
+  Ridgway_etal_2019                files=1   derived=- reg=0 url=-
+  Ruppell__2013                    files=0   derived=- reg=0 url=-
+  Schmitt_etal_2008                files=0   derived=- reg=0 url=-
+  Schweitzer_etal_2007             files=0   derived=- reg=0 url=-
+  Spinozzi_etal_1998               files=0   derived=- reg=0 url=-
+  Spoelstra__2021                  files=0   derived=- reg=0 url=-
+  Tarpley_Ridgway_1994             files=1   derived=- reg=0 url=-
+  VanRoosmalen_Klein_1988          files=0   derived=- reg=0 url=-
+  Vauclair_etal_2005               files=0   derived=- reg=0 url=-
+  Wirz__1950                       files=6   derived=['Wirz__1950_TableI.csv', 'Wirz__1950_TableI_source.tsv'] reg=1 url=-
+  Zhao_etal_2012                   files=0   derived=- reg=0 url=-
+  Zhao_etal_2016                   files=0   derived=- reg=0 url=-
+
+====================================================================================================
+2b) DERIVED DATA BUT NO FROZEN SOURCE (invariant-1 risk)
+====================================================================================================
+  Hayssen_etal_1993                files=219 derived=['Hayssen_etal_1993_Perissodactyla.csv', 'Hayssen_etal_1993_Chiroptera.csv', 'Hayssen_etal_1993_LiteratureCited.csv', 'Hayssen_etal_1993_Lagomorpha.csv', 'Hayssen_etal_1993_Edentata.csv', 'Hayssen_etal_1993_pdf_slices.csv', 'Hayssen_etal_1993_Insectivora.csv', 'Hayssen_etal_1993_Marsupialia.csv', 'Hayssen_etal_1993_Pholidota.csv', 'Hayssen_etal_1993_contents.csv', 'Hayssen_etal_1993_Cetacea.csv', 'Hayssen_etal_1993_Macroscelidea.csv', 'Hayssen_etal_1993_Carnivora.csv', 'Hayssen_etal_1993_Sirenia.csv', 'Hayssen_etal_1993_Primates.csv', 'Hayssen_etal_1993_Artiodactyla.csv', 'Hayssen_etal_1993_Tubulidentata.csv', 'Hayssen_etal_1993_Monotremata.csv', 'Hayssen_etal_1993_Dermoptera.csv', 'Hayssen_etal_1993_Rodentia.csv', 'Hayssen_etal_1993_Proboscidea.csv', 'Hayssen_etal_1993_Scandentia.csv', 'Hayssen_etal_1993_Hyracoidea.csv']
+  Kuzawa_etal_2014                 files=11  derived=['Kuzawa_etal_2014_source.json', 'Kuzawa_etal_2014_FigureS1bc.csv', 'Kuzawa_etal_2014_FigureS1bc_adult_lines.csv']
+  MangoldWirz__1966                files=17  derived=['MangoldWirz__1966_TableII_source.tsv', 'MangoldWirz__1966_TableI_source.tsv', 'MangoldWirz__1966_TableI.csv', 'MangoldWirz__1966_TableII.csv', 'comparison/MangoldWirz__1966_downstream_provenance_audit.csv', 'comparison/MangoldWirz__1966_neocortex_ratio_comparison.csv', 'comparison/MangoldWirz__1966_regional_index_proportion_long.csv']
+  Mayer_etal_2019                  files=6   derived=['Mayer_etal_2019_Fig6.csv', 'Mayer_etal_2019_Fig6_pdf_transcription.csv']
+  Melchionna_etal_2020_brain_shape files=10  derived=['Melchionna_etal_2020_brain_shape_DATA_registry_row.xlsx', 'Melchionna_etal_2020_brain_shape_DATA.csv']
+  Wirz__1950                       files=6   derived=['Wirz__1950_TableI.csv', 'Wirz__1950_TableI_source.tsv']
+
+====================================================================================================
+3) NO ROW IN __ReadMe.xlsx Sheet1
+====================================================================================================
+  AvelinodeSouza_etal_2026         files=1   paper_pdf=1 frozen=0 derived=0
+  Canteloup_etal_2013              files=0   paper_pdf=0 frozen=0 derived=0
+  Chatagny_etal_2013               files=0   paper_pdf=0 frozen=0 derived=0
+  Cochet_Vauclair_2012             files=0   paper_pdf=0 frozen=0 derived=0
+  Cubí_Llorente_2021              files=0   paper_pdf=0 frozen=0 derived=0
+  Fleagle__2013                    files=0   paper_pdf=0 frozen=0 derived=0
+  Geissmann_etal_2000              files=0   paper_pdf=0 frozen=0 derived=0
+  Ha__2009                         files=0   paper_pdf=0 frozen=0 derived=0
+  Kuzawa_etal_2014                 files=11  paper_pdf=2 frozen=0 derived=3
+  Lilak_Phillips_2008              files=0   paper_pdf=0 frozen=0 derived=0
+  Maille_etal_2013                 files=0   paper_pdf=0 frozen=0 derived=0
+  Meguerditchian_etal_2012         files=0   paper_pdf=0 frozen=0 derived=0
+  MotesRodrigo_etal_2018           files=0   paper_pdf=0 frozen=0 derived=0
+  Nguyen__2003                     files=0   paper_pdf=0 frozen=0 derived=0
+  Padrell_etal_2019                files=0   paper_pdf=0 frozen=0 derived=0
+  Regaiolli_etal_2018              files=0   paper_pdf=0 frozen=0 derived=0
+  Ridgway_etal_2019                files=1   paper_pdf=1 frozen=0 derived=0
+  Ruppell__2013                    files=0   paper_pdf=0 frozen=0 derived=0
+  Schmitt_etal_2008                files=0   paper_pdf=0 frozen=0 derived=0
+  Schweitzer_etal_2007             files=0   paper_pdf=0 frozen=0 derived=0
+  Spinozzi_etal_1998               files=0   paper_pdf=0 frozen=0 derived=0
+  Spoelstra__2021                  files=0   paper_pdf=0 frozen=0 derived=0
+  Streitferd_etal_2026             files=8   paper_pdf=1 frozen=7 derived=0
+  Tarpley_Ridgway_1994             files=1   paper_pdf=1 frozen=0 derived=0
+  VanRoosmalen_Klein_1988          files=0   paper_pdf=0 frozen=0 derived=0
+  Vauclair_etal_2005               files=0   paper_pdf=0 frozen=0 derived=0
+  Zhao_etal_2012                   files=0   paper_pdf=0 frozen=0 derived=0
+  Zhao_etal_2016                   files=0   paper_pdf=0 frozen=0 derived=0
+  out                              files=1   paper_pdf=0 frozen=1 derived=0
+
+711 folders scanned; 671 clean on all three
+wrote /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/_checks/folder_audit.csv
+
+=== Python check: _tools/check_naming.py ===
+$ /Library/Frameworks/Python.framework/Versions/3.9/bin/python3 _tools/check_naming.py
+repos checked      : PUB=/Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data
+registry rows      : 1419   canonical spellings: 735
+findings           : 18749 in scope, 6 skipped as source/comparison files
+   P1  registry_pub_name      1
+   P2  code_string            4
+   P2  filename               1
+   P3  data_value             9533
+   P4  data_value             9166
+   P4  doc                    37
+   P4  filename               6
+   P4  unreadable             1
+
+P1 -- breaks execution or the registry:
+   [PUB] __ReadMe.xlsx:855  Melchionna_etal_2020_brain_shape -> Melchionna_etal_2020
+
+wrote /Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Species/Evo-M1-Trait-Data/_checks/naming_check.csv
+VERDICT: FAIL (6 in-scope P1/P2)
+
+=== Python check: _checks/check_taxon_clarity.py ===
+$ /Library/Frameworks/Python.framework/Versions/3.9/bin/python3 _checks/check_taxon_clarity.py
+register: 11 rows (9 wildcard printed names, 2 source-specific)
+clarity classes in use: {'subspecies_unstated': 2, 'domestication_unstated': 3, 'determinate': 3, 'genus_indet': 3}
+
+coverage against 10681 observed (source, printed_name) pairs:
+  judged      100 pairs      938 values  (0.8% of values)
+  unjudged  10581 pairs   122170 values
+
+unjudged AND resolving more than one way (11) -- these are actively inconsistent:
+  Human                        (merge: __merging_cell_morphology)   -> Homo sapiens; Human
+  African lion                 (merge: __merging_cell_morphology)   -> African lion; Panthera leo
+  Caracal                      (merge: __merging_cell_morphology)   -> Caracal; Caracal caracal
+  Chacma baboon                (merge: __merging_cell_morphology)   -> Chacma baboon; Papio ursinus
+  Golden lion tamarin          (merge: __merging_cell_morphology)   -> Golden lion tamarin; Leontopithecus rosalia
+  African wild dog             (merge: __merging_cell_morphology)   -> African wild dog; Lycaon pictus
+  Siberian tiger               (merge: __merging_cell_morphology)   -> Siberian tiger; Panthera tigris altaica
+  Banded mongoose              (merge: __merging_cell_morphology)   -> Banded mongoose; Mungos mungo
+  Giraffe                      (merge: __merging_cell_morphology)   -> Giraffe; Giraffa camelopardalis
+  Pongo abelii                 (merge: __merging_endocranial_volume) -> Pongo abelii; Pongo sp.
+  Pongo pygmaeus               (merge: __merging_endocranial_volume) -> Pongo pygmaeus; Pongo sp.
+
+unjudged pairs whose printed name is a single word (common name, no binomial): 302
+  sheep                        n=  252  resolves_to=Ovis aries
+  Human                        n=  130  resolves_to=Homo sapiens; Human
+  Caracal                      n=   72  resolves_to=Caracal; Caracal caracal
+  Chimpanzee                   n=   64  resolves_to=Pan troglodytes
+  human                        n=   56  resolves_to=Homo sapiens
+  Giraffe                      n=   52  resolves_to=Giraffe; Giraffa camelopardalis
+  bonobo                       n=   32  resolves_to=Pan paniscus
+  chimpanzee                   n=   32  resolves_to=Pan troglodytes
+  gibbon                       n=   32  resolves_to=Hylobates lar
+  gorilla                      n=   32  resolves_to=Gorilla gorilla
+
+highest-value unjudged pairs (the worklist):
+  Panthera pardus pardus             n=  262  (merge: __merging_cell_morphology)
+  sheep                              n=  252  (merge: __merging_cortical_layers)
+  Acinonyx jubatus jubatus           n=  240  (merge: __merging_cell_morphology)
+  Panthera leo leo                   n=  188  (merge: __merging_cell_morphology)
+  Human                              n=  130  (merge: __merging_cell_morphology)
+  Balaenoptera acutorostrata         n=   96  AvelinodeSouza_etal_2025
+  Pan troglodytes                    n=   87  (merge: __merging_behaviour)
+  Macaca fascicularis                n=   84  (merge: __merging_behaviour)
+  Pongo pygmaeus                     n=   79  (merge: __merging_behaviour)
+  Macaca mulatta                     n=   77  (merge: __merging_behaviour)
+
+OK: register is well-formed.
+
+=== Python check: _keys/verify_source_statements.py ===
+$ /Library/Frameworks/Python.framework/Versions/3.9/bin/python3 _keys/verify_source_statements.py
+paper                        verdict   run  source
+Armstrong__1979              OK         18/18  the paper's own prose
+Ashwell__2020                OK         22/22  the paper's own prose
+Baron_etal_1996              OK         16/16  the source table's caption and column headers
+Changizi_Shimojo_2005        OK         29/29  the paper's own prose
+Collins_etal_2016            OK         17/17  the paper's own prose
+Finlay_etal_2006             OK          7/7   the paper's own prose
+Frahm_etal_1998              OK          6/6   the source table's caption and column headers
+Garwicz_etal_2009            OK         10/10  the paper's own prose
+Kverkova_etal_2018           OK         23/31  the paper's own prose
+Lewitus_etal_2012            SKIP       --  no PDF in folder
+MacLeod_etal_2003            OK         18/18  the paper's own prose
+Manger__2006                 OK         18/18  the source table's caption and column headers
+Olkowicz_etal_2016           OK         21/21  the paper's own prose
+Schleifenbaum__1973          OK          9/18  the paper's own prose
+Semendeferi_Damasio_2000     OK         18/18  the paper's own prose
+Semendeferi_etal_1998        OK         24/24  the paper's own prose
+Semendeferi_etal_2001        OK         20/20  the paper's own prose
+Smaers_etal_2011             SKIP       --  no PDF in folder
+Smaers_etal_2018             OK         19/19  the paper's own prose
+Stephan_etal_1970            OK         18/18  the paper's own prose
+Turner_etal_2016             OK          8/14  the paper's own prose
+Weaver__2001                 OK         --  folder definitions file
+deSousa_etal_2010            OK         16/16  the paper's own prose
+
+21 statements checked, 0 failed
