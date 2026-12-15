@@ -1,0 +1,28 @@
+record_id,source_section,source_page,species_as_printed,cortical_area_as_printed,measure,statistic_as_printed,qualifier_as_printed,value_as_printed,scale_as_printed,unit_as_printed,uncertainty_as_printed,uncertainty_type_as_printed,n_as_printed,distance_from_soma_as_printed,source_wording
+T01,Methods,2,cane rat,,n_animals,count,,5,,,,,,,sha256:e3971a796bdba116
+T02,Methods,2,striped mice,,n_animals,count,,5,,,,,,,sha256:e3971a796bdba116
+T03,Methods,2,gerbil,,n_animals,count,,6,,,,,,,sha256:e3971a796bdba116
+T04,Methods,2,all three species,V1,neurons_injected,count,,Three hundred and twenty,,,,,,,sha256:76f22c78ae04255d
+T05,Methods,2,all three species,V1,neurons_included,count,,Two hundred and thirty-three,,,,,,,sha256:71fa40e8c664817a
+T06,Methods,2,cane rat,V1,neurons_included,count,,108,,,,,,,sha256:71fa40e8c664817a
+T07,Methods,2,gerbil,V1,neurons_included,count,,61,,,,,,,sha256:71fa40e8c664817a
+T08,Methods,2,striped mouse,V1,neurons_included,count,,62,,,,,,,sha256:71fa40e8c664817a
+T09,Results,2,greater cane rat,V1,v1_area,value,,44.09,,mm2,,,,,sha256:00e5ab0674193400
+T10,Results,2,bushveld gerbil,V1,v1_area,value,,14.63,,mm2,,,,,sha256:00e5ab0674193400
+T11,Results,2,four-striped mouse,V1,v1_area,value,,11.58,,mm2,,,,,sha256:00e5ab0674193400
+T12,Results: Basal dendritic tree size,3,greater cane rat,V1,basal_dendritic_tree_area,mean,,123.15,× 10³,mm2,24.90,SD,108,,sha256:4b9355cb87ffb62e
+T13,Results: Basal dendritic tree size,3,bushveld gerbil,V1,basal_dendritic_tree_area,mean,,63.13,× 10³,mm2,16.28,SD,61,,sha256:4b9355cb87ffb62e
+T14,Results: Basal dendritic tree size,3,four-striped mouse,V1,basal_dendritic_tree_area,mean,,38.55,× 10³,mm2,12.80,SD,62,,sha256:4b9355cb87ffb62e
+T15,Results: Complexity of the basal dendritic trees,3,greater cane rat,V1,peak_branching_complexity,mean,,21.99,,,5.77,SE,,,sha256:f919a65fe21dfbf1
+T16,Results: Complexity of the basal dendritic trees,3,bushveld gerbil,V1,peak_branching_complexity,mean,,17.43,,,4.12,SE,,,sha256:f919a65fe21dfbf1
+T17,Results: Complexity of the basal dendritic trees,3,four-striped mouse,V1,peak_branching_complexity,mean,,15.26,,,4.05,SE,,,sha256:f919a65fe21dfbf1
+T18,Results: Spine densities of the basal dendrites,3,all three species,V1,spines_drawn,count,,6484,,,,,,,sha256:b9d5f01a2104a80b
+T19,Results: Spine densities of the basal dendrites,3,greater cane rat,V1,peak_spine_density,mean,,26.4,,,3.66,SE,10,,sha256:198f68e021fc6847
+T20,Results: Spine densities of the basal dendrites,3,bushveld gerbil,V1,peak_spine_density,mean,,31.0,,,3.03,SE,2,,sha256:198f68e021fc6847
+T21,Results: Spine densities of the basal dendrites,4,four-striped mouse,V1,peak_spine_density,mean,,27.9,,,1.81,SE,10,,sha256:198f68e021fc6847
+T22,Results: Spine densities of the basal dendrites,4,greater cane rat,V1,total_spines_basal_tree,estimate for the 'average' neuron,,7903,,,,,,,sha256:de51abaeb61ad72d
+T23,Results: Spine densities of the basal dendrites,4,bushveld gerbil,V1,total_spines_basal_tree,estimate for the 'average' neuron,,4316,,,,,,,sha256:de51abaeb61ad72d
+T24,Results: Spine densities of the basal dendrites,4,four-striped mouse,V1,total_spines_basal_tree,estimate for the 'average' neuron,,2141,,,,,,,sha256:de51abaeb61ad72d
+T25,Results: Cell bodies,4,greater cane rat,V1,soma_area,mean,,170.71,,mm2,19.84,SD,108,,sha256:5392d4b513bf8ded
+T26,Results: Cell bodies,4,bushveld gerbil,V1,soma_area,mean,,121.36,,mm2,23.43,SD,61,,sha256:5392d4b513bf8ded
+T27,Results: Cell bodies,4,four-striped mouse,V1,soma_area,mean,,107.07,,mm2,15.86,SD,62,,sha256:5392d4b513bf8ded

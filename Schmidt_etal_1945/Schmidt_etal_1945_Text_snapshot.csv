@@ -1,0 +1,4 @@
+"text_row","page","location","passage_as_printed","value_printed","dispersion_printed","n_printed","units_printed","subjects_as_printed","state_as_printed","region_as_printed","curator_value_role","curator_cited_refs","curator_note"
+"1","46","Discussion","sha256:8553e0e61e45ac23","4.5","","","ml. per 100 grams of wet brain per min.","monkeys","highest ""normal"" value","brain","restatement","","O2 uptake; restates TABLE 6 ""Normal"" maximum"
+"2","46","Discussion","sha256:087d16f797d16c8e","60","","","ml. per 100 grams per min.","monkeys (earlier work)","mean","brain","cited","6","mean CBF in the authors' earlier monkey experiments"
+"3","46","Discussion","sha256:087d16f797d16c8e","113","","","ml. per 100 grams per min.","monkeys (earlier work)","maximum","brain","cited","6","maximum CBF in the authors' earlier monkey experiments"

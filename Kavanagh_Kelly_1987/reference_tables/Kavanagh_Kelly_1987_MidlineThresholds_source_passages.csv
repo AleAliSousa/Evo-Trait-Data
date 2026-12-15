@@ -1,0 +1,9 @@
+passage_id,printed_page,pdf_page,source_location,source_wording,scope
+subjects,1747,2,"Methods, Subjects, opening sentence",sha256:5c7d59db28dc9629,Total-study sex and sample; each subset below is smaller.
+criterion,1748,3,"Methods, Midline test, threshold determination",sha256:7010e84586cbba9a,Author-derived minimum audible angle.
+repeat_values,1754,9,"Behavioral results, Normal performance, test and retest",sha256:57dfe7c28d76db2c,"Order within each animal is initial test, retest."
+repeat_design,1755,10,"Fig. 12A caption, first two sentences",sha256:5d75e2e0a74163ad,"Caption supplies single-click task, IDs and session labels."
+large_ids,1755,10,"Behavioral results, Large bilateral lesions, last lines in right column",sha256:e6502a4821a5f12b,ID order for the thresholds printed on p. 1757.
+large_values,1757,12,"Behavioral results, Large bilateral lesions, continuation from p. 1755, opening paragraph",sha256:c690e9898e222c7c,Each printed threshold corresponds to an animal in the order given on p. 1755.
+primary_ids,1753,8,"Results, bilateral lesions of primary auditory cortex, opening sentence",sha256:3d8a32cc9125f95f,"Group membership for the preoperative and postoperative means. See also p. 1758, Bilateral lesions of primary auditory cortex."
+primary_means,1762,17,"Discussion, right column, paragraph comparing midline and lateral field thresholds",sha256:3a202cd1b9c27e2f,"Author-reported group means before and after lesions, degrees."

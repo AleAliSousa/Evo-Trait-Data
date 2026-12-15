@@ -1,0 +1,6 @@
+"record_id","specimen","quantity","value_as_printed","source_wording","locator"
+"T1","BB1","Superior colliculi volume (paired)","2.58 cm3","sha256:5f6eb8b9726216e9","journal p. 11, Results, Brainstem"
+"T2","BB2","Superior colliculi volume (paired)","2.45 cm3","sha256:5f6eb8b9726216e9","journal p. 11, Results, Brainstem"
+"T3","BB1","Gyrification index (GI)","5.16","sha256:494743fe4ef80ebf","journal p. 4, Results, Telencephalon"
+"T4","BB2","Gyrification index (GI)","5.35","sha256:494743fe4ef80ebf","journal p. 4, Results, Telencephalon"
+"T5","BB1 and BB2","Amygdala volume -- TEXT statement (conflicts with Table 2; evidence only)","3.27 cm3 (BB1) and 4.31 cm3 (BB2)","sha256:5732e7d6b1cc38f3","journal p. 5, Results, Telencephalon"

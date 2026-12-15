@@ -1,0 +1,30 @@
+element,printed_text,figure_role
+caption,sha256:689d242b77b86260,"figure caption, verbatim"
+axis_title_x,sha256:d55b2d35c6c3bce1,"x-axis title, verbatim"
+axis_title_y,sha256:3255c1a3ec16056e,"y-axis title, verbatim"
+axis_ticks_x,sha256:3a0190bfb4718003,x-axis tick labels as printed (logarithmic)
+axis_ticks_y,sha256:bb9c0a3f315a9703,y-axis tick labels as printed (logarithmic)
+statistic,sha256:0ad53fa2106389c0,regression statistic printed inside the panel
+statistic,sha256:a0432d0b054b90ba,regression statistics printed inside the panel
+species_label,sha256:976be1466db9e2c3,label of one plotted data point
+species_label,sha256:add0b887395735c1,label of one plotted data point
+species_label,sha256:fbcc4e1a830c7686,label of one plotted data point
+species_label,sha256:bee3848c6a3668fe,label of one plotted data point
+species_label,sha256:0728e0e116016b43,label of one plotted data point
+species_label,sha256:12e1d34b00a928b8,label of one plotted data point
+species_label,sha256:ceb047383affbb9a,label of one plotted data point
+species_label,sha256:ba7fae093b87b4f8,label of one plotted data point
+species_label,sha256:6d594f4cca0d699c,label of one plotted data point
+species_label,sha256:2180cc6f060cdfb7,label of one plotted data point
+species_label,sha256:e21954ff80749bf5,label of one plotted data point
+species_label,sha256:f8635edaac419595,label of one plotted data point
+species_label,sha256:be7c31ee45a6aefd,label of one plotted data point
+species_label,sha256:3cf88f95950d13d0,label of one plotted data point
+species_label,sha256:8464a2488d0d7570,label of one plotted data point
+species_label,sha256:70ee1b1c5e6740f6,label of one plotted data point
+species_label,sha256:6f9a8f9ee7989e0c,label of one plotted data point
+species_label,sha256:cd6357efdd966de8,label of one plotted data point
+species_label,sha256:77af778b51abd4a3,label of one plotted data point
+species_label,sha256:f0b8c9d84dd2b877,label of one plotted data point
+species_label,sha256:6c32afb79f4e7717,label of one plotted data point
+species_label,sha256:79a5478768d24474,label of one plotted data point

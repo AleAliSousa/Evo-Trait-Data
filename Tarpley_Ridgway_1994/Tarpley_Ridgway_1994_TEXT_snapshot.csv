@@ -1,0 +1,7 @@
+"record_id","sex","quantity","value_as_printed","source_wording","locator"
+"T1","male","CCA/BM ratio, sex mean","0.17","sha256:0213f7a2e554c7c7","journal p. 160, Results (Tursiops sex comparison)"
+"T2","female","CCA/BM ratio, sex mean","0.18","sha256:0213f7a2e554c7c7","journal p. 160, Results (Tursiops sex comparison)"
+"T3","male","Brain mass, sex mean","1,542 g","sha256:25fb2adb618913bc","journal p. 160, Results (Tursiops sex comparison)"
+"T4","female","Brain mass, sex mean","1,385 g","sha256:25fb2adb618913bc","journal p. 160, Results (Tursiops sex comparison)"
+"T5","male","Corpus callosum area (CCA), sex mean","262.9 mm2","sha256:30817167ed9596aa","journal p. 160, Results (Tursiops sex comparison)"
+"T6","female","Corpus callosum area (CCA), sex mean","243.4 mm2","sha256:30817167ed9596aa","journal p. 160, Results (Tursiops sex comparison)"

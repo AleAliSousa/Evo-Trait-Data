@@ -1,0 +1,11 @@
+source_paper,ref_numbers,species,decision,rule_type,pdf_page,verbatim
+Stephan_etal,"24,51-52",Cebus albifrons,1970 lists Cebus sp. (n=1) and C. albifrons (n=1); 1981 lists Cebus sp. (n=2); 1988 gives the same data as C. albifrons (n=2). DeCasien assumes C. albifrons.,species identity resolved via the 1988 listing,12,sha256:5a98b58e5fcd6bbb
+Stephan_etal,"24,51-52",Alouatta seniculus,1970 gives A. seniculus (n=1); 1981 refers to Alouatta sp. (n=2); 1988 gives the same data as A. seniculus (n=2). DeCasien assumes A. seniculus.,species identity resolved via the 1988 listing,12,sha256:26c2977b9e87acaa
+Stephan_etal,"24,51-52",Callicebus moloch,"components fail to sum to the whole in the 1981 data, possibly a hydrocephalus correction in one specimen; DeCasien uses the 1970 data instead",source-year override,12,sha256:3adfe75f1d173ca9
+Stephan_etal,"24,51-52",Aotus trivirgatus,"subspecies classification uncertain; alternate names incl. A. infulatus, possibly conspecific with A. a. azarae",taxonomic caveat,12,
+Stephan_etal,"24,51-52",(all),"medulla, cerebellum, neocortex (GM+WM) and LGN were re-measured for some specimens in later studies; the more recent measurement is used",recency priority within a source family,12,sha256:1717ac11b4e8722b
+Rilling_Insel,62-63,(all),"the two papers appear to use the same specimens; where brain volume differs, the more recent is used",recency priority within a source family,12,sha256:0cc1e7167f47a690
+Sherwood_etal,64,Pan; Pongo,all measurements from this study were included,inclusion scope,12,
+Sherwood_etal,64,Gorilla,"only thalamus measurements included; all other regions were re-measured in Barks et al., but Barks excluded the posterior thalamus",inclusion scope,12,sha256:226b12265b843258
+Bush_Allman,54-55,Daubentonia madagascariensis,measurements based on a T2-weighted MRI together with Nissl-stained frozen sections from the same brain,method note,12,
+Semendeferi_Damasio,66,(all),"whole-brain volumes exclude medulla, pons and most of the midbrain, so the dataset was excluded entirely",dataset excluded,13,

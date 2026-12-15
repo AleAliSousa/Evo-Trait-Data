@@ -1,0 +1,27 @@
+TABLE II,,,,
+Water,,,,
+Frequency (kc/s),Threshold (db),Standard deviation (db),Number of Catch Trials,% Correct Catch Trials
+,db re 1 uBar,db,,
+1,(-16),9,67,96
+2,(-25),5,78,96
+4,-27,7,63,100
+8,-33,4,60,98
+16,-36,5,68,91
+32,-37,5,76,95
+45,-28,3,66,98
+64,6,5,82,96
+90,20,4,50,100
+128,25,(4),66,100
+180,(33),2,74,97
+Air,,,,
+Frequency (kc/s),Threshold (db),Standard deviation (db),Number of Catch Trials,% Correct Catch Trials
+,db re 2x10^-4 uBar,db,,
+1,36,4,61,97
+1.42,34,5,47,100
+2,19,3,64,91
+2.83,22,5,57,98
+4,26,4,50,96
+8,19,4,52,100
+11.25,16,5,48,100
+16,26,2,70,100
+22.5,(58),4,39,87

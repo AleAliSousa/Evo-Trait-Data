@@ -1,0 +1,66 @@
+# Current build status — 2026-10-25
+
+1 executable item(s) registered in `__ReadMe.xlsx`.
+
+- [Laska_etal_2003_Table1](Laska_etal_2003_Table1.README.md): `Laska_etal_2003_Table1_snapshot.csv` → reader → CSV → public TSV.
+
+
+
+The batch build list and its build script are kept in the restricted repository. Human visual sign-off is not claimed.
+
+---
+
+# Sour-taste tolerance in four species of nonhuman primates
+
+## Ingestion decision — compilation-first review
+
+**HOLD — optional taste extension; gap required**
+
+Relation to restricted lab records: recorded in the restricted repository.
+
+Sour-mixture tolerance, salt/umami discrimination and bitter avoidance are different endpoints from the sweet-threshold compilations. Not a confirmed duplicate, but outside the minimum dissertation-source ingestion. Select only a required, uncovered endpoint.
+
+Evidence checked: Source citation and endpoint in existing source notes; restricted lab-record reference check.
+
+Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold.
+
+This decision supersedes generic extraction instructions below. This folder is a reference record; no unique new observations have yet been certified.
+
+
+Laska, M., Scheuber, H.-P., Hernandez Salazar, L. T., & Rodriguez Luna, E. (2003). Sour-taste tolerance in four species of nonhuman primates. Journal of Chemical Ecology, 29, 2637–2649. https://doi.org/10.1023/B:JOEC.0000008009.85523.7a
+
+Prepared 2026-10-24. **Candidate source: extraction not started.**
+
+## Potential contribution
+
+Acceptance and preference for citric-acid/sucrose mixtures.
+
+Method: Brief two-bottle preference tests.
+
+## Provenance and overlap
+
+Four primate species. This is mixture tolerance/preference, not a pure acid detection threshold. Retain both acid and sugar concentrations.
+
+## Source availability and item verification — 2026-10-25
+
+Full-text PDF verified in EndNote after the user added the remaining references.
+
+[Laska-2003-Sour-taste-tolerance-in-four-specie.pdf](</Users/crossmodal/Documents/References.Data/PDF/3172685921/Laska-2003-Sour-taste-tolerance-in-four-specie.pdf>)
+
+The original remains unchanged in EndNote; no duplicate PDF was created.
+
+## Source items
+
+### Table 1 — Sucrose concentrations required for preference over a reference in acid–sugar mixtures
+
+PDF p. 7 / printed p. 2643. Preserve citric-acid concentration, 50 mM sucrose reference and censored >1000 value. These are mixture-preference thresholds, not pure-acid detection thresholds.
+
+Item identification does not clear the ingestion hold. No values have been extracted.
+
+## Next step
+
+Resolve compilation coverage and any underlying-data gap using the verified PDF before extraction. Preserve printed units, species names, sample sizes and source citations in a faithful snapshot. For digital supplements retain the downloaded bytes unchanged. Build and validate only after item selection and provenance review.
+
+Laska_etal_2003_registry_rows.xlsx contains candidate rows aligned to the live registry and HOW_TO_PASTE instructions. The owner registers the selected items; the main registry has not been edited. Source availability is documented above. No frozen snapshot, analysis CSV, public TSV or R reader has been created.
+
+Verified item numbers do not clear the ingestion hold. Figures and compilation tables may represent the same measurements; shared observations must count once.

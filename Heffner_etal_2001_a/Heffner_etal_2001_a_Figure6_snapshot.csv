@@ -1,0 +1,34 @@
+element,code,printed_text,figure_role
+caption,,sha256:55fc8bae0dd8c159,"figure caption, verbatim (glyph-corrected; verified against a 200-dpi render of p.419)"
+axis_title_x,,sha256:a4444001ffc38a55,"x-axis title printed on the plot, verbatim"
+axis_title_y,,sha256:feedf065fd006339,"y-axis title printed on the plot, verbatim"
+axis_ticks_x,,sha256:10eaf2e33b298cf6,x-axis tick labels as printed (logarithmic)
+axis_ticks_y,,sha256:278709086add7168,y-axis tick labels as printed (logarithmic)
+statistic_caption,,sha256:c177cdce5c2d62aa,correlation as printed in the caption
+statistic_caption,,sha256:8758208bb7e4ce13,significance as printed in the caption
+statistic_panel,,sha256:dfc9547c78c59d33,"correlation as printed inside the plot panel (no leading zero, unlike the caption)"
+citation_note,,sha256:46c3536210033a3e,the caption's own pointer to the per-species value sources
+species_label,B,sha256:a104fb0141b9388b,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,C,sha256:236189185ec09dae,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Ch,sha256:650fc933232b1c39,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Cm,sha256:a1e5733b16020b29,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Cw,sha256:aaabe7e48da848e7,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,D,sha256:dc3f5ff03944f6d4,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,E,sha256:9fcf9aee18c9ca99,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,F,sha256:d24bd2cc311862bb,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Gm,sha256:534ae9ea57f1d4d7,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Gr,sha256:053e2d16458a8d50,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Hm,sha256:4d6acfc2e72a1413,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,J,sha256:bb8d76926340255e,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,M,sha256:7aea85249d370cdb,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Md,sha256:5fde7546ec999750,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Mk,sha256:dbab484c04c30fed,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Mm,sha256:8c8d8720065b1b12,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Op,sha256:6d1f02bcb86e1372,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,P,sha256:6d7c8f40d702ba2e,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Pd,sha256:529bbe29b9381279,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Rb,sha256:d6b2891d006c3132,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Rw,sha256:9ce3424c3a08860e,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Sp,sha256:058495071b12eb9a,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,W,sha256:286d43225c848c39,"plotted data point: letter code, common name and binomial as printed in the legend"
+species_label,Wr,sha256:f681ff3ea7b64e6a,"plotted data point: letter code, common name and binomial as printed in the legend"

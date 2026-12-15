@@ -1,0 +1,4 @@
+"text_row","page","location","passage_as_printed","value_printed","units_printed","subjects_as_printed","state_as_printed","region_as_printed","context_as_printed"
+"1","259","RESULTS 3.3, left column","sha256:4494769a1736fb82","27","µmol/100 g/min","[kainate-treated mice; lowest single value]","at all times after kainate injection","dentate gyrus","sha256:7690a8aa10961e17"
+"2","259","RESULTS 3.3, left column","sha256:4494769a1736fb82","179","µmol/100 g/min","[kainate-treated mice; highest single value]","at all times after kainate injection","dentate gyrus","sha256:7690a8aa10961e17"
+"3","259","RESULTS 3.3, left column","sha256:4494769a1736fb82","58","µmol/100 g/min","control mice","control","dentate gyrus","sha256:7690a8aa10961e17"

@@ -1,0 +1,12 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+component,"brain-structure abbreviation, one row per structure",,Structure,,primary,Cetacea (Platanista gangetica),Kamiya_Pirlot_1980_TABLE1,"Definitions checked against the article Abbreviations paragraph, printed p. 106 (PDF page 3). The oddly named folder PDF contains the full scanned article.",
+N,Neocortex,Neocortex,volume,value mm3 + percent of total brain + progression_index,primary,Cetacea,Kamiya_Pirlot_1980_TABLE1,"Definition printed in Kamiya & Pirlot 1980, Abbreviations, p. 106.",
+Rh,Rhinencephalon or paleocortex (P),Rhinencephalon,volume,value mm3 + percent of total brain + progression_index,primary,Cetacea,Kamiya_Pirlot_1980_TABLE1,"Definition printed in Kamiya & Pirlot 1980, Abbreviations, p. 106.",
+S,Septum,Septum,volume,value mm3 + percent of total brain + progression_index,primary,Cetacea,Kamiya_Pirlot_1980_TABLE1,"Definition printed in Kamiya & Pirlot 1980, Abbreviations, p. 106.",
+D,Diencephalon,Diencephalon,volume,value mm3 + percent of total brain + progression_index,primary,Cetacea,Kamiya_Pirlot_1980_TABLE1,"Definition printed in Kamiya & Pirlot 1980, Abbreviations, p. 106.",
+St,"Striatum, including the area of the capsula interna",Striatum,volume,value mm3 + percent of total brain + progression_index,primary,Cetacea,Kamiya_Pirlot_1980_TABLE1,"Definition printed in Kamiya & Pirlot 1980, Abbreviations, p. 106.",
+H,Hippocampus,Hippocampus,volume,value mm3 + percent of total brain + progression_index,primary,Cetacea,Kamiya_Pirlot_1980_TABLE1,"Definition printed in Kamiya & Pirlot 1980, Abbreviations, p. 106.",
+M,Mesencephalon,Mesencephalon,volume,value mm3 + percent of total brain + progression_index,primary,Cetacea,Kamiya_Pirlot_1980_TABLE1,"Definition printed in Kamiya & Pirlot 1980, Abbreviations, p. 106.",
+C,"Cerebellum, including pontine fibres",Cerebellum,volume,value mm3 + percent of total brain + progression_index,primary,Cetacea,Kamiya_Pirlot_1980_TABLE1,"Definition printed in Kamiya & Pirlot 1980, Abbreviations, p. 106.",
+O,Medulla oblongata,Medulla oblongata,volume,value mm3 + percent of total brain + progression_index,primary,Cetacea,Kamiya_Pirlot_1980_TABLE1,"Definition printed in Kamiya & Pirlot 1980, Abbreviations, p. 106.",
+source,registry item key,,,,provenance,Cetacea,Kamiya_Pirlot_1980_TABLE1,,

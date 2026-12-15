@@ -1,0 +1,8 @@
+"Species","Species_as_printed","CommonName","Group_printed","IntermembralIndex","BodyMass_M_g","BodyMass_F_g","BodyMass_M_as_printed","BodyMass_F_as_printed","Notes"
+"Papio anubis","Papio anubis","Olive baboon","",97,23750,13050,"23750","13050",""
+"Papio cynocephalus","P. cynocephalus","Yellow baboon","",96,24800,11800,"24800","11800",""
+"Papio hamadryas","P. hamadryas","Hamadryas baboons","",95,19133,10933,"19133","10.933","Mass printed as '10.933' (period as thousands separator); read as 10933 g."
+"Papio kindae","P. kindae","Kinda baboon","",,16032,9850,"16032","9850",""
+"Papio papio","P. papio","Guinea baboons","",,26000,14000,"26000","14000",""
+"Papio ursinus","P. ursinus","Chacma baboon","",96,26967,15380,"26967","15380",""
+"Theropithecus gelada","Theropithecus gelada","Gelada","",100,26100,14000,"26100","14000",""

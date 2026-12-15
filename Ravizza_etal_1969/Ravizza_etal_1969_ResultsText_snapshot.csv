@@ -1,0 +1,9 @@
+Metric,Value,Units,Individual,Quoted source text
+Measured hearing range - low frequency,0.5,kc/s,pooled (2 opossums),sha256:656697f8b8d9dafa
+Measured hearing range - high frequency,60,kc/s,pooled (2 opossums),sha256:656697f8b8d9dafa
+Extrapolated hearing range at 80 dB criterion - low frequency,0.25,kc/s,pooled (2 opossums),sha256:79ca7821e80a6ffe
+Extrapolated hearing range at 80 dB criterion - high frequency,70 or 80,kc/s,pooled (2 opossums),sha256:f391d120db0855cb
+Best sensitivity (lowest audiogram point) - individual A,15,dB re 0.0002 dynes/cm^2,"Opossum (one of two, unspecified which)",sha256:dbe8e5f35a08f60c
+Best sensitivity (lowest audiogram point) - individual B,30,dB re 0.0002 dynes/cm^2,"Opossum (other of two, unspecified which)",sha256:dbe8e5f35a08f60c
+Between-individual disparity at 32 kc/s,14,dB,between-subject difference,sha256:51fdccd1439bc7b8
+Between-individual disparity at 60 kc/s,20,dB,between-subject difference,sha256:21af61d976472fb1

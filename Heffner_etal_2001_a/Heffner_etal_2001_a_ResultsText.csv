@@ -1,0 +1,15 @@
+measurement_id,species_as_published,common_name_as_printed,Species,species_basis,measurement,value_as_printed,value,unit,data_role,quoted_text_verbatim,source_location,source_row
+T1,Artibeus jamaicensis,Jamaican fruit bat,Artibeus jamaicensis,verbatim,Sound_localization_threshold_animal_A,9.5,9.5,deg,primary,sha256:8fa2aa4e5bd07399,"printed p. 416, Results III.A Behavioral results",2
+T2,Artibeus jamaicensis,Jamaican fruit bat,Artibeus jamaicensis,verbatim,Sound_localization_threshold_animal_B,9,9,deg,primary,sha256:8fa2aa4e5bd07399,"printed p. 416, Results III.A Behavioral results",3
+T3,Artibeus jamaicensis,Jamaican fruit bat,Artibeus jamaicensis,verbatim,Sound_localization_threshold_animal_C,11.5,11.5,deg,primary,sha256:8fa2aa4e5bd07399,"printed p. 416, Results III.A Behavioral results",4
+T4,Artibeus jamaicensis,Jamaican fruit bat,Artibeus jamaicensis,verbatim,Sound_localization_threshold_mean,10,10,deg,primary,sha256:34e33258edd3735a,"printed p. 412, Abstract; the same mean is given on p. 416, Results III.A",5
+T5,Artibeus jamaicensis,Jamaican fruit bat,Artibeus jamaicensis,verbatim,Sound_localization_threshold_echolocation_pulse_train_animal_A,10,10,deg,primary,sha256:82e0e53dd3732e78,"printed p. 416, Results III.A Behavioral results",6
+V1,Artibeus jamaicensis,Jamaican fruit bat,Artibeus jamaicensis,verbatim,Field_of_best_vision_width,34,34,deg,primary,sha256:99f9e48719a7a828,"printed p. 418, Results III.B Retinal analysis; also stated in the Abstract, p. 412",7
+V2,Artibeus jamaicensis,Jamaican fruit bat,Artibeus jamaicensis,verbatim,Peak_ganglion_cell_density,9325,9325,cells/mm2,primary,sha256:86b5f5eb2339f3e4,"printed p. 418, Results III.B Retinal analysis",8
+V3,Artibeus jamaicensis,Jamaican fruit bat,Artibeus jamaicensis,verbatim,Visual_acuity_calculated,1.1,1.1,cycles/deg,primary,sha256:86b5f5eb2339f3e4,"printed p. 418, Results III.B Retinal analysis",9
+V4,Artibeus jamaicensis,Jamaican fruit bat,Artibeus jamaicensis,verbatim,Retina_flattened_diameter,4.4,4.4,mm,primary,sha256:fb85c0b3c9d052bc,"printed p. 418, Results III.B Retinal analysis",10
+A1,Artibeus jamaicensis,Jamaican fruit bat,Artibeus jamaicensis,verbatim,Binaural_phase_cue_upper_limit,6.3,6.3,kHz,primary,sha256:8cc96976349acc6c,"printed p. 412, Abstract",11
+C1,Eptesicus fuscus,big brown bat,Eptesicus fuscus,verbatim,Field_of_best_vision_width,139,139,deg,secondary,sha256:76410925ab358387,"printed p. 418, Results III.B Retinal analysis",12
+C2,Rousettus aegyptiacus,Egyptian fruit bat,Rousettus aegyptiacus,verbatim,Field_of_best_vision_width,27,27,deg,secondary,sha256:76410925ab358387,"printed p. 418, Results III.B Retinal analysis",13
+C3,Eptesicus fuscus,big brown bat,Eptesicus fuscus,verbatim,Sound_localization_threshold_mean,14,14,deg,secondary,sha256:cfa1df7de3a55c02,"printed p. 418, Discussion IV",14
+C4,Rousettus aegyptiacus,Egyptian fruit bat,Rousettus aegyptiacus,verbatim,Sound_localization_threshold_mean,11.6,11.6,deg,secondary,sha256:cfa1df7de3a55c02,"printed p. 418, Discussion IV",15

@@ -1,0 +1,6 @@
+Structure or contrast,Source wording,Reported finding,source_id,source_locator,passage_ids,Selected operated animals,Lesion subgroup n
+Corticospinal origin,sha256:a18cd70b75197bfe,rostral and caudal cortex,both_origins,"p. 358 (PDF p. 12), Discussion, opening paragraph, sentence 1",origin|technique|series|caudal_n,9,
+Caudal extent,sha256:243b2d2a95047e2d,T6,furthest_segment,"p. 358 (PDF p. 12), Discussion, opening paragraph, sentence reporting maximum caudal extent",extent|technique|series|caudal_n,9,
+Rostral origin,sha256:4df9777642677958,"most fibers to lateral VI, ventral/lateral V and dorsolateral VII",rostral_pattern,"p. 358 (PDF p. 12), Discussion, opening paragraph, sentences on rostral cortex",rostral|technique|series|caudal_n,9,3
+Caudal origin,sha256:e4583bc3a3e22033,"predominantly medial V and VI, with lesser contributions elsewhere in V/VI and to VII/VIII",caudal_pattern,"p. 358 (PDF p. 12), Discussion, opening paragraph, penultimate sentence",caudal|technique|series|caudal_n,9,4
+Lamina IX,sha256:66553d095f07a1b5,no degeneration reported in lamina IX,lamina_ix,"p. 358 (PDF p. 12), Discussion, opening paragraph, final sentence",lamina9|technique|series|caudal_n,9,

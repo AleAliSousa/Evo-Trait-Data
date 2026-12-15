@@ -1,0 +1,9 @@
+passage_id,printed_page,pdf_page,source_location,source_wording,scope
+subjects,678,2,"Materials and methods, Subjects, opening sentence",sha256:676dc1ac0afa71b3,Study strain and age range.
+same_groups,680,4,"Results, paragraph beginning “Fig. 2C compares”",sha256:eed69a8219d33bc6,Links the two pigmented Fig. 2C groups to the cohorts described in panels A and B.
+mouse_n,680,4,"Fig. 2 caption, panel A, opening sentence",sha256:259e8418feeb374e,Size of mouse cohort.
+rat_n,680,4,"Fig. 2 caption, panel B",sha256:f661016713dec65a,Size of rat cohort. The previously published water-task data are comparator data.
+criterion,680,4,"Fig. 2 caption, panel C, opening clause",sha256:be3e33ad7bac03b8,Definition of the optomotor threshold; excerpt ends before the two additional strains.
+mouse_value,680,4,"Results, paragraph comparing Fig. 2C with VWT, mouse sentence",sha256:6599d73061a55d1e,The latter estimate is the optomotor result.
+rat_value,680,4,"Results, paragraph comparing Fig. 2C with VWT, rat sentence",sha256:a32d819938cdb6bf,Printed rat mean and uncertainty expression.
+caption_error,680,4,"Fig. 2 caption, final sentence of panel A",sha256:8f6de6336c55ace0,Caption statement about plotted panel A points; the prose ± terms are untyped.

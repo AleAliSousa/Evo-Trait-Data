@@ -1,0 +1,30 @@
+statement_id,section,journal_page,subject_as_printed,quantity_as_printed,value_as_printed,unit_as_printed,condition_as_printed,citation_as_printed,verbatim_phrase
+S01,Results: Noise localization,300,Bat A,threshold,12,°,100-ms broadband noise bursts; left-right; performance .50,,sha256:2709c1930bd6c305
+S02,Results: Noise localization,300,Bat B,threshold,11,°,100-ms broadband noise bursts; left-right; performance .50,,sha256:2709c1930bd6c305
+S03,Results: Noise localization,300,Bat C,threshold,12,°,100-ms broadband noise bursts; left-right; performance .50,,sha256:2709c1930bd6c305
+S04,Results: Noise localization,300,3 Egyptian fruit bats,overall average threshold,11.6,°,n = 3 bats,,sha256:e0b65d770e77c7b9
+S05,Results: Pure-tone localization,300,Egyptian fruit bats,head diameter,3,cm,,,sha256:c0490693f63d1efc
+S06,Results: Pure-tone localization,300,Egyptian fruit bats,calculated frequency at which the phase cue would become physically ambiguous,7.6,kHz,angle of ±30°; spherical head model (Fig. 3 legend),"Kuhn, 1977",sha256:eb49585905f82a30
+S07,Results: Pure-tone localization; Abstract; Discussion,301,Egyptian fruit bats,good performance at lower frequencies (binaural phase-difference cue used),4–5.6,kHz,pure tones ±30°; frequencies below 4 kHz not tested,,sha256:d0e4ba0bf6279694
+S08,Results: Pure-tone localization,301,3 bats,performance at 8 kHz,approximately .30 or less,corrected detection score,pure tones ±30°; chance level,,sha256:4a18366df59229de
+S09,Results: Pure-tone localization,301,Egyptian fruit bats,performance at 10-50 kHz,between .66 and .89,corrected detection score,pure tones ±30°; phase cue unavailable,,sha256:86eae90935aabc7c
+S10,Results: Retinal Analysis,301,Egyptian fruit bat,flattened retina diameter,approximately 11.5,mm,one retina (4th bat),,sha256:0cd1a0b9a4af0bfd
+S11,Results: Retinal Analysis,301,Egyptian fruit bat,retina subtended arc,approximately 180,°,,,sha256:793188e31e751118
+S12,Results: Retinal Analysis,301,Egyptian fruit bat,peak ganglion-cell density,"9,704",cells/mm2,,,sha256:353d58858718b960
+S13,Results: Retinal Analysis,301,Egyptian fruit bat,estimated visual acuity,3.15,cycles/degree,Shannon sampling theorem,,sha256:00ac6118abcc8a2e
+S14,Results: Retinal Analysis,301,Egyptian fruit bat,"field of best vision (ganglion-cell densities at least 75% of maximum), horizontal width",27,°,,,sha256:3c42abbe491d786e
+S15,Results: Retinal Analysis,301,Rousettus,previously estimated visual acuity,2.7–3.03,cycles/degree,,"Marks, 1980",sha256:c4ee8f7bf3c05a79
+S16,Results: Retinal Analysis,302,big brown bats,field of best vision,139,°,,"Koay, Kearns, et al., 1998",sha256:407bcd2e5b12eb6e
+S17,Figure 1 legend,298,Egyptian fruit bats,hearing range at 60-dB SPL,2.25 to 64,kHz,60-dB SPL,"Koay, Heffner, & Heffner, 1998",sha256:0ed74b9c4936abd7
+S18,Discussion,302,all surface-dwelling mammals (excluding aquatic and subterranean species),mean threshold,11.3,°,"minimum audible angles, Figure 5",,sha256:5e4674250d5264ed
+S19,Discussion,302,Norway rats,threshold (acuity),12.8,°,,"H. E. Heffner & Heffner, 1985; R. S. Heffner & Heffner, 1987; Kavanagh & Kelly, 1987",sha256:964588bba8f6f7a8
+S20,Discussion,302,least weasels,threshold (acuity),12.0,°,,"H. E. Heffner & Heffner, 1985; R. S. Heffner & Heffner, 1987; Kavanagh & Kelly, 1987",sha256:964588bba8f6f7a8
+S21,Discussion,302,ferrets,threshold (acuity),11.8,°,,"H. E. Heffner & Heffner, 1985; R. S. Heffner & Heffner, 1987; Kavanagh & Kelly, 1987",sha256:964588bba8f6f7a8
+S22,Discussion,302,big brown bats (Eptesicus fuscus),average minimum audible angle,14,°,same conditioned-avoidance procedure,"Koay, Kearns, et al., 1998",sha256:9d67d0ddae2ae942
+S23,Discussion,302,pallid bats (Antrozous pallidus),estimate of threshold from landing errors,± 1,°,flying from a perch to an anesthetized cricket; NOT a minimum audible angle,"Fuzessery et al., 1993",sha256:5623acbc6699a991
+S24,Discussion: Active Versus Passive Localization,302,Egyptian fruit bats,smallest obstacles reliably avoided by echolocation,1,mm,"echolocation (active), not passive localization","Griffin et al., 1958",sha256:2c32773ab8304b23
+S25,Discussion: Sound Localization and Vision,303,other megachiropteran bats,visual acuity,3.0–5.5,cycles/degree,,"Pettigrew, Dreher, Hopkins, McCall, & Brown, 1988; Suthers, 1966",sha256:1651d1ca71047aaf
+S26,Discussion: Sound Localization and Vision,303,Eptesicus fuscus,visual acuity,0.75,cycles/degree,,"Koay, Kearns, et al., 1998",sha256:0b98761bacf61fab
+S27,Discussion: Sound Localization and Vision,303,Rhinolophus rouxi,visual acuity,0.35,cycles/degree,,"Pettigrew et al., 1988",sha256:4c6f99706b3176e4
+S28,Discussion: Use of Binaural Locus Cues,305,cows,upper limit of use of the binaural phase cue,500,Hz,Figure 7,,sha256:1a25f4bc90febff0
+S29,Discussion: Use of Binaural Locus Cues,305,Egyptian fruit bats,upper limit of use of the binaural phase cue,5.6,kHz,Figure 7; free-field pure tones,,sha256:1a25f4bc90febff0

@@ -1,0 +1,32 @@
+record_id,source_section,source_page,species_as_printed,cortical_area_as_printed,measure,statistic_as_printed,qualifier_as_printed,value_as_printed,scale_as_printed,unit_as_printed,uncertainty_as_printed,uncertainty_type_as_printed,n_as_printed,distance_from_soma_as_printed,source_wording
+X01,Materials and Methods,34,marmoset monkey,,n_animals,count,adult male,Four,,,,,,,sha256:c1e269924c5b0e0c
+X02,Materials and Methods,34,marmoset monkey,,age,range,adult male,20–28,,months,,,,,sha256:c1e269924c5b0e0c
+X03,Materials and Methods,34,marmoset monkey,,body_mass,range,adult male,320–345,,g,,,,,sha256:c1e269924c5b0e0c
+X04,Results,38,marmoset monkey,,neurons_injected,count,,873,,,,,,,sha256:6d81d0dc75fe1303
+X05,Results,38,marmoset monkey,,neurons_included,count,,441,,,,,,,sha256:6d81d0dc75fe1303
+X06,Results: Tangential area and complexity of basal dendritic fields,38,marmoset monkey,V1,basal_dendritic_field_area,mean,,30.6,× 10³,µm2,1.0 × 10³,not stated,,,sha256:d6761bbba0a831c3
+X07,Results: Tangential area and complexity of basal dendritic fields,38,marmoset monkey,V2,basal_dendritic_field_area,mean,,51.1,× 10³,µm2,2.1 × 10³,not stated,,,sha256:d6761bbba0a831c3
+X08,Results: Areas of the dorsal stream,38,marmoset monkey,MT (CJ715),peak_branching_complexity,peak number of intersections,,23.3,,,5.8,not stated,,,sha256:160fa4659e21d020
+X09,Results: Areas of the dorsal stream,38,marmoset monkey,DA (BS10),peak_branching_complexity,peak number of intersections,,28.7,,,5.4,not stated,,,sha256:160fa4659e21d020
+X10,Results: Areas of the dorsal stream,38,marmoset monkey,V1,peak_branching_complexity,peak number of intersections,,15.9,,,3.1,not stated,,,sha256:160fa4659e21d020
+X11,"Results: Spine densities, occipital lobe",40,marmoset monkey,V1,peak_spine_density,maximum,,7.7,,spines/10 µm,0.5,not stated,,50 µm,sha256:c2b3b7ea9774933e
+X12,"Results: Spine densities, occipital lobe",40,marmoset monkey,V2,peak_spine_density,peak,,6.8,,/10 µm,0.6,not stated,,60 µm,sha256:c2b3b7ea9774933e
+X13,"Results: Spine densities, occipital lobe",40,marmoset monkey,V1,total_spines_basal_tree,estimate for the 'average' neurone,approximately,699,,,,,,,sha256:49407eb3602da196
+X14,"Results: Spine densities, occipital lobe",40,marmoset monkey,V2,total_spines_basal_tree,estimate for the 'average' neurone,,"1,240",,,,,,,sha256:49407eb3602da196
+X15,"Results: Spine densities, dorsal stream",40,marmoset monkey,DM,peak_spine_density,peak,,6.8,,spines/10 µm,0.6,not stated,,70–80 µm,sha256:c97a8fd76e819371
+X16,"Results: Spine densities, dorsal stream",40,marmoset monkey,DA,peak_spine_density,peak,,7.3,,spines/10 µm,0.5,not stated,,70–80 µm,sha256:c97a8fd76e819371
+X17,"Results: Spine densities, dorsal stream",40,marmoset monkey,PP,peak_spine_density,peak,,8.0,,spines/10 µm,0.5,not stated,,70–80 µm,sha256:c97a8fd76e819371
+X18,"Results: Spine densities, dorsal stream",40,marmoset monkey,MT,peak_spine_density,peak,,11.5,,,3.0,not stated,,80 µm,sha256:dd3385fa970d54ff
+X19,"Results: Spine densities, dorsal stream",40,marmoset monkey,DM,total_spines_basal_tree,estimate for the 'average' neurone,,"1,338",,,,,,,sha256:9cc1c01fc47dc96d
+X20,"Results: Spine densities, dorsal stream",40,marmoset monkey,DA,total_spines_basal_tree,estimate for the 'average' neurone,,"1,667",,,,,,,sha256:9cc1c01fc47dc96d
+X21,"Results: Spine densities, dorsal stream",40,marmoset monkey,PP,total_spines_basal_tree,estimate for the 'average' neurone,,"1,806",,,,,,,sha256:9cc1c01fc47dc96d
+X22,"Results: Spine densities, dorsal stream",40,marmoset monkey,MT,total_spines_basal_tree,estimate for the 'average' neurone,,"2,359",,,,,,,sha256:9cc1c01fc47dc96d
+X23,"Results: Spine densities, dorsal stream",40,marmoset monkey,MT vs. V1,total_spines_ratio,fold difference,,3.4,,,,,,,sha256:77037ee9e053fa63
+X24,"Results: Spine densities, dorsal stream",40,marmoset monkey,PP vs. V1,total_spines_ratio,fold difference,,2.5,,,,,,,sha256:77037ee9e053fa63
+X25,"Results: Spine densities, ventral stream",41,marmoset monkey,DL,peak_spine_density,peak,,9.4,,spines per 10 µm,1.1,not stated,,,sha256:c7b54e817f84b64a
+X26,"Results: Spine densities, ventral stream",41,marmoset monkey,ITc,peak_spine_density,peak,,14.9,,,0.7,not stated,,,sha256:c7b54e817f84b64a
+X27,"Results: Spine densities, ventral stream",41,marmoset monkey,ITr,peak_spine_density,peak,,16.7,,,0.8,not stated,,,sha256:c7b54e817f84b64a
+X28,"Results: Spine densities, ventral stream",41,marmoset monkey,DL,total_spines_basal_tree,estimate for the 'average' neurone,,"2,098",,,,,,,sha256:db3cfc698b186d88
+X29,"Results: Spine densities, ventral stream",41,marmoset monkey,ITc,total_spines_basal_tree,estimate for the 'average' neurone,,"3,465",,,,,,,sha256:db3cfc698b186d88
+X30,"Results: Spine densities, ventral stream",41,marmoset monkey,ITr,total_spines_basal_tree,estimate for the 'average' neurone,,"5,176",,,,,,,sha256:db3cfc698b186d88
+X31,"Results: Spine densities, ventral stream",41,marmoset monkey,ITr vs. V1,total_spines_ratio,times as many,,7.4,,,,,,,sha256:cd48fc0df1c4ea57

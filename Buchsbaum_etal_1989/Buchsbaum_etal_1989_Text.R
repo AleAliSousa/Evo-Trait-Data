@@ -1,0 +1,111 @@
+# Buchsbaum_etal_1989_Text.R ----------------------------------------
+#
+# Buchsbaum et al. (1989), Life Sciences 45: 1349-1356. Values printed in the
+# Summary (p. 1349) and RESULTS (p. 1353). Reads the constructed, frozen
+# snapshot. Rows 2-4 restate the Lateral-cortex "Mean" row of the table (same
+# means) but print different SDs for NREM and REM; rows 5-8 are
+# differences/percentages computed from table means; row 1 is a whole-brain %
+# reduction. No value typed. The comparison with the TableI snapshot needs the
+# sibling item and lives in internal_checks/Buchsbaum_etal_1989_Text_internal_check.R.
+
+.sp <- local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  if (length(a)) return(normalizePath(sub("^--file=", "", a[1])))
+  if (requireNamespace("rstudioapi", quietly = TRUE) && rstudioapi::isAvailable()) {
+    p <- rstudioapi::getSourceEditorContext()$path
+    if (!nzchar(p)) p <- rstudioapi::getActiveDocumentContext()$path
+    if (nzchar(p)) return(normalizePath(p))
+  }
+  stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
+})
+folder <- dirname(.sp); setwd(folder)
+item_name <- sub("\\.R$", "", basename(.sp))
+base  <- item_name
+
+read_snapshot <- function(file, header = FALSE) {
+  x <- read.csv(file, header = header, colClasses = "character", na.strings = character(0),
+                check.names = FALSE, encoding = "UTF-8")
+  if (header) return(x)
+  x <- as.matrix(x); dimnames(x) <- NULL; x
+}
+
+## ---- cell helpers: a printed cell "57 ± 5^b,c" / "- 9.2 ± 9.84" / "34.1**" ---------
+## is split into its printed mean lexeme, printed dispersion lexeme and footnote
+## marks; the numbers are parsed from those lexemes. Nothing is repaired.
+marks_of <- function(x) {
+  m <- ifelse(grepl("\\^[a-z](,[a-z])*$", x), sub("^.*\\^([a-z](,[a-z])*)$", "\\1", x),
+       ifelse(grepl("\\*+$", x), sub("^.*?(\\*+)$", "\\1", x), NA_character_))
+  gsub(",", "; ", m, fixed = TRUE)
+}
+strip_marks <- function(x) trimws(sub("(\\^[a-z](,[a-z])*|\\*+)$", "", x))
+mean_lexeme <- function(x) { s <- strip_marks(x); trimws(sub("\\s*±.*$", "", s)) }
+disp_lexeme <- function(x) { s <- strip_marks(x); ifelse(grepl("±", s), trimws(sub("^.*±\\s*", "", s)), NA_character_) }
+num_of <- function(x) suppressWarnings(as.numeric(gsub("\\s+", "", x)))   # "- 9.2" -> -9.2, "+ 7.4" -> 7.4
+
+long_cells <- function(snap, rows, arms, section, species, structure = snap[rows, 1]) {
+  out <- do.call(rbind, lapply(seq_len(nrow(arms)), function(k) {
+    cell <- snap[rows, arms$col[k]]
+    data.frame(printed_row = rows, structure_order = seq_along(rows),
+               section_as_published = section[rows],
+               structure_as_published = gsub("\n", " ", structure, fixed = TRUE),
+               group_as_published = arms$group[k], column_as_published = arms$column[k],
+               arm_id = arms$arm_id[k], n = arms$n[k],
+               cell_as_printed = cell, mean_printed = mean_lexeme(cell),
+               dispersion_printed = disp_lexeme(cell), dispersion_type = arms$disp_type[k],
+               footnote_marks = marks_of(cell), measure = arms$measure[k],
+               unit_as_printed = arms$unit[k], stringsAsFactors = FALSE)
+  }))
+  out$value_numeric        <- num_of(out$mean_printed)
+  out$dispersion_numeric   <- num_of(out$dispersion_printed)
+  out$CMRglc.umol_100g_min <- ifelse(out$measure == "CMRglc", out$value_numeric, NA_real_)
+  out$species_as_published <- species
+  out$note <- NA_character_
+  out <- out[order(out$structure_order, match(out$arm_id, arms$arm_id)), ]
+  rownames(out) <- NULL
+  out
+}
+
+
+tx <- read_snapshot(paste0(base, "_snapshot.csv"), header = TRUE)
+stopifnot(nrow(tx) == 8L)
+final.dataframe <- data.frame(
+  text_row = as.integer(tx$text_row), page = tx$page, location = tx$location,
+  passage_as_printed = tx$passage_as_printed, subjects_as_printed = tx$subjects_as_printed,
+  state_as_printed = tx$state_as_printed, region_as_printed = tx$region_as_printed,
+  value_printed = tx$value_printed,
+  dispersion_printed = ifelse(nzchar(tx$dispersion_printed), tx$dispersion_printed, NA_character_),
+  units_printed = tx$units_printed, value_numeric = as.numeric(tx$value_printed),
+  dispersion_numeric = suppressWarnings(as.numeric(tx$dispersion_printed)), stringsAsFactors = FALSE)
+final.dataframe$measure <- ifelse(final.dataframe$units_printed == "micromoles/100g/min", "CMRglc",
+                           ifelse(grepl("^%", final.dataframe$units_printed), "CMRglc_pct_change", "CMRglc_difference"))
+final.dataframe$CMRglc.umol_100g_min <- ifelse(final.dataframe$measure == "CMRglc", final.dataframe$value_numeric, NA_real_)
+final.dataframe$arm_id <- c("nrem_vs_awake", "nrem_sleep", "awake", "rem_sleep", rep("nrem_vs_awake", 4))[final.dataframe$text_row]
+final.dataframe$value_status <- ifelse(final.dataframe$measure == "CMRglc", "restatement_of_table_mean_with_different_SD", "derived_from_table")
+final.dataframe$value_status[final.dataframe$text_row == 3L] <- "restatement_of_table_mean"
+final.dataframe$species_as_published <- "normal volunteers"
+final.dataframe$note <- NA_character_
+
+
+## ---- outputs ----------------------------------------------------------------
+write.csv(final.dataframe, paste0(base, ".csv"), row.names = FALSE, na = "NA",
+          fileEncoding = "UTF-8")
+message(item_name, ": ", nrow(final.dataframe), " rows x ", ncol(final.dataframe),
+        " cols written to ", base, ".csv")
+
+## ---- public TSV ---------------------------------------------------------------
+## The live registry is required before writing the public item TSV.
+root <- folder
+while (dirname(root) != root && !file.exists(file.path(root, "__ReadMe.xlsx"))) root <- dirname(root)
+if (!file.exists(file.path(root, "__ReadMe.xlsx"))) stop("Repository registry not found")
+registry <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1",
+                               .name_repair = "minimal")
+registry_row <- which(registry[["Item name"]] == item_name & !is.na(registry[["Item name"]]))
+if (length(registry_row) != 1L) stop("Expected one registered item row for ", item_name)
+item_encoded <- registry[["Item encoded"]][registry_row]
+if (is.na(item_encoded) || !nzchar(item_encoded)) stop("Registered Item encoded is blank for ", item_name)
+stopifnot(!grepl("_$", item_encoded))
+tsv_dir <- file.path(root, "__Public", "comparative-data")
+if (!dir.exists(tsv_dir)) stop("Public TSV directory not found")
+write.table(final.dataframe, file.path(tsv_dir, paste0(item_encoded, ".tsv")),
+            sep = "\t", row.names = FALSE, quote = TRUE, na = "", fileEncoding = "UTF-8")
+message(item_name, ": public TSV ", item_encoded, ".tsv")
