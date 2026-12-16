@@ -1,6 +1,6 @@
 # Vocabulary links: life history, diet, ecology & ranging, body size & morphology, physiology & metabolism
 
-Candidate links only (`mapping_status = candidate`), mapped on 2026-11-23. Nothing here licenses pooling. Files: [vocabulary_links_lifehistory_ecology_body.csv]({{artifact:98bfc6a1-7e8c-4aec-9c14-885ba589be9f}}) (the table), [vocabulary_links_lifehistory_ecology_body_members.csv]({{artifact:47caca9b-d733-46f6-84a3-c7f90dbd3c72}}) (which labels collapse onto each trait term), [build_vocabulary_links_lifehistory_ecology_body.py]({{artifact:5c52dc41-bb4c-452f-985a-3017714aa3f7}}) (the script), [vocabulary_links_lifehistory_ecology_body_cache.tar.gz]({{artifact:3a77410e-6cbc-4aca-bf52-1d60bf6697da}}) (`ols_cache/` and `standards_cache/`: raw OLS and standards responses). This file is written by the script; the artifact links in this paragraph were added afterwards.
+Candidate links only (`mapping_status = candidate`), mapped on 2026-11-23. Nothing here licenses pooling. Files: vocabulary_links_lifehistory_ecology_body.csv (the table), vocabulary_links_lifehistory_ecology_body_members.csv (which labels collapse onto each trait term), build_vocabulary_links_lifehistory_ecology_body.py (the script), vocabulary_links_lifehistory_ecology_body_cache.tar.gz (`ols_cache/` and `standards_cache/`: raw OLS and standards responses). This file is written by the script; the artifact links in this paragraph were added afterwards.
 
 ## What was mapped
 

@@ -45,7 +45,7 @@ Distinct publication from the existing Smaers_etal_2011 (10.1159/000323671). Suf
 
 Existing full-text PDF verified in EndNote. The earlier statement that full text had not been obtained was incomplete: the EndNote attachment library had not been searched.
 
-[Smaers-2011-Modeling the evolution of cortico-.pdf](</Users/crossmodal/Documents/References.Data/PDF/0220071004/Smaers-2011-Modeling the evolution of cortico-.pdf>)
+Smaers-2011-Modeling the evolution of cortico-.pdf (in the private sources repository: `Smaers_etal_2011_b/Smaers-2011-Modeling the evolution of cortico-.pdf`)
 
 The original remains in EndNote; no duplicate PDF was created.
 

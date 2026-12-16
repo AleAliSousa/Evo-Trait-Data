@@ -33,8 +33,8 @@ Verbatim published text (book transcriptions, source-wording columns, figure cro
 keep its rows here is a redacted twin (cells `sha256:<16 hex>`); `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` lists the
 twins and [repository boundary](_REPO_BOUNDARY.md) (section "Verbatim published text") states the rule.
 
-Database building is planned in `PROJECT_SCOPE_AND_DATASET_ROADMAP.md`; apps for searching and
-using the data are planned in `APP_PLAN.md`.
+Database building is planned in `_PROJECT_SCOPE_AND_DATASET_ROADMAP.md`; apps for searching and
+using the data are planned in `_APP_PLAN.md`.
 
 To update the public Shiny app after changing any data, double-click
 `__ShinyApp_Update.command` (macOS; on Windows run `Rscript __shinyapp_update.R` in a terminal).

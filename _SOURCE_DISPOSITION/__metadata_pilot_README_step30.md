@@ -7,19 +7,19 @@ papers, including the Mink bibliography, Boddy raw database, Heffner Table 1,
 Bahney Tables 1–4, seven Fobbs museum catalogs, and two Kennedy items. Supporting
 files remain distinct from public items in `__ReadMe.xlsx`.
 
-The [file-level registry](PIPELINE_FILE_REGISTRY.md) now gives every active
+The file-level registry (file not in this repository) now gives every active
 pilot source, builder, supporting table, and output its own file row. The
 paper-local `pipeline_files.csv` and `file_dependencies.csv` files are the
 editable registration source; the older `metadata_sources.csv` files are
 ancillary comparison views. The shared register covers the pilot's central
 R scripts, configuration, keys, and generated reports.
 
-The [reference-table audit](REFERENCE_TABLES_AUDIT.md) lists which
+The reference-table audit (file not in this repository) lists which
 definitions and citation lookups the qualification gate reads, which it only
 catalogues, and how to build source metadata alongside values.
-The [metadata-table convention](METADATA_TABLE_CONVENTION.md) gives all 47
+The metadata-table convention (file not in this repository) gives all 47
 paper-local supporting CSVs one location and typed naming rule.
-The [definition schema audit](DEFINITION_TABLE_SCHEMA_AUDIT.md) classifies
+The definition schema audit (file not in this repository) classifies
 all 501 rows of the 25 current definition files for a typed migration. Seven
 malformed CSV rows were repaired; three Buchsbaum aggregate labels and the
 scope of many method rows remain for review.
@@ -32,8 +32,8 @@ Run from the repository root:
     python3 __metadata/pilot/validate_metadata_tables.py
 
 The folder contract and registration decisions are in
-[FOLDER_METADATA_CONTRACT.md](FOLDER_METADATA_CONTRACT.md) and
-[REGISTRATION_POLICY.md](REGISTRATION_POLICY.md).
+FOLDER_METADATA_CONTRACT.md (file not in this repository) and
+REGISTRATION_POLICY.md (file not in this repository).
 
 The R builder reads items.csv, artifacts.csv, field_routes.csv, and the
 live __ReadMe.xlsx. It validates paths and links, then writes catalog.sqlite
@@ -212,7 +212,7 @@ The route catalog's three inputs remain diffable during migration:
   assertion_kind, granularity, and checkpoint.
 
 Paper-local artifact IDs and paths are checked against `pipeline_files.csv`.
-The [artifact derivation preview](ARTIFACT_DERIVATION_PREVIEW.md) identifies
+The artifact derivation preview (file not in this repository) identifies
 legacy columns that need explicit translation before `artifacts.csv` can be
 generated instead of maintained separately. File registration and source
 review remain separate from this route index.

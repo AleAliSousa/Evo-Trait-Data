@@ -2,12 +2,12 @@
 
 This directory holds project-level metadata decisions that must be available
 **before** a species merge. The working implementation is the
-[ten-paper pilot catalog](pilot/README.md), with 39 public items and a
+[ten-paper pilot catalog](__metadata_pilot_README_step30.md), with 39 public items and a
 file-level registry for the paper and shared pipeline files. Its
-[provenance map](../__measurements/pilot_metadata/PROVENANCE_MAP.md)
+provenance map (file not in this repository)
 shows the paper/supplement, snapshot, item, inventory, qualification, and
 source-choice paths.
-The [single-pipeline pilot](../__measurements/pilot_single_pipeline/README.md)
+The [single-pipeline pilot](__measurements_pilot_single_pipeline_README_step30.md)
 generates species choices from
 qualified reports without using merge outputs as inputs.
 
@@ -24,7 +24,7 @@ qualified reports without using merge outputs as inputs.
 
 Location, public-item registration, content type, granularity, creation mode,
 and authority status remain separate in the
-[file-level contract](pilot/PIPELINE_FILE_REGISTRY.md). `__ReadMe.xlsx` is an
+file-level contract (file not in this repository). `__ReadMe.xlsx` is an
 **item catalog**, while the file register includes supporting metadata and
 pipeline outputs.
 "Key" names one lookup or crosswalk form; definitions, citations, methods,

@@ -19,7 +19,17 @@
 #   Rscript --vanilla _tools/registry_apply.R                  # dry run, changes nothing
 #   Rscript --vanilla _tools/registry_apply.R --apply          # write
 #   Rscript --vanilla _tools/registry_apply.R --apply --csv=my_changes.csv
+#   Rscript --vanilla _tools/registry_apply.R --apply --backup-dir=/path/outside/this/repo
 #   then run _tools/file_list.R to refresh the E:L formula band.
+#
+# WHERE THE BACKUP GOES (step 50, 16 December 2026)
+#   Never into this repository: a workbook copy is 0.9 MB and every registry edit made one (25 had been
+#   committed, 22 MB; the recovery note says backups belong outside the public repository). --apply writes
+#   <restricted>/_checks/registry_backups/__ReadMe_backup_<stamp>.xlsx, where <restricted> is the private
+#   companion repository found the way every other script finds it (_helpers/restricted_data.R): the
+#   EVOM1_RESTRICTED environment variable, else the sibling folder Evo-Trait-Data-restricted. If neither
+#   resolves, --apply STOPS before it writes anything and says so. --backup-dir=DIR overrides the folder; a
+#   folder inside this repository is refused. A dry run needs none of this.
 #
 # CSV COLUMNS
 #   action        edit | new
@@ -33,7 +43,7 @@
 #
 # SAFETY
 #   - dry run by default; --apply is explicit
-#   - timestamped backup before writing
+#   - timestamped backup before writing, outside this repository (see above); no backup, no write
 #   - refuses an edit whose item_name is missing, or matches more than one row
 #   - refuses any write to B or E..M
 #   - every written cell is shaded light blue (FFD9E8FB) so changes are reviewable
@@ -54,6 +64,52 @@ readme_xlsx <- file.path(root_dir, "__ReadMe.xlsx")
 csv_path    <- if (length(csv_arg)) sub("^--csv=", "", csv_arg[1]) else
                  file.path(root_dir, "_checks", "registry_pending.csv")
 if (!file.exists(readme_xlsx)) stop("No __ReadMe.xlsx at ", readme_xlsx)
+
+## ---- backup folder (step 50): resolved and checked BEFORE anything else when --apply is given ----
+backup_arg <- grep("^--backup-dir=", args, value = TRUE)
+resolve_backup_dir <- function() {
+  ## absolute form of a folder that may not exist yet: "." and ".." collapsed, symlinks of the part that exists resolved
+  abs_dir <- function(p) {
+    p <- path.expand(p)
+    if (!grepl("^(/|[A-Za-z]:)", p)) p <- file.path(getwd(), p)
+    parts <- strsplit(gsub("\\\\", "/", p), "/", fixed = TRUE)[[1]]
+    keep <- character()
+    for (s in parts[-1L]) {
+      if (s == "" || s == ".") next
+      if (s == "..") keep <- utils::head(keep, -1L) else keep <- c(keep, s)
+    }
+    q <- paste(c(parts[1L], keep), collapse = "/"); if (!nzchar(parts[1L])) q <- paste0("/", paste(keep, collapse = "/"))
+    rest <- character()
+    while (!file.exists(q) && dirname(q) != q) { rest <- c(basename(q), rest); q <- dirname(q) }
+    paste(c(normalizePath(q, mustWork = FALSE), rest), collapse = "/")
+  }
+  inside <- function(d) {
+    d <- abs_dir(d); r <- abs_dir(root_dir)
+    identical(d, r) || startsWith(d, paste0(r, "/"))
+  }
+  if (length(backup_arg)) {
+    d <- path.expand(sub("^--backup-dir=", "", backup_arg[1]))
+    if (!nzchar(d)) stop("--backup-dir= is empty.", call. = FALSE)
+  } else {
+    env <- Sys.getenv("EVOM1_RESTRICTED", "")
+    if (nzchar(env) && !file.exists(file.path(path.expand(env), "_paths.R")))
+      stop("EVOM1_RESTRICTED is set to '", env, "' but no _paths.R is there, so it is not the restricted ",
+           "repository.\nNothing was written. Fix the variable or give --backup-dir=DIR.", call. = FALSE)
+    source(file.path(root_dir, "_helpers", "restricted_data.R"))
+    res <- evom1_restricted(quiet = TRUE)
+    if (is.na(res))
+      stop("Backups of __ReadMe.xlsx are written OUTSIDE this repository, to\n",
+           "  <Evo-Trait-Data-restricted>/_checks/registry_backups/,\n",
+           "and that repository was not found: EVOM1_RESTRICTED is not set and there is no sibling folder\n",
+           "Evo-Trait-Data-restricted. Nothing was written. Set EVOM1_RESTRICTED=/path/to/Evo-Trait-Data-restricted ",
+           "(see _REPO_BOUNDARY.md section 1) or give --backup-dir=DIR.", call. = FALSE)
+    d <- file.path(res, "_checks", "registry_backups")
+  }
+  if (inside(d))
+    stop("Refusing to write backups inside this repository (", d, "). Nothing was written.", call. = FALSE)
+  d
+}
+backup_dir <- if (do_apply) resolve_backup_dir() else NA_character_
 if (!file.exists(csv_path))    stop("No change CSV at ", csv_path)
 
 source(file.path(root_dir, "_helpers", "openxlsx_compat.R"))
@@ -138,9 +194,11 @@ if (!do_apply) {
 }
 
 stamp  <- format(Sys.time(), "%Y%m%d_%H%M%S")
-backup <- file.path(root_dir, "_checks", sprintf("__ReadMe_backup_%s.xlsx", stamp))
-file.copy(readme_xlsx, backup, overwrite = FALSE)
-message("Backup: ", sub(paste0(root_dir, "/"), "", backup, fixed = TRUE))
+dir.create(backup_dir, recursive = TRUE, showWarnings = FALSE)
+backup <- file.path(backup_dir, sprintf("__ReadMe_backup_%s.xlsx", stamp))
+if (!isTRUE(file.copy(readme_xlsx, backup, overwrite = FALSE)) || !file.exists(backup))
+  stop("Could not write the backup ", backup, ". Nothing was changed.", call. = FALSE)
+message("Backup (outside this repository): ", backup)
 
 wb <- loadWorkbook(compat)
 mark <- createStyle(fgFill = "#D9E8FB")

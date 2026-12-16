@@ -5,7 +5,7 @@ Heffner & Heffner 2010b, Bahney & von Bartheld 2018, Fobbs et al. 2011,
 and Kennedy et al. 1978
 at the report level after their snapshots. It reads the current
 `measurements.sqlite` and the
-[typed metadata source catalog](../../__metadata/pilot/README.md), which
+[typed metadata source catalog](__metadata_pilot_README_step30.md), which
 routes it to source definitions, taxon resolutions, and audited brain-mass
 basis decisions. It does not edit source items, the inventory builder, or
 production merges.
@@ -16,7 +16,7 @@ PROVENANCE_MAP.md diagrams the paper/supplement-to-snapshot-to-TSV paths,
 registry and reference lookups, and the separate role, review, and
 source-choice decisions.
 
-Run the [single-pipeline path](../pilot_single_pipeline/README.md) from the
+Run the [single-pipeline path](__measurements_pilot_single_pipeline_README_step30.md) from the
 repository root. It covers all ten papers without reading a `__merging_*`
 output:
 

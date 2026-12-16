@@ -50,7 +50,7 @@ Separate new chimpanzee measurements from the comparative compilation. Preserve 
 
 Full text saved (PDF).
 
-- [Norlen_etal_2019.pdf](</Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Evo-Trait-Data-restricted/source_library/Nick_Fran_2026-10-25/Norlen_etal_2019.pdf>)
+- Norlen_etal_2019.pdf (in the private restricted repository: `source_library/Nick_Fran_2026-10-25/Norlen_etal_2019.pdf`)
 
 Acquisition URLs and SHA-256 hashes for new downloads are recorded in `source_manifest.json` alongside the source library. Source files are kept unchanged outside the public data repository. No dataset extraction or frozen item snapshot has been made.
 

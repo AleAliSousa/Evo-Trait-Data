@@ -63,6 +63,27 @@ and the trailing `2940` is the Literature Cited number. Abbreviations are define
    the folder to the `pantheria_refs_check` source specs; the species-level `cited_by_pantheria_for_species`
    test then becomes a value-level test.
 
+## Public copies: tokens in the text columns (steps 48 and 50)
+
+The tables in this folder that carry the book's text are REDACTED twins. The complete files are in the private repository
+`Evo-Trait-Data-sources` under the same relative paths and are listed in `_SOURCE_DISPOSITION/verbatim_redaction_register.csv`
+(columns `sha256_private`, `sha256_public`).
+
+- `line_verbatim` (step 48): every non-empty cell is `sha256:<16 hex>`, the first 16 hex digits of the SHA-256 of the cell's UTF-8 text.
+- `value_text` and `value_normalised` (step 50, owner decision of 16 December 2026): a cell of 40 or more characters is replaced
+  by the same kind of token when its `topic` is not `LITTER SIZE`. The compiled route classifies each litter line from `value_text`
+  (the Litter_size filter in `__compiled/item_columns.csv`), so that topic keeps its text. Shorter cells (the values, units and short
+  qualifiers the parser reads) stay. Per copy 6,786 cells are replaced (3,400 `value_text`, 3,386 `value_normalised`); the copies are the
+  20 order tables (`Hayssen_etal_1993_<Order>.csv`), their 20 public TSVs and the 136 family tables in `reference_tables/`.
+- Two helper tables of the writer follow the same rule (step 50, owner decision of 16 December 2026): in `reference_tables/Hayssen_etal_1993_accounts_unparsed.csv`
+  (the lines of the book that fall outside the family ranges) every non-empty `text` cell is a token (4,899 cells), and in
+  `reference_tables/Hayssen_etal_1993_accounts_ref_suspects.csv` the 128 `value_text` cells of 40+ characters are tokens (any topic).
+- Nothing else changes: keys, page references, parsed numbers, units and reference numbers are byte-identical to the complete files, and
+  the six built tables of the compiled route are unchanged by the redaction.
+- Read the full text with `evom1_verbatim_file("Hayssen_etal_1993", "<relative path>")` from `_helpers/source_files.R` (private copy first). To
+  rebuild, run `Hayssen_etal_1993_accounts.R` with the sources repository mounted: it writes the complete tables there and the redacted
+  twins here; the order scripts then bind the twins and write the public CSV and TSV.
+
 ## Registry
 
 One item per order (Item number = the order as the slice files name it: `Monotremata`, `Marsupialia`, `Edentata`,

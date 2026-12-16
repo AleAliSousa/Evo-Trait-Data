@@ -51,7 +51,7 @@ Keep subject ID, original taxon, age/rearing, sample size per condition, mirror 
 
 Full-text PDF verified in EndNote after the user added the remaining references.
 
-[Lethmate-2010-Untersuchungen zum Selbsterkenne.pdf](</Users/crossmodal/Documents/References.Data/PDF/3006968052/Lethmate-2010-Untersuchungen zum Selbsterkenne.pdf>)
+Lethmate-2010-Untersuchungen zum Selbsterkenne.pdf (in the private sources repository: `Lethmate_Dücker_1973/Lethmate-2010-Untersuchungen zum Selbsterkenne.pdf`)
 
 The original remains unchanged in EndNote; no duplicate PDF was created.
 

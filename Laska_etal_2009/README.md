@@ -45,7 +45,7 @@ Squirrel monkeys, spider monkeys and pigtail macaques. Preserve solvent/backgrou
 
 Full-text PDF verified in EndNote after the user added the remaining references.
 
-[Laska-2009-Gustatory responsiveness to six bit.pdf](</Users/crossmodal/Documents/References.Data/PDF/0304089121/Laska-2009-Gustatory responsiveness to six bit.pdf>)
+Laska-2009-Gustatory responsiveness to six bit.pdf (in the private sources repository: `Laska_etal_2009/Laska-2009-Gustatory responsiveness to six bit.pdf`)
 
 The original remains unchanged in EndNote; no duplicate PDF was created.
 

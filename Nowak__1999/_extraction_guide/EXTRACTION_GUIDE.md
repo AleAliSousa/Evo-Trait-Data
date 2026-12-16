@@ -6,6 +6,8 @@ target variable list for extracting Nowak 1999 (Walker's Mammals of the World,
 each variable lives in a genus account and what Nowak calls it. The
 machine-readable version is `variable_map.csv` in this folder.
 
+> **Plan files (step 50, 16 December 2026).** `PLAN_nowak1999_complete_extraction.md`, named above, and the `FILING_PLAN.md` that 31 Nowak order scripts and READMEs name are in no repository (searched in the public, restricted and sources trees); this guide and `variable_map.csv` stand without them.
+
 > **Where captures are filed (step 48, 15 December 2026).** A capture is verbatim book text: file it in the private repository `Evo-Trait-Data-sources` under `Nowak__1999/_capture_transcriptions/` (Literature Cited pages under `Nowak__1999/_references/`), never in this one, and point the capture tool's output folder there.
 > The genus `_snapshot.R` and `_snapshot.csv` are made in the private mirror; this repository holds only their redacted twins (`sha256:` tokens), and the genus reader reads the private snapshot through `evom1_verbatim_file()`.
 > `.gitignore` and `_checks/check_no_publisher_files.py` (R11) keep transcriptions out of this repository; the working folders `<genus>/root/` hold unredacted text and are never committed here.

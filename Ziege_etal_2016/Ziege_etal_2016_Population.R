@@ -7,7 +7,7 @@
 ## Frozen source: Ziege_etal_2016_Population_snapshot.csv (byte-identical copy of Ziege_etal_2016_Table1_snapshot.csv) = Table 1 exactly as printed (the Coordinates
 ##   header spanning two columns, the Rural / Suburban / Urban section rows, printed site order and
 ##   the caption), generated from source/PMC4908761.xml by
-##   _archive/2026-10_social_variables_expansion/social_variables/build_population_censuses.py. This script owns the analysis layer.
+##   build_population_censuses.py (deleted with _archive/ in step 3; the snapshot it froze is in this folder). This script owns the analysis layer.
 ##
 ## PRIMARY at the team level but a re-report: the same group published these censuses in 2015
 ## (10.1111/jzo.12207), which has not been retrieved; both DOIs travel on every row so the team is

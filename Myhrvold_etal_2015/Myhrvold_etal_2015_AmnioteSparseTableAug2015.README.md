@@ -15,14 +15,14 @@ As one item (`Myhrvold_etal_2015_AmnioteSparseTableAug2015.csv`), this table wro
 | `Myhrvold_etal_2015_AmnioteSparseTableAug2015Mammalia` | 38,454 | 88,227 | 23.7 MiB |
 | `Myhrvold_etal_2015_AmnioteSparseTableAug2015Reptilia` | 41,703 | 58,801 | 15.5 MiB |
 
-- **Frozen sources.** Each item's frozen source is `<Item name>_snapshot.csv`: the published file's header line plus that item's records, cut byte for byte (CRLF kept).
-  - `Myhrvold_etal_2015_AmnioteSparseTableAug2015_slices.csv` gives each part's rows in the published file, its size and its SHA-256. It also gives the whole file's SHA-256 (md5 `03253b795e400f629b823e730cd7f75a`, as before).
+- **Frozen sources.** Each item's frozen source is `<Item name>_snapshot.csv`: the published file's header line plus that item's records, cut byte for byte (as stored here with LF line ends; the CRLF form of the original is what the `bytes` and `sha256` columns of the slice map describe).
+  - `Myhrvold_etal_2015_AmnioteSparseTableAug2015_slices.csv` gives each part's rows in the published file, its size and its SHA-256 (CRLF form of the original). It also gives the whole file's SHA-256 (md5 `03253b795e400f629b823e730cd7f75a`, as before). Since step 50 the columns `lf_bytes` and `lf_sha256` give size and SHA-256 of each part as stored here and of the whole file as held in the sources repository (all LF); the four scripts select the row by `file` and read `source_data_rows` and `n_records` by name.
   - The header plus the parts' records in row order rebuild the published file exactly. This was checked when the parts were cut, and again on 13 Dec 2026 (step 45): the parts rebuild the original in the sources repository byte for byte (LF line ends).
   - The whole download is held in the private sources repository (step 43), at `Myhrvold_etal_2015/Data_Files/Amniote_Sparse_Table_Aug_2015.csv`.
   - The single item's snapshot (another copy of the same file) is deleted.
 - **Same rows.** The build and the writer are unchanged. `row_id` is still the row in the whole published file, taken from the slice map. Together the four items are the single item's 279,459 rows, line for line. Checked row by row on 13 Dec 2026 (step 45), before the single item's CSV and TSV were removed.
 - **Names.** The new names drop the `.csv` the single item's name carried (the naming note below is resolved). Each item's TSV is `__Public/comparative-data/10.1890%2F15-0846r.1_AmnioteSparseTableAug2015<Part>.tsv`.
-- **Other readers.** `Myhrvold_etal_2015_references.R` counts records per reference key from the four parts. The counts are unchanged.
+- **Other readers.** `Myhrvold_etal_2015_references.R` counts records per reference key from the whole published file, which it reads from the private sources repository (`evom1_source_file("Myhrvold_etal_2015", "Data_Files/Amniote_Sparse_Table_Aug_2015.csv")`), not from the four parts. The counts are unchanged.
 - **Retired.** The single item's script, README and definitions move to `archive/`, and its CSV and TSV are deleted. The counts below are for the whole table.
 
 ## What this item is

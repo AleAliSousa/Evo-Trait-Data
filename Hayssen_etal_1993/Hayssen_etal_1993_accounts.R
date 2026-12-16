@@ -24,6 +24,9 @@
 ##   ..._accounts_definitions.csv         house definitions format (incl. method rows)
 ##   ..._abbreviations.csv                the book's abbreviation list (printed pp. 5-6)
 ##   and a "Species accounts (step 2)" section appended to the README.
+##   step 50: the family tables written here are the PUBLIC form (sha256 tokens in line_verbatim and in value_text / value_normalised
+##   cells of 40+ characters outside topic LITTER SIZE; in _accounts_unparsed.csv every `text` cell, in _accounts_ref_suspects.csv the
+##   value_text cells of 40+ characters); the complete tables go to the same paths in the sources repository.
 ##
 ## Page layout (verified on the page images; see README "Species accounts")
 ##   Three columns per data page: species (x ~ 35-180 pt), value (x ~ 190-450),
@@ -1318,10 +1321,37 @@ write_bom_csv <- function(x, path) {
   rb <- read_csv(path, show_col_types = FALSE, col_types = cols(.default = "c")); if(nrow(rb) != nrow(x)) stop("Row count changed on write: ", path, call.=FALSE)
 }
 written <- character(0)
-for(fam in names(tables)) { f <- file.path(out_dir, sprintf("%s_accounts_%s.csv", paper, fam)); write_bom_csv(tables[[fam]], f); written <- c(written, f) }
-f_unp <- file.path(out_dir, paste0(paper, "_accounts_unparsed.csv")); write_bom_csv(unparsed, f_unp); written <- c(written, f_unp)
+## ---- step 50: the public copy carries tokens, the complete table goes to the private repository -------------------------
+## Owner decisions of 15 and 16 December 2026: `line_verbatim` is replaced by `sha256:<16 hex>` in every row; `value_text` and
+## `value_normalised` are replaced the same way when the cell has 40 or more characters and the topic is not LITTER SIZE (the
+## Litter_size filter of the compiled route classifies litter lines from value_text, so that topic keeps its text). The token is
+## the first 16 hex digits of the SHA-256 of the cell's UTF-8 bytes. The unredacted table is written to the same relative path in
+## the sources repository (Evo-Trait-Data-sources, `_helpers/source_files.R`); without it this script stops before writing anything.
+## The same holds for two more tables: `_accounts_unparsed.csv` (every non-empty `text` cell is a line of the book) and
+## `_accounts_ref_suspects.csv` (`value_text` cells of 40 or more characters, any topic).
+.s50_h16 <- function(x) vapply(x, function(s) substr(as.character(openssl::sha256(charToRaw(enc2utf8(s)))), 1L, 16L), character(1), USE.NAMES = FALSE)
+.s50_redact <- function(x) {
+  v <- x$line_verbatim; i <- !is.na(v) & nzchar(v); v[i] <- paste0("sha256:", .s50_h16(v[i])); x$line_verbatim <- v
+  keep <- is.na(x$topic) | x$topic != "LITTER SIZE"
+  for(cn in c("value_text", "value_normalised")) {
+    v <- x[[cn]]; i <- keep & !is.na(v) & nchar(v, type = "chars") >= 40L; v[i] <- paste0("sha256:", .s50_h16(v[i])); x[[cn]] <- v
+  }
+  x
+}
+.s50_redact_unparsed <- function(x) { v <- x$text; i <- !is.na(v) & nzchar(v); v[i] <- paste0("sha256:", .s50_h16(v[i])); x$text <- v; x }
+.s50_redact_sus <- function(x) { v <- x$value_text; i <- !is.na(v) & nchar(v, type = "chars") >= 40L; v[i] <- paste0("sha256:", .s50_h16(v[i])); x$value_text <- v; x }
+if(!exists("evom1_sources", mode = "function")) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/reference_tables (the unredacted account tables are written there)", call. = FALSE)
+.s50_root <- evom1_sources(quiet = TRUE)
+if(is.na(.s50_root)) stop("PRIVATE SOURCE NOT MOUNTED: ", paper, "/reference_tables (the unredacted account tables are written there; set EVOM1_SOURCES)", call. = FALSE)
+.s50_dir <- file.path(.s50_root, paper, "reference_tables"); dir.create(.s50_dir, recursive = TRUE, showWarnings = FALSE)
+for(fam in names(tables)) {
+  f <- file.path(out_dir, sprintf("%s_accounts_%s.csv", paper, fam))
+  write_bom_csv(tables[[fam]], file.path(.s50_dir, basename(f)))          # private: the complete table
+  write_bom_csv(.s50_redact(tables[[fam]]), f); written <- c(written, f)   # public: tokens
+}
+f_unp <- file.path(out_dir, paste0(paper, "_accounts_unparsed.csv")); write_bom_csv(unparsed, file.path(.s50_dir, basename(f_unp))); write_bom_csv(.s50_redact_unparsed(unparsed), f_unp); written <- c(written, f_unp)   # step 50: private complete, public tokens
 f_abbr <- file.path(out_dir, paste0(paper, "_abbreviations.csv")); write_bom_csv(abbr, f_abbr); written <- c(written, f_abbr)
-f_sus <- file.path(out_dir, paste0(paper, "_accounts_ref_suspects.csv")); write_bom_csv(ref_suspects, f_sus); written <- c(written, f_sus)
+f_sus <- file.path(out_dir, paste0(paper, "_accounts_ref_suspects.csv")); write_bom_csv(ref_suspects, file.path(.s50_dir, basename(f_sus))); write_bom_csv(.s50_redact_sus(ref_suspects), f_sus); written <- c(written, f_sus)   # step 50
 
 ## ---- definitions ---------------------------------------------------------------------------------------------------------
 ALL_TOPICS <- unique(unlist(lapply(res, `[[`, "topics")))

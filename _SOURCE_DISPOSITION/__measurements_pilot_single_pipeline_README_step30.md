@@ -22,7 +22,7 @@ The upstream paper builders have not yet been refactored to emit the
 proposed long reports, and the current inventory still scans all registered
 items rather than just these ten papers.
 
-The [provenance map](../pilot_metadata/PROVENANCE_MAP.md) draws all seven
+The provenance map (file not in this repository) draws all seven
 Fobbs specimen catalogs and Kennedy's Table and Text as separate source
 paths before the inventory, metadata gate, and selector. Fobbs catalog
 metadata is kept distinct from species traits; Kennedy Text's cited and

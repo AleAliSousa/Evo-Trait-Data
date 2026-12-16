@@ -292,8 +292,8 @@ great-ape values away from DeCasien's single-source figures (44 regressions; see
 
 **2026-09-05: the merge-vs-DeCasien comparison moved to the restricted repo** (all checks live
 there now, per `REPO_BOUNDARY.md`) —
-`Evo-M1-Trait-Data-restricted/restricted_checks/DeCasien_Higham_2019/comparison/
-DeCasien_Higham_2019_SupplementaryData1-BrainRegion.R`. It value-matches DeCasien's published
+`Evo-Trait-Data-restricted/restricted_checks/DeCasien_Higham_2019/archive/comparison/
+DeCasien_Higham_2019_SupplementaryData1-BrainRegion.R` (the `comparison/` folder now sits under `archive/`). It value-matches DeCasien's published
 MOESM3 numbers against *this* core merge's `volumes_unfiltered.csv` / `volumes_long.csv`, resolving
 this public repo via `_paths.R`/`evom1_repo()` so it always reads the current tables rather than a
 snapshot. The once-parallel **"DeCasien source-subset build"** (`volumes_compiled_DeCasien.R`,

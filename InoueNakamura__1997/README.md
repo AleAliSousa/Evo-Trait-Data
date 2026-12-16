@@ -51,7 +51,7 @@ Keep subject ID, original taxon, age/rearing, sample size per condition, mirror 
 
 Existing full-text PDF verified in EndNote. The earlier statement that full text had not been obtained was incomplete: the EndNote attachment library had not been searched.
 
-[Inoue-Nakamura-1997-Mirror Self-recognition in.pdf](</Users/crossmodal/Documents/References.Data/PDF/1960709854/Inoue-Nakamura-1997-Mirror Self-recognition in.pdf>)
+Inoue-Nakamura-1997-Mirror Self-recognition in.pdf (held in the owner's local reference library, not in any repository)
 
 The original remains in EndNote; no duplicate PDF was created.
 

@@ -1,6 +1,10 @@
 ## find_csv_tsv_creators.R
 ## Search this project for .R scripts that likely created existing .csv/.tsv files.
 ## Put this script in the project root and run it from RStudio, source(), or Rscript.
+##
+## Step 50 (16 December 2026): run it LOCALLY when you need the list (about 18 minutes on one core); its two
+## outputs, _checks/csv_tsv_candidate_creators.csv and _checks/csv_tsv_no_candidate_script_found.csv, are
+## listed in the root .gitignore and are not committed (10 MB of quoted script lines, stale after any edit).
 
 options(stringsAsFactors = FALSE)
 

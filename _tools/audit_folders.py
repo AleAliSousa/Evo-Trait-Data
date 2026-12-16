@@ -3,6 +3,11 @@
    1) lacks a PDF of the paper
    2) lacks the frozen source data in the folder (any format; URL in registry excuses it)
    3) lacks a row in __ReadMe.xlsx Sheet1
+
+Step 50: every folder and file name is written to _checks/folder_audit.csv in Unicode NFC, whatever form the
+file system returns (macOS may hand back NFD), rows are sorted by the NFC name, and the CSV is written as UTF-8
+with LF line ends. Before this, 25 of the 27 accented folder names in the committed CSV were NFD and the same
+names came back NFC on another checkout, so a regeneration looked like a rewrite of 46 names.
 """
 import os, re, sys, zipfile, csv, unicodedata
 from xml.etree import ElementTree as ET
@@ -75,7 +80,8 @@ NON_PAPER = set()   # thematic folders that are not one publication (none at pre
 _disk = {unicodedata.normalize('NFC', d): d for d in os.listdir(ROOT)
          if os.path.isdir(os.path.join(ROOT, d)) and not d.startswith(SKIP_PREFIX)}
 # a folder whose only files left for the private source repository still counts (Step 42)
-folders = sorted(set(_disk.values()) | {h for h in HELD if h not in _disk})
+def nfc(s): return unicodedata.normalize('NFC', s)
+folders = sorted(set(_disk.values()) | {h for h in HELD if h not in _disk}, key=lambda x: (nfc(x), x))
 
 DATA_EXT = {'.csv', '.tsv', '.xlsx', '.xls', '.xlsm', '.txt', '.json', '.dta', '.dat', '.docx', '.doc', '.rtf', '.zip'}
 SUPP_PAT = re.compile(r'MOESM|_ESM|suppl|supp[0-9]|_si_|Supplement|TableS|Table_S|Data_S|DataS|sd[0-9]|appendix',
@@ -95,7 +101,7 @@ for d in folders:
             files.append(os.path.relpath(os.path.join(dp, f), p))
     _have = {unicodedata.normalize('NFC', x) for x in files}   # Step 42: add the files held privately
     files += [x for x in HELD.get(unicodedata.normalize('NFC', d), []) if unicodedata.normalize('NFC', x) not in _have]
-    files.sort()
+    files = sorted({nfc(x) for x in files})   # step 50: file names in NFC, whatever the file system returns
 
     pdfs = [f for f in files if f.lower().endswith('.pdf')]
     # a PDF is "the paper" if its name does not look like a supplement
@@ -130,10 +136,10 @@ for d in folders:
     urls = sorted({cell(r, 'Source URL direct access') or cell(r, 'Source URL link')
                    for r in hits} - {''})
 
-    rows.append(dict(folder=d, files=len(files), paper_pdf=len(paper_pdfs),
+    rows.append(dict(folder=nfc(d), files=len(files), paper_pdf=len(paper_pdfs),
                      supp_pdf=len(supp_pdfs), frozen=frozen, derived=derived,
                      nreg=len(hits), urls=urls,
-                     items=sorted({cell(r, 'Item name') for r in hits} - {''})))
+                     items=sorted({nfc(cell(r, 'Item name')) for r in hits} - {''})))
 
 # ---------------------------------------------------------------- report
 def show(title, sel, extra=lambda r: ''):
@@ -164,8 +170,8 @@ print('\n%d folders scanned; %d clean on all three' % (
 
 OUT = os.path.join(ROOT, '_checks', 'folder_audit.csv')   # was a hardcoded sandbox path
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
-with open(OUT, 'w', newline='') as fh:
-    w = csv.writer(fh)
+with open(OUT, 'w', newline='', encoding='utf-8') as fh:
+    w = csv.writer(fh, lineterminator='\n')
     w.writerow(['folder', 'n_files', 'paper_pdf', 'supp_pdf', 'n_frozen', 'frozen_files',
                 'n_derived', 'derived_files', 'n_registry_rows', 'registry_items', 'source_urls'])
     for r in rows:

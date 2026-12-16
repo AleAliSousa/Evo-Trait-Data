@@ -83,3 +83,25 @@ Hawrylycz_etal_2012/abagen_julich_v31/abagen_julich_v31_expression.csv
 *_reconstructed.png
 *_check.png
 *_review.png
+
+# step 50 (owner, 16 December 2026): working leftovers are never committed. Each pattern was checked against the tracked files
+# kept on purpose: the 4 `.legacy` captures, the 3 rsconnect `.dcf` files and the 100 `*_replot.png` are not matched.
+*_snapshot_NEW.*
+*_source.png
+*.retired
+# git on macOS/Windows ignores case, so *.retired would also catch these three tracked term maps (upper case RETIRED); keep them out of the rule
+!/_keys/vocabulary/volumes/term_maps/*.RETIRED
+*.bak
+_checks/__ReadMe_backup_*.xlsx
+*.kept-*
+
+# step 50: listings that only make sense on the machine that wrote them (absolute paths, quoted script lines). Run the
+# generator when you need one (see _checks/README.md); do not commit its output.
+/_checks/csv_tsv_candidate_creators.csv
+/_checks/csv_tsv_no_candidate_script_found.csv
+/_checks/r_script_data_file_associations.csv
+/_checks/orphan_R_scripts_no_csv_tsv_association.csv
+/_checks/orphan_R_scripts_no_data_io_signals.csv
+/_checks/script_execution_log.csv
+/_checks/script_execution_log.previous.csv
+/_checks/script_failures_only.csv

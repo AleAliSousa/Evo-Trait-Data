@@ -44,7 +44,7 @@ modified.
 
 ## Before any repair
 
-The rules in [`../__ReadMe_Excel_recovery.md`](../__ReadMe_Excel_recovery.md) apply
+The rules in [`../__ReadMe_Excel_recovery.md`](__ReadMe_Excel_recovery.md) apply
 to every workbook:
 
 1. Back up the current file first: a timestamped copy, outside the public

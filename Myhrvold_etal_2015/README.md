@@ -15,7 +15,7 @@ Since 3 Dec 2026, three of the database's tables are built as one item per class
 The value snapshots are `Myhrvold_etal_2015_AmnioteDatabaseAug2015_snapshot.csv` and `Myhrvold_etal_2015_AmnioteDatabaseReferencesAug2015_snapshot.csv` (4.5 and 14.1 MiB). Each class item reads the rows of its class.
 
 Who reads which item:
-- `__merging_life_history` and `__merging_supplementary` read the value item for mammals, `Myhrvold_etal_2015_AmnioteDatabaseAug2015Mammalia`.
+- Nothing reads the ten class items now. `__merging_life_history` and `__merging_supplementary`, which once read the value item for mammals (`Myhrvold_etal_2015_AmnioteDatabaseAug2015Mammalia`), no longer exist; no route file lists a class item (`__compiled/item_columns.csv` has only `Myhrvold_etal_2015_cell_references`).
 - `_keys/build_species_taxonomy.py` reads the public TSV of the Database table, `__Public/comparative-data/10.1890%2F15-0846r.1_AmnioteDatabaseAug2015.tsv` (the same rows as the three Database class items; see "Status on 14 Dec 2026").
 - `_keys/same_data.R` reads the cell-reference parts in `reference_tables/` (unchanged).
 
@@ -38,7 +38,7 @@ Rows and size of each analysis CSV, counted from the single items' files on 3 De
 The largest, the mammal records (23.7 MiB), is close to the limit; each script stops if a file it writes is over 25 MiB.
 
 ## The published download
-`Data_Files/Amniote_Sparse_Table_Aug_2015.csv` (the published download, 32.6 MiB) is held in the private sources repository `Evo-Trait-Data-sources` at the same path (read through `evom1_source_file`; this repository git-ignores `Data_Files/`). The four sparse parts in this folder rebuild it byte for byte (checked on 13 Dec 2026: 139,827 records, 34,222,744 bytes, SHA-256 `0e3e41b2...`; both files have LF line ends, as Git stores them). `Myhrvold_etal_2015_AmnioteSparseTableAug2015_slices.csv` lists each part's rows; its byte counts and SHA-256 values are those of the original with CRLF line ends and no longer match the files as Git stores them. The whole sparse snapshot that was a copy of the download is removed (step 45).
+`Data_Files/Amniote_Sparse_Table_Aug_2015.csv` (the published download, 32.6 MiB) is held in the private sources repository `Evo-Trait-Data-sources` at the same path (read through `evom1_source_file`; this repository git-ignores `Data_Files/`). The four sparse parts in this folder rebuild it byte for byte (checked on 13 Dec 2026: 139,827 records, 34,222,744 bytes, SHA-256 `0e3e41b2...`; both files have LF line ends, as Git stores them). `Myhrvold_etal_2015_AmnioteSparseTableAug2015_slices.csv` lists each part's rows; its `bytes` and `sha256` columns are those of the original with CRLF line ends and do not match the files as Git stores them. Its columns `lf_bytes` and `lf_sha256` (added in step 50) give the size and SHA-256 of each part as stored here and of the whole file as held in the sources repository (34,222,744 bytes, `0e3e41b2...`), all with LF line ends. The whole sparse snapshot that was a copy of the download is removed (step 45).
 
 ## Status on 14 Dec 2026 (step 45)
 The three whole long-format tables were removed on the owner's decision of 13 Dec 2026. No script reads them, and the ten class items hold exactly their rows (compared row by row before the removal).

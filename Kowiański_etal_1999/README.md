@@ -46,7 +46,7 @@ Verify printed table loci, units, laterality, sample sizes and anatomical bounda
 
 Existing local full-text PDF inspected; original retained.
 
-- [Kowianski-1999-Comparative anatomy.pdf](</Users/crossmodal/Library/CloudStorage/OneDrive-UniversityofBath/zz from bathspa.ac.uk 081024/Teaching - BSU Modules/PSY6000_6001 Preregistration_Report Dissertation PS6002 ARCHIVE/PS6002 Dissertation 2018-2019/Project Claustrum Consciousness/Claustrum Useful Info/claustrum anatomy papers/Kowianski-1999-Comparative anatomy.pdf>)
+- Kowianski-1999-Comparative anatomy.pdf (in the private sources repository: `Kowiański_etal_1999/Kowianski-1999-Comparative anatomy.pdf`)
 
 Acquisition URLs and SHA-256 hashes for new downloads are recorded in `source_manifest.json` alongside the source library. Source files are kept unchanged outside the public data repository. No dataset extraction or frozen item snapshot has been made.
 

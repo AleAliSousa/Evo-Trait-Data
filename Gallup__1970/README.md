@@ -51,7 +51,7 @@ Keep subject ID, original taxon, age/rearing, sample size per condition, mirror 
 
 Full-text PDF verified in EndNote after the user added the remaining references.
 
-[Gallop-1970-Chimpanzees_ self-recognition.pdf](</Users/crossmodal/Documents/References.Data/PDF/1101513895/Gallop-1970-Chimpanzees_ self-recognition.pdf>)
+Gallop-1970-Chimpanzees_ self-recognition.pdf (in the private sources repository: `Gallup__1970/Gallop-1970-Chimpanzees_ self-recognition.pdf`)
 
 The original remains unchanged in EndNote; no duplicate PDF was created.
 

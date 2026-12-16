@@ -10,13 +10,13 @@ python __measurements/build_measurements.py
 
 Requires Python 3 and openpyxl. The public TSVs, registry, paper folders, keys and existing merges are inputs. They are read without modification. `config/` contains deliberate processing decisions, with AnimalTraits as the first explicit adapter. Other tables use their existing definitions, variable catalog and brain-size basis keys. This first inventory is not a claim that every measurement has been fully curated.
 
-The [metadata architecture](../__metadata/README.md) and its
-[eight-item source catalog](../__metadata/pilot/README.md) distinguish
+The [metadata architecture](__metadata_README_step30.md) and its
+[eight-item source catalog](__metadata_pilot_README_step30.md) distinguish
 registered observation and bibliography items, paper-folder metadata,
 project authority, derived indexes, and downstream merge products. The
 pilot gate uses catalog routes; this full inventory builder still reads its
 legacy input paths directly.
-The [single-pipeline pilot proposal](pilot_single_pipeline/README.md)
+The [single-pipeline pilot proposal](__measurements_pilot_single_pipeline_README_step30.md)
 describes a smaller R path from post-snapshot reports to qualified species
 choices and includes a direct-selection feasibility check.
 

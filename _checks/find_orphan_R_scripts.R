@@ -2,6 +2,11 @@
 ## Search this project for .R scripts that do not appear to be associated with
 ## any existing .csv/.tsv files, plus a reverse map of scripts -> data files.
 ## Put this script in the project root and run it from RStudio, source(), or Rscript.
+##
+## Step 50 (16 December 2026): run it LOCALLY when you need the lists (it had not finished after 65 minutes on
+## one core); its three outputs, _checks/r_script_data_file_associations.csv,
+## _checks/orphan_R_scripts_no_csv_tsv_association.csv and _checks/orphan_R_scripts_no_data_io_signals.csv, are
+## listed in the root .gitignore and are not committed (quoted script lines, stale after any edit).
 
 options(stringsAsFactors = FALSE)
 

@@ -49,7 +49,7 @@ Correct citation includes Zinner. Confirm the actual group-size source and obser
 
 Full-text PDF verified in EndNote after the user added the remaining references.
 
-[Nunn-2001-Do exaggerated sexual swellings func.pdf](</Users/crossmodal/Documents/References.Data/PDF/3829176142/Nunn-2001-Do exaggerated sexual swellings func.pdf>)
+Nunn-2001-Do exaggerated sexual swellings func.pdf (in the private sources repository: `_SOURCE_DISPOSITION/Nunn_etal_2001/Nunn-2001-Do exaggerated sexual swellings func.pdf`)
 
 The original remains unchanged in EndNote; no duplicate PDF was created.
 

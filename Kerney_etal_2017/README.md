@@ -46,9 +46,9 @@ Play-time percentages are a candidate new measure. Adult social-play categories 
 
 Full text PDF and Online Resources 1 (XLS) and 2 (XLSX) saved.
 
-- [Kerney_etal_2017.pdf](</Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Evo-Trait-Data-restricted/source_library/Nick_Fran_2026-10-25/Kerney_etal_2017.pdf>)
-- [Kerney_etal_2017_OR1.xls](</Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Evo-Trait-Data-restricted/source_library/Nick_Fran_2026-10-25/Kerney_etal_2017_OR1.xls>)
-- [Kerney_etal_2017_OR2.xlsx](</Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Evo-Trait-Data-restricted/source_library/Nick_Fran_2026-10-25/Kerney_etal_2017_OR2.xlsx>)
+- Kerney_etal_2017.pdf (in the private restricted repository: `source_library/Nick_Fran_2026-10-25/Kerney_etal_2017.pdf`)
+- Kerney_etal_2017_OR1.xls (in the private restricted repository: `source_library/Nick_Fran_2026-10-25/Kerney_etal_2017_OR1.xls`)
+- Kerney_etal_2017_OR2.xlsx (in the private restricted repository: `source_library/Nick_Fran_2026-10-25/Kerney_etal_2017_OR2.xlsx`)
 
 Acquisition URLs and SHA-256 hashes for new downloads are recorded in `source_manifest.json` alongside the source library. Source files are kept unchanged outside the public data repository. No dataset extraction or frozen item snapshot has been made.
 

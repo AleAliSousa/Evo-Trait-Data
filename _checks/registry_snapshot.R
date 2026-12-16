@@ -29,6 +29,24 @@
 #   deliberate removal should not halt the run. The banner plus `git diff
 #   _checks/registry_snapshot.csv` is the signal.
 #
+# step 50 (16 December 2026) -- three changes to what is written, none to the sheet:
+#   * Line endings inside a cell are normalised to LF before anything is compared or written. Excel stores a
+#     cell break as CR+LF or LF depending on how it was typed; 20 cells differed from the committed snapshot
+#     by that alone, and git (text=auto) rewrites CR+LF on commit, so the difference was never real.
+#   * _checks/registry_snapshot_overrides.csv (optional) replaces ONE named cell in the snapshot text where the
+#     workbook still holds a sentence that is known to be stale (columns: registry_key, column,
+#     workbook_text_starts_with, value, reason). The override is applied only while the workbook cell still
+#     starts with the stale text. When the workbook has been corrected (the cell already equals `value`) the
+#     script says the line can be deleted; when the workbook holds something else, the override is NOT applied
+#     and the workbook text is kept. The workbook itself is never touched. An override is a deliberate
+#     departure from "every cell as text": keep the file short and give each line a reason.
+#   * The run no longer depends on the locale. It switches the character locale to UTF-8 at the start (or stops
+#     with a message), and reads the previous snapshot as UTF-8. In the C locale the removed-row banner used to
+#     stop the script, every non-ASCII key counted as removed and write.csv wrote "e-acute" as <U+00E9>.
+#   * The text of a cell is what readxl returns: leading and trailing blanks are trimmed (trim_ws), a formula
+#     error such as #N/A is empty. That was always so; it is written down here because the snapshot is a copy of
+#     the workbook text, not of the XML.
+#
 # Read-only with respect to the workbook. Runs in run_all_scripts_v2.R by
 # virtue of living here; within _checks/ it sorts after file_list.R, which is
 # what you want -- file_list.R fills Sheet1's generated E:M columns, so
@@ -37,6 +55,15 @@
 # -----------------------------------------------------------------------------
 
 suppressPackageStartupMessages(library(readxl))
+
+## The snapshot is UTF-8 text. In the C/POSIX locale write.csv would write every non-ASCII character as <U+00E9>:
+## switch the character locale first, or stop rather than write a damaged file.
+if (!isTRUE(l10n_info()[["UTF-8"]])) {
+  for (loc in c("en_US.UTF-8", "C.UTF-8", "en_GB.UTF-8", "UTF-8"))
+    if (nzchar(suppressWarnings(Sys.setlocale("LC_CTYPE", loc)))) break
+  if (!isTRUE(l10n_info()[["UTF-8"]]))
+    stop("registry_snapshot.R needs a UTF-8 locale and could not switch to one; run it with LC_ALL=en_US.UTF-8.", call. = FALSE)
+}
 
 HERE <- local({
   argv <- commandArgs(FALSE)
@@ -54,6 +81,10 @@ root_dir <- local({
 readme_xlsx  <- file.path(root_dir, "__ReadMe.xlsx")
 snapshot_csv <- file.path(HERE, "registry_snapshot.csv")
 changes_csv  <- file.path(HERE, "registry_snapshot_changes.csv")
+overrides_csv <- file.path(HERE, "registry_snapshot_overrides.csv")
+
+## Cell line breaks: CR+LF and a lone CR become LF (see the header).
+norm_eol <- function(v) gsub("\r\n|\r", "\n", v)
 
 ## col_types = "text" throughout: a faithful copy, and it stops readxl coercing
 ## years and counts into doubles that would render as 1988.0 in the CSV.
@@ -63,7 +94,7 @@ sheet <- as.data.frame(sheet, stringsAsFactors = FALSE, check.names = FALSE)
 for (j in seq_along(sheet)) {
   v <- as.character(sheet[[j]])
   v[is.na(v)] <- ""
-  sheet[[j]] <- v
+  sheet[[j]] <- norm_eol(v)
 }
 
 item  <- if ("Item name" %in% names(sheet)) sheet[["Item name"]] else rep("", nrow(sheet))
@@ -87,10 +118,44 @@ sheet <- sheet[ord, , drop = FALSE]
 key   <- key[ord]
 out   <- cbind(registry_key = key, sheet, stringsAsFactors = FALSE)
 
+# ---- overrides (optional; see the header) -----------------------------------
+override_notes <- character()
+if (file.exists(overrides_csv)) {
+  ov <- read.csv(overrides_csv, colClasses = "character", check.names = FALSE,
+                 na.strings = character(0), encoding = "UTF-8")
+  need <- c("registry_key", "column", "workbook_text_starts_with", "value", "reason")
+  if (!all(need %in% names(ov)))
+    stop(basename(overrides_csv), " must have the columns: ", paste(need, collapse = ", "))
+  for (i in seq_len(nrow(ov))) {
+    k <- ov$registry_key[i]; cn <- ov$column[i]; val <- norm_eol(ov$value[i])
+    guard <- norm_eol(ov$workbook_text_starts_with[i])
+    r <- match(k, out$registry_key)
+    if (is.na(r) || !(cn %in% names(out)) || cn == "registry_key") {
+      override_notes <- c(override_notes, sprintf(
+        "override NOT applied (row or column not found): %s / %s", k, cn))
+      next
+    }
+    cur <- out[[cn]][r]
+    if (identical(cur, val)) {
+      override_notes <- c(override_notes, sprintf(
+        "override not needed (the workbook cell already holds the value; delete this line): %s / %s", k, cn))
+    } else if (nzchar(guard) && startsWith(cur, guard)) {
+      out[[cn]][r] <- val
+      override_notes <- c(override_notes, sprintf(
+        "override applied (the workbook cell still holds the stale text): %s / %s", k, cn))
+    } else {
+      override_notes <- c(override_notes, sprintf(
+        "override NOT applied (the workbook cell holds other text than the guard; the workbook text is kept): %s / %s", k, cn))
+    }
+  }
+}
+
 # ---- compare with the previous run ------------------------------------------
 prev <- if (file.exists(snapshot_csv)) {
-  read.csv(snapshot_csv, colClasses = "character", check.names = FALSE,
-           na.strings = character(0))
+  p <- read.csv(snapshot_csv, colClasses = "character", check.names = FALSE,
+                na.strings = character(0), encoding = "UTF-8")
+  for (j in seq_along(p)) p[[j]] <- norm_eol(p[[j]])
+  p
 } else NULL
 
 changes <- data.frame(change = character(), registry_key = character(),
@@ -138,6 +203,7 @@ write.csv(out, snapshot_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 write.csv(changes, changes_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 
 # ---- report ------------------------------------------------------------------
+for (m in override_notes) cat("registry_snapshot: ", m, "\n", sep = "")
 emptied <- sum(changes$change == "CELL EMPTIED")
 cat(sprintf("registry_snapshot: %d row(s) x %d column(s) -> %s\n",
             nrow(out), ncol(out) - 1L, basename(snapshot_csv)))

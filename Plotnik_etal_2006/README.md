@@ -51,7 +51,7 @@ Keep subject ID, original taxon, age/rearing, sample size per condition, mirror 
 
 Full text saved (HTML).
 
-- [Plotnik_etal_2006.html](</Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Evo-Trait-Data-restricted/source_library/Nick_Fran_2026-10-25/Plotnik_etal_2006.html>)
+- Plotnik_etal_2006.html (in the private restricted repository: `source_library/Nick_Fran_2026-10-25/Plotnik_etal_2006.html`)
 
 Acquisition URLs and SHA-256 hashes for new downloads are recorded in `source_manifest.json` alongside the source library. Source files are kept unchanged outside the public data repository. No dataset extraction or frozen item snapshot has been made.
 

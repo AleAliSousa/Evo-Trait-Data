@@ -4,6 +4,9 @@
 > (the Evo M1, Evo V1 and Evo EC projects) and comparative mammalian brain research in general (HMBA is a separate cohort), and the Shiny app was
 > renamed from "Evo-M1 Comparative Brain-Trait Data" to Evo-Trait-Data (https://alealisousa.shinyapps.io/evo-trait-data/). The text below is kept as the record of its date:
 > "Original purpose" describes the first, M1-only aim. The current aims are in `README.md`.
+>
+> **Note of 16 December 2026 (step 50).** The `_archive/...` paths named below (registry audits, script repairs, the volumes candidate list) point into the folder
+> that step 3 deleted; no repository holds those files now. The sentences are kept as the record of their date.
 
 **Single source of truth, updated 2026-09-02.** This document replaces the former
 `SCOUTING_AND_SCOPING.md`, `_checks/handoff_remaining_builds.md`, and

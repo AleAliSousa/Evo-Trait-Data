@@ -45,7 +45,7 @@ Table 1: 29 individuals from 16 species. Frontal values reuse earlier work; asse
 
 Existing full-text PDF verified in EndNote. The earlier statement that full text had not been obtained was incomplete: the EndNote attachment library had not been searched.
 
-[Smaers-2013-Laterality and the evolution of th.pdf](</Users/crossmodal/Documents/References.Data/PDF/3727226183/Smaers-2013-Laterality and the evolution of th.pdf>)
+Smaers-2013-Laterality and the evolution of th.pdf (in the private sources repository: `Smaers_etal_2013/Smaers-2013-Laterality and the evolution of th.pdf`)
 
 The original remains in EndNote; no duplicate PDF was created.
 

@@ -1,0 +1,2 @@
+"registry_key","column","workbook_text_starts_with","value","reason"
+"Dell_etal_2016_Table4","N.B.","Orphan Dell_etal_2016_Table4.tsv sits in the paper folder","Orphan copy of the public TSV in the paper folder removed (step 48, 15 Dec 2026); the __Public TSV is the only copy.","Step 48 (15 Dec 2026) deleted the orphan TSV from Dell_etal_2016/ and the committed snapshot says so, but the N.B. cell of __ReadMe.xlsx still asks the owner to delete it by hand. Remove this line once the workbook cell is corrected."

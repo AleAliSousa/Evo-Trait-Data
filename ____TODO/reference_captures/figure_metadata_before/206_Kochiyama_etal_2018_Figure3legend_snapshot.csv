@@ -1,5 +1,5 @@
 region caption / abbreviation key (verbatim)
-"Figure 3. Comparisons of the relative volumes of the parcellated brain regions among NT, EH and MH. The mean (+/- s.d.) MH volumes (cc) are listed per region. Fr frontal; Pa parietal; Te temporal; Oc occipital; Ce cerebellum; Sm sensorimotor; SM superior+middle; I inferior; O orbitofrontal; SI superior+inferior; TP temporo-parietal junction; A anterior; P posterior; V vermis."
+"sha256:1732ae08e23eb545"
 Region,MH_mean_cc,MH_sd_cc
 Fr SM,161.61,5.22
 Fr I,41.57,1.0

@@ -1,6 +1,6 @@
 # __Finder — data discovery app
 
-Spec: `APP_PLAN.md` Part B. Built so far: **Tab 4, "Coverage & gaps"**. Tabs 1–3 are not built yet.
+Spec: `_APP_PLAN.md` Part B. Built so far: **Tab 4, "Coverage & gaps"**. Tabs 1–3 are not built yet.
 
 ```r
 source("_tools/build_coverage_index.R")   # or: Rscript _tools/build_coverage_index.R

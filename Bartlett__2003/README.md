@@ -46,7 +46,7 @@ Primary-source review. Verify age classes, denominators and exact table. Check o
 
 Full-text PDF verified in EndNote after the user added the remaining references.
 
-[Bartlett-2003-Intragroup and intergroup social.pdf](</Users/crossmodal/Documents/References.Data/PDF/2426206476/Bartlett-2003-Intragroup and intergroup social.pdf>)
+Bartlett-2003-Intragroup and intergroup social.pdf (in the private sources repository: `Bartlett__2003/Bartlett-2003-Intragroup and intergroup social.pdf`)
 
 The original remains unchanged in EndNote; no duplicate PDF was created.
 

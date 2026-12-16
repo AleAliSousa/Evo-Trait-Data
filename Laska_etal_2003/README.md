@@ -45,7 +45,7 @@ Four primate species. This is mixture tolerance/preference, not a pure acid dete
 
 Full-text PDF verified in EndNote after the user added the remaining references.
 
-[Laska-2003-Sour-taste-tolerance-in-four-specie.pdf](</Users/crossmodal/Documents/References.Data/PDF/3172685921/Laska-2003-Sour-taste-tolerance-in-four-specie.pdf>)
+Laska-2003-Sour-taste-tolerance-in-four-specie.pdf (in the private sources repository: `Laska_etal_2003/Laska-2003-Sour-taste-tolerance-in-four-specie.pdf`)
 
 The original remains unchanged in EndNote; no duplicate PDF was created.
 

@@ -4,11 +4,11 @@ Mapped on 2026-11-23. Every row has `mapping_status = candidate`. Nothing here h
 
 ## Files
 
-- [vocabulary_links_cells_molecules_metabolism.csv]({{artifact:c1e58c7f-aee5-4291-b9f4-a089e7d014e9}}): the mapping table, 207 rows, one per project term x ontology term.
-- [vocabulary_term_labels_cells_molecules_metabolism.csv]({{artifact:07c9afde-59c6-49ba-a54c-e03b2607d3c1}}): which variable labels use each project term (2064 term-label pairs).
-- [build_vocabulary_links_cells_molecules_metabolism.py]({{artifact:9f8117a3-ac66-4224-b9d5-dbfe44a7d8de}}): builds both tables from `_keys/variable_definitions.csv`, the query list and the cache.
-- [ols_search_queries.csv]({{artifact:942fed78-0e6a-4944-8fe5-e90f1082493d}}): the 261 OLS searches that were run.
-- [ols_cache_cells_molecules_metabolism.zip]({{artifact:b807b950-e17e-43ba-bc77-c8fe06420f49}}): raw OLS4 responses (search, term-by-id, ontology metadata) plus `ols_search_log.csv` (ids returned per search). Unzip next to the script to rebuild offline.
+- vocabulary_links_cells_molecules_metabolism.csv: the mapping table, 207 rows, one per project term x ontology term.
+- vocabulary_term_labels_cells_molecules_metabolism.csv: which variable labels use each project term (2064 term-label pairs).
+- build_vocabulary_links_cells_molecules_metabolism.py: builds both tables from `_keys/variable_definitions.csv`, the query list and the cache.
+- ols_search_queries.csv: the 261 OLS searches that were run.
+- ols_cache_cells_molecules_metabolism.zip: raw OLS4 responses (search, term-by-id, ontology metadata) plus `ols_search_log.csv` (ids returned per search). Unzip next to the script to rebuild offline.
 
 ## What was mapped
 

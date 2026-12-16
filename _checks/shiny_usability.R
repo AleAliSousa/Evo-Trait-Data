@@ -110,10 +110,19 @@ test_that("structure joins respect units, exact anatomy and duplicate series", {
 })
 
 test_that("structure scatter server produces real paired measurements and exports", {
+  # Step 50 (16 Dec 2026): the Y key was "neuron_number|count||". No comparison key of that class exists any more:
+  # _keys/variable_definitions.csv has no measure_class neuron_number (cell counts are cellular_composition), so
+  # the key is "cellular_composition|count||". With the stale key bs_pairs()$data had 0 rows and the CSV export was an empty
+  # file (read.csv: "first five rows are empty"); both followed from the key, not from the export. The keys are now
+  # asserted to exist for the species, so a later rename fails here with its reason instead of as an empty file.
+  keys <- unname(app$sr_keys_for(app$sr_rows, "Homo sapiens"))
+  expect_true(all(c("volume|volume||", "cellular_composition|count||") %in% keys))
+  expect_false("neuron_number|count||" %in% unique(app$sr_rows$cmp_key))
   shiny::testServer(app$server, {
     session$setInputs(bs_species = "Homo sapiens", bs_xkey = "volume|volume||",
-      bs_ykey = "neuron_number|count||", bs_scatter_log = TRUE, bs_scatter_label = TRUE,
+      bs_ykey = "cellular_composition|count||", bs_scatter_log = TRUE, bs_scatter_label = TRUE,
       bs_scatter_facet = TRUE)
+    # one unambiguous Homo sapiens pair on these two keys at base50 (12 ambiguous, 161 unmatched): the test needs > 0
     expect_gt(nrow(bs_pairs()$data), 0L)
     expect_no_error(output$bs_scatter)
     expect_no_error(output$bs_scatter_note)

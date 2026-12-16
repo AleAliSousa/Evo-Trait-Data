@@ -45,7 +45,7 @@ Honours thesis, not journal article. Retain infant ages, individual and play-cat
 
 Full-text PDF verified in EndNote after the user added the remaining references.
 
-[Play Behavior in Infant Western Lowland Gorill.pdf](</Users/crossmodal/Documents/References.Data/PDF/2442186170/Play Behavior in Infant Western Lowland Gorill.pdf>)
+Play Behavior in Infant Western Lowland Gorill.pdf (in the private sources repository: `Mallavarapu__2001/Play Behavior in Infant Western Lowland Gorill.pdf`)
 
 The original remains unchanged in EndNote; no duplicate PDF was created.
 

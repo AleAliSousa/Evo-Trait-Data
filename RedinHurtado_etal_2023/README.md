@@ -45,7 +45,7 @@ New saki observations plus compiled primate comparisons. Full underlying data ar
 
 Full text saved (PDF).
 
-- [RedinHurtado_etal_2023.pdf](</Users/crossmodal/Library/CloudStorage/OneDrive-AllenInstitute/Evo-Trait-Data-restricted/source_library/Nick_Fran_2026-10-25/RedinHurtado_etal_2023.pdf>)
+- RedinHurtado_etal_2023.pdf (in the private restricted repository: `source_library/Nick_Fran_2026-10-25/RedinHurtado_etal_2023.pdf`)
 
 Acquisition URLs and SHA-256 hashes for new downloads are recorded in `source_manifest.json` alongside the source library. Source files are kept unchanged outside the public data repository. No dataset extraction or frozen item snapshot has been made.
 

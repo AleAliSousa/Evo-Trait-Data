@@ -26,10 +26,10 @@ spelled out here and nowhere else should be trusted from memory.
 |---|---|---|
 | folder | `Evo-Trait-Data` — **Trait**, singular | `Evo-Trait-Data-restricted` — **Trait**, singular |
 | remote | `github.com/AleAliSousa/Evo-Trait-Data` (public) | `github.com/AleAliSousa/Evo-Trait-Data-restricted` (private) |
-| on this machine | `…/OneDrive-AllenInstitute/Evo-Trait-Data` | `…/OneDrive-AllenInstitute/Evo-Trait-Data-restricted` |
+| in the owner's setup (one layout, not a rule) | `…/OneDrive-AllenInstitute/Evo-Trait-Data` | `…/OneDrive-AllenInstitute/Evo-Trait-Data-restricted` |
 | recognised by | `__ReadMe.xlsx` at its root | `_paths.R` at its root |
 | found from the other side by | `_paths.R` → `evom1_repo()`, override `EVOM1_REPO` | `_helpers/restricted_data.R` → `evom1_restricted()`, override `EVOM1_RESTRICTED` |
-| sweep runner | `run_all_scripts_v2.R` | `run_all_restricted_checks.R` |
+| sweep runner | `_run_all_scripts_v2.R` | `run_all_restricted_checks.R` |
 
 The repositories sit side by side in `OneDrive-AllenInstitute/` (`Evo-Trait-Data`, `Evo-Trait-Data-restricted`,
 `Evo-Trait-Data-sources`, `Evo-Trait-Data-large`, `TraitExplorer`). Both resolvers look for the sibling folder
@@ -71,8 +71,8 @@ unpublished spreadsheet does not.
 | DOI-coded public TSV | public | `__Public/comparative-data/<encoded>_<item>.tsv` |
 | `definitions.csv`, source README | public | `<Paper>/` |
 | registry row (citation → item → filename) | public | `__ReadMe.xlsx` `Sheet1` |
-| merge and its outputs | public | `__merging_<domain>/` |
-| decision to skip, supersede, or exclude a source | public | `SOURCE_DISPOSITION_REGISTER.md` |
+| the compiled table and its outputs | public | `__compiled/` (the `__merging_<domain>/` folders no longer exist) |
+| decision to skip, supersede, or exclude a source | public | `_SOURCE_DISPOSITION_REGISTER.md` |
 | species / specimen / taxonomy keys | public | `_keys/` |
 | **check, single-paper** (any input, public or not) | private | `restricted_checks/<Paper>/comparison/` |
 | **check, cross-publication** (any input, public or not) | private | `restricted_checks/_cross_table/<a>_vs_<b>/` |
@@ -137,6 +137,22 @@ if it should never have been in the history at all, a rewrite of the commits tha
 
 If you run a package or R-installation check, `setwd()` to `/tmp` first. Neither repo root is a
 working directory.
+
+### Known extras at the root (inventory of step 50, 16 December 2026)
+
+Entries at the root that this document did not list. Nothing was deleted or moved; each needs an owner decision (move, ignore or keep and name here).
+
+| entry | what it is | size | suggested handling |
+|---|---|---|---|
+| `out/` | one file, `ecology_conflicts_pagel_vs_elton.csv` (Pagel vs EltonTraits ecology conflicts) | 12 KB | move to `_checks/` or ignore |
+| `one-route-per-trait-plan.md` | plan of 22 Nov 2026 to retire the `__merging_*` folders (those folders no longer exist) | 12 KB | move to `____TODO/` or the restricted repository |
+| `repo-restructure-plan.md` | draft plan of 18 Nov 2026, "not scheduled" | 7 KB | move to `____TODO/` or the restricted repository |
+| `Püschel_etal_2026_sources_to_get (updated 2026-11-24).xlsx` | workbook of sources still to obtain (the restricted repository has `restricted_checks/Püschel_etal_2026/`) | 69 KB | move to `____TODO/` or the restricted repository |
+| `__Finder/` | data-discovery Shiny app (README, `app.R`, `data/`; only the coverage tab is built; spec in `_APP_PLAN.md`) | 6 files, 4.7 MB | keep and list as a second app, or move |
+| `____TODO/` | hand-off notes, audit scripts, retrieval logs and figure-capture records | 763 files, 14.4 MB | the owner decides what it is for; not deleted |
+| `_other_sources_metab_correlates_candidates/` | one CSV of literature candidates | 87 KB | move to `____TODO/` |
+
+Also at the root and not examined in step 50: `____EvoTrait_Table/`, `__ShinyApp_moved/` (the forwarding page of the old app address), `_run_all_scripts.sh`, `_run_all_scripts_v3.py`, `_COMMON_CALCULATIONS.md`, `_DATAPOINT_PROVENANCE_PLAN.md`, `_UNCLASSIFIED_VARIABLES_SUMMARY.md`. Added by step 50: `licenses/` (the ENIGMA BSD-3-Clause notice, `ENIGMA_BSD-3-Clause.txt`; `THIRD_PARTY.md` table D refers to it).
 
 ## 6. Open questions this boundary does not yet settle
 
@@ -275,17 +291,21 @@ Added 2026-12-11 (owner's decisions of 11 December 2026). Publisher-origin files
 repository; they live in the private repository `Evo-Trait-Data-sources`.
 
 **What leaves.** Every publisher-origin file: article and book PDFs, publisher supplements, journal full texts,
-web captures and the EBRAINS and Ecological Archives downloads whose licence is not recorded as open (the
+web captures and the EBRAINS downloads whose licence is not recorded as open (the
 non-commercial / no-derivatives deposits of Dickscheid et al. 2021, Palomero-Gallagher et al. and Hansen et al. 2022,
-the four Ecological Archives data papers: Ernest 2003, Jones 2009, Myhrvold 2015, Wilman 2014, and every file
-without licence evidence in this repository's own records). The register of what left is
+and every file without licence evidence in this repository's own records). The Ecological Archives data papers
+are not in this list (see "What stays"). The register of what left is
 `_SOURCE_DISPOSITION/private_source_register.csv` (path, bytes, sha256, tier); there are no per-folder pointer
 files. A public sentence that became false says: "held in the private source repository: <relative path>".
 
 **What stays.**
 - the frozen inputs of the items (born-digital snapshots, registered supplements and the other source-native
   data files that an item reader opens as its frozen input);
-- open-repository deposits with a recorded identifier (their licence line is added later).
+- open-repository deposits with a recorded identifier (their licence line is added later);
+- the Ecological Archives data papers (Ernest 2003, Jones 2009 = PanTHERIA, Myhrvold 2015 = Amniote, Wilman 2014). The owner decided in
+  step 48 that Amniote and PanTHERIA stay public as "licence unconfirmed"; `THIRD_PARTY.md` table C records the facts found and lists Ernest 2003
+  and Wilman 2014 with the same status. Their frozen items and analysis files stay; the published whole-file download of Amniote
+  (`Myhrvold_etal_2015/Data_Files/Amniote_Sparse_Table_Aug_2015.csv`) is held in the sources repository.
 
 The Nowak 1999 page transcriptions no longer stay public: section "Verbatim published text (step 48)" below.
 
@@ -333,7 +353,7 @@ relative path, with tier `T4_verbatim_text` in its `MANIFEST.csv`.
 
 - Section 7 above — what moved on 2026-08-19, and the git-history caveat
 - `_skills/build-dataset-item/references/__HOWTO_build_a_dataset_file.md` — the per-folder build procedure
-- `SOURCE_DISPOSITION_REGISTER.md` — which sources are skipped, superseded, or excluded, and why
+- `_SOURCE_DISPOSITION_REGISTER.md` — which sources are skipped, superseded, or excluded, and why
 - `_helpers/restricted_data.R` — the sanctioned read of the restricted repository; `_helpers/source_files.R` and
   `_helpers/sources_root.py` — the sanctioned read of the private source repository (section 8)
 - private `README__comparison_migration.md` — the migration record and the triage table

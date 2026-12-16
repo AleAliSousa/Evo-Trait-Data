@@ -49,7 +49,7 @@ Keep subject ID, original taxon, age/rearing, sample size per condition, mirror 
 
 Existing full-text PDF verified in EndNote. The earlier statement that full text had not been obtained was incomplete: the EndNote attachment library had not been searched.
 
-[Anderson-2015-Mirror self-recognition_ a revie.pdf](</Users/crossmodal/Documents/References.Data/PDF/0076593089/Anderson-2015-Mirror self-recognition_ a revie.pdf>)
+Anderson-2015-Mirror self-recognition_ a revie.pdf (held in the owner's local reference library, not in any repository)
 
 The original remains in EndNote; no duplicate PDF was created.
 

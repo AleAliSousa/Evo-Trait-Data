@@ -47,9 +47,9 @@ Private audit directory, outside the public data repository:
 
 Relative paths from this note:
 
-- [Workbook immediately before the cell-order repair](../../Evo-Trait-Data-restricted/restricted_checks/Nick_Fran_build_2026-10-25/registry_before_cell_order_repair_20261025_223900.xlsx)
-- [Workbook before the status-note update](../../Evo-Trait-Data-restricted/restricted_checks/Nick_Fran_build_2026-10-25/registry_before_status_20261025_215745.xlsx)
-- [Original registry before the 38-item batch](../../Evo-Trait-Data-restricted/restricted_checks/Nick_Fran_build_2026-10-25/before/__ReadMe.xlsx)
+- Workbook immediately before the cell-order repair (in the private restricted repository: `restricted_checks/Nick_Fran_build_2026-10-25/registry_before_cell_order_repair_20261025_223900.xlsx`)
+- Workbook before the status-note update (in the private restricted repository: `restricted_checks/Nick_Fran_build_2026-10-25/registry_before_status_20261025_215745.xlsx`)
+- Original registry before the 38-item batch (in the private restricted repository: `restricted_checks/Nick_Fran_build_2026-10-25/before/__ReadMe.xlsx`)
 - Batch coverage and intentional exclusions: kept in the restricted repository
 
 These backups are evidence, not automatic restore targets: an older version can omit later legitimate edits. Preserve the current file and compare differences before restoring anything.

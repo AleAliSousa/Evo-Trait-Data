@@ -8,7 +8,7 @@ This is a same-originating-team re-report of the 2015 census study (https://doi.
 
 The merge summary is 4.14, the equal-weight mean of the 15 published site means. It is NOT a group-weighted mean, an adult-only mean, or a universal species mean. Underlying group sample sizes are unavailable here. The source-specific label states population mean and the definition states the aggregation. All population rows remain intact for later selection.
 
-Rebuild (changed 2026-10-31): `_archive/2026-10_social_variables_expansion/social_variables/build_population_censuses.py` regenerates the
+Rebuild (changed 2026-10-31): `build_population_censuses.py` (deleted with `_archive/` in step 3; in no repository now; the snapshot it froze is in this folder) regenerates the
 printed-grid snapshot from the PMC XML; `Ziege_etal_2016_Population.R` then unpivots that grid into the
 15 population rows and `Ziege_etal_2016_Summary.R` computes the unweighted mean from them (run second).
 The python no longer writes those two CSVs. Values are unchanged; whole-number site means now print as

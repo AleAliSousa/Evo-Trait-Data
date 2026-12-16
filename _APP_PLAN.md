@@ -2,8 +2,8 @@
 
 **Single source of truth for app development, merged 2026-09-02** from the former
 `APP_DEVELOPMENT_PLAN.md` (portal vision) and `FINDER_APPROACH.md` (the worked-out finder
-proposal, written 2026-08-14). Both originals are preserved in `_archive/`. Companion to
-`PROJECT_SCOPE_AND_DATASET_ROADMAP.md` (the database-building doc — why the repo exists and what
+proposal, written 2026-08-14). Both originals were in `_archive/` (deleted in step 3; in no repository now). Companion to
+`_PROJECT_SCOPE_AND_DATASET_ROADMAP.md` (the database-building doc — why the repo exists and what
 to build next) and `__ShinyApp/DEPLOY.md` (deploying the existing analysis app).
 
 **Architecture ruling (owner, 2026-09-02): separate apps, shared plumbing.** The Finder ships as

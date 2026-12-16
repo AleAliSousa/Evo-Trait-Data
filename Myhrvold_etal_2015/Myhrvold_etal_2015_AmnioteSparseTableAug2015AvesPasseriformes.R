@@ -23,7 +23,7 @@
 ## Data_Files/Amniote_Sparse_Table_Aug_2015.csv (header line plus the part's lines, CRLF kept).
 ## Myhrvold_etal_2015_AmnioteSparseTableAug2015_slices.csv gives each part's rows in the whole file,
 ## its size and SHA-256, and the whole file's SHA-256 (md5 03253b795e400f629b823e730cd7f75a). The
-## whole download is kept in the OneDrive large-file folder; the parts put back in row order rebuild it.
+## whole download is held in the private sources repository (Myhrvold_etal_2015/Data_Files/); the parts put back in row order rebuild it.
 ##
 ## Output:
 ##   <Item name>.csv                                 long analysis table

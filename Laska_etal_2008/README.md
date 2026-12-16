@@ -45,7 +45,7 @@ Keep just-noticeable differences separate from preference/avoidance thresholds. 
 
 Full-text PDF verified in EndNote after the user added the remaining references.
 
-[Laska-2008-Taste difference thresholds for mon.pdf](</Users/crossmodal/Documents/References.Data/PDF/2044897697/Laska-2008-Taste difference thresholds for mon.pdf>)
+Laska-2008-Taste difference thresholds for mon.pdf (in the private sources repository: `Laska_etal_2008/Laska-2008-Taste difference thresholds for mon.pdf`)
 
 The original remains unchanged in EndNote; no duplicate PDF was created.
 

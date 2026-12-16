@@ -25,7 +25,9 @@ args <- commandArgs(trailingOnly = FALSE)
 fa <- grep("^--file=", args, value = TRUE)
 item_dir <- if (length(fa)) dirname(sub("^--file=", "", fa[1])) else getwd()
 item_dir <- normalizePath(item_dir, mustWork = TRUE)
-root_dir <- dirname(item_dir)
+## root_dir is the repository root (item_dir is <root>/Nowak__1999/Primates); it was dirname(item_dir), i.e.
+## Nowak__1999/, so the TSV went to Nowak__1999/__Public/... and failed (step 50, item 7).
+root_dir <- dirname(dirname(item_dir))
 
 source(file.path(dirname(dirname(item_dir)), "_helpers", "source_files.R"), local = TRUE)
 snap_path <- evom1_verbatim_file("Nowak__1999", file.path(basename(item_dir), "Nowak_1999_Cebus_snapshot.csv"))
@@ -132,10 +134,10 @@ out <- out[order(out$source_page, out$scope, out$species_as_printed, out$variabl
 utils::write.csv(out, file.path(item_dir, "Nowak_1999_Cebus.csv"),
                  row.names = FALSE, fileEncoding = "UTF-8")
 
-## TSV name: the registry Item encoded for this item. The book's registry
-## row (created by the owner 2026-12-06) carries Item number "Nowak" and
-## the book DOI 10.56021/9780801857898, so the encoded name is fixed:
-code <- "10.56021%2F9780801857898_Nowak"
+## TSV name: the genus code, as for the other genus readers (step 50, item 7). The book-level
+## code 10.56021%2F9780801857898_Nowak of the 2026-12-06 pilot is no longer written here; the
+## tracked file of that name (identical bytes) is left as it is.
+code <- "10.56021%2F9780801857898_Cebus"
 tsv_path <- file.path(root_dir, "__Public", "comparative-data", paste0(code, ".tsv"))
 utils::write.table(out, tsv_path, sep = "\t", row.names = FALSE,
                    quote = FALSE, fileEncoding = "UTF-8")

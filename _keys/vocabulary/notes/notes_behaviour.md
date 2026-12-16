@@ -4,9 +4,9 @@ Mapped on 2026-11-23. Every row has `mapping_status = candidate`; nothing here i
 
 ## Files
 
-- [vocabulary_links_behaviour_sensory.csv]({{artifact:c89ea977-69b6-4551-8755-3b9b547e74ac}}): the table, 336 rows, one per project term x ontology term.
-- [vocabulary_links_behaviour_sensory_label_map.csv]({{artifact:6079ceb6-f14c-4056-b2e6-6ca2a146ca73}}): all 308 variable labels with the project term each collapses onto.
-- [build_vocabulary_links_behaviour_sensory.py]({{artifact:de8b41c5-dff9-4ddc-8ee7-82c17e67155b}}) with [ols_cache.py]({{artifact:18817456-1ad2-47c9-aa89-30acd7543313}}): the script that produces both tables. It holds the mapping decisions, re-fetches every chosen identifier by id and writes the label OLS returns.
+- vocabulary_links_behaviour_sensory.csv: the table, 336 rows, one per project term x ontology term.
+- vocabulary_links_behaviour_sensory_label_map.csv: all 308 variable labels with the project term each collapses onto.
+- build_vocabulary_links_behaviour_sensory.py with ols_cache.py: the script that produces both tables. It holds the mapping decisions, re-fetches every chosen identifier by id and writes the label OLS returns.
 - `ols_cache_behaviour_sensory.tar.gz` and `ols_search_log.csv` (saved alongside): the raw OLS responses and a list of every search run. With the archive unpacked next to the script, the script rebuilds the table offline; a clean-room rebuild gave a byte-identical CSV.
 
 ## What was mapped

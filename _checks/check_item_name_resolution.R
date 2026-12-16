@@ -28,8 +28,19 @@
 #      the signature of a row added without running _tools/file_list.R, which
 #      owns the E:M formula family.
 #
+# Registry sources (step 50): a row can live in __ReadMe.xlsx (Sheet1) OR in
+# __ReadMeAddON.xlsx (the Nowak and Fleagle items; 157 build scripts read it with
+# their own lookup). Item names a merge references are resolved against Sheet1
+# only (that is all read_item()/enc() read); a TSV counts as CLAIMED, and a row
+# counts as half-written, when EITHER workbook has it. Before step 50 this check
+# read Sheet1 only and listed the 98 AddON TSVs as orphans.
+# Orphans are split into: case variants (the file name differs from a registry
+# 'Item encoded' only by letter case) and unclaimed (no row at all).
+#
 # Read-only: never opens the workbook for writing.
-# Exit status is 1 if anything is wrong, so this can gate a script sweep.
+# Exit status is 1 if anything is wrong (any unresolved name, any orphan, any
+# half-written row), so this can gate a script sweep. The exit rule is unchanged
+# by step 50: orphans that remain are real findings, not noise.
 #
 # Usage:  Rscript _checks/check_item_name_resolution.R
 # -----------------------------------------------------------------------------
@@ -58,6 +69,7 @@ root_dir <- local({
   else if (file.exists(.script_path)) dirname(.script_path) else normalizePath(getwd())
 })
 readme_xlsx <- file.path(root_dir, "__ReadMe.xlsx")
+addon_xlsx  <- file.path(root_dir, "__ReadMeAddON.xlsx")
 tsv_dir     <- file.path(root_dir, "__Public", "comparative-data")
 
 # ---- Registry ---------------------------------------------------------------
@@ -65,6 +77,18 @@ registry <- read_excel(readme_xlsx, sheet = "Sheet1")
 reg_name <- as.character(registry[["Item name"]])
 reg_enc  <- as.character(registry[["Item encoded"]])
 reg_cite <- as.character(registry[[1]])
+
+## AddON sheet (same columns as Sheet1). Absent file: say so and continue with
+## Sheet1 alone (a clone without the AddON workbook still gets the old behaviour).
+if (file.exists(addon_xlsx)) {
+  addon <- read_excel(addon_xlsx, sheet = 1)
+  add_name <- as.character(addon[["Item name"]])
+  add_enc  <- as.character(addon[["Item encoded"]])
+  add_cite <- as.character(addon[[1]])
+} else {
+  message("NOTE: __ReadMeAddON.xlsx not found; checking against Sheet1 only.")
+  add_name <- add_enc <- add_cite <- character()
+}
 
 ## read_item() matches CASE-INSENSITIVELY and with spaces stripped, because the
 ## registry drifts between e.g. Table2 and TABLE2; the encoding keeps its own
@@ -152,8 +176,8 @@ merge_dirs <- merge_dirs[grepl("/__merging_[^/]+$", merge_dirs)]
 scripts <- sort(unlist(lapply(merge_dirs, function(d)
   list.files(d, pattern = "_compiled(_select|_DeCasien)?\\.R$", full.names = TRUE))))
 
-cat(sprintf("registry Item names: %d   |   TSVs on disk: %d   |   NA.tsv present: %s\n\n",
-            sum(have_row), length(tsv_files),
+cat(sprintf("registry Item names: %d (Sheet1) + %d (AddON)   |   TSVs on disk: %d   |   NA.tsv present: %s\n\n",
+            sum(have_row), sum(!is.na(add_name) & nzchar(add_name)), length(tsv_files),
             if ("NA.tsv" %in% tsv_files) "YES -- REMOVE IT" else "no"))
 
 failures <- 0L
@@ -175,26 +199,44 @@ for (path in scripts) {
 }
 
 # ---- Orphaned TSVs: the fingerprint of a lost registry row ------------------
-claimed <- trimws(reg_enc[!is.na(reg_enc) & nzchar(reg_enc)])
+claimed_sheet1 <- trimws(reg_enc[!is.na(reg_enc) & nzchar(reg_enc)])
+claimed_addon  <- trimws(add_enc[!is.na(add_enc) & nzchar(add_enc)])
+claimed <- union(claimed_sheet1, claimed_addon)
 orphans <- sort(setdiff(sub("\\.tsv$", "", tsv_files), claimed))
-cat(sprintf("\norphaned TSVs (on disk, claimed by no registry row): %d\n", length(orphans)))
-for (o in orphans)
+## case variants: the file name equals a claimed encoding when case is ignored
+case_hit <- vapply(orphans, function(o) {
+  m <- claimed[tolower(claimed) == tolower(o)]
+  if (length(m)) m[[1]] else NA_character_
+}, character(1))
+case_var <- orphans[!is.na(case_hit)]
+unclaimed <- orphans[is.na(case_hit)]
+cat(sprintf("\nTSVs claimed by AddON only (not Sheet1): %d\n", length(setdiff(intersect(sub("\\.tsv$", "", tsv_files), claimed_addon), claimed_sheet1))))
+cat(sprintf("orphaned TSVs (on disk, claimed by no registry row in Sheet1 or AddON): %d  [%d case variant(s), %d unclaimed]\n",
+            length(orphans), length(case_var), length(unclaimed)))
+for (o in case_var)
+  cat(sprintf("      %s.tsv   <- CASE VARIANT of registry encoding '%s' (rename the file or the row; file names are case-sensitive on Linux)\n", o, case_hit[[o]]))
+for (o in unclaimed)
   cat(sprintf("      %s.tsv   <- no registry row claims this file: a lost row, OR the build script wrote a non-canonical filename, OR the row's item key changed after the build (check all three before restoring anything)\n", o))
 
 # ---- Rows added without running file_list.R -------------------------------
 half_written <- which(!is.na(reg_cite) & nzchar(trimws(reg_cite)) &
                         (is.na(reg_name) | !nzchar(reg_name)))
-cat(sprintf("rows with a citation but no Item name (need _tools/file_list.R): %d\n",
-            length(half_written)))
+add_half <- which(!is.na(add_cite) & nzchar(trimws(add_cite)) &
+                    (is.na(add_name) | !nzchar(add_name)))
+cat(sprintf("rows with a citation but no Item name (need _tools/file_list.R): %d (Sheet1) + %d (AddON)\n",
+            length(half_written), length(add_half)))
 for (i in half_written)
   cat(sprintf("      Sheet1 row %d: %s...\n", i + 1L, substr(reg_cite[i], 1, 60)))
+for (i in add_half)
+  cat(sprintf("      AddON row %d: %s...\n", i + 1L, substr(add_cite[i], 1, 60)))
 
 cat(sprintf("\n%s\n", if (!failures) "all referenced item names resolve to a TSV on disk."
                       else sprintf("%d unresolved reference(s).", failures)))
-if (length(orphans) || length(half_written))
+if (length(orphans) || length(half_written) || length(add_half))
   cat("run _tools/restore_registry_rows.R (adding any new row to its ROWS list),",
       "then _tools/file_list.R.\n")
 
-status <- as.integer(failures > 0L || length(orphans) > 0L || length(half_written) > 0L)
+status <- as.integer(failures > 0L || length(orphans) > 0L ||
+                       length(half_written) > 0L || length(add_half) > 0L)
 if (!interactive()) quit(status = status)
 invisible(status)
