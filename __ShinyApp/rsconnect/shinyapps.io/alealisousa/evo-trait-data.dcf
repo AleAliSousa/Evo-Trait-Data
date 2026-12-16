@@ -5,6 +5,6 @@ account: alealisousa
 server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 18642757
-bundleId: 12947632
+bundleId: 12953464
 url: https://alealisousa.shinyapps.io/evo-trait-data/
 version: 1
