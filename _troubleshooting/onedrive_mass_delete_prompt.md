@@ -48,7 +48,7 @@ back to a time before the deletion.
 - Don't reset OneDrive to clear it. The reset on 29 Nov 2026 was followed by
   conflict copies ([onedrive_conflict_copies.md](onedrive_conflict_copies.md)),
   resurrected files and cloud-only `.git` objects
-  (`../____TODO/archive/onedrive_git_recovery_handoff_2026-11-30.md`).
+  (`_todo_archive_20261216/____TODO/archive/onedrive_git_recovery_handoff_2026-11-30.md` in the private repository Evo-Trait-Data-restricted).
 
 ## History
 

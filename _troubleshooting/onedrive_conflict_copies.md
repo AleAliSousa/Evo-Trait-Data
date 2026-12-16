@@ -81,7 +81,7 @@ folder. They stay in the OneDrive or SharePoint recycle bin for 93 days.
 - Don't reset or relink OneDrive to make them go away. A reset produced most of
   them, and can also bring a mass-delete prompt
   ([onedrive_mass_delete_prompt.md](onedrive_mass_delete_prompt.md)) or bring back
-  deleted files (`../____TODO/onedrive_resurrection_audit_2026-11-29.md`).
+  deleted files (`_todo_archive_20261216/____TODO/onedrive_resurrection_audit_2026-11-29.md` in the private repository Evo-Trait-Data-restricted).
 - Don't commit them.
 
 ## History
@@ -98,7 +98,7 @@ folder. They stay in the OneDrive or SharePoint recycle bin for 93 days.
   in the restricted repository (recorded there in `RECOVERY_AUDIT_2026-11-30.md`).
 - **30 Nov 2026** — two untracked conflict copies in this repository were backed up
   and retired during the Git recovery
-  (`../____TODO/archive/onedrive_git_recovery_handoff_2026-11-30.md`).
+  (`_todo_archive_20261216/____TODO/archive/onedrive_git_recovery_handoff_2026-11-30.md` in the private repository Evo-Trait-Data-restricted).
 - **1 Dec 2026** — the clean-up script (then a one-off with the device name written
   in) was run on the whole OneDrive folder. Checked online the same day: 310 of the
   313 copies were gone and every original was still in place. The 3 kept all

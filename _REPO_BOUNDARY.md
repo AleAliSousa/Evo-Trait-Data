@@ -149,7 +149,7 @@ Entries at the root that this document did not list. Nothing was deleted or move
 | `repo-restructure-plan.md` | draft plan of 18 Nov 2026, "not scheduled" | 7 KB | move to `____TODO/` or the restricted repository |
 | `Püschel_etal_2026_sources_to_get (updated 2026-11-24).xlsx` | workbook of sources still to obtain (the restricted repository has `restricted_checks/Püschel_etal_2026/`) | 69 KB | move to `____TODO/` or the restricted repository |
 | `__Finder/` | data-discovery Shiny app (README, `app.R`, `data/`; only the coverage tab is built; spec in `_APP_PLAN.md`) | 6 files, 4.7 MB | keep and list as a second app, or move |
-| `____TODO/` | hand-off notes, audit scripts, retrieval logs and figure-capture records | 763 files, 14.4 MB | the owner decides what it is for; not deleted |
+| `____TODO/` | the figure and snapshot audit unit: verifiers (`verify_figure_*.py`), hash-checked captures, ledgers, retrieval logs and the hand-off notes they use (the owner's to-do notes and seven dated audit records moved to the private repository in step 51b) | 748 files, 14.2 MB | stays: the verifiers read it |
 | `_other_sources_metab_correlates_candidates/` | one CSV of literature candidates | 87 KB | move to `____TODO/` |
 
 Also at the root and not examined in step 50: `____EvoTrait_Table/`, `__ShinyApp_moved/` (the forwarding page of the old app address), `_run_all_scripts.sh`, `_run_all_scripts_v3.py`, `_COMMON_CALCULATIONS.md`, `_DATAPOINT_PROVENANCE_PLAN.md`, `_UNCLASSIFIED_VARIABLES_SUMMARY.md`. Added by step 50: `licenses/` (the ENIGMA BSD-3-Clause notice, `ENIGMA_BSD-3-Clause.txt`; `THIRD_PARTY.md` table D refers to it).

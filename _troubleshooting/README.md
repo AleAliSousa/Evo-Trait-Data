@@ -50,8 +50,8 @@ These stay where they are; this table points to them.
 | Record | Covers |
 |---|---|
 | [`../__ReadMe_Excel_recovery.md`](__ReadMe_Excel_recovery.md) | The `__ReadMe.xlsx` recovery warnings of 25 and 31 Oct 2026, step by step. Kept beside the registry on purpose, so that a search for "ReadMe" finds it. |
-| [`../____TODO/archive/onedrive_git_recovery_handoff_2026-11-30.md`](../____TODO/archive/onedrive_git_recovery_handoff_2026-11-30.md) | The 29–30 Nov 2026 OneDrive reset: cloud-only and zero-byte `.git` objects, `core.filemode` and `core.fsmonitor`, workbook metadata rewrites, where the backups are. |
-| [`../____TODO/onedrive_resurrection_audit_2026-11-29.md`](../____TODO/onedrive_resurrection_audit_2026-11-29.md) | Deleted files that OneDrive brought back on 29 Nov 2026, with the loose-file ledger. |
+| `_todo_archive_20261216/____TODO/archive/onedrive_git_recovery_handoff_2026-11-30.md` (private repository Evo-Trait-Data-restricted) | The 29–30 Nov 2026 OneDrive reset: cloud-only and zero-byte `.git` objects, `core.filemode` and `core.fsmonitor`, workbook metadata rewrites, where the backups are. |
+| `_todo_archive_20261216/____TODO/onedrive_resurrection_audit_2026-11-29.md` (private repository Evo-Trait-Data-restricted) | Deleted files that OneDrive brought back on 29 Nov 2026, (its loose-file ledger was deleted in step 51b; it stays in the old history). |
 | [`../_helpers/openxlsx_compat.R`](../_helpers/openxlsx_compat.R), [`../_helpers/repair_empty_drawing_rels.R`](../_helpers/repair_empty_drawing_rels.R) | Workbook fixes that builds `source()`. |
 
 ## Filing a new problem

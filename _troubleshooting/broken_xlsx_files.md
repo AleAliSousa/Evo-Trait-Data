@@ -166,7 +166,7 @@ Dock), let OneDrive finish, then reopen.
 - **29–30 Nov 2026** — OneDrive reset: zero-byte and placeholder workbooks
   restored; 27 `.xlsx` files rewritten by OneDrive, metadata only; two `.xls` with
   unexplained byte differences retained. See
-  `../____TODO/archive/onedrive_git_recovery_handoff_2026-11-30.md`.
+  `_todo_archive_20261216/____TODO/archive/onedrive_git_recovery_handoff_2026-11-30.md` in the private repository Evo-Trait-Data-restricted.
 - **1 Dec 2026** — `check_xlsx_structure.py` and `compare_xlsx_content.py` added.
   Tests: on the saved pre-repair registry copy the check reports the 25 Oct defect
   at exactly rows 780, 781, 783 and 784; on a copy of the current registry re-saved
