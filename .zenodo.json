@@ -1,0 +1,41 @@
+{
+  "title": "Evo-Trait-Data: Comparative Brain-Trait Data",
+  "upload_type": "dataset",
+  "description": "<p>Comparative brain-trait data for mammals: brain and body mass, structure volumes, neuron and glia counts, cortical layout, life history, sensory abilities and behaviour, compiled from published sources, with the published source of every value. The repository holds the compiled tables, the keys, registers and vocabularies, the item-by-item build scripts and two Shiny apps.</p><p>Licences: our compilation of the data (selection, arrangement, identifiers, harmonisation, notes and registers) is CC BY 4.0; the code is MIT (file LICENSE in the repository). Values, tables, files and text taken from other authors and databases keep their own licences and are listed in THIRD_PARTY.md; cite the original source of any individual value you reuse. Book text and other source wording are not part of this record.</p>",
+  "creators": [
+    {
+      "name": "de Sousa, Alexandra A."
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "comparative neuroanatomy",
+    "brain evolution",
+    "mammals",
+    "life history",
+    "neuron counts",
+    "open data"
+  ],
+  "notes": "CC BY 4.0 applies to the data authored in this project, not to third-party values or text (see THIRD_PARTY.md in the repository). The code is MIT (file LICENSE).",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementedBy",
+      "identifier": "https://github.com/AleAliSousa/Evo-Trait-Data",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "relation": "isReferencedBy",
+      "identifier": "https://github.com/AleAliSousa/TraitExplorer",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "relation": "isReferencedBy",
+      "identifier": "https://alealisousa.shinyapps.io/evo-trait-data/",
+      "scheme": "url"
+    }
+  ]
+}

@@ -130,8 +130,8 @@ Rscript __shinyapp_update.R --no-deploy
   each shown with its full citation and linked to its DOI / PubMed /
   ISBN / dissertation record (the identifier is the clickable link text), with
   source notes where available.
-- **About tab** — dataset summary plus a CC BY 4.0 license and attribution
-  notice.
+- **About tab** — dataset summary, terms of use (data CC BY 4.0, code MIT,
+  third-party content under its own terms) and attribution notice.
 
 Run the species-explorer and regression checks from the repo root:
 

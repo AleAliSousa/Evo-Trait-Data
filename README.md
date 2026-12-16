@@ -34,3 +34,13 @@ All sit side by side in one parent folder; scripts find each other by that layou
 
 This repository was started on 13 December 2026 with a fresh history. The earlier history (September 2023 to December 2026) is kept in a
 private archive. Credit for that work is listed in [`CONTRIBUTORS.md`](CONTRIBUTORS.md). Terms of use: see [`LICENSING.md`](LICENSING.md).
+
+## Licence
+
+The code (scripts and apps) is under the MIT licence: see [`LICENSE`](LICENSE). Our compilation of the data (selection, arrangement, identifiers,
+harmonisation, notes, registers, keys, own replots, documentation) is under CC BY 4.0: see [`LICENSE-data`](LICENSE-data). Values, tables, files and
+text taken from published papers, books, databases and open deposits keep their own licence and copyright and are not licensed by this project;
+[`THIRD_PARTY.md`](THIRD_PARTY.md) lists them with what is recorded about each licence, and says which are non-commercial, share-alike or
+no-derivatives (outside CC BY) and which are unconfirmed. Book text (Nowak 1999, Hayssen et al. 1993) and other source wording is not in this
+repository; the redacted copies hold sha256 tokens (see [`LICENSING.md`](LICENSING.md)). If you reuse a value, cite its original source.
+How to cite and an attribution example: [`LICENSING.md`](LICENSING.md) and [`CITATION.cff`](CITATION.cff).

@@ -15,3 +15,5 @@ is kept in a private archive; the table counts commits there.
 | project bots (TraitExplorer, Evo-Trait-Data) | 9 | Sep 2026 | automated commits |
 
 The data come from the published sources listed in `__ReadMe.xlsx` and in each paper folder's README; their authors are credited there.
+
+Licence: see [`LICENSING.md`](LICENSING.md). Who is named as an author of the dataset record is kept in [`CITATION.cff`](CITATION.cff); AI assistants are not authors.

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below, and cite the original source of any individual value you reuse."
+type: dataset
+title: "Evo-Trait-Data: Comparative Brain-Trait Data"
+abstract: "Comparative brain-trait data for mammals: brain and body mass, structure volumes, neuron and glia counts, cortical layout, life history, sensory abilities and behaviour, compiled from published sources with the source of every value. Our compilation of the data (selection, arrangement, identifiers, harmonisation, notes and registers) is CC BY 4.0; the code is MIT (see LICENSE); values, tables and text taken from other authors and databases keep their own terms (see THIRD_PARTY.md). Book text and other source wording are not in the public repository."
+authors:
+  - family-names: "de Sousa"
+    given-names: "Alexandra A."
+    # TODO(owner): add orcid ("https://orcid.org/0000-0000-0000-0000") and affiliation; none is recorded in the repository.
+  # TODO(owner, collaborators): add Mia Windley, Miloni Gada and Brier A. Rigby Dames as further authors ONLY after each has agreed
+  #   to be listed and has given an ORCID. For each: family-names, given-names, orcid, affiliation, and the order of authorship.
+  #   Do not add anyone before that. AI assistants are not authors.
+license: CC-BY-4.0
+# License note: CC-BY-4.0 is the licence of the data authored in this project (file LICENSE-data) and does not cover third-party values
+# or text (THIRD_PARTY.md). The code in this repository is MIT-licensed (file LICENSE).
+repository-code: "https://github.com/AleAliSousa/Evo-Trait-Data"
+url: "https://alealisousa.shinyapps.io/evo-trait-data/"
+keywords:
+  - comparative neuroanatomy
+  - brain evolution
+  - mammals
+  - life history
+  - neuron counts
+  - open data
+# TODO(owner): after the Zenodo release add
+#   doi: "10.5281/zenodo.XXXXXXX"
+#   version: "x.y.z"
+#   date-released: "YYYY-MM-DD"
