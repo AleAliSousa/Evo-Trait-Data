@@ -357,6 +357,264 @@ species_index <- build_species_index(sp_choices, taxonomy, unalias)
 tax_order <- setNames(species_index$Order, species_index$Species)
 clade_choices <- c("All", sort(unique(species_index$Order)))
 
+# ---- Species categories (step 57; owner, 17 December 2026) --------------------
+# Aquatic, Semi-aquatic and Flying are species sets that the Plot & data tab can exclude or colour
+# by; the activity pattern is a filter on the states of its served label. No set is stored per
+# species: each is derived here from the taxonomy above (Order, Family) and the served labels, by
+# the rules of _keys/species_categories.csv. One row is one part of a category. A category is the
+# union of its parts (`orders`, `families`, the `label_values` of the served `label`), plus
+# `include_species`, minus `exclude_species` (hand overrides). Lists are separated by "; ".
+# `use` = "exclude" marks a set; `use` = "states" marks a served label whose states are a filter;
+# `use` = "compare" marks a served label that is NOT part of a rule and is only counted beside it.
+# Each row also says where its part comes from (owner, 17 December 2026): `origin` in words, and for
+# a served label the item(s) it is served from with their citations (`source_items`,
+# `citation_short`, `citation`; several are separated by " | ", in the same order).
+# A category stays a category: no state becomes a number and none enters a model.
+# The key is optional at start-up: without it the category controls are not offered.
+key_list <- function(x, sep = ";") {
+  x <- trimws(unlist(strsplit(as.character(x), sep, fixed = TRUE)))
+  x[!is.na(x) & nzchar(x)]
+}
+category_key <- local({
+  cols <- c("category", "use", "part", "orders", "families", "label", "label_values",
+            "include_species", "exclude_species")
+  k <- tryCatch(read_gh("_keys/species_categories.csv", file.path(data_dir, "species_categories.csv"),
+    function(x) read.csv(x, colClasses = "character", check.names = FALSE, na.strings = character(0), encoding = "UTF-8"),
+    required = FALSE), error = function(e) NULL)
+  if (is.null(k) || !all(cols %in% names(k))) {
+    message("Species categories: _keys/species_categories.csv was not read; no category control is offered.")
+    k <- as.data.frame(setNames(rep(list(character(0)), length(cols)), cols), stringsAsFactors = FALSE)
+  }
+  for (cl in c("origin", "source_items", "citation_short", "citation"))     # a key without them: no origin is shown
+    if (!cl %in% names(k)) k[[cl]] <- rep("", nrow(k))
+  k
+})
+# Family of each species, found the way build_species_index() finds the Order: the species' own
+# rows, else the one Family recorded for its genus (how `Kogia sp.` is a cetacean).
+tax_family <- local({
+  out <- setNames(rep(NA_character_, nrow(species_index)), species_index$Species)
+  if (is.null(taxonomy) || !"Family" %in% names(taxonomy)) return(out)
+  tx <- taxonomy[!is.na(taxonomy$Family) & nzchar(taxonomy$Family), , drop = FALSE]
+  one <- function(x) if (length(unique(x)) == 1L) unique(x) else NA_character_
+  exact <- vapply(split(tx$Family, unalias(tx$Species)), one, character(1))
+  genus <- vapply(split(tx$Family, if ("Genus" %in% names(tx)) tx$Genus else sub(" .*", "", tx$Species)),
+                  one, character(1))
+  hit <- unname(exact[species_index$Species])
+  out[] <- ifelse(is.na(hit), unname(genus[species_index$Genus]), hit)
+  out
+})
+# The distinct values each species carries under a served category label. A cell that joins two
+# sources ("Cathemeral; Diurnal") is two values.
+label_states <- function(label) {
+  d <- compiled[compiled$Variable %in% label & has_trait_value(compiled$Value), c("Species", "Value")]
+  lapply(split(d$Value, d$Species), function(v) unique(key_list(v)))
+}
+# the species, among those shown, that one key row describes
+key_row_species <- function(r) {
+  sp <- sp_choices[tax_order[sp_choices] %in% key_list(r$orders) |
+                   tax_family[sp_choices] %in% key_list(r$families)]
+  if (nzchar(r$label)) {
+    st <- label_states(r$label); want <- key_list(r$label_values)
+    sp <- union(sp, names(st)[vapply(st, function(s) any(s %in% want), logical(1))])
+  }
+  sp
+}
+key_rows_species <- function(k) as.character(unique(unlist(lapply(seq_len(nrow(k)), function(i) key_row_species(k[i, ])))))
+# category -> its species among those shown, in key order
+category_sets <- local({
+  k <- category_key[category_key$use == "exclude", , drop = FALSE]
+  lapply(split(k, factor(k$category, unique(k$category))), function(r)
+    sort(setdiff(union(key_rows_species(r), intersect(unalias(key_list(r$include_species)), sp_choices)),
+                 unalias(key_list(r$exclude_species)))))
+})
+# Activity pattern: one group per species. A species whose sources give more than one state is
+# its own group (ACT_MIXED) and belongs to no single state; a species without a value is ACT_NONE.
+ACT_MIXED <- "Two or more values"
+ACT_NONE  <- "No value"
+activity_label <- category_key$label[category_key$use == "states"][1]   # NA when the key has none
+activity_group <- local({
+  st <- if (is.na(activity_label)) list() else label_states(activity_label)
+  g <- vapply(st, function(s) if (length(s) == 1L) s else ACT_MIXED, character(1))
+  out <- unname(g[sp_choices]); out[is.na(out)] <- ACT_NONE
+  setNames(out, sp_choices)
+})
+activity_levels <- if (is.na(activity_label)) character(0) else
+  c(union(key_list(category_key$label_values[category_key$use == "states"]),
+          sort(setdiff(activity_group, c(ACT_MIXED, ACT_NONE)))), ACT_MIXED)
+message(sprintf("Species categories: %s; %s: %d species with a value (%d with two or more).",
+                if (length(category_sets)) paste(sprintf("%s %d", names(category_sets), lengths(category_sets)), collapse = ", ")
+                else "none defined",
+                if (is.na(activity_label)) "no activity label" else activity_label,
+                sum(activity_group != ACT_NONE), sum(activity_group == ACT_MIXED)))
+
+# ---- Where each rule comes from, and how much of it (owner, 17 December 2026) --
+# A part of a rule is either a served label, cited by the item(s) it is served from, or a
+# taxonomic rule of this database (Order and Family of the taxonomy key, and the family lists of
+# the category key). The counts are made here from the data; none is typed into the key.
+# source item -> its short citation (author, year, DOI), from the key
+item_cite <- local({
+  out <- character(0)
+  for (i in seq_len(nrow(category_key))) {
+    it <- key_list(category_key$source_items[i], "|"); ci <- key_list(category_key$citation_short[i], "|")
+    if (length(it) && length(it) == length(ci)) out[it] <- ci
+  }
+  out
+})
+# species per source item of a served label (a species can have several items), most first
+label_item_counts <- function(label) {
+  d <- compiled[compiled$Variable %in% label & has_trait_value(compiled$Value), c("Species", "Items")]
+  if (!nrow(d)) return(integer(0))
+  it <- lapply(d$Items, key_list)
+  n <- tapply(rep(d$Species, lengths(it)), unlist(it), function(s) length(unique(s)))
+  sort(setNames(as.vector(n), names(n)), decreasing = TRUE)
+}
+# the short citation(s) of a served label: those of the items found in the data (an item the key
+# does not cite is named as it is)
+label_cite <- function(label) {
+  it <- names(label_item_counts(label))
+  paste(ifelse(is.na(item_cite[it]), it, item_cite[it]), collapse = "; ")
+}
+# the origin of one key row, short: the citation(s) of its label, or the taxonomic rule
+key_row_source <- function(r) if (nzchar(r$label)) label_cite(r$label) else "taxonomic rule of this database"
+# per category: the species found by the taxonomic parts, by the label parts, by both
+category_origin <- lapply(setNames(names(category_sets), names(category_sets)), function(cat) {
+  k <- category_key[category_key$category == cat & category_key$use == "exclude", , drop = FALSE]
+  tax <- intersect(key_rows_species(k[!nzchar(k$label), , drop = FALSE]), category_sets[[cat]])
+  lab <- intersect(key_rows_species(k[nzchar(k$label), , drop = FALSE]), category_sets[[cat]])
+  list(n = length(category_sets[[cat]]), taxonomic = length(tax), label = length(lab),
+       both = length(intersect(tax, lab)), taxonomic_only = length(setdiff(tax, lab)),
+       label_only = length(setdiff(lab, tax)))
+})
+# per `compare` row: how many species of the category also carry the label value, how many do
+# not, and how many species outside the category carry it
+category_compare <- local({
+  k <- category_key[category_key$use == "compare" & category_key$category %in% names(category_sets), , drop = FALSE]
+  lapply(seq_len(nrow(k)), function(i) {
+    sp <- key_row_species(k[i, ]); set <- category_sets[[k$category[i]]]
+    list(category = k$category[i], rule = sprintf("%s = %s", k$label[i], paste(key_list(k$label_values[i]), collapse = " or ")),
+         source = key_row_source(k[i, ]), also = sum(set %in% sp), not = sum(!set %in% sp), outside = sum(!sp %in% set))
+  })
+})
+activity_sources <- if (is.na(activity_label)) integer(0) else label_item_counts(activity_label)
+
+# The definition of a category in words, from its key rows (for the exclusion statement). Each
+# run of parts with one origin is followed by that origin in square brackets.
+category_definition <- function(cat) {
+  k <- category_key[category_key$category == cat & category_key$use == "exclude", , drop = FALSE]
+  if (!nrow(k)) return("")
+  parts <- vapply(seq_len(nrow(k)), function(i) {
+    o <- key_list(k$orders[i]); f <- key_list(k$families[i]); v <- key_list(k$label_values[i])
+    paste0(k$part[i], ": ", paste(c(
+      if (length(o)) paste("Order", paste(o, collapse = ", ")),
+      if (length(f) > 3) sprintf("%d families", length(f)) else if (length(f)) paste("Family", paste(f, collapse = ", ")),
+      if (length(v)) sprintf("%s = %s", k$label[i], paste(v, collapse = " or "))), collapse = " or "))
+  }, character(1))
+  src <- vapply(seq_len(nrow(k)), function(i) key_row_source(k[i, ]), character(1))
+  run <- cumsum(c(TRUE, src[-1] != src[-length(src)]))
+  parts <- vapply(split(seq_along(parts), run), function(i)
+    sprintf("%s [%s]", paste(parts[i], collapse = "; "), src[i[1]]), character(1))
+  n_in <- length(key_list(k$include_species)); n_out <- length(key_list(k$exclude_species))
+  paste0(paste(parts, collapse = "; "),
+         if (n_in) sprintf("; %d species added by hand", n_in),
+         if (n_out) sprintf("; %d species removed by hand", n_out))
+}
+# 'Category definitions and sources' (shown beside the controls): per category the rule with its
+# origin, then how many of its species come from each origin.
+category_sources_text <- function() {
+  f <- function(n) format(n, big.mark = ",")
+  out <- lapply(names(category_sets), function(cat) {
+    o <- category_origin[[cat]]
+    cmp <- Filter(function(x) x$category == cat, category_compare)
+    c(cat, paste0(category_definition(cat), ". ", f(o$n), " species",
+      if (o$taxonomic && o$label)
+        sprintf(": %s by the taxonomic rule, %s by the served label; %s by both, %s by the taxonomic rule only, %s by the label only",
+                f(o$taxonomic), f(o$label), f(o$both), f(o$taxonomic_only), f(o$label_only))
+      else if (o$label) ", all by the served label" else if (o$taxonomic) ", all by the taxonomic rule" else "",
+      ".",
+      paste(vapply(cmp, function(x)
+        sprintf(" Not part of the rule, for comparison: %s of them also carry %s [%s], %s do not; %s species outside the category carry it.",
+                f(x$also), x$rule, x$source, f(x$not), f(x$outside)), character(1)), collapse = "")))
+  })
+  if (length(activity_levels))
+    out <- c(out, list(c("Activity pattern", sprintf(
+      "the states of the served label %s, kept as categories. %s species with a value. Species per source (a species can have several): %s.",
+      activity_label, f(sum(activity_group != ACT_NONE)),
+      paste(sprintf("%s: %s", ifelse(is.na(item_cite[names(activity_sources)]), names(activity_sources), item_cite[names(activity_sources)]),
+                    trimws(f(activity_sources))), collapse = "; ")))))
+  out
+}
+# The species of `sp` removed by the chosen exclusions and the activity filter, each with its
+# reason. A species of two excluded categories is listed once, under the first in key order.
+# With no state chosen the activity filter removes nothing: species without a value are kept.
+category_exclusions <- function(sp, exclude = character(0), activity = character(0)) {
+  out <- data.frame(Species = character(0), Reason = character(0), stringsAsFactors = FALSE)
+  add <- function(out, hit, reason)
+    rbind(out, data.frame(Species = hit, Reason = rep_len(reason, length(hit)), stringsAsFactors = FALSE))
+  for (cat in intersect(names(category_sets), exclude))
+    out <- add(out, setdiff(intersect(sp, category_sets[[cat]]), out$Species), paste("Excluded category:", cat))
+  activity <- intersect(activity_levels, activity)
+  if (length(activity)) {
+    hit <- setdiff(sp[!activity_group[sp] %in% activity], out$Species)
+    out <- add(out, hit, paste("Activity pattern not selected:", activity_group[hit]))
+  }
+  out
+}
+# One statement for the screen, the plot and the downloads: what was excluded, by which definition,
+# and how many species that removed. `ex` is category_exclusions(); `with_data` names the removed
+# species that have a value for every model variable (NULL = not counted). "" when nothing is asked.
+exclusion_statement <- function(ex, exclude, activity, n_scope, with_data = NULL) {
+  count <- function(hit) paste0(
+    format(sum(hit), big.mark = ","), " species removed",
+    if (!is.null(with_data)) sprintf(", %d of them with a value for every model variable",
+                                     sum(hit & ex$Species %in% with_data)))
+  s <- vapply(intersect(names(category_sets), exclude), function(cat)
+    sprintf("%s (%s): %s.", cat, category_definition(cat),
+            count(ex$Reason == paste("Excluded category:", cat))), character(1))
+  activity <- intersect(activity_levels, activity)
+  if (length(activity)) {
+    hit <- startsWith(ex$Reason, "Activity pattern not selected:")
+    s <- c(s, sprintf("Activity pattern kept: %s (served label %s [%s]; a species with more than one state is '%s'): %s; %s of the removed have no value.",
+                      paste(activity, collapse = ", "), activity_label, label_cite(activity_label), ACT_MIXED, count(hit),
+                      format(sum(ex$Reason == paste("Activity pattern not selected:", ACT_NONE)), big.mark = ",")))
+  }
+  if (!length(s)) return("")
+  sprintf("Species excluded. %s In total %s of %s species in scope removed. Definitions and full citations: _keys/species_categories.csv.",
+          paste(s, collapse = " "), format(nrow(ex), big.mark = ","), format(n_scope, big.mark = ","))
+}
+# Pearson and Spearman correlation of the plotted species values (reg_fit()$av: the values on the
+# plotted scale, or the residuals when controls are chosen). Not phylogenetic: every species is
+# one independent point, also when the fit is PGLS. Shown beside the fit, never in its place.
+plotted_cor <- function(av) list(pearson = stats::cor(av$rx, av$ry),
+                                 spearman = stats::cor(av$rx, av$ry, method = "spearman"), n = nrow(av))
+# 'Colour points by': the group of each plotted species, with the species count in the legend
+# label. Display only: no statistic and no download reads it.
+colour_choices <- c("None" = "none", "Order" = "order",
+                    if (length(activity_levels)) c("Activity pattern" = "activity"),
+                    if (all(c("Aquatic", "Semi-aquatic") %in% names(category_sets)))
+                      c("Aquatic / Semi-aquatic / other" = "aquatic"),
+                    if ("Flying" %in% names(category_sets)) c("Flying / other" = "flying"))
+CATEGORY_COLOURS <- c(Diurnal = "#E69F00", Nocturnal = "#0072B2", Cathemeral = "#009E73",
+                      Crepuscular = "#CC79A7", "Two or more values" = "#D55E00", "No value" = "grey60",
+                      Aquatic = "#0072B2", "Semi-aquatic" = "#56B4E9", Flying = "#D55E00", Other = "grey60")
+colour_groups <- function(species, order, by) {
+  g <- switch(by,
+    order    = order,
+    activity = unname(activity_group[species]),
+    aquatic  = ifelse(species %in% category_sets[["Aquatic"]], "Aquatic",
+                      ifelse(species %in% category_sets[["Semi-aquatic"]], "Semi-aquatic", "Other")),
+    flying   = ifelse(species %in% category_sets[["Flying"]], "Flying", "Other"))
+  lev <- switch(by, order = sort(unique(g)), activity = c(activity_levels, ACT_NONE),
+                aquatic = c("Aquatic", "Semi-aquatic", "Other"), flying = c("Flying", "Other"))
+  lev <- lev[lev %in% g]
+  factor(g, lev, labels = sprintf("%s (%d)", lev, as.integer(table(factor(g, lev)))))
+}
+# fixed colours for the category groups; orders keep the default palette
+colour_scale <- function(groups, by) {
+  lev <- sub(" \\([0-9]+\\)$", "", levels(groups))
+  if (by == "order" || !all(lev %in% names(CATEGORY_COLOURS))) return(NULL)
+  scale_colour_manual(values = setNames(unname(CATEGORY_COLOURS[lev]), levels(groups)))
+}
+
 # ---- Variable organisation + glossary --------------------------------------
 # The `Dataset` column above says which MERGE a value came from — useful
 # provenance, but a poor way to find a trait: life-history measures sit in two
@@ -1321,13 +1579,30 @@ ui <- page_navbar(
                                  "PGLS — Brownian motion" = "Brownian"),
                      selected = "OLS")),
         hr(),
-        selectInput("r_clade", "Clade (taxonomic order)",
-                    choices = clade_choices, selected = "All"),
+        selectizeInput("r_clade", "Clade (taxonomic orders; blank = all)",
+                       choices = setdiff(clade_choices, "All"), multiple = TRUE,
+                       options = list(placeholder = "All orders")),
         selectInput("r_cohort", "Restrict to cohort",
                     choices = c("All species in the compilation" = "", cohort_choices)),
         selectizeInput("r_species_filter", "Species subset (blank = all above)",
                        choices = NULL, multiple = TRUE,
                        options = list(placeholder = "Or send a set from Species explorer")),
+        if (length(category_sets))
+          checkboxGroupInput("r_exclude", "Exclude species categories", choices = names(category_sets)),
+        if (length(activity_levels))
+          selectizeInput("r_activity", "Activity pattern (blank = all)",
+                         choices = activity_levels, multiple = TRUE,
+                         options = list(placeholder = "Keep only the chosen states")),
+        helpText(class = "small",
+                 if (length(category_sets) || length(activity_levels))
+                   paste0("Categories are defined in _keys/species_categories.csv. With no state chosen, ",
+                          "species without an activity value are kept. Removed species are named under ",
+                          "the plot and listed in Data coverage.")
+                 else "Category definitions (_keys/species_categories.csv) could not be read: no category can be excluded."),
+        if (length(category_sets) || length(activity_levels))
+          tags$details(class = "small", tags$summary("Category definitions and sources"),
+            lapply(category_sources_text(), function(x) p(tags$strong(x[1]), ": ", x[2])),
+            p(class = "text-muted", "Counts are the species shown in this app. Full citations: _keys/species_categories.csv.")),
         downloadButton("r_download", "Download species data + sources + residuals (CSV)",
                        class = "btn-primary btn-sm")
       ),
@@ -1337,9 +1612,10 @@ ui <- page_navbar(
         id = "analysis_tabs",
         nav_panel("Scatterplot", value = "scatter",
           layout_columns(col_widths = c(4, 8),
-            checkboxInput("r_colour", "Colour by order", value = TRUE),
+            selectInput("r_colour", "Colour points by", choices = colour_choices, selected = "order"),
             selectizeInput("r_label", "Label species", choices = NULL, multiple = TRUE)),
           plotOutput("r_plot", height = "540px"),
+          uiOutput("r_exclusion_note"),
           helpText("With controls selected, this plots X and Y after removing their relationships with the controls. Orange = OLS; black = PGLS for a simple regression. With controls, the PGLS coefficient is reported in Statistics.")),
         nav_panel("Data & sources", value = "data",
           p(class = "text-muted small", "Select a row to trace its measurement to source items and the publication. Species filters at left apply to both plot and table. Table filters below apply only to this table."),
@@ -1384,7 +1660,8 @@ ui <- page_navbar(
         ),
         nav_panel("Data coverage",
                   p(class = "text-muted small", "Every species in the chosen scope, including exclusions. ",
-                    "Only finite numeric values enter a model; log10 also requires positive values."),
+                    "Only finite numeric values enter a model; log10 also requires positive values. ",
+                    "Species removed by a category exclusion or the activity filter are listed with that reason."),
                   downloadButton("r_audit_download", "Download inclusion / exclusion list"),
                   DTOutput("r_audit_table")),
         nav_panel(
@@ -1825,7 +2102,7 @@ server <- function(input, output, session) {
   observeEvent(input$e_to_regression, {
     sp <- e_selected()
     if (!length(sp)) { showNotification("Select species in the explorer first.", type = "message"); return() }
-    updateSelectInput(session, "r_clade", selected = "All")
+    updateSelectizeInput(session, "r_clade", selected = character(0))
     updateSelectInput(session, "r_cohort", selected = "")
     updateSelectizeInput(session, "r_species_filter", choices = sp_choices,
                          selected = sp, server = TRUE)
@@ -2012,7 +2289,7 @@ server <- function(input, output, session) {
     content  = function(file) {
       d <- c_display()
       d$Definition <- look(lab_def, d$Variable)
-      write.csv(d, file, row.names = FALSE)
+      write.csv(with_exclusions(d), file, row.names = FALSE)
     }
   )
 
@@ -2043,13 +2320,46 @@ server <- function(input, output, session) {
       lapply(unique(c(t$x, t$y, t$covs)), function(v) p(strong(v), tags$br(), tip_for(v))))
   })
 
-  r_scope <- reactive({
+  # The species in scope before any category is excluded: cohort, order(s), species subset.
+  r_scope_all <- reactive({
     sp <- sp_choices
     if (!is.null(input$r_cohort) && nzchar(input$r_cohort))
       sp <- intersect(sp, unique(unlist(cohort_species(input$r_cohort)$labels, use.names = FALSE)))
-    if (!is.null(input$r_clade) && input$r_clade != "All") sp <- sp[tax_order[sp] == input$r_clade]
+    clade <- setdiff(input$r_clade, c("All", ""))             # several orders; blank (or "All") = every order
+    if (length(clade)) sp <- sp[tax_order[sp] %in% clade]
     if (length(input$r_species_filter)) sp <- intersect(sp, input$r_species_filter)
     sp
+  })
+  # Category exclusions and the activity filter (step 57): the removed species with their reason.
+  r_excluded <- reactive(category_exclusions(r_scope_all(), input$r_exclude, input$r_activity))
+  r_scope <- reactive({
+    sp <- r_scope_all()
+    sp[!sp %in% r_excluded()$Species]
+  })
+  # The removed species as Data coverage rows: Status gives the reason; the other columns say
+  # whether the species had the model's values. NULL when nothing is removed.
+  r_excluded_audit <- reactive({
+    ex <- r_excluded()
+    if (!nrow(ex)) return(NULL)
+    t <- r_terms(); vars <- unique(c(t$y, t$x, t$covs))
+    a <- regression_audit(species_means(vars, species = ex$Species, complete = FALSE), vars, isTRUE(input$r_log), "OLS")
+    a$Status <- ex$Reason[match(a$Species, ex$Species)]
+    a
+  })
+  r_exclusion_text <- reactive({
+    a <- tryCatch(r_excluded_audit(), error = function(e) NULL)   # no X or Y chosen yet: no data count
+    exclusion_statement(r_excluded(), input$r_exclude, input$r_activity, length(r_scope_all()),
+                        if (!is.null(a)) a$Species[!nzchar(a$Missing_variables)])
+  })
+  # Every export of this tab carries the statement, as a column, when something was excluded.
+  with_exclusions <- function(d) {
+    s <- r_exclusion_text()
+    if (nzchar(s)) d$Species_exclusions <- rep(s, nrow(d))
+    d
+  }
+  output$r_exclusion_note <- renderUI({
+    s <- r_exclusion_text()
+    if (nzchar(s)) div(class = "alert alert-light border py-1 px-2 small", s)
   })
   r_candidates <- reactive({
     t <- r_terms()
@@ -2060,7 +2370,7 @@ server <- function(input, output, session) {
     w <- r_candidates()
     a <- regression_audit(w, unique(c(t$y, t$x, t$covs)), isTRUE(input$r_log), input$r_method, tree)
     if (isTRUE(input$r_drop_discord)) a$Status[a$Status == "Included" & nzchar(w$Discordant_sources)] <- "Sources differ > 2x"
-    a
+    rbind(a, r_excluded_audit())                               # the excluded species, each with its reason
   })
   r_data <- reactive({
     t <- r_terms()
@@ -2089,14 +2399,15 @@ server <- function(input, output, session) {
     div(class = "alert alert-light border small",
         strong(sprintf("%d species in scope → %d with X + Y → %d with all controls → %d eligible for this fit",
                        nrow(w), xy, complete, sum(a$Status == "Included"))),
-        div("See Data coverage for missing variables and exclusions. Eligibility does not guarantee enough variation to fit a model."))
+        div("See Data coverage for missing variables and exclusions. Eligibility does not guarantee enough variation to fit a model."),
+        if (nzchar(r_exclusion_text())) div(r_exclusion_text()))
   })
   output$r_audit_table <- renderDT({
     datatable(r_audit(), rownames = FALSE, filter = "top", options = list(pageLength = 20, scrollX = TRUE))
   })
   output$r_audit_download <- downloadHandler(
     filename = function() paste0("evom1_regression_inclusion_", Sys.Date(), ".csv"),
-    content = function(file) write.csv(r_audit(), file, row.names = FALSE))
+    content = function(file) write.csv(with_exclusions(r_audit()), file, row.names = FALSE))
   r_unadjusted <- reactive({
     f <- r_ok()
     if (!length(f$covs)) return(f)
@@ -2197,7 +2508,16 @@ server <- function(input, output, session) {
         if (length(brain_cov)) tags$div(class = "small text-muted",
           "Brain-size basis: ", paste(vapply(brain_cov, function(b) {
             g <- look(lab_pool, b); if (g %in% names(POOL_LABEL)) POOL_LABEL[[g]] else g
-          }, character(1)), collapse = "; "), ".")),
+          }, character(1)), collapse = "; "), "."),
+        {
+          r <- plotted_cor(f$av)
+          tags$div(class = "small",
+            sprintf("Correlation of the plotted species values%s: Pearson r = %.3f, Spearman ρ = %.3f (n = %d species). ",
+                    if (length(f$covs)) " (X and Y after removing the covariates)" else "",
+                    r$pearson, r$spearman, r$n),
+            tags$em(if (f$method == "OLS") "Not phylogenetic."
+                    else "Not phylogenetic: unlike the PGLS fit above, it treats the species as independent points."))
+        }),
       if (any(vif > 10, na.rm = TRUE))
         div(class = "alert alert-warning py-1 px-2 small mb-2",
             tags$strong("Strong collinearity. "),
@@ -2244,15 +2564,19 @@ server <- function(input, output, session) {
       w$X <- if (isTRUE(input$r_log)) log10(w[[t$x]]) else w[[t$x]]
       w$Y <- if (isTRUE(input$r_log)) log10(w[[t$y]]) else w[[t$y]]
       w$Source_agreement <- ifelse(nzchar(w$Discordant_sources), "Sources differ > 2x", "No > 2x spread")
+      by <- r_colour_by()
+      if (by != "none") w$Colour <- colour_groups(w$Species, w$Order, by)
       g <- ggplot(w, aes(X, Y, shape = Source_agreement))
-      if (isTRUE(input$r_colour)) g <- g + geom_point(aes(colour = Order), size = 2.8)
+      if (by != "none") g <- g + geom_point(aes(colour = Colour), size = 2.8) + colour_scale(w$Colour, by) +
+        labs(colour = names(colour_choices)[colour_choices == by])
       else g <- g + geom_point(colour = "#2c7fb8", size = 2.8)
       labelled <- w[w$Species %in% input$r_label, , drop = FALSE]
       if (nrow(labelled)) g <- g + geom_text(data = labelled, aes(label = Species), vjust = -0.8, size = 3)
       lg <- function(v) if (isTRUE(input$r_log)) paste("log10", v) else v
       return(g + scale_shape_manual(values = c("No > 2x spread" = 16, "Sources differ > 2x" = 1)) +
         labs(x = lg(t$x), y = lg(t$y), title = "Available species", subtitle = f$err,
-             shape = "Source agreement") + theme_minimal(base_size = 13))
+             shape = "Source agreement", caption = r_caption()) + theme_minimal(base_size = 13) +
+        theme(plot.caption = element_text(hjust = 0)))
     }
     a <- f$av
     a$Source_agreement <- ifelse(nzchar(f$species$Discordant_sources[match(a$Species, f$species$Species)]), "Sources differ > 2x", "No > 2x spread")
@@ -2260,12 +2584,15 @@ server <- function(input, output, session) {
     has_c <- length(f$covs) > 0
     xl <- if (has_c) paste0(lg(f$vars[2]), "  |  covariates (residual)") else lg(f$vars[2])
     yl <- if (has_c) paste0(lg(f$vars[1]), "  |  covariates (residual)") else lg(f$vars[1])
-    colour_by <- isTRUE(input$r_colour) && length(unique(a$Order)) > 1
+    by <- r_colour_by()
+    colour_by <- by != "none" && (by != "order" || length(unique(a$Order)) > 1)
+    if (colour_by) a$Colour <- colour_groups(a$Species, a$Order, by)
     g <- ggplot(a, aes(x = rx, y = ry))
-    g <- if (colour_by) g + geom_point(aes(colour = Order, shape = Source_agreement), alpha = 0.8, size = 2.4)
+    g <- if (colour_by) g + geom_point(aes(colour = Colour, shape = Source_agreement), alpha = 0.8, size = 2.4)
          else g + geom_point(aes(shape = Source_agreement), alpha = 0.75, size = 2.4, colour = "#2c7fb8")
     g <- g + scale_shape_manual(values = c("No > 2x spread" = 16, "Sources differ > 2x" = 1), name = "Source agreement")
-    if (colour_by) g <- g + labs(colour = "Order")
+    if (colour_by) g <- g + labs(colour = names(colour_choices)[colour_choices == by]) + colour_scale(a$Colour, by)
+    r <- plotted_cor(a)
     if (f$method != "OLS" && !has_c) {
       g <- g + geom_abline(intercept = f$coef$Estimate[1], slope = f$slope, colour = "black", linewidth = 0.8)
     }
@@ -2285,12 +2612,21 @@ server <- function(input, output, session) {
                              if (has_c) sprintf(",  partial %s of X = %.3f",
                                                 if (f$method == "OLS") "R²" else "R²_lik",
                                                 f$partial_r2) else ""),
-             subtitle = sprintf("%d species, %s%s", f$n,
+             subtitle = sprintf("%d species, %s%s\nCorrelation of the plotted values (not phylogenetic): Pearson r = %.3f, Spearman ρ = %.3f", f$n,
                                 switch(f$method, OLS = "OLS", Pagel = sprintf("PGLS (λ = %.2f)", f$lambda),
                                        Brownian = "PGLS (Brownian)"),
                                 if (has_c) paste0("; controlling for ",
-                                                  paste(f$covs, collapse = " + ")) else "")) +
-      theme_minimal(base_size = 14)
+                                                  paste(f$covs, collapse = " + ")) else "",
+                                r$pearson, r$spearman),
+             caption = r_caption()) +
+      theme_minimal(base_size = 14) + theme(plot.caption = element_text(hjust = 0))
+  })
+  # 'Colour points by' (an unset or unknown choice colours nothing). The plot's caption is the
+  # exclusion statement, so that a saved image carries it.
+  r_colour_by <- reactive(if (isTRUE(input$r_colour %in% colour_choices)) input$r_colour else "none")
+  r_caption <- reactive({
+    s <- r_exclusion_text()
+    if (nzchar(s)) paste(strwrap(s, 125), collapse = "\n")
   })
 
   r_export <- reactive({
@@ -2309,7 +2645,7 @@ server <- function(input, output, session) {
 
   output$r_download <- downloadHandler(
     filename = function() sprintf("evom1_regression_%s_%s.csv", input$r_method, Sys.Date()),
-    content  = function(file) readr::write_excel_csv(r_export(), file)
+    content  = function(file) readr::write_excel_csv(with_exclusions(r_export()), file)
   )
 
   # ---- Glossary: abbreviations
