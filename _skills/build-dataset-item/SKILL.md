@@ -197,10 +197,17 @@ snapshot.
   Dunlop et al. (1998); the bibliography prints only 1997). Numbered-ref
   variant: `Iwaniuk_etal_1999`. These lookups are a roadmap for primary
   ingestion — never re-ingest the compiled figures as if primary.
-- **No comparison folder in the public repo.** A founder item (no
+- **Unpublished data is not compared in the public repo** (owner, 17 December 2026;
+  this replaces the earlier rule "No comparison folder in the public repo"). A
+  comparison within one paper whose inputs are all public is done in this
+  repository beside the item (table checks in the reader, `internal_checks/`; build
+  HOWTO §7a and §7b). A comparison with an unpublished or otherwise restricted input
+  lives in `Evo-Trait-Data-restricted`. A comparison between different papers is
+  wanted in public through a standard pipeline that does not exist yet; until it
+  exists it stays in `Evo-Trait-Data-restricted`, also when every input is
+  published (`_REPO_BOUNDARY.md` §3). A founder item (no
   preexisting `__Public` value to compare against) gets no comparison at
-  all; when a comparison is warranted it lives in
-  `Evo-Trait-Data-restricted` per `REPO_BOUNDARY.md` §3. The build writes
+  all. The build writes
   its TSV directly to the repo-level `__Public/comparative-data/` — never a
   nested `__Public/` or `comparison/` inside the paper folder.
 - **Digital-native sources skip the transcription; the snapshot copy is

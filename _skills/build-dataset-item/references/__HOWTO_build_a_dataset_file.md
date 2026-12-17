@@ -338,6 +338,14 @@ scripts need it); it is a fix to reach for on a parse error, not a mandatory wra
 
 ## 7. Comparison / QA (`comparison/`)
 
+**Where a comparison lives (owner, 17 December 2026; `_REPO_BOUNDARY.md` §3).** Unpublished data is not
+compared in the public repository: a comparison with an unpublished or otherwise restricted copy (for example an
+author-supplied spreadsheet) lives in `Evo-Trait-Data-restricted`, under `restricted_checks/<Paper>/comparison/`.
+A comparison within one paper whose inputs are all public is done in this repository beside the item (§7a, §7b).
+A comparison between different papers stays in `Evo-Trait-Data-restricted` until the standard public comparison
+pipeline exists, also when every input is published. The comparison folders that were moved to the restricted
+repository in August and September 2026 stay there; this rule moves nothing.
+
 **When a curated/independent copy of the table exists** (a project CSV, or a TSV prepared elsewhere),
 write a comparison script that audits the snapshot against it and **requires 0 value mismatches** on
 the shared measured columns. This is the strongest QA we have, so add it whenever such a source
@@ -418,7 +426,8 @@ snapshots and the CSV/TSV scripts:
 ```
 
 - This is **not** the `Evo-Trait-Data-restricted` comparison folder (that holds comparisons with
-  other datasets and never lives in the public repo); `internal_checks/` only tests the paper
+  unpublished or otherwise restricted data and, until the standard public pipeline exists, comparisons between
+  different papers; `_REPO_BOUNDARY.md` §3, amended 17 December 2026); `internal_checks/` only tests the paper
   against itself.
 - The item script `<Item>.R` reads **only its own snapshot** and never a sibling's snapshot or
   CSV. Checks that use only the item's own snapshot (sum rows, percentages) stay in the item script

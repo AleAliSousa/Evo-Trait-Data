@@ -92,8 +92,10 @@ fields, not a substitute for the link table.
    Emit `n_primary_references`, sorted primary IDs/full citations,
    `Compilations_reporting`, and `Compilations_used`.
 12. Put detailed cross-compilation checks in the restricted repository, per
-    `REPO_BOUNDARY.md`; the public merge may retain a concise dedupe/provenance
-    report.
+    `_REPO_BOUNDARY.md` §3 (amended 17 December 2026): a comparison between different
+    papers stays there until the standard public comparison pipeline exists, and a
+    check with an unpublished input always stays there. The public merge may retain a
+    concise dedupe/provenance report.
 
 ## Comparison statuses
 

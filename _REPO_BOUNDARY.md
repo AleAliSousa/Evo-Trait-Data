@@ -1,11 +1,13 @@
 # The public/private boundary
 
-**Canonical definition of what belongs in which of the two repositories, updated 2026-09-05.**
+**Canonical definition of what belongs in which of the two repositories, updated 2026-09-05 and amended on
+17 December 2026 (step 51c and step 53, both below).**
 Section 7 (here) and `README__comparison_migration.md` (private) record *how* the split
 happened on 2026-08-19; sections 1–6 define *where things go from now on*. Where they disagree,
 sections 1–6 win.
 
-**2026-09-05 rule change: every check now lives in the restricted repo, regardless of whether its
+**2026-09-05 rule change (corrected on 17 December 2026: see the step 53 amendment below; this paragraph is kept
+as the record of that date): every check now lives in the restricted repo, regardless of whether its
 inputs are public.** The earlier rule sent an all-public-input check beside what it audits, in the
 public repo; that distinction is gone. No check/comparison folder belongs in the public repo any
 more, full stop — see section 3's placement table. This moved `__cerebellum_protocol_comparison`,
@@ -25,6 +27,22 @@ source files, only through `evom1_source_file(...)` (invariant I2). Their comman
 planned to become opt-in in a later step. The folder they audit is now
 `_audits/figure_snapshot_2026-12/` (formerly `____TODO/`; `_audits/README.md`). The `____TODO/` named in the 2026-09-05
 addendum in section 7 is a dated record of the folder as it then was.
+
+**Amendment, step 53 (17 December 2026): the comparison rule, as the owner stated it.** The sentence of
+2026-09-05 above, "No check/comparison folder belongs in the public repo any more, full stop", said more than was
+meant. The owner's statement of 17 December 2026 is the rule from now on:
+
+1. Unpublished data is not compared in public. That was the purpose of the rule.
+2. A comparison within one paper is done in this, the main repository, beside the item.
+3. A comparison between different papers whose inputs are all published is wanted in public, through a standard
+   pipeline. That pipeline does not exist yet. Until it exists, such a comparison stays in the restricted
+   repository (the owner's answer of the same day).
+4. A check goes where its most restricted input is (invariant I1, unchanged).
+
+Section 3's placement table, invariant I4 and open question 1 in section 6 carry the amended text. For a
+comparison within one paper this also replaces "every other check stays in the restricted repo" in the step 51c
+amendment above. No file was moved by this amendment: the moves of 2026-08-19 and 2026-09-05 stand, and the
+paragraphs that record them (the 2026-09-05 note above and section 7) are kept as written.
 
 ---
 
@@ -86,8 +104,10 @@ unpublished spreadsheet does not.
 | decision to skip, supersede, or exclude a source | public | `_SOURCE_DISPOSITION_REGISTER.md` |
 | species / specimen / taxonomy keys | public | `_keys/` |
 | **check, passive, of public files only** (reads this repository, writes only its own report; step 51c) | public | `_checks/` |
-| **check, single-paper** (any input, public or not) | private | `restricted_checks/<Paper>/comparison/` |
-| **check, cross-publication** (any input, public or not) | private | `restricted_checks/_cross_table/<a>_vs_<b>/` |
+| **check or comparison within one paper, every input public** (step 53) | public | beside the item in `<Paper>/`: the item reader's own `table_checks`, and `<Paper>/internal_checks/` for a check across items of the paper (build HOWTO §7a and §7b) |
+| **check or comparison within one paper, with an unpublished or otherwise restricted input** | private | `restricted_checks/<Paper>/comparison/` |
+| **comparison between different papers, every input published** (step 53) | private until the standard public comparison pipeline exists; public after that, through the pipeline | `restricted_checks/_cross_table/<a>_vs_<b>/` for now |
+| **comparison between different papers, with an unpublished or otherwise restricted input** | private | `restricted_checks/_cross_table/<a>_vs_<b>/` |
 | source data that cannot be published | private | `unpublished_data/____Unpublished__<Set>/` |
 | material being cleaned up before promotion | private | `_<name>_staging/` |
 | sweep log, folder audit, cleanup manifest | either | `_checks/` of that repo |
@@ -119,9 +139,12 @@ their reports next to themselves. A private script that needs to change a public
 a public commit, not a write.
 
 **I4 — The shared folder names are names, not content.** 42 paper folders exist in both repos under
-the same name. The public `<Paper>/` holds the build and never a `comparison/` folder; the private
-`restricted_checks/<Paper>/` holds checks and their inputs and never a build artefact. If the same
-CSV appears on both sides, one of them is wrong.
+the same name. The public `<Paper>/` holds the build and, since the amendment of 17 December 2026 (step 53),
+checks and comparisons within that paper whose inputs are all public. It never holds a comparison with
+unpublished data, and it holds no comparison between different papers until the standard public pipeline
+exists. The private `restricted_checks/<Paper>/` holds checks and their inputs and never a build artefact. If the same
+CSV appears on both sides, one of them is wrong. *(Until 17 December 2026 the second sentence read: "The public
+`<Paper>/` holds the build and never a `comparison/` folder".)*
 
 **I5 — A derivative of a restricted source is not automatically publishable.** Each restricted source
 carries a ReadMe in the private repo stating the conditions it was shared under. Read it before
@@ -170,7 +193,16 @@ Also at the root and not examined in step 50: `____EvoTrait_Table/`, `__ShinyApp
 
 These are live ambiguities, not rules. Each needs a decision; none should be resolved by guessing.
 
-1. **RESOLVED (moot) 2026-09-05 — the six publishable audits.** Publishability of a check's inputs
+1. **REOPENED 2026-12-17 (step 53) — the six publishable audits.** The amendment of 17 December 2026 makes the
+   publishability of a check's inputs decide again where the check lives. For `Baron_etal_1996`, `Kazu_etal_2015`,
+   `Lewitus_etal_2014`, `Smaers_etal_2011`, `Turner_etal_2016` and `deSousa_etal_2009` the question is therefore
+   open again, in this form: an audit within one paper whose inputs are all public belongs in this repository
+   beside the item; an audit that compares different papers stays in `restricted_checks/` until the standard
+   public pipeline exists. Which of the six is which has not been examined, and step 53 moved nothing. The same
+   holds for `Baron_etal_1996_overlap_taxonomy_audit.R`, described below: it is no longer settled that its audit
+   output belongs in `restricted_checks/Baron_etal_1996/`. Each case needs a human decision.
+
+   *Record of 2026-09-05, kept as written:* **RESOLVED (moot) 2026-09-05 — the six publishable audits.** Publishability of a check's inputs
    no longer decides where it lives (see the 2026-09-05 rule change at the top of this file); every
    check stays in `restricted_checks/`, so `Baron_etal_1996`, `Kazu_etal_2015`, `Lewitus_etal_2014`,
    `Smaers_etal_2011`, `Turner_etal_2016`, `deSousa_etal_2009` are correctly where they already sat
@@ -294,6 +326,17 @@ leaving only the public build behind. A genuine data-loss bug was also found and
 tree. One further boundary item was flagged but not resolved:
 `Baron_etal_1996_overlap_taxonomy_audit.R` (public repo) writes both a build-relevant crosswalk CSV
 and an audit-report CSV from one script — see section 6, item 1.
+
+### 2026-12-17 addendum: the comparison rule corrected (step 53)
+
+On 17 December 2026 the owner corrected the rule recorded in the 2026-09-05 addendum above ("every check now
+lives in the restricted repo regardless of whether its inputs are public"). The purpose had been that unpublished
+data is not compared in public. From this date: a comparison within one paper is done in this repository beside
+the item; a comparison between different papers with published inputs is wanted in public through a standard
+pipeline, and stays in the restricted repository until that pipeline exists; a check goes where its most
+restricted input is (I1, unchanged). The header, section 3, I4 and section 6 item 1 carry the amended text.
+Nothing was moved: the folders moved on 2026-08-19 and 2026-09-05 remain in `restricted_checks/`, and the text of
+this section above this addendum is unchanged.
 
 ---
 

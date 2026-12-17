@@ -78,7 +78,8 @@ From `one-route-per-trait-plan.md` §2 (2026-11-22), which names them as standin
 Older rules that remain in force unchanged: printed values are kept and snapshots are frozen;
 a different method or structure boundary makes a different variable (Zilles 2-D GI vs Heuer 3-D
 folding; Heuer 2023 vs Ashwell 2020; brain mass by basis); species names are resolved once by
-one resolver and taxa are not pooled in the build; every check lives in the private repo and
+one resolver and taxa are not pooled in the build; every check lives in the private repo (amended on
+17 December 2026: see `_REPO_BOUNDARY.md`, the step 51c and step 53 amendments) and
 nothing private writes into the public one; public TSV filenames are identifiers; source
 decisions go in `_SOURCE_DISPOSITION_REGISTER.md`; a correction is an erratum row, never an
 edit; a tool acts and a check only reports.
