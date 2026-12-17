@@ -11,7 +11,7 @@ The frozen item contains six distance rows and six plotted series. The reader pr
 | 100 µm | The S2 diamonds are offset sideways. Their exposed tips have the same ordinate within native pixel resolution. | S2 3-D and 2-D both 11.2 |
 | 125 µm | The filled S2 diamond is slightly higher than the open diamond. The exposed right edges of the open V2L/TeA square place its centre at y = 405. | S2 3-D 2.8, S2 2-D 3.0, V2L/TeA 3-D 1.2 |
 
-The source axis runs from 0 at y = 419.5 to 30 at y = 62.5. One native pixel is about 0.084 intersections. Rounding to tenths makes readings reproducible. It does not imply the authors supplied numbers to that precision. Three of the six 50-µm rereadings changed by only 0.1. The analysis retains all 36 record IDs. [Native readings and extraction loci](reference_tables/Figure3A_native_stroke_readings.csv) · [Exact changes to the snapshot and both exports](../____TODO/reference_captures/ballesteros_strokes_2026-12-02/changed_cells.csv)
+The source axis runs from 0 at y = 419.5 to 30 at y = 62.5. One native pixel is about 0.084 intersections. Rounding to tenths makes readings reproducible. It does not imply the authors supplied numbers to that precision. Three of the six 50-µm rereadings changed by only 0.1. The analysis retains all 36 record IDs. [Native readings and extraction loci](reference_tables/Figure3A_native_stroke_readings.csv) · [Exact changes to the snapshot and both exports](../_audits/figure_snapshot_2026-12/reference_captures/ballesteros_strokes_2026-12-02/changed_cells.csv)
 
 The horizontal lower cap beneath the filled S2 diamond at 50 µm is visible at y = 187, approximately **19.5 intersections**. The updated extraction has **14 of 72 possible endpoint directions** across 12 observations. Two observations have both tips and ten have one. The other 58 directions remain unresolved, including the 100-µm M2 filled-circle upper shoulder and the touching S2 caps near 75 and 100 µm. The source leaves the error statistic unspecified. An original measurement table or earlier figure artwork could resolve more tips. A source statement about Figure 3A is needed to identify the statistic. [All 72 endpoint directions](reference_tables/BallesterosYáñez_etal_2006_Figure3A_sixgap_endpoint_coverage.csv)
 
@@ -60,7 +60,7 @@ Remaining: 59 endpoint directions and original Figure3A uncertainty definition r
 
 Next: Inspect the located UCM thesis (OCLC1025299143;T29057/T591.48BALcel), particularly2D Sholl data and original error definition. Follow Teseo O130912 only after verifying its original record. Use recovered3D supplement/metadata as comparison evidence; retain original uncertainty fields and human signoff pending. **All human scientific/visual signoffs remain pending.**
 
-Current case review: `____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `____TODO/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
+Current case review: `_audits/figure_snapshot_2026-12/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `_audits/figure_snapshot_2026-12/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
 
 Reproduce checks: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_supplement_check.R`. Replot: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_supplement_check_replot.R`. Both ran; inspected the PNG against Figure3A and supplementary PDF5-12. The separate replot reads the18-row check table directly, preserves area/radius order and units, and displays the calculated companion-cell SEM explicitly. It omits all2D series and the original unspecified bars; those are not supplied by this source. It performs no extraction, fitting, smoothing or merge. This is an unregistered comparison plot, outside the64 registered pairs. The3-sheet source inventory, raw label/unit caveats and hashes are in `reference_tables/BenavidesPiccione_etal_2006_supplement_source.json`; the18-mean and7-cap check CSVs start with common `record_id`/`row_type` metadata. These are diagnostics, not extra observations or replacements for the item snapshot.
 
@@ -76,7 +76,7 @@ Remaining: 59 of72 potential endpoint directions remain unassigned; thesis full 
 
 Next: Inspect UCM thesis OCLC1025299143 / T29057 or T591.48BALcel, especially normal-mouse Sholl chapter; also inspect companion Supplementary Table1 and any explicit data-reuse statement. Do not transfer SEM unless exact Figure3A identity is established. Human signoff pending. **Human scientific/visual signoffs remain pending.**
 
-Evidence: `____TODO/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `____TODO/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `____TODO/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
+Evidence: `_audits/figure_snapshot_2026-12/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `_audits/figure_snapshot_2026-12/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `_audits/figure_snapshot_2026-12/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
 
 ## B/C and thesis source follow-up (2026-12-01; prior stage)
 
@@ -90,7 +90,7 @@ Remaining: Thesis content, source-specific error statistic and 59 potential endp
 
 Next: Acquire/read the UCM copy via OCLC 1025299143 and call T29057 or T591.48BALcel, checking the normal-mouse cortical/Sholl chapter and source-specific uncertainty definition. A catalog holding is not full-text evidence; keep human signoff pending. **Human scientific/visual signoffs remain pending.**
 
-Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
+Case evidence: `_audits/figure_snapshot_2026-12/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
 
 Holding evidence: `reference_tables/BallesterosYáñez_etal_2006_thesis_holdings_2026-12-01.json`. The catalog combines a149-page physical description with bibliography pages141–152; check pagination in the actual copy. No thesis PDF or chapter artwork was obtained, so this does not supply an error-bar definition or close an endpoint gap.
 
@@ -106,7 +106,7 @@ Remaining: The remaining hidden endpoint directions and the Figure 3 uncertainty
 
 Next: Obtain the2006 UCM thesis via library/author route and verify whether it includes the same mouse motor/somatosensory/visuotemporal Sholl experiment and defines its uncertainty; otherwise seek original Figure3A artwork or numerical table. No request sent. **Human scientific and visual signoffs remain pending.**
 
-See `____TODO/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
+See `_audits/figure_snapshot_2026-12/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
 
 ## PET supplement and source follow-up (2026-11-30; current)
 
@@ -120,7 +120,7 @@ Remaining: The remaining hidden endpoint directions and the Figure 3 uncertainty
 
 Next: Obtain original Figure 3A artwork or a numerical Sholl mean/uncertainty table with an explicit statistic definition from this experiment. Neither a related study nor Table 1’s separate spine-morphometry SEM is a valid substitute. **All human signoffs remain pending.**
 
-Evidence: `____TODO/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
+Evidence: `_audits/figure_snapshot_2026-12/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
 
 ## ARO trail and further source leads (2026-11-30; latest pass)
 
@@ -134,7 +134,7 @@ Remaining: The remaining hidden endpoint directions and the Figure 3 uncertainty
 
 Next: Obtain original Figure 3A artwork or a numerical Sholl mean/uncertainty table with an explicit statistic definition from this experiment. Neither a related study nor Table 1’s separate spine-morphometry SEM is a valid substitute. **Human visual signoff remains pending.**
 
-Six-case results and retrieval log: `____TODO/figure_ARO_and_source_leads_2026-11-30.csv` and `____TODO/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
+Six-case results and retrieval log: `_audits/figure_snapshot_2026-12/figure_ARO_and_source_leads_2026-11-30.csv` and `_audits/figure_snapshot_2026-12/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
 
 ## Six-gap source follow-up (2026-11-30; latest pass)
 
@@ -150,7 +150,7 @@ Next source: Obtain original Figure 3A vector artwork or a numeric 36-row Sholl 
 
 The 72-direction inventory is `reference_tables/BallesterosYáñez_etal_2006_Figure3A_sixgap_endpoint_coverage.csv`; the new `_sixgap_source_review.png` and four native-column enlargements document the current source. These are source-review aids, not additional measurements or a statistical uncertainty assignment. The existing standalone replot remains valid because no mean or endpoint changed.
 
-Search log and six-case results: `____TODO/figure_remaining6_source_attempts_2026-11-30.csv` and `____TODO/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
+Search log and six-case results: `_audits/figure_snapshot_2026-12/figure_remaining6_source_attempts_2026-11-30.csv` and `_audits/figure_snapshot_2026-12/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
 
 ## Remaining-eleven source correction pass (2026-11-30)
 
@@ -220,15 +220,15 @@ Read all 36 means against the six source shape/fill series and the 25–150 µm 
 
 Still unresolved: Small unlabeled source uncertainty caps have not yielded defensible numerical endpoints. Obtain higher-resolution Figure3A or a source uncertainty table; retain the36 means and leave omitted caps explicit. Human visual signoff pending.
 
-Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+Audit record: `_audits/figure_snapshot_2026-12/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 _tools/check_figure_source_geometry.py`. This does not substitute for human review.
 
 ## Common figure-matrix layout (2026-12-01)
 
 The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
 
-Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `_audits/figure_snapshot_2026-12/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
 
-Commands: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.R`; `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+Commands: `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A.R`; `Rscript --vanilla BallesterosYáñez_etal_2006/BallesterosYáñez_etal_2006_Figure3A_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 _checks/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
 
 ## Replot comparison for Figure3A on 2026-12-02
 

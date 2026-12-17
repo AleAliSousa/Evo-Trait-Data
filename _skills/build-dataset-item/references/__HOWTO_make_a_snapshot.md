@@ -342,7 +342,7 @@ IDs to that observation. Add the citation and evidence
 role for comparisons or interpretations. Use separate fields for range bounds when
 reported. Preserve explicit negative results and unknowns. Link repeated statements
 to the same observation. The shared working example and per-item export are in
-[`____TODO/text_snapshot_audit_plan.md`](../../../____TODO/text_snapshot_audit_plan.md).
+[`_audits/figure_snapshot_2026-12/text_snapshot_audit_plan.md`](../../../_audits/figure_snapshot_2026-12/text_snapshot_audit_plan.md).
 
 
 Sometimes the values are published only in a figure or in running text. The
@@ -365,7 +365,7 @@ roles, consistent source-label/coordinate fields, measurement and uncertainty
 columns, and provenance fields. Keep source order, units, precision and panel/
 series identity. This does not authorize reshaping a literal printed table or
 resaving a source-native author download. Update the item's reader and field
-mapping, and run `python3 ____TODO/verify_figure_matrix_format.py`.
+mapping, and run `python3 _checks/verify_figure_matrix_format.py`.
 
 For figure data, also add `<Item>_replot.R` in the paper folder. It reads the
 extracted item table directly and saves `<Item>_replot.png` there for a quick
@@ -375,7 +375,7 @@ bars when available without assuming their meaning. Do not hardcode values,
 smooth/refit, or rerun the extraction or merge. Run and inspect the plot, and
 record its command and any omitted source details in the item README; this is
 additional QA, not human signoff. See `Itoh_etal_2001/Itoh_etal_2001_Figure2_replot.R`
-for an example and `____TODO/figure_replots_handoff.md` for the older-figure backlog.
+for an example and `_audits/figure_snapshot_2026-12/figure_replots_handoff.md` for the older-figure backlog.
 
 ## File naming
 

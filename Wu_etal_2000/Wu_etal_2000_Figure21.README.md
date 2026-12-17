@@ -44,7 +44,7 @@ The first command reproduced the frozen snapshot identically on 2026-11-23. The 
 
 ## Additional assistant check
 
-Internal endpoint screen (2026-11-28): `python3 ____TODO/check_figure_internal_arithmetic.py` confirms mean + SEM = extracted upper endpoint for all 17 available caps. Three tiny M1 source caps remain unread; this arithmetic cannot recover them. Human visual signoff remains pending.
+Internal endpoint screen (2026-11-28): `python3 _tools/check_figure_internal_arithmetic.py` confirms mean + SEM = extracted upper endpoint for all 17 available caps. Three tiny M1 source caps remain unread; this arithmetic cannot recover them. Human visual signoff remains pending.
 
 ## Source audit continuation (2026-11-30; Wu_etal_2000_Figure21)
 
@@ -52,7 +52,7 @@ Checked20 means/17 visible SEM endpoints against source pixels. Corrected three 
 
 Still unresolved: Three tiny M1 upper SEM whiskers remain unreadable. Obtain a higher-resolution Figure21 or author SEM table for M1 forelimb/trunk/hindlimb; keep their endpoint fields blank. Human visual signoff pending.
 
-Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+Audit record: `_audits/figure_snapshot_2026-12/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 _tools/check_figure_source_geometry.py`. This does not substitute for human review.
 
 ### Corrected SMA upper SEM readings (2026-11-30)
 
@@ -64,9 +64,9 @@ Ran `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21.R` and `Rscript --vani
 
 The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
 
-Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `_audits/figure_snapshot_2026-12/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
 
-Commands: `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21.R`; `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+Commands: `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21.R`; `Rscript --vanilla Wu_etal_2000/Wu_etal_2000_Figure21_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 _checks/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
 
 Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
 

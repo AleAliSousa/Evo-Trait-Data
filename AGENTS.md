@@ -89,7 +89,7 @@ and document the command and any omissions in the item README. This supplements
 source/snapshot checks; it does not constitute human visual signoff.
 
 Past figures are an active backfill task: see
-`____TODO/figure_replots_handoff.md`. Itoh Figure 2 is the worked example.
+`_audits/figure_snapshot_2026-12/figure_replots_handoff.md`. Itoh Figure 2 is the worked example.
 
 # Figure-matrix layout
 
@@ -99,7 +99,7 @@ consistent metadata names, explicit coordinate units, and measurement-specific
 uncertainty. Preserve scientific values, source order and observation levels.
 Printed-table and source-native author snapshots retain their own source layout.
 Keep the field mapping and item reader reproducible; run
-`python3 ____TODO/verify_figure_matrix_format.py` after format changes. A layout
+`python3 _checks/verify_figure_matrix_format.py` after format changes. A layout
 check does not grant human scientific/visual signoff.
 
 # Missing taxonomic orders

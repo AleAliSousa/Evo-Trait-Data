@@ -303,7 +303,7 @@ Source: `_REPO_BOUNDARY.md` §6 and the private migration README. Checked states
 | 2 | `_tools/audit_folders.py` `norm()` drops non-ASCII | not re-checked since 2026-10-31 |
 | 3 | A normal cerebral-metabolic-rate rebuild expects `Kaufman__2004/old/` | checked: absent |
 | 4 | `_README.md` names `APP_PLAN.md`, `REPO_BOUNDARY.md`, `PROJECT_SCOPE_AND_DATASET_ROADMAP.md` and `Update_ShinyApp.command`; none exists under that name | fixed in step 50: `_README.md` names the files `_PROJECT_SCOPE_AND_DATASET_ROADMAP.md`, `_APP_PLAN.md`, `_REPO_BOUNDARY.md` and `__ShinyApp_Update.command` |
-| 5 | Figure replot backfill (107 candidate CSVs in 58 folders; 4 done) | active; `____TODO/figure_replots_handoff.md` |
+| 5 | Figure replot backfill (107 candidate CSVs in 58 folders; 4 done) | active; `_audits/figure_snapshot_2026-12/figure_replots_handoff.md` |
 | 6 | `_skills/build-dataset-item` HOWTO §9a tells builders to run `python __measurements/build_measurements.py` | remove when the pilot is retired (W9) |
 | 7 | Run `build_data.R` and the definitions builder in a UTF-8 locale | standing trap |
 

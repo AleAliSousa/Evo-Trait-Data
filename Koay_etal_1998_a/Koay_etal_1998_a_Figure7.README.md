@@ -44,7 +44,7 @@ shading are omitted. Human scientific and visual signoff is pending.
 
 ## Local Wayback source review (2026-12-01; historical)
 
-Follow-up acquisition: all3 species-table links were pursued successfully. Exact April2005 author pages are preserved in `____TODO/reference_sources/heffner_wayback_2005/`, alongside15 literal SPL-range summary rows and their source/censoring caveats. Chipmunk and kangaroo60dB values corroborate the printed references; groundhog hearing limits supply no retinal width. No original figure coordinate was replaced.
+Follow-up acquisition: all3 species-table links were pursued successfully. Exact April2005 author pages are preserved in `_audits/figure_snapshot_2026-12/reference_sources/heffner_wayback_2005/`, alongside15 literal SPL-range summary rows and their source/censoring caveats. Chipmunk and kangaroo60dB values corroborate the printed references; groundhog hearing limits supply no retinal width. No original figure coordinate was replaced.
 
 Inspected user-provided Wayback PDFs for1980 Glires,1985 cricetid rodents,2001 five-rodent audiograms and2010 capture of1998 Koay paper. Recovered original public-source files where current live routes failed. Created missing Heffner_Masterton_1980 source folder; retained existing paper identities for1985/2001/1998.
 
@@ -56,7 +56,7 @@ Remaining: Labels24/32 remain low-confidence in Figure7; the11.3% chipmunk low-l
 
 Next: Use the archived primary PDFs and check the three actual homepages.utoledo.edu species-table links recorded from archive HTML. Their tables were absent from the supplied collections but have now been retrieved from their own exact2005 captures. Seek distinct original Figure7 artwork; do not replace figure coordinates with later reported limits. **Human scientific/visual signoff remains pending.**
 
-Provenance: `____TODO/figure_wayback_sources_2026-12-01.json`; two-case review: `____TODO/figure_wayback_source_review_2026-12-01.csv`. No archive script or document instruction was executed.
+Provenance: `_audits/figure_snapshot_2026-12/figure_wayback_sources_2026-12-01.json`; two-case review: `_audits/figure_snapshot_2026-12/figure_wayback_source_review_2026-12-01.csv`. No archive script or document instruction was executed.
 
 Comparison command run: `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure7_wayback_reference_replot.R`. Inspected its PNG against the source2001 Results and1985 Table1. It reads the two-row comparison CSV directly, retains24/32 order, uses log axes and kHz, and explicitly zooms the two uncertain points. Source marks and approximate original readings remain separate; no error bars were supplied or invented. It omits all other species and fits, and does not extract, refit, smooth or merge. The original full Figure7 replot/data remain unchanged; this is an unregistered reference comparison.
 
@@ -72,7 +72,7 @@ Remaining: Source discs 24/32 remain inseparable from touching labels in the ava
 
 Next: Inspect1980 primary audiogram/table and1989 ARO233-234; seek original Figure7 artwork. Keep source figure readings separate from independent hearing-limit estimates until exact correspondence is checked. Human signoff pending. **All human scientific/visual signoffs remain pending.**
 
-Current case review: `____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `____TODO/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
+Current case review: `_audits/figure_snapshot_2026-12/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `_audits/figure_snapshot_2026-12/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
 
 ## Infant and thesis source follow-up (2026-12-01; prior stage)
 
@@ -86,7 +86,7 @@ Remaining: Source discs 24/32 remain inseparable from touching labels in the ava
 
 Next: Seek a genuinely different Figure7 original or numerical table. Revisit the archived payload only when authentic complete bytes are available; HTTP429 is an access failure. Human signoff pending. **Human scientific/visual signoffs remain pending.**
 
-Evidence: `____TODO/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `____TODO/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `____TODO/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
+Evidence: `_audits/figure_snapshot_2026-12/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `_audits/figure_snapshot_2026-12/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `_audits/figure_snapshot_2026-12/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
 
 ## B/C and thesis source follow-up (2026-12-01; prior stage)
 
@@ -100,7 +100,7 @@ Remaining: Source discs 24/32 remain inseparable from touching labels in the ava
 
 Next: Seek genuinely different original Figure 7 artwork or a numerical figure table. The verified archived author copy offers no defensible new24/32 centres; the 1MiB invalid payload is not a usable paper. **Human scientific/visual signoffs remain pending.**
 
-Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
+Case evidence: `_audits/figure_snapshot_2026-12/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
 
 ## Unmatched-point and source follow-up (2026-12-01; prior stage)
 
@@ -114,7 +114,7 @@ Remaining: Source discs 24/32 remain inseparable from touching labels in the ava
 
 Next: Obtain original author Figure 7 artwork or a genuinely different journal/APA scan. Compare the Figure 7 image itself, not PDF file size, added cover pages or the resolution of adjacent text pages. **Human scientific and visual signoffs remain pending.**
 
-See `____TODO/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
+See `_audits/figure_snapshot_2026-12/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
 
 ## PET supplement and source follow-up (2026-11-30; current)
 
@@ -128,7 +128,7 @@ Remaining: Source discs 24/32 remain inseparable from touching labels in the ava
 
 Next: Obtain original author Figure 7 artwork or a genuinely different journal/APA scan. Compare the Figure 7 image itself, not PDF file size, added cover pages or the resolution of adjacent text pages. **All human signoffs remain pending.**
 
-Evidence: `____TODO/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
+Evidence: `_audits/figure_snapshot_2026-12/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
 
 ## ARO trail and further source leads (2026-11-30; latest pass)
 
@@ -142,7 +142,7 @@ Remaining: Source discs 24/32 remain inseparable from touching labels in the ava
 
 Next: Obtain original author Figure 7 artwork or a genuinely different journal/APA scan. Compare the Figure 7 image itself, not PDF file size, added cover pages or the resolution of adjacent text pages. **Human visual signoff remains pending.**
 
-Six-case results and retrieval log: `____TODO/figure_ARO_and_source_leads_2026-11-30.csv` and `____TODO/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
+Six-case results and retrieval log: `_audits/figure_snapshot_2026-12/figure_ARO_and_source_leads_2026-11-30.csv` and `_audits/figure_snapshot_2026-12/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
 
 ## Six-gap source follow-up (2026-11-30; latest pass)
 
@@ -156,7 +156,7 @@ Remaining: The individual source centres for 24/32 remain inseparable from touch
 
 Next source: Obtain an original journal/APA scan or author Figure 7 artwork at higher native resolution, specifically the chipmunk 24 / kangaroo-rat 32 cluster. Do not replace the plotted readings with literature audiogram limits without source reconciliation. **Human visual signoff remains pending.**
 
-Search log and six-case results: `____TODO/figure_remaining6_source_attempts_2026-11-30.csv` and `____TODO/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
+Search log and six-case results: `_audits/figure_snapshot_2026-12/figure_remaining6_source_attempts_2026-11-30.csv` and `_audits/figure_snapshot_2026-12/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
 
 ## Remaining-eleven source correction pass (2026-11-30)
 
@@ -250,15 +250,15 @@ Inspected all58 source-coordinate crops on a fresh300-dpi source render, includi
 
 Still unresolved: Shared/merged source clusters8/57,14/19/54 and24/32 cannot yield separate individual centers at this resolution. Retain shared-marker flags; obtain a clearer original or author coordinates before separating these clusters. Human visual signoff pending.
 
-Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+Audit record: `_audits/figure_snapshot_2026-12/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 _tools/check_figure_source_geometry.py`. This does not substitute for human review.
 
 ## Common figure-matrix layout (2026-12-01)
 
 The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
 
-Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `_audits/figure_snapshot_2026-12/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
 
-Commands: `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure7.R`; `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure7_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+Commands: `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure7.R`; `Rscript --vanilla Koay_etal_1998_a/Koay_etal_1998_a_Figure7_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 _checks/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
 
 ## Replot comparison for Figure7 on 2026-12-02
 

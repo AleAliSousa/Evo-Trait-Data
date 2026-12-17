@@ -51,11 +51,11 @@ Metadata statuses distinguish a recorded field, a documentation pointer, an
 explicit declaration, an inapplicable topic, a source-specific layout, and
 information not yet indexed. A pointer means that relevant documentation was
 located; it does not establish that every row is complete or settle conflicting
-historical text. `____TODO/figure_metadata_empty_fields.csv` separately counts
+historical text. `_audits/figure_snapshot_2026-12/figure_metadata_empty_fields.csv` separately counts
 empty metadata cells in `data` rows. Those blanks may be intentional (anonymous
 glyph, unresolved identity, missing endpoint, unspecified sample size); they
 must not be filled by copying a neighboring row or guessing from appearance.
-`____TODO/figure_metadata_gaps.csv` keeps a concrete next action for unindexed
+`_audits/figure_snapshot_2026-12/figure_metadata_gaps.csv` keeps a concrete next action for unindexed
 topics. These metadata follow-ups are separate from the six scientific source
 gaps in the figure ledger and from human scientific/visual signoff.
 
@@ -67,13 +67,13 @@ Pixel/PDF-point centers use the common coordinate names; bar edges, label
 positions, contour vertices and calibration anchors retain their distinct roles.
 
 The reviewed metadata-only repairs are reproducible with
-`python3 ____TODO/standardize_figure_metadata.py --apply`. The formatter retains
+`python3 _tools/standardize_figure_metadata.py --apply`. The formatter retains
 explicit `row_type_overrides` for source captions/notes so a reader rerun cannot
 silently turn them back into observations. Original source cells remain available
 through the compatibility mapping. Rebuild the metadata indexes with
-`python3 ____TODO/audit_figure_metadata.py` and verify exact scientific-cell
-preservation with `python3 ____TODO/verify_figure_metadata.py`. The immutable
-start-of-pass inputs are listed in `____TODO/figure_metadata_before_inputs.csv`.
+`python3 _tools/audit_figure_metadata.py` and verify exact scientific-cell
+preservation with `python3 _checks/verify_figure_metadata.py`. The immutable
+start-of-pass inputs are listed in `_audits/figure_snapshot_2026-12/figure_metadata_before_inputs.csv`.
 
 ## Rows and columns
 
@@ -133,7 +133,7 @@ places to imply greater extraction precision.
 mapping, retained source-context preamble and the explicitly normalized missing
 cells. It contains format metadata, not replacement measurement arrays.
 The current snapshot remains the item's scientific input. Historical files in
-`____TODO/reference_captures/figure_format_before/` are audit captures only.
+`_audits/figure_snapshot_2026-12/reference_captures/figure_format_before/` are audit captures only.
 
 Existing item calculations and standalone replots use
 `_helpers/figure_matrix_format.R` to read the current canonical matrices through
@@ -150,7 +150,7 @@ published figure-adjacent tables and inactive exports keep their source
 representations; they do not receive invented point/marker matrices.
 
 Field-by-field names and positions are listed in
-`____TODO/figure_matrix_format_column_map.csv`. Update the layout declaration,
+`_audits/figure_snapshot_2026-12/figure_matrix_format_column_map.csv`. Update the layout declaration,
 item dictionary and reader when adding fields or a new extracted item. Keep
 formatting changes separate from measurement corrections and capture their
 before state. Do not rerun extraction to perform a layout change.
@@ -160,8 +160,8 @@ before state. Do not rerun extraction to perform a layout change.
 Run the item's reader and standalone replot, then:
 
 ```
-python3 ____TODO/verify_figure_matrix_format.py
-python3 ____TODO/verify_figure_snapshot_audit.py
+python3 _checks/verify_figure_matrix_format.py
+python3 _checks/verify_figure_snapshot_audit.py
 ```
 
 The format check reconstructs each of the 128 matrices at the end of the

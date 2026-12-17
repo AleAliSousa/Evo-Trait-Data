@@ -76,4 +76,4 @@ Reviewed all52 rows against original PDF pp.14–15 / printed684–685: five let
 
 Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
 
-Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+Audit record: `_audits/figure_snapshot_2026-12/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 _tools/check_figure_source_geometry.py`. This does not substitute for human review.

@@ -3,7 +3,7 @@
 Filed here: problems with OneDrive, Excel workbooks, Git and the Mac that get in
 the way of the data work, and how each one was fixed. Problems with the *data*
 (a wrong value, a missing species, a figure to re-extract) belong in the paper or
-merge folder, or in `____TODO/`.
+merge folder, or in the audit records (`_audits/`, formerly `____TODO/`).
 
 Each problem gets one note, written so that the next person (or assistant) can go
 straight from the symptom to the fix:

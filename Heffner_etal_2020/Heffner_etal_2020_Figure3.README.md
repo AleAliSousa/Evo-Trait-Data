@@ -29,7 +29,7 @@ From the repository root:
 ```sh
 Rscript --vanilla Heffner_etal_2020/Heffner_etal_2020_Figure3.R
 Rscript --vanilla Heffner_etal_2020/Heffner_etal_2020_Figure3_replot.R
-python3 ____TODO/check_figure_source_geometry.py
+python3 _tools/check_figure_source_geometry.py
 ```
 
 The item reader reads the frozen snapshot and assignment sidecar and writes the 77-row item CSV and `__Public/comparative-data/10.1007%2Fs00359-020-01424-8_Figure3.tsv`. It checks the observed glyph counts and derives caption groups from the **source shape**, independently of uncertain species names. The standalone base-R replot reads only the item CSV and retains actual shapes, black/grey/white interiors, both log axes and source units. The PNG was run and inspected against the original PDF on 2026-11-30, including every square and the three assembled diamonds. Source labels and the regression line are omitted; stars use base R's star glyph. No fit or merge is run.
@@ -50,15 +50,15 @@ Whole-glyph PDF object audit corrected 79 path candidates to77 source glyphs, re
 
 Still unresolved: m067/c067 overlap at the alpaca label; Pig/Reindeer is a merged label block. Anonymous source glyphs are resolved but these individual species assignments are not. Resolve those label-to-glyph relationships from an author source or independent source annotation; retain77 glyphs and explicit assignment uncertainty. Human visual signoff pending.
 
-Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+Audit record: `_audits/figure_snapshot_2026-12/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 _tools/check_figure_source_geometry.py`. This does not substitute for human review.
 
 ## Common figure-matrix layout (2026-12-01)
 
 The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
 
-Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `_audits/figure_snapshot_2026-12/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
 
-Commands: `Rscript --vanilla Heffner_etal_2020/Heffner_etal_2020_Figure3.R`; `Rscript --vanilla Heffner_etal_2020/Heffner_etal_2020_Figure3_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+Commands: `Rscript --vanilla Heffner_etal_2020/Heffner_etal_2020_Figure3.R`; `Rscript --vanilla Heffner_etal_2020/Heffner_etal_2020_Figure3_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 _checks/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
 
 ## Replot comparison for Figure3 on 2026-12-02
 

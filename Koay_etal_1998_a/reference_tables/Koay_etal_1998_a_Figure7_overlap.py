@@ -31,7 +31,7 @@ ROOT = PAPER.parent
 ITEM = "Koay_etal_1998_a_Figure7"
 TABLES = PAPER / "reference_tables"
 SNAP = PAPER / (ITEM + "_snapshot.csv")
-BEFORE = ROOT / "____TODO/reference_captures/koay_overlap_2026-12-02/before" / PAPER.name / SNAP.name
+BEFORE = ROOT / "_audits/figure_snapshot_2026-12/reference_captures/koay_overlap_2026-12-02/before" / PAPER.name / SNAP.name
 # Isolated filled circles spanning the native page. Exclude the target cluster,
 # touching marks, open symbols and points crossed by the regression lines.
 CONTROLS = set("1 2 3 4 7 9 15 21 22 25 26 27 28 33 35 36 37 38 39 40 41 42 43 49 55".split())

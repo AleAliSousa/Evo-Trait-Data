@@ -10,9 +10,9 @@ a local analysis CSV and its public TSV with the identifiers, units and
 metadata needed to understand each observation.
 [Paper-folder conventions](AGENTS.md#snapshot-and-analysis-representations)
 
-The existing [table inventory](____TODO/table_snapshot_layout_handoff.md),
-[figure audit](____TODO/figure_snapshot_audit_handoff.md) and
-[text audit](____TODO/text_snapshot_audit_plan.md) record which older items
+The existing [table inventory](_audits/figure_snapshot_2026-12/table_snapshot_layout_handoff.md),
+[figure audit](_audits/figure_snapshot_2026-12/figure_snapshot_audit_handoff.md) and
+[text audit](_audits/figure_snapshot_2026-12/text_snapshot_audit_plan.md) record which older items
 have been compared with their sources and what still needs review.
 The [frozen-input inventory](_checks/open_build_or_source_decisions_2026-11-26.md#frozen-inputs-for-the-1297-registered-tabular-outputs-2026-12-02)
 and [analysis export check](_checks/registry_file_balance_2026-11-26.md#analysis-csv-and-public-tsv-parity-2026-12-02)

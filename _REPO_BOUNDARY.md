@@ -15,6 +15,17 @@ more, full stop — see section 3's placement table. This moved `__cerebellum_pr
 the "six publishable audits" question is moot, because publishability of the inputs no longer
 decides where a check lives.
 
+**Amendment, step 51c (17 December 2026): passive checks of public files may live in the public
+`_checks/`.** A check that only reads files of this repository and writes nothing but its own report
+(see `_checks/README.md`) may live in this repository's `_checks/`; every other check stays in the
+restricted repo, as above. When `____TODO/` was split by role, the owner decided that its eight figure and
+text snapshot verifiers (`_checks/verify_figure_*.py`, `_checks/verify_text_snapshot_audit.py`) and the new
+`_checks/check_audit_chain.py` stay in the public `_checks/`. Some of those verifiers also read private
+source files, only through `evom1_source_file(...)` (invariant I2). Their command-line report writing is
+planned to become opt-in in a later step. The folder they audit is now
+`_audits/figure_snapshot_2026-12/` (formerly `____TODO/`; `_audits/README.md`). The `____TODO/` named in the 2026-09-05
+addendum in section 7 is a dated record of the folder as it then was.
+
 ---
 
 ## 1. The two repositories
@@ -74,6 +85,7 @@ unpublished spreadsheet does not.
 | the compiled table and its outputs | public | `__compiled/` (the `__merging_<domain>/` folders no longer exist) |
 | decision to skip, supersede, or exclude a source | public | `_SOURCE_DISPOSITION_REGISTER.md` |
 | species / specimen / taxonomy keys | public | `_keys/` |
+| **check, passive, of public files only** (reads this repository, writes only its own report; step 51c) | public | `_checks/` |
 | **check, single-paper** (any input, public or not) | private | `restricted_checks/<Paper>/comparison/` |
 | **check, cross-publication** (any input, public or not) | private | `restricted_checks/_cross_table/<a>_vs_<b>/` |
 | source data that cannot be published | private | `unpublished_data/____Unpublished__<Set>/` |
@@ -145,12 +157,12 @@ Entries at the root that this document did not list. Nothing was deleted or move
 | entry | what it is | size | suggested handling |
 |---|---|---|---|
 | `out/` | one file, `ecology_conflicts_pagel_vs_elton.csv` (Pagel vs EltonTraits ecology conflicts) | 12 KB | move to `_checks/` or ignore |
-| `one-route-per-trait-plan.md` | plan of 22 Nov 2026 to retire the `__merging_*` folders (those folders no longer exist) | 12 KB | move to `____TODO/` or the restricted repository |
-| `repo-restructure-plan.md` | draft plan of 18 Nov 2026, "not scheduled" | 7 KB | move to `____TODO/` or the restricted repository |
-| `Püschel_etal_2026_sources_to_get (updated 2026-11-24).xlsx` | workbook of sources still to obtain (the restricted repository has `restricted_checks/Püschel_etal_2026/`) | 69 KB | move to `____TODO/` or the restricted repository |
+| `one-route-per-trait-plan.md` | plan of 22 Nov 2026 to retire the `__merging_*` folders (those folders no longer exist) | 12 KB | move to `____TODO/` (now `_audits/figure_snapshot_2026-12/`, renamed in step 51c) or the restricted repository |
+| `repo-restructure-plan.md` | draft plan of 18 Nov 2026, "not scheduled" | 7 KB | move to `____TODO/` (now `_audits/figure_snapshot_2026-12/`, renamed in step 51c) or the restricted repository |
+| `Püschel_etal_2026_sources_to_get (updated 2026-11-24).xlsx` | workbook of sources still to obtain (the restricted repository has `restricted_checks/Püschel_etal_2026/`) | 69 KB | move to `____TODO/` (now `_audits/figure_snapshot_2026-12/`, renamed in step 51c) or the restricted repository |
 | `__Finder/` | data-discovery Shiny app (README, `app.R`, `data/`; only the coverage tab is built; spec in `_APP_PLAN.md`) | 6 files, 4.7 MB | keep and list as a second app, or move |
-| `____TODO/` | the figure and snapshot audit unit: verifiers (`verify_figure_*.py`), hash-checked captures, ledgers, retrieval logs and the hand-off notes they use (the owner's to-do notes and seven dated audit records moved to the private repository in step 51b) | 748 files, 14.2 MB | stays: the verifiers read it |
-| `_other_sources_metab_correlates_candidates/` | one CSV of literature candidates | 87 KB | move to `____TODO/` |
+| `_audits/` | records of the figure and snapshot audits, formerly `____TODO/` (split by role in step 51c, 17 December 2026): the 733 records (ledgers, hash-checked captures, retrieval logs, hand-off notes) are in `_audits/figure_snapshot_2026-12/`; the verifiers (`verify_figure_*.py`, `verify_text_snapshot_audit.py`) moved to `_checks/`, the five audit tools to `_tools/`, the two libraries to `_helpers/` (the owner's to-do notes and seven dated audit records had moved to the private repository in step 51b) | 733 files in `_audits/figure_snapshot_2026-12/`, 15 scripts | kept: new name, same content; see `_audits/README.md` |
+| `_other_sources_metab_correlates_candidates/` | one CSV of literature candidates | 87 KB | move to `____TODO/` (now `_audits/figure_snapshot_2026-12/`, renamed in step 51c) |
 
 Also at the root and not examined in step 50: `____EvoTrait_Table/`, `__ShinyApp_moved/` (the forwarding page of the old app address), `_run_all_scripts.sh`, `_run_all_scripts_v3.py`, `_COMMON_CALCULATIONS.md`, `_DATAPOINT_PROVENANCE_PLAN.md`, `_UNCLASSIFIED_VARIABLES_SUMMARY.md`. Added by step 50: `licenses/` (the ENIGMA BSD-3-Clause notice, `ENIGMA_BSD-3-Clause.txt`; `THIRD_PARTY.md` table D refers to it).
 

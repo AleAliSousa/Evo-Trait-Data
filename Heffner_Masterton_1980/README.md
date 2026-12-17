@@ -2,7 +2,7 @@
 
 Heffner, H., & Masterton, B. (1980). Hearing in Glires: Domestic rabbit, cotton rat, feral house mouse, and kangaroo rat. *Journal of the Acoustical Society of America*, 68(6), 1584–1599. DOI: 10.1121/1.385213.
 
-The unchanged author-hosted PDF was recovered from the user-provided local Wayback collection. The original and archive URLs, capture date, archive digest and SHA-256 are recorded in `____TODO/figure_wayback_sources_2026-12-01.json`.
+The unchanged author-hosted PDF was recovered from the user-provided local Wayback collection. The original and archive URLs, capture date, archive digest and SHA-256 are recorded in `_audits/figure_snapshot_2026-12/figure_wayback_sources_2026-12-01.json`.
 
 ## Items (built 2026-12-03; primary-data candidate L01)
 | Item | Source | Rows | Content |

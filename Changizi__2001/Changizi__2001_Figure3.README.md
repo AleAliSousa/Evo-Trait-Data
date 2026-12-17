@@ -90,4 +90,4 @@ d$brain_volume_mm3[m] <- trunc(10^d$log_brain_volume[m])  # same inverse-log con
 summary(lm(log_n_areas ~ log_brain_volume, data = d, subset = common_name != "human"))
 ```
 
-Hofman’s reference 9 for this row is Schlenska (1974). Hofman gives the genus only and supplies no sample size for this row. Changizi’s area-count mapping to *C. jacchus* does not establish the identity or number of the animals measured for brain volume. The original Schlenska table remains an [open source request](../____TODO/text_snapshot_audit_plan.md). Count the Hofman volume once across this citation chain.
+Hofman’s reference 9 for this row is Schlenska (1974). Hofman gives the genus only and supplies no sample size for this row. Changizi’s area-count mapping to *C. jacchus* does not establish the identity or number of the animals measured for brain volume. The original Schlenska table remains an [open source request](../_audits/figure_snapshot_2026-12/text_snapshot_audit_plan.md). Count the Hofman volume once across this citation chain.

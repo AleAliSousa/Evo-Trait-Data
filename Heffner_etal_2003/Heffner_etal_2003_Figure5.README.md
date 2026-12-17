@@ -124,15 +124,15 @@ Checked native source support for all 62 captured markers and the original Aj la
 
 Still unresolved: Eight circles remain merged; Aj figure-versus-Results values disagree. Obtain a source with separable merged circles and adjudicate the Aj137.02kHz/92.39µs versus printed131kHz/96µs difference without forcing agreement. Human visual signoff pending.
 
-Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+Audit record: `_audits/figure_snapshot_2026-12/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 _tools/check_figure_source_geometry.py`. This does not substitute for human review.
 
 ## Common figure-matrix layout (2026-12-01)
 
 The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
 
-Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `_audits/figure_snapshot_2026-12/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
 
-Commands: `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure5.R`; `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure5_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+Commands: `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure5.R`; `Rscript --vanilla Heffner_etal_2003/Heffner_etal_2003_Figure5_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 _checks/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
 
 Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
 

@@ -61,6 +61,20 @@ A tool that stays in the sweep must be **idempotent**: running it twice must do
 nothing the second time. Two here are not, and are in `run_all_scripts_v2.R`'s
 `SKIP_PATTERNS` with the reason recorded next to the pattern.
 
+## Figure and snapshot audit tools (step 51c)
+
+Five scripts of the former `____TODO/` audit folder (17 December 2026; the records they read and write are in `_audits/figure_snapshot_2026-12/`, see `_audits/README.md`). All Python, none is in the sweep, all use the helpers in `_helpers/`. Two of them have `check_` in their names but write files, so they live here and keep their names (renaming is a later decision).
+
+| Script | Does | Writes |
+|---|---|---|
+| `standardize_figure_metadata.py` | applies reviewed metadata-only repairs to figure matrices; never extracts or recalculates a measurement. `--apply` is required: there is no dry run | figure analysis and snapshot matrices, their `__Public/` TSVs, `_keys/figure_matrix_layout.json`, `reference_tables/*_definitions.csv` |
+| `audit_figure_metadata.py` | inventories the figure-ledger items, the common matrices and the additional figure CSVs | `_keys/figure_metadata.json` and the `figure_metadata_*` indexes and review queues in the records folder; re-run it on a scratch copy |
+| `build_figure_snapshot_audit_ledger.py` | rebuilds the discovery part of the figure audit ledger; existing review fields are kept by item key | `_audits/figure_snapshot_2026-12/figure_snapshot_audit_ledger.csv`; its output differs from the committed ledger, so re-run it on a scratch copy only |
+| `check_figure_internal_arithmetic.py` | arithmetic and identity screens for the figure item CSVs; reads existing outputs only | `_audits/figure_snapshot_2026-12/figure_internal_arithmetic_checks.csv` on every run (no flag), so a run can change a tracked file |
+| `check_figure_source_geometry.py` | source-coordinate diagnostics; never digitises or rewrites an item (needs numpy, Pillow, pdfplumber and Poppler `pdfimages`, and the private PDFs) | `figure_source_geometry_checks.csv` and the sha256 manifest `figure_source_geometry_inputs.csv` in the records folder |
+
+The verifiers that check this work are in [`_checks/`](../_checks/README.md).
+
 ## Never address a Sheet1 row by number
 
 `__ReadMe.xlsx` Sheet1 **re-sorts itself**. A hard-coded row number is therefore a

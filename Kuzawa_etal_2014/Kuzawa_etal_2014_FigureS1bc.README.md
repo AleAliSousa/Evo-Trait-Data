@@ -26,7 +26,7 @@ The1987 D-panel reinspection recovered six native glyphs and corrected the flagg
 
 ## Common figure-matrix layout (2026-12-01)
 
-The independent reference CSV uses the same `record_id`, `row_type` and column-block conventions as the registered figure tables. All 47 original point records, metadata, human-signoff values and row positions reconstruct exactly. Adult reference lines are unchanged. The frozen extraction writer applies layout before its refuse-overwrite comparison; it reproduced the same frozen data. The standalone replot ran and its pixels are identical to the pre-format PNG. See `_keys/README_figure_matrix_format.md` and `python3 ____TODO/verify_figure_matrix_format.py`. No 1987 measurement or human signoff changed.
+The independent reference CSV uses the same `record_id`, `row_type` and column-block conventions as the registered figure tables. All 47 original point records, metadata, human-signoff values and row positions reconstruct exactly. Adult reference lines are unchanged. The frozen extraction writer applies layout before its refuse-overwrite comparison; it reproduced the same frozen data. The standalone replot ran and its pixels are identical to the pre-format PNG. See `_keys/README_figure_matrix_format.md` and `python3 _checks/verify_figure_matrix_format.py`. No 1987 measurement or human signoff changed.
 
 ## Metadata consistency audit (2026-12-01)
 

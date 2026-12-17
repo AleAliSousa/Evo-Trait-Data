@@ -54,6 +54,6 @@ All67 scientific names located in sourceTable1 (four wrapped cells read explicit
 
 Assistant source comparison is complete at the extracted precision and recorded omissions. Human source/snapshot signoff remains pending.
 
-Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+Audit record: `_audits/figure_snapshot_2026-12/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 _tools/check_figure_source_geometry.py`. This does not substitute for human review.
 
 The row-by-row figure-code/roster log is `reference_tables/Winkler_Bryant_2021_Figure1_tip_audit.csv`:67 Table1 taxa,66 visible Figure1 tips and the table-only domestic ferret, with seven diamonds. All retained category/diamond cells agree with the source, including the mixed vervet band. The proseN=65 cannot be reconciled by silently dropping table rows: this source has67 listed taxa and66 tips. This is recorded as publication bookkeeping, without changing the roster or species identities. Other Table1 prose fields are outside this figure-code check.

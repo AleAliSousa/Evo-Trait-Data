@@ -75,6 +75,9 @@ SKIP_PATTERNS <- c(
   ## Sourced libraries, not scripts. Running one standalone just defines functions
   ## and exits -- harmless but meaningless, and it made them look like tools.
   "^_helpers/"                  = "sourced helper library, not a standalone script",
+  ## Frozen captures of old files (step 51c): a copy of an old script kept as audit evidence and hash-checked
+  ## by _audits/*/figure_metadata_before_inputs.csv. Never edited, never run (it stops: "Source the saved ... helper").
+  "(^|/)reference_captures/"    = "frozen capture of an old script kept as audit evidence (hash-checked); never run",
   "^_tools/dataset_builder/"    = "sourced builder library; entry point load_dataset_builder.R",
   "(^|/)parity_R_vs_py\\.R$"    = "manual R-vs-Python port check; shells out to Rscript and python3",
   ## Dated one-shot registry editors: applied on their date, and their row guards are DESIGNED

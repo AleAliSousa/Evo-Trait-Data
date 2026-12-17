@@ -6,7 +6,7 @@ The frozen snapshot and analysis CSV/TSV contain **102 source glyphs** (98 child
 
 The new row uses the stable glyph key `A_x1192_y583`. Its Table 1 slot and patient-derived age fields are empty. Its measured age is `age_years_from_abscissa`. The source does not link any of these three marks to a named patient. Of 120 possible cohort cells, 19 have no assigned glyph and one measured glyph has no assigned slot. The difference between the cohort ceiling and the 102 measurements is 18. The two upper/central filled-square candidates and a competing old square/circle assignment remain in the candidate file. The analysis retains the published legend order and the adult SEM.
 
-The original native crop, source coordinates and decisions are in `reference_tables/Chugani_etal_1987_Figure2_native_ring_review_2026-12-02.png` and `reference_tables/Chugani_etal_1987_Figure2_native_candidates_2026-12-02.csv`. The historical automated digitiser supplied the starting capture. `python3 ____TODO/verify_figure_temporal_ring.py` re-extracts the native PDF bitmap, measures the separate connected white components, checks axis conversion and compares both current matrices to their frozen 101-row versions.
+The original native crop, source coordinates and decisions are in `reference_tables/Chugani_etal_1987_Figure2_native_ring_review_2026-12-02.png` and `reference_tables/Chugani_etal_1987_Figure2_native_candidates_2026-12-02.csv`. The historical automated digitiser supplied the starting capture. `python3 _checks/verify_figure_temporal_ring.py` re-extracts the native PDF bitmap, measures the separate connected white components, checks axis conversion and compares both current matrices to their frozen 101-row versions.
 
 From the repository root, run `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2A.R` and `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2A_replot.R`. The rebuilt plot was inspected against panel A. All child x positions come from the printed axis, including the unassigned ring. The source-to-Table 2 group comparison has seven outstanding discrepancies in 20 checks. Human visual and scientific signoff remain pending.
 
@@ -24,7 +24,7 @@ Remaining: 19 A cohort cells and source patient identities remain unresolved.
 
 Next: Seek original regional observations or genuinely distinct A artwork. Do not infer hidden marker multiplicity from traced reprint paths or use different-cohort PET values. Human signoff pending. **All human scientific/visual signoffs remain pending.**
 
-Current case review: `____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `____TODO/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
+Current case review: `_audits/figure_snapshot_2026-12/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `_audits/figure_snapshot_2026-12/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
 
 ## Infant and thesis source follow-up (2026-12-01; prior stage)
 
@@ -38,7 +38,7 @@ Remaining: 19 A cohort-slot cells remain unrepresented; individual source patien
 
 Next: Seek original four-region artwork/raw observations. The Dana image is a confirmed four-region reprint but insufficient resolution; the frontal/illustrative trajectories do not replace unresolved original A glyphs. Human signoff pending. **Human scientific/visual signoffs remain pending.**
 
-Evidence: `____TODO/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `____TODO/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `____TODO/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
+Evidence: `_audits/figure_snapshot_2026-12/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `_audits/figure_snapshot_2026-12/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `_audits/figure_snapshot_2026-12/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
 
 ## B/C and thesis source follow-up (2026-12-01; prior stage)
 
@@ -52,7 +52,7 @@ Remaining: 19 cohort-slot cells unrepresented; exact source multiplicity and pat
 
 Next: Obtain original four-region artwork/raw observations; source-labelled patient identifiers are absent. Do not use schematic trajectories, gene-expression observations or aggregated cerebrum points as replacements. **Human scientific/visual signoffs remain pending.**
 
-Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
+Case evidence: `_audits/figure_snapshot_2026-12/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
 
 ## Unmatched-point and source follow-up (2026-12-01; prior stage)
 
@@ -66,7 +66,7 @@ Remaining: 19 cohort-slot cells unrepresented; exact source multiplicity and pat
 
 Next: Obtain original four-region artwork/raw observations; source-labelled patient identifiers are absent. Do not use schematic trajectories, gene-expression observations or aggregated cerebrum points as replacements. **Human scientific and visual signoffs remain pending.**
 
-See `____TODO/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
+See `_audits/figure_snapshot_2026-12/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
 
 ## PET supplement and source follow-up (2026-11-30; historical)
 
@@ -80,7 +80,7 @@ Remaining: 19 cohort-slot cells unrepresented; exact source multiplicity and pat
 
 Next: Obtain original four-region observations or original Figure2A artwork. Do not substitute the aggregate cerebrum panel or model predictions. Human signoff pending. **All human signoffs remain pending.**
 
-Evidence: `____TODO/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
+Evidence: `_audits/figure_snapshot_2026-12/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
 
 ## ARO trail and further source leads (2026-11-30; historical)
 
@@ -94,7 +94,7 @@ Remaining: 19 expected glyphs and source-labelled patient identities remain unre
 
 Next: Inspect pnas.1323099111.sapp.pdf through an accessible publisher/author/library route and determine whether Figure S1 contains original points or only fitted/aggregated data. Reconcile ages, subjects and region definitions against 1987 before any comparison. Do not copy fitted values or infer patient identities. **Human visual signoff remains pending.**
 
-Six-case results and retrieval log: `____TODO/figure_ARO_and_source_leads_2026-11-30.csv` and `____TODO/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
+Six-case results and retrieval log: `_audits/figure_snapshot_2026-12/figure_ARO_and_source_leads_2026-11-30.csv` and `_audits/figure_snapshot_2026-12/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
 
 ## Six-gap source follow-up (2026-11-30; historical)
 
@@ -110,7 +110,7 @@ Next source: Obtain original Figure 2A artwork or the 29-by-region child observa
 
 Commands from the repository root: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2A_replot.R`. The script reads the item CSV directly and writes the adjacent PNG. All child positions use `age_years_from_abscissa`; inferred `age_years` values remain as bookkeeping fields and provisional bin diagnostics. Adult symbol height still represents caption-linked Table 2 SEM. Hidden glyphs, source annotations and patient identities are omitted. Row-level plotting audit: `reference_tables/Chugani_etal_1987_Figure2A_sixgap_replot_abscissa_audit.csv`. The source-panel crops are in the same folder.
 
-Search log and six-case results: `____TODO/figure_remaining6_source_attempts_2026-11-30.csv` and `____TODO/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
+Search log and six-case results: `_audits/figure_snapshot_2026-12/figure_remaining6_source_attempts_2026-11-30.csv` and `_audits/figure_snapshot_2026-12/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
 
 ## Remaining-eleven source correction pass (2026-11-30)
 
@@ -244,15 +244,15 @@ Inspected native-source crops at all 101 frozen coordinates, the four glyph clas
 
 Still unresolved: 19 of120 source markers remain unresolved; multiple captured glyphs merge and adult SEM is encoded by glyph size. Resolve infant/6.7–7.5-year overlaps from a better original or author data; recover adult glyph-size calibration before adding SEM. Human visual signoff pending.
 
-Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+Audit record: `_audits/figure_snapshot_2026-12/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 _tools/check_figure_source_geometry.py`. This does not substitute for human review.
 
 ## Common figure-matrix layout (2026-12-01)
 
 The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
 
-Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `_audits/figure_snapshot_2026-12/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
 
-Commands: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2A.R`; `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2A_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+Commands: `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2A.R`; `Rscript --vanilla Chugani_etal_1987/Chugani_etal_1987_Figure2A_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 _checks/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
 
 Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
 

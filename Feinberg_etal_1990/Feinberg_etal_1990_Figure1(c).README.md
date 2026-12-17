@@ -18,7 +18,7 @@ Remaining: The individual centre/age of one observation contributing to model N=
 
 Next: Obtain original1990 Figure1c artwork or underlying29-observation table. Muzik1999 remains a bibliographic lead without inspected full data. Human signoff pending. **All human scientific/visual signoffs remain pending.**
 
-Current case review: `____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `____TODO/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
+Current case review: `_audits/figure_snapshot_2026-12/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `_audits/figure_snapshot_2026-12/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
 
 ## Infant and thesis source follow-up (2026-12-01; prior stage)
 
@@ -32,7 +32,7 @@ Remaining: The individual centre/age of one observation contributing to model N=
 
 Next: Obtain original1990 Figure1c artwork or29-observation frontal table. Muzik1999 full text is a bounded bibliographic lead, not a replacement data source until original observations and provenance are verified. Human signoff pending. **Human scientific/visual signoffs remain pending.**
 
-Evidence: `____TODO/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `____TODO/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `____TODO/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
+Evidence: `_audits/figure_snapshot_2026-12/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `_audits/figure_snapshot_2026-12/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `_audits/figure_snapshot_2026-12/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
 
 ## B/C and thesis source follow-up (2026-12-01; prior stage)
 
@@ -46,7 +46,7 @@ Remaining: The individual centre/age of one observation contributing to model N=
 
 Next: Obtain original 1990 Figure 1c artwork or the 29 frontal-cortex observations via an author/library route; the 2010 normalized fitted-curves reprint is not a missing-point source. Human signoff pending. **Human scientific/visual signoffs remain pending.**
 
-Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
+Case evidence: `_audits/figure_snapshot_2026-12/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
 
 ## Unmatched-point and source follow-up (2026-12-01; prior stage)
 
@@ -60,7 +60,7 @@ Remaining: The individual centre/age of one observation contributing to model N=
 
 Next: Obtain original1990 Figure1c artwork or the29 frontal-cortex observations via an author/library route; the2010 normalized fitted-curves reprint is not a missing-point source. Human signoff pending. **Human scientific and visual signoffs remain pending.**
 
-See `____TODO/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
+See `_audits/figure_snapshot_2026-12/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
 
 ## PET supplement and source follow-up (2026-11-30; historical)
 
@@ -74,7 +74,7 @@ Remaining: The individual centre/age of one observation contributing to model N=
 
 Next: Obtain original1990 Figure1c artwork or the29 frontal-cortex observations via an author/library route; the2010 normalized fitted-curves reprint is not a missing-point source. Human signoff pending. **All human signoffs remain pending.**
 
-Evidence: `____TODO/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
+Evidence: `_audits/figure_snapshot_2026-12/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
 
 ## ARO trail and further source leads (2026-11-30; historical)
 
@@ -88,7 +88,7 @@ Remaining: The individual centre/age of one observation contributing to model N=
 
 Next: Obtain a different author original/artwork or the 29 frontal-cortex observations used in the 1990 analysis. The indexed author-uploaded ResearchGate copy remains a possible acquisition route; an identical EndNote PDF is not improved evidence. **Human visual signoff remains pending.**
 
-Six-case results and retrieval log: `____TODO/figure_ARO_and_source_leads_2026-11-30.csv` and `____TODO/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
+Six-case results and retrieval log: `_audits/figure_snapshot_2026-12/figure_ARO_and_source_leads_2026-11-30.csv` and `_audits/figure_snapshot_2026-12/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
 
 ## Six-gap source follow-up (2026-11-30; historical)
 
@@ -102,7 +102,7 @@ Remaining: One observation contributing to model N=29 lacks an independently vis
 
 Next source: Seek the author-uploaded original PDF/artwork through a functioning author/library route, or the 29 frontal-cortex observations used in the 1990 analysis. Do not infer an extra centre from a fitted curve or substitute another figure’s coordinate. **Human visual signoff remains pending.**
 
-Search log and six-case results: `____TODO/figure_remaining6_source_attempts_2026-11-30.csv` and `____TODO/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
+Search log and six-case results: `_audits/figure_snapshot_2026-12/figure_remaining6_source_attempts_2026-11-30.csv` and `_audits/figure_snapshot_2026-12/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
 
 ## Remaining-eleven source correction pass (2026-11-30)
 
@@ -217,15 +217,15 @@ Inspected source-image crops at all 28 recorded open-circle centers and confirme
 
 Still unresolved: One of29 source markers remains superimposed and cannot be independently centered. Obtain a clearer original or author coordinates for the overlapping29th open circle; do not add an inferred datum. Human visual signoff pending.
 
-Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+Audit record: `_audits/figure_snapshot_2026-12/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 _tools/check_figure_source_geometry.py`. This does not substitute for human review.
 
 ## Common figure-matrix layout (2026-12-01)
 
 The constructed snapshot and analysis tables use the shared figure-matrix conventions: `record_id`, `row_type`, source identities/labels, measurements and uncertainty, source geometry, then quality/provenance fields. Snapshot headers use `snake_case`; unambiguous analysis metadata names are aligned. Existing measurement codes and units are preserved. Local row identifiers are bookkeeping, not patient/specimen identities or cross-item join keys.
 
-Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `____TODO/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
+Every former local cell and its row position reconstruct exactly through the explicit layout mapping. No extraction, unit conversion, fit, merge, taxon reassignment or measurement correction was performed. Original field names used in older sections map to the current headers in `_audits/figure_snapshot_2026-12/figure_matrix_format_column_map.csv`. Full conventions and compatibility-reader details: `_keys/README_figure_matrix_format.md`.
 
-Commands: `Rscript --vanilla Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).R`; `Rscript --vanilla Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c)_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 ____TODO/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
+Commands: `Rscript --vanilla Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c).R`; `Rscript --vanilla Feinberg_etal_1990/Feinberg_etal_1990_Figure1(c)_replot.R`. The reader and standalone replot ran. Replot pixels are identical to the pre-format source-reviewed PNG, so prior documented omissions and source limits still apply. Replots read the extracted item data; they do not extract, fit or merge. The format check is `python3 _checks/verify_figure_matrix_format.py`. Human scientific/visual signoff remains pending.
 
 Capture context formerly above the snapshot header is retained below and in the layout declaration. Legacy counts/descriptions in these notes may refer to earlier audit stages.
 

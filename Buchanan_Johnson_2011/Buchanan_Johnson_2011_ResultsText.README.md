@@ -50,4 +50,4 @@ Rechecked the 26-row roster and group/caption claims, primate opercula and claus
 
 Still unresolved: Red-panda superior-triangular=yes is not explicitly supported by Figure7F’s enlarged club-shaped-head wording; anatomical state interpretation remains ambiguous. Adjudicate the red-panda row against Figure7F sections and the precise triangular-expansion definition; preserve the current value as flagged until that comparison is resolved. Human visual signoff pending.
 
-Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+Audit record: `_audits/figure_snapshot_2026-12/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 _tools/check_figure_source_geometry.py`. This does not substitute for human review.

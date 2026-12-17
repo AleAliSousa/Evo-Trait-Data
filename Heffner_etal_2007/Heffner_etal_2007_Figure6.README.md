@@ -43,7 +43,7 @@ localization measurements to them.
 
 ## Local Wayback source review (2026-12-01; historical)
 
-Follow-up acquisition: all3 species-table links were pursued successfully. Exact April2005 author pages are preserved in `____TODO/reference_sources/heffner_wayback_2005/`, alongside15 literal SPL-range summary rows and their source/censoring caveats. Chipmunk and kangaroo60dB values corroborate the printed references; groundhog hearing limits supply no retinal width. No original figure coordinate was replaced.
+Follow-up acquisition: all3 species-table links were pursued successfully. Exact April2005 author pages are preserved in `_audits/figure_snapshot_2026-12/reference_sources/heffner_wayback_2005/`, alongside15 literal SPL-range summary rows and their source/censoring caveats. Chipmunk and kangaroo60dB values corroborate the printed references; groundhog hearing limits supply no retinal width. No original figure coordinate was replaced.
 
 Inspected archived author2007-labeled ASA presentation from supplied second folder, captured2010-08-02. Preserved original PPS and converted PDF. Inspected relevant slides8-10. Existing1992 visual-localization paper has an alternate scanned author copy but no newly verified groundhog numeric statement.
 
@@ -57,7 +57,7 @@ Next: Inspect1992 ARO abstract146/page51 and a hydrated Bath source annotation. 
 
 Integrity qualification: the local conference PPS does not match the manifest CDX digest; exact capture attribution is unverified. The four paper PDFs match their CDX digests. No scientific value is inferred from the mismatching presentation copy.
 
-Provenance: `____TODO/figure_wayback_sources_2026-12-01.json`; two-case review: `____TODO/figure_wayback_source_review_2026-12-01.csv`. No archive script or document instruction was executed.
+Provenance: `_audits/figure_snapshot_2026-12/figure_wayback_sources_2026-12-01.json`; two-case review: `_audits/figure_snapshot_2026-12/figure_wayback_source_review_2026-12-01.csv`. No archive script or document instruction was executed.
 
 ## Supplement and thesis follow-up (2026-12-01; prior stage)
 
@@ -71,7 +71,7 @@ Remaining: Primary numerical provenance of historical groundhog 90.2 degrees rem
 
 Next: Inspect1992 ARO abstract146/page51 and a hydrated Bath annotation. Establish retinal specimen/measurement lineage between publications before treating2026 as independent evidence or replacing90.2. Human signoff pending. **All human scientific/visual signoffs remain pending.**
 
-Current case review: `____TODO/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `____TODO/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
+Current case review: `_audits/figure_snapshot_2026-12/figure_supplement_and_thesis_leads_2026-12-01.csv`; HTTP/ZIP evidence: `_audits/figure_snapshot_2026-12/figure_supplement_source_retrievals_2026-12-01.json`. Earlier sections are historical.
 
 ## Infant and thesis source follow-up (2026-12-01; prior stage)
 
@@ -85,7 +85,7 @@ Remaining: Primary numerical provenance of historical groundhog 90.2 degrees rem
 
 Next: Acquire/read1992 ARO abstract146 / printed page51 using verified serial/title locator, checking retinal-width wording and methods. Do not substitute2026 data. Human signoff pending. **Human scientific/visual signoffs remain pending.**
 
-Evidence: `____TODO/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `____TODO/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `____TODO/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
+Evidence: `_audits/figure_snapshot_2026-12/figure_infant_thesis_and_source_leads_2026-12-01.csv`; primary PDFs and reviewed pages in `_audits/figure_snapshot_2026-12/reference_sources/figure_infant_followup_2026-12-01/`, with URL/response/hash manifest in `_audits/figure_snapshot_2026-12/figure_infant_source_retrievals_2026-12-01.json`. Earlier sections retain historical counts and access states.
 
 ## B/C and thesis source follow-up (2026-12-01; prior stage)
 
@@ -99,7 +99,7 @@ Remaining: Primary numerical provenance of historical groundhog 90.2 degrees rem
 
 Next: Seek1992 ARO abstract 146, likely printed page51 (inference from neighboring matched CV entries), and inspect whether it states retinal width. Library/author scan still required; retain90.2 as unverified and 2026 90.5 separately. Human signoff pending. **Human scientific/visual signoffs remain pending.**
 
-Case evidence: `____TODO/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
+Case evidence: `_audits/figure_snapshot_2026-12/figure_BC_thesis_and_source_leads_2026-12-01.csv`. Earlier sections retain historical counts and access states.
 
 ## Unmatched-point and source follow-up (2026-12-01; prior stage)
 
@@ -113,7 +113,7 @@ Remaining: Primary numerical provenance of historical groundhog 90.2 degrees rem
 
 Next: Seek1992 ARO abstract146, likely printed page51 (inference from neighboring matched CV entries), and inspect whether it states retinal width. Library/author scan still required; retain90.2 as unverified and2026 90.5 separately. Human signoff pending. **Human scientific and visual signoffs remain pending.**
 
-See `____TODO/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
+See `_audits/figure_snapshot_2026-12/figure_unmatched_and_source_leads_2026-12-01.csv`; this supersedes older counts/access states below.
 
 ## PET supplement and source follow-up (2026-11-30; current)
 
@@ -127,7 +127,7 @@ Remaining: Primary numerical provenance of historical groundhog 90.2 degrees rem
 
 Next: Seek1992 ARO abstract146, likely printed page51 (inference from neighboring matched CV entries), and inspect whether it states retinal width. Library/author scan still required; retain90.2 as unverified and2026 90.5 separately. Human signoff pending. **All human signoffs remain pending.**
 
-Evidence: `____TODO/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
+Evidence: `_audits/figure_snapshot_2026-12/figure_PET2014_and_source_leads_2026-11-30.csv`. This section supersedes older access states and drawn-point count assumptions below.
 
 ## ARO trail and further source leads (2026-11-30; latest pass)
 
@@ -143,7 +143,7 @@ Next: Acquire a scan from the 1992 15th ARO Midwinter abstract book, using the C
 
 Evidence: `reference_tables/Heffner_etal_2007_Figure6_ARO_source_trail.csv` and `_ARO_archive_limit_evidence.json`. The private 1991 library scan was inspected in place and not redistributed. The reader header now describes the keyed figure correctly; outputs are unchanged.
 
-Six-case results and retrieval log: `____TODO/figure_ARO_and_source_leads_2026-11-30.csv` and `____TODO/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
+Six-case results and retrieval log: `_audits/figure_snapshot_2026-12/figure_ARO_and_source_leads_2026-11-30.csv` and `_audits/figure_snapshot_2026-12/figure_ARO_and_source_retrievals_2026-11-30.csv`. Older sections below retain earlier search states; this section supersedes them.
 
 ## Six-gap source follow-up (2026-11-30; latest pass)
 
@@ -159,7 +159,7 @@ Next source: Inspect the 1992 ARO abstract book, volume 15, candidate abstract 1
 
 Archive trail: [2007 paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC2141540/), [author CV](https://www.utoledo.edu/al/psychology/pdfs/CV_RHeffner.pdf), [current ARO archive](https://aro.org/meetings/past-midwinter-meetings/). The CV is locator evidence only. The two locators may be abstract-number versus page conventions; the abstract itself must be inspected before assigning a retinal width.
 
-Search log and six-case results: `____TODO/figure_remaining6_source_attempts_2026-11-30.csv` and `____TODO/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
+Search log and six-case results: `_audits/figure_snapshot_2026-12/figure_remaining6_source_attempts_2026-11-30.csv` and `_audits/figure_snapshot_2026-12/figure_remaining6_review_2026-11-30.csv`. Earlier notes below are history; this section supersedes the old plotting basis and source-search state.
 
 ## Remaining-eleven source correction pass (2026-11-30)
 
@@ -269,4 +269,4 @@ The two own-paper widths remain 51/110°. Found Artibeus 34° in the original 20
 
 Still unresolved: Two carried-forward comparison widths (chinchilla144°, groundhog90.2°) remain unverified primary values; this2007paper does not print them. Locate the original chinchilla/groundhog retinal-width measurements or a source-linked numeric table; keep these two rows explicitly secondary/unverified. Human visual signoff pending.
 
-Audit record: `____TODO/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 ____TODO/check_figure_source_geometry.py`. This does not substitute for human review.
+Audit record: `_audits/figure_snapshot_2026-12/figure_source_review_2026-11-30.csv`; read-only geometry diagnostics where applicable: `python3 _tools/check_figure_source_geometry.py`. This does not substitute for human review.

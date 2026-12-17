@@ -35,7 +35,7 @@ Mismatches (values kept as printed and as read): text PV+ mouse 45% (Fig 3 slice
 - [ ] Run from a clean R session, in this order: the five `*_snapshot.R` (each must report "Frozen snapshot reproduced identically"), the six item readers (`Kooijmans_etal_2020_ResultsText.R`, `Kooijmans_etal_2020_Figure3.R` … `Figure7.R`), the five `*_replot.R` (inspect the PNGs against the source), then `internal_checks/Kooijmans_etal_2020_ResultsText_internal_check.R` and `internal_checks/Kooijmans_etal_2020_Figure4_internal_check.R` (their CSVs must be reproduced byte for byte); then `_tools/file_list.R`.
 - [x] Registry: the six items are in `__ReadMe.xlsx` (Sheet1 rows 1399–1404, added 5 Dec 2026; Item encoded `10.1093%2Ftexcom%2Ftgaa068_ResultsText`, `_Figure3` … `_Figure7`). The same rows are in `Kooijmans_etal_2020_registry_rows.csv` (UTF-8 with BOM).
 - [ ] Delete the superseded `reference_tables/Kooijmans_etal_2020_ResultsText_checks.csv` (the reader no longer writes it).
-- [ ] Add the five figure items to `____TODO/figure_snapshot_audit_ledger.csv` and `_keys/figure_matrix_layout.json` (owner tooling; not edited here), then `python3 ____TODO/verify_figure_matrix_format.py`.
+- [ ] Add the five figure items to `_audits/figure_snapshot_2026-12/figure_snapshot_audit_ledger.csv` and `_keys/figure_matrix_layout.json` (owner tooling; not edited here), then `python3 _checks/verify_figure_matrix_format.py`.
 - [ ] Adopt the 8 proposed species-key rows (`reference_tables/Kooijmans_etal_2020_species_key_proposed.csv`) if wanted.
 - [ ] Decide on these points:
   - The size rows are presumably single-labelled cells (inferred from the counts).
