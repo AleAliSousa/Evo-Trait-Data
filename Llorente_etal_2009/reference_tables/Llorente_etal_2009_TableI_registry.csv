@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Llorente, M., Mosquera, M., & Fabré, M. (2009). Manual laterality for simple reaching and bimanual coordinated task in naturalistic housed Pan troglodytes. International Journal of Primatology, 30(1), 183–197. https://doi.org/10.1007/s10764-009-9338-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table I
+1st Author,Llorente
+other author(s),etal
+year,2009
+Publication name,Llorente_etal_2009
+DOI (or Alt),10.1007%2Fs10764-009-9338-1
+Item name,Llorente_etal_2009_TableI
+Item encoded,10.1007%2Fs10764-009-9338-1_TableI
+DOI URL,https://doi.org/10.1007/s10764-009-9338-1
+Item full original title,"Table I Individual information, characteristics, and background of chimpanzee sample (p. 187)."
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Cited by Püschel et al. 2026 S1 Data — handedness (MHI, MABSHI) (handedness_reference): 1 row, Pan troglodytes. 0 of 1 row(s) reproduced inside a Caspar 2022 Table 1 species total."
+Progress stage,"Built 2026-11-04: snapshot, R script, analysis CSV, public TSV, README, definitions (AI build; owner check pending) Public TSV was missing online; written 2026-11-09 from the CSV by a Python mirror (R NOT RUN)."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Handedness / manual lateralization (tube task)
+Taxon,Primates: Pan troglodytes
+Main Trait(s),"Hand preference (individual handedness index, tube task)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Behavioural testing
+Method,
+Measure type,HandednessIndex
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Built; compare with Puschel_etal_2026 S1 Data (restricted_checks/Puschel_etal_2026/comparison) when needed
+Human visual check of snapshot,Pending: AI transcription compared with page renders; owner to check snapshot against the PDF
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)","data, metadata"

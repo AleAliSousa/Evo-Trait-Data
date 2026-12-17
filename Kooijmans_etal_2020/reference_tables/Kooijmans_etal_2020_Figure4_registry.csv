@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kooijmans, R. N., Sierhuis, W., Self, M. W., & Roelfsema, P. R. (2020). A quantitative comparison of inhibitory interneuron size and distribution between mouse and macaque V1, using calcium-binding proteins. Cerebral Cortex Communications, 1(1), tgaa068. https://doi.org/10.1093/texcom/tgaa068"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 4
+1st Author,Kooijmans
+other author(s),etal
+year,2020
+Publication name,Kooijmans_etal_2020
+DOI (or Alt),10.1093%2Ftexcom%2Ftgaa068
+Item name,Kooijmans_etal_2020_Figure4
+Item encoded,10.1093%2Ftexcom%2Ftgaa068_Figure4
+DOI URL,https://doi.org/10.1093/texcom/tgaa068
+Item full original title,"Figure 4. Average CBP-IR cell counts per layer in mouse (A) and macaque (B), normalized to the overall cell count. Bars represent standard error of the mean across sections. PV:green, CB:red, CR:blue, CB + CR:purple, CB + PV:yellow, CR + PV:cyan, CB + CR + PV:gray."
+"Source format (table, figure, text; legibility notes)",figure; constructed snapshot of bar charts (2 species x 7 classes x 5 layers) with SEM error bars from the native 300-dpi bitmap; panel B has no ticks (shares panel A frame); small bars merge with the baseline
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate C06. Fraction of all counted CBP-IR cells per class and layer (I, II/III, IV, V, VI), mean +/- SEM across sections, mouse and macaque V1; 70 analysis rows (53 bars read, 17 coexpression bars not visible)."
+Progress stage,"Built 2026-12-05 (Python mirror; R run 2026-12-05, outputs byte-identical): snapshot script, frozen constructed snapshot, reader, replot script, analysis CSV, public TSV, reference tables (source bitmap, digitisation points, axis calibration, review overlay, provenance), definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-05
+Snashot locked,frozen; digitised
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror. 43/55 table checks pass (0 mismatch, 12 not evaluable): bars sum to 1 per species (0.997, 1.000); SEM bars symmetric. Class totals agree with Fig 3 except mouse CR and CB+CR (internal check)."
+Flags possible,"Panel B calibrated with panel A ticks (shared frame); 17 bars not visible kept empty (detection limit 0.00016); 12 lower SEM caps hidden in the baseline; text layer I ""<3%"" fails for mouse (4.2%); Fig 4 means vs Fig 5 composition differ in mouse II/III-IV (averaging vs pooling)."
+Flags active (skips),
+Topic,interneuron classes (calcium-binding proteins) in V1
+Taxon,Mus musculus (C57BL/6); Macaca mulatta
+Main Trait(s),fraction of all counted CBP-IR cells per CBP class and cortical layer (mean across sections)
+Other Trait(s),SEM across sections (both endpoints where visible); 4 coexpressing classes
+"Material type (e.g. histological, MRI)","histological (perfusion-fixed brains; 20-um sections; triple immunofluorescence for PV, CB and CR)"
+Method,x10 epifluorescence (pia to white matter); objective threshold-based automatic 2-D cell-body detection (ImageJ); 4 sections per animal; not stereology; values digitised from the published figure (native 300-dpi bitmap)
+Measure type,fraction (mean +/- SEM across 8 sections)
+Team,Roelfsema
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Values are means of section fractions normalised to the overall count; do not mix with the pooled compositions of Figs 3 and 5.
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

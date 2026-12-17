@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Trachypithecus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Trachypithecus
+Item encoded,10.56021%2F9780801857898_Trachypithecus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,"Trachypithecus (brow-ridged langurs, or leaf monkeys): genus account"
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 602-604)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as twenty-one section blocks following the account's own structure and printed positions: heading -- the order/family/genus line, the common name and the nine-species list in its two subgenera (Kasi: vetulus, johnii; Trachypithecus: geei, pileatus, phayrei, francoisi, cristatus, auratus, obscurus); taxonomy; description; the johnii, pileatus and phayrei ecology paragraphs; densities; home_ranges; vetulus_groups; johnii_groups and its p. 603 continuation, with the p. 603 caption between; reproduction; status; johnii_status; declines; the delacouri, poliocephalus and leucocephalus status paragraphs, the last split at the pp. 603-604 turn with the p. 604 caption between) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 602-604. 20 statements: 15 species-level (vetulus 5, obscurus 4, johnii 2, pileatus 2, cristatus 2), 5 genus-level. Genus-level: head-body 400-760 mm, tail 570-1,100 mm and weight 4.2-14.0 kg (Brandon-Jones 1984); litter size usually 1 ('in the genus', twins in the qualifier); and the interbirth interval of 2 years at GENUS scope -- the sentence 'The normal interbirth interval is 2 years' names no species, stands in the generalising register of the litter sentence, and is not part of the Lekagul and McNeely (1977) obscurus sentence it follows, so it is carried at genus scope only, uncited. Pileatus: densities as TWO rows by habitat (Stanford 1992): 53/sq km in moist deciduous forest and 13/sq km in wet semievergreen forest; the day ranges of the same sentence (325 and 485 meters per day) NOT carried (no day-range variable) and ride in the rows' qualifiers. Vetulus: density 116-327/sq km with NO citation (the sentence prints none; the uncited-narrative handling); home range just 1-10 ha (Roonwal and Mohnot 1977); group size about 8 (Bennett and Davies 1994); gestation 200-220 days (Rudran 1973); maturity around 3-4 years (Hayssen, Van Tienhoven, and Van Tienhoven 1993). Johnii: home range about 5-50 ha (Bennett and Davies 1994; Poirier 1970); group size 6-30 (the paragraph's closing citation string). Obscurus: group territories 5-12 ha (Chivers 1973); estrous cycle about 3 weeks under EstrousCycle_wk, in the weeks printed -- the vocabulary HAS a week form (the Bos item), so NO conversion to days is made (the Eulemur month-to-days conversion was forced by the absence of a month form); gestation printed '140-50 days' carried as 140-150 (the compressed-form precedent; Lekagul and McNeely 1977); birth weight 113 grams carried as 0.113 kg (Hayssen et al. 1993). Cristatus: density 15/sq km (MacKinnon 1986; the census total of about 2 million and the habitat area of 133,167 sq km in the same sentence NOT carried, riding in the qualifier); longevity 31 years 1 month under MaxLongevity_yr_mo as decimal years (Jones, pers. comm., 1995; the Bos precedent). Geei, phayrei, francoisi and auratus carry NO statements. NOT extracted: the phayrei foliage percentage (about 60 percent of the diet); the vetulus male-takeover interval (on average every three years -- a social interval, not a life-history trait); the Khan 1978 decline figures (cristatus 6,000 to 4,000; obscurus 305,000 to 155,000); the subspecies counts (delacouri fewer than 250 mature individuals; poliocephalus fewer than 200; leucocephalus about 400); and the status classifications. Species key: all nine species as_printed with their subgenera and distributions, the Brandon-Jones (1984) split views (leucocephalus and delacouri as species distinct from francoisi; barbei; the remaining phayrei referable to cristatus), the senex synonym for vetulus, the IUCN's contrary species treatment of delacouri and poliocephalus, and the status classifications as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Trachypithecus_pp602-604.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

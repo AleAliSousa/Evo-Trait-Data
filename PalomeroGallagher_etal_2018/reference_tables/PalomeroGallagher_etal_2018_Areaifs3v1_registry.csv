@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Palomero-Gallagher, N., Zilles, K., & Amunts, K. (2018). Quantitative receptor data for human, non-human primate, and rodent brains [EBRAINS dataset series; Knowledge Graph project 77aeb65e-9ff1-46b2-9f58-e11b2a0687d2; individual dataset DOIs in column C]. EBRAINS. https://search.kg.ebrains.eu/instances/77aeb65e-9ff1-46b2-9f58-e11b2a0687d2"
+sequence,
+DOI if different from article or doi Alt,10.25493/Z5JN-J28
+Item number,Area ifs3 v1
+1st Author,PalomeroGallagher
+other author(s),etal
+year,2018
+Publication name,PalomeroGallagher_etal_2018
+DOI (or Alt),10.25493%2FZ5JN-J28
+Item name,PalomeroGallagher_etal_2018_Areaifs3v1
+Item encoded,10.25493%2FZ5JN-J28_Areaifs3v1
+DOI URL,https://doi.org/10.25493/Z5JN-J28
+Item full original title,Density measurements of different receptors for Area ifs3 (IFS) [human] (v1)
+"Source format (table, figure, text; legibility notes)","EBRAINS dataset version; born-digital fingerprint TSV (receptor, density mean, SD, unit); also laminar profile TSVs and autoradiograph images (not registered)"
+"Source filetype (pdf, xlsx, csv…)",tsv
+N.B.,"Dataset DOI 10.25493/Z5JN-J28 (DataCite creators: Ruland (Née Bradler), Sabine; Palomero-Gallagher, Nicola; Amunts, Katrin; year 2022); KG dataset-version 6ad9c076-f5e3-4a40-8cc4-2272aea445c3; studied region(s): Area IFS3 (IFS) (Julich-Brain Atlas). Not returned by the Julich-Brain-anchored siibra query (no Julich-Brain map for this structure or newer version); fetch the fingerprint TSV from the EBRAINS bucket directly. Same protocol/receptor panel as Zilles & Palomero-Gallagher 2017 Table S2; distinct deposit with its own DOI."
+Progress stage,Registry row proposed; snapshot = copy-renamed TSV download
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",tsv
+Source URL (if not DOI URL),https://search.kg.ebrains.eu/instances/6ad9c076-f5e3-4a40-8cc4-2272aea445c3
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,receptor architecture; transmitter receptor densities
+Taxon,Homo sapiens
+Main Trait(s),"transmitter receptor densities (fmol/mg protein): AMPA, kainate, NMDA, (mGluR2/3), GABAA, GABAB, GABAA/BZ, M1, M2, M3, alpha4beta2, alpha1, alpha2, 5-HT1A, 5-HT2, D1 (panel varies by dataset)"
+Other Trait(s),SD of receptor density; laminar profiles (not registered)
+"Material type (e.g. histological, MRI)",histological; postmortem unfixed frozen sections (receptor autoradiography)
+Method,quantitative in vitro receptor autoradiography
+Measure type,density (fmol/mg protein); mean and SD over cortical depth
+Team,Palomero-Gallagher/Zilles
+Collection,"Zilles Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Series scheme: one folder per series (column A identical within the series), per-dataset DOI in column C, Item number = structure (+version). Snapshot = untouched download copy-renamed to <Item name>_snapshot.<ext>."
+Human visual check of snapshot,
+Data series,EBRAINS_receptor_densities_Juelich
+Series role,member
+"role other than data (metadata, internal check, cross-check)",

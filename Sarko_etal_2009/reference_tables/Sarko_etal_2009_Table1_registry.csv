@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sarko, D. K., Catania, K. C., Leitch, D. B., Kaas, J. H., & Herculano-Houzel, S. (2009). Cellular scaling rules of insectivore brains. Front Neuroanat, 3, 8. https://doi.org/10.3389/neuro.05.008.2009"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Sarko
+other author(s),etal
+year,2009
+Publication name,Sarko_etal_2009
+DOI (or Alt),10.3389%2Fneuro.05.008.2009
+Item name,Sarko_etal_2009_Table1
+Item encoded,10.3389%2Fneuro.05.008.2009_Table1
+DOI URL,https://doi.org/10.3389/neuro.05.008.2009
+Item full original title,Comparative cellular composition of the brains of five insectivore species
+"Source format (table, figure, text; legibility notes)",table; printed in article
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Five eulipotyphlan species (smoky and short-tailed shrews; hairy-tailed, star-nosed and eastern moles): species-level body mass and brain mass in g, plus total cell and neuron counts, with printed +/- values. Table 2 supplies the corresponding regional masses. The paper compares taxa, not normal and condition groups. Verify what the +/- quantity denotes before labeling it."
+Progress stage,"Built 2026-11-22: frozen PDF-table snapshot, R script, analysis CSV, DOI-coded TSV, definitions and README; builder validation passed; not merged"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (PDF text capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Printed +/- type not specified; columns retain an unclassified uncertainty.
+Flags possible,Source PDF is currently nested under HerculanoHouzel_etal_2014/Sarko_etal_2009; no condition comparison.
+Flags active (skips),
+Topic,comparative brain scaling; cellular composition
+Taxon,Eulipotyphla
+Main Trait(s),whole-brain mass
+Other Trait(s),body mass; cells; neurons
+"Material type (e.g. histological, MRI)",postmortem brain tissue
+Method,brain weighing; isotropic fractionator
+Measure type,mass (g); cell count; printed +/-
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Built with Table 2; audit overlap with later Herculano-Houzel compilations before merging.
+Human visual check of snapshot,Pending human RA; AI checked snapshot against PDF p. 4 on 2026-11-22
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

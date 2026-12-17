@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hayssen, V., van Tienhoven, A., & van Tienhoven, A. (1993). Asdell's patterns of mammalian reproduction: A compendium of species-specific data. Cornell University Press. ISBN 0-8014-1753-8."
+sequence,
+DOI if different from article or doi Alt,ISBN:9780801417535
+Item number,Pholidota
+1st Author,Hayssen
+other author(s),etal
+year,1993
+Publication name,Hayssen_etal_1993
+DOI (or Alt),ISBN%3A9780801417535
+Item name,Hayssen_etal_1993_Pholidota
+Item encoded,ISBN%3A9780801417535_Pholidota
+DOI URL,
+Item full original title,"Asdell's Patterns of Mammalian Reproduction -- Order Pholidota species accounts (printed pp. 461-461), one row per printed data line"
+"Source format (table, figure, text; legibility notes)","book (2019 Cornell electronic reissue), OCR text layer; order slice Hayssen_etal_1993_17_Pholidota.pdf (SHA-256 in Hayssen_etal_1993_pdf_slices.csv); word boxes rebuilt into species / value / reference columns"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"1 families, 70 rows = 62 data lines + 8 family_overview rows; 7 distinct printed species, 2 resolved through _keys/resolve_species.R. Every value carries its own Literature Cited number(s) (ref_numbers) joining Hayssen_etal_1993_LiteratureCited on ref_number. Column definitions: reference_tables/Hayssen_etal_1993_accounts_definitions.csv. Declared OCR repairs and page-image checks: Hayssen_etal_1993.README.md."
+Progress stage,BUILT (R run 2026-10-23; public TSV written by Hayssen_etal_1993_orders.R)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),pdf_by_order/Hayssen_etal_1993_17_Pholidota.pdf (frozen order slice; the per-family tables reference_tables/Hayssen_etal_1993_accounts_<Family>.csv are the transcription)
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://www.cornellpress.cornell.edu/
+Flags pre-addressed,
+Flags possible,OCR transcription of a scanned book: reference numbers mis-read by one confusable digit can pass the bibliography guard (see _accounts_ref_suspects.csv); population_status is a keyword heuristic; species_msw05 blank where the species key has no entry
+Flags active (skips),
+Topic,reproduction / life history
+Taxon,"Mammalia: Pholidota (1 families, 7 printed species)"
+Main Trait(s),neonatal mass; neonatal size; weaning mass; litter size; sexual maturity; cycle length; gestation; lactation; interlitter interval; seasonality
+Other Trait(s),
+"Material type (e.g. histological, MRI)",species accounts (printed per-value with numbered references)
+Method,literature compendium; per-value reference numbers
+Measure type,"mass (g, kg, mg); length (mm, cm); time (d, wk, mo, yr, h); count; text (seasonality)"
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"per-value numbered citations into the book's Literature Cited (Hayssen_etal_1993_LiteratureCited item, 12814 entries)"
+recommendation,Root source under PanTHERIA / AnAge / Ernest 2003: use for value-level provenance; resolve the cited primary works before merging as primary
+Human visual check of snapshot,Page images rendered and compared for every declared repair site and for spot-checked pages (see README 'Species accounts'); not every page was compared line by line
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

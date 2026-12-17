@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wagstyl, K., Larocque, S., Cucurull, G., Lepage, C., Cohen, J. P., Bludau, S., Palomero-Gallagher, N., Lewis, L. B., Funck, T., Spitzer, H., Dickscheid, T., Fletcher, P. C., Romero, A., Zilles, K., Amunts, K., Bengio, Y., & Evans, A. C. (2020). BigBrain 3D atlas of cortical layers: Cortical and laminar thickness gradients diverge in sensory and motor cortices. PLoS Biology, 18(4), e3000678. https://doi.org/10.1371/journal.pbio.3000678"
+sequence,
+DOI if different from article or doi Alt,
+Item number,S1 Data
+1st Author,Wagstyl
+other author(s),etal
+year,2020
+Publication name,Wagstyl_etal_2020
+DOI (or Alt),10.1371%2Fjournal.pbio.3000678
+Item name,Wagstyl_etal_2020_S1Data
+Item encoded,10.1371%2Fjournal.pbio.3000678_S1Data
+DOI URL,https://doi.org/10.1371/journal.pbio.3000678
+Item full original title,"S1 Data (PLOS file label, pbio.3000678.s006.csv). Content = regional cortical thickness, HCP MRI vs BigBrain, 180 HCP-MMP1.0 parcels, left and right (columns ROIs, HCP_left, HCP_right, BB_left, BB_right) -- i.e. the content the paper captions as 'S2 Data. Cortical thickness values for MRI data from Human Connectome Project and from corresponding BigBrain areas. (CSV)'; the printed 'S1 Data' caption describes the von Economo table (see N.B.)"
+"Source format (table, figure, text; legibility notes)",born-digital supporting data table (PLOS CSV); no transcription; snapshot = byte-identical copy-rename of the download
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"Supporting-information label vs content: PLOS serves pbio.3000678.s006.csv as 'S1 Data' and .s007.csv as 'S2 Data', but the paper's SI captions are the other way round ('S1 Data. Cortical and laminar thickness values for von Economo areas and corresponding BigBrain areas'; 'S2 Data. Cortical thickness values for MRI data from Human Connectome Project and from corresponding BigBrain areas'). Items follow the PLOS file labels; READMEs document the swap. Units: file header has none; thickness in mm per the paper's text. HCP cohort n and statistic not stated. Whether BigBrain values are shrinkage-compensated (Methods: analyses on ADNI/MNI-transformed meshes, 1D factor 1.245) is not stated for the file."
+Progress stage,"Built 2026-11-18: snapshot (copy-rename), build R, analysis CSV (720 rows = 180 parcels x 4 source columns, long), definitions (17 rows), README, public TSV 10.1371%2Fjournal.pbio.3000678_S1Data.tsv written with the EXPECTED Item encoded (registry row pending paste); all 720 values verified verbatim/numeric round-trip"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://doi.org/10.1371/journal.pbio.3000678.s006
+Flags pre-addressed,"SI label/content swap documented in README and definitions; numerals written verbatim (readr would alter 27/720 last digits); hemisphere explicit from source column names; species 'human' from paper text, key row in _keys/Stephan/species_key.csv"
+Flags possible,"HCP n / statistic not stated; shrinkage and smoothing status of tabulated BigBrain values not stated; r(HCP,BB) from the file (left 0.50, right 0.62) differs from the paper's 0.62/0.75 (paper weighted by area; no area column here)"
+Flags active (skips),
+Topic,cortical thickness; cortical layers (laminar thickness); BigBrain; histology vs MRI
+Taxon,"Homo sapiens (BigBrain: one post-mortem brain, male aged 65; HCP: in vivo MRI cohort, n not stated)"
+Main Trait(s),"regional cortical thickness (mm) per HCP-MMP1.0 parcel, left and right hemisphere: BigBrain histology and Human Connectome Project MRI"
+Other Trait(s),
+"Material type (e.g. histological, MRI)","histological (BigBrain: one post-mortem brain, 20-micron cell-body-stained 3D reconstruction, Amunts et al. 2013); in vivo MRI (Human Connectome Project, Glasser et al. 2016 [33])"
+Method,"BigBrain: 1D convolutional network segments 6 layers on ~1 million intensity profiles -> pial/white (and layer) surfaces -> thickness pial-to-white; HCP-MMP1.0 parcellation coregistered to BigBrain by multimodal surface matching [65,66]; HCP thickness from Glasser et al. 2016"
+Measure type,Thickness.mm (regional value per parcel; statistic not stated)
+Team,"Wagstyl/Evans (McGill, MNI) with Amunts/Zilles/Palomero-Gallagher/Dickscheid (INM-1, Juelich)"
+Collection,Zilles
+Data role (primary/secondary/both),primary
+Source (if secondary),HCP_MRI rows are the HCP consortium's measurements (Glasser et al. 2016 [33]) tabulated by the authors
+recommendation,Use dataset = BigBrain rows for histological regional thickness in HCP-MMP1.0 parcels (single specimen); HCP rows for the MRI comparison. Join on parcel_as_published x hemisphere. Check with the owner whether the BigBrain values are shrinkage-corrected before mixing with other BigBrain thickness sources (Dickscheid_etal_2021 layer thicknesses are uncorrected micron values).
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

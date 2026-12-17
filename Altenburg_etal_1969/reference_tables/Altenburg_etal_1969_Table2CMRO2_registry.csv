@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Altenburg, B. M., Michenfelder, J. D., & Theye, R. A. (1969). Acute Tolerance to Thiopental in Canine Cerebral Oxygen Consumption Studies. Anesthesiology, 31, 443–448. https://doi.org/10.1097/00000542-196911000-00016"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table2CMRO2
+1st Author,Altenburg
+other author(s),etal
+year,1969
+Publication name,Altenburg_etal_1969
+DOI (or Alt),10.1097%2F00000542-196911000-00016
+Item name,Altenburg_etal_1969_Table2CMRO2
+Item encoded,10.1097%2F00000542-196911000-00016_Table2CMRO2
+DOI URL,https://doi.org/10.1097/00000542-196911000-00016
+Item full original title,Effects of thiopental on canine cerebral metabolism and circulation
+"Source format (table, figure, text; legibility notes)","Published table, manually transcribed source cells"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Includes all nine group/time observations from the CMRO₂ columns. Table 1 reports five dogs per group: injection 10 mg/kg, infusion about 23 mg/kg/h, or injection two hours before infusion. Time zero in the third group follows thiopental pretreatment. † P < 0.05 versus own baseline; ‡ P < 0.05 versus infusion group at the same time."
+Progress stage,Built; source-page transcription checked by assistant
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Cerebral oxygen consumption
+Taxon,dogs
+Main Trait(s),Cerebral oxygen consumption
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Sagittal-sinus flow and arterial–venous oxygen difference under light halothane at 37 °C
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

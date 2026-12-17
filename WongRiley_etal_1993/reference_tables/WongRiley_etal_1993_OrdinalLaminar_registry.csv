@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wong-Riley, M. T., Hevner, R. F., Cutlan, R., Earnest, M., Egan, R., Frost, J., & Nguyen, T. (1993). Cytochrome oxidase in the human visual cortex: distribution in the developing and the adult brain. Vis Neurosci, 10(1), 41-58. https://doi.org/10.1017/s0952523800003217"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Ordinal Laminar
+1st Author,WongRiley
+other author(s),etal
+year,1993
+Publication name,WongRiley_etal_1993
+DOI (or Alt),10.1017%2Fs0952523800003217
+Item name,WongRiley_etal_1993_OrdinalLaminar
+Item encoded,10.1017%2Fs0952523800003217_OrdinalLaminar
+DOI URL,https://doi.org/10.1017/s0952523800003217
+Item full original title,"Ordinal laminar cytochrome-oxidase statements for human V1 (26-week fetal zones; birth; postnatal day 24; 4 months; adult: I, II/III puffs/interpuffs, IVa, IVb, IVc, IVcalpha, IVcbeta, V, VI), V2 (birth, adult) and extrastriate occipital cortex: Results pp. 42-49; Fig. 1 and Fig. 4 legends."
+"Source format (table, figure, text; legibility notes)","Running text and figure legends in a scanned journal PDF (OCR layer). CONSTRUCTED snapshot: one row per printed qualitative laminar CO statement, with page, section, verbatim clause, our ordinal state coding and comparison target. ORDINAL READINGS OF THE AUTHORS' WORDS, NOT MEASUREMENTS."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Expected Item name WongRiley_etal_1993_OrdinalLaminar; expected Item encoded 10.1017%2Fs0952523800003217_OrdinalLaminar (registry stem is lower-case 's'). Companion to WongRiley_etal_1993_Text (which holds the only quantified CO values: IVcalpha vs IVcbeta percent differences).
+Progress stage,"Built 2026-11-18: snapshot script, frozen snapshot (55 statements), build R, analysis CSV (55 x 31), definitions, README, registry row. Awaiting registration + public TSV + human check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Greek subscripts read from the page image; Fig. 1 legend vs Results disagreement on the 26-week cortical plate (dark vs moderate) kept as two rows; Results p. 49 restatements excluded from ranking.
+Flags possible,Ordinal only; developmental stages have n = 1-2; adult IVb has no absolute adjective; V2 thin/thick stripe states not printed.
+Flags active (skips),
+Topic,"brain energetics; cytochrome oxidase (oxidative metabolic capacity) by cortical layer, laminar compartment and area - ordinal"
+Taxon,Homo sapiens (24 adults 29-84 y; 2 newborns; 1 fetus 26 wk; 1 day-24 infant; 1 four-month infant)
+Main Trait(s),"CO laminar intensity (ordinal state, score 1-7, rank 1 = darkest) by V1 layer and age stage; relative statements (puffs vs interpuffs; IVcalpha vs IVcbeta; V vs VI); V2 globular zones and layer III band; extrastriate III/IV, V, VI"
+Other Trait(s),"presence/absence of CO-distinct IVa and of supragranular puffs by age; fetal zone CO (VZ, SVZ, IZ, CP, MZ)"
+"Material type (e.g. histological, MRI)",histological: cytochrome-oxidase histochemistry (and CO immunohistochemistry) on fixed sections
+Method,CO histochemistry (Wong-Riley 1979) read by eye by the authors; our coding: printed adjective -> ordinal state (1-7) -> dense rank within species x area x subfield x condition (1 = darkest). No densitometry of layers in the paper.
+Measure type,ordinal categorical state (darkest .. lightest) + derived state_score (1-7) + ordinal_rank; relative states keep comparison_target; no interval scale implied
+Team,Wong-Riley (Medical College of Wisconsin)
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Adult V1 ordinal frame: IVc darkest (lower IVcbeta the darkest; IVcalpha < IVcbeta) > VI moderate-to-dark > V light-to-moderate > I light; puffs > interpuffs; IVb blends with interpuffs; IVa not CO-distinct in human. Pair with WongRiley_etal_1993_Text for the numbers and thicknesses.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-18 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

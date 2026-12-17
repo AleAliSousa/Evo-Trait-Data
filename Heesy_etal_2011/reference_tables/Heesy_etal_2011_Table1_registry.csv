@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heesy, C. P., Kamilar, J. M., & Willms, J. (2011). Retinogeniculostriate pathway components scale with orbit convergence only in primates and not in other mammals. Brain, Behavior and Evolution, 77(2), 105-115. https://doi.org/10.1159/000324860"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Heesy
+other author(s),etal
+year,2011
+Publication name,Heesy_etal_2011
+DOI (or Alt),10.1159%2F000324860
+Item name,Heesy_etal_2011_Table1
+Item encoded,10.1159%2F000324860_Table1
+DOI URL,https://doi.org/10.1159/000324860
+Item full original title,Table 1. Morphometric and ecological data
+"Source format (table, figure, text; legibility notes)","born-digital text layer, not scanned"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,visual system; orbit convergence
+Taxon,"Mammalia (84 taxa, 11 orders)"
+Main Trait(s),orbit convergence; brain volume; optic tract volume; LGN volume; V1 volume; body mass; activity pattern
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Maliković, J., Cantalapiedra, J. L., Vinciguerra, L., Schönbächler, K., Destro, A. L. F., Rodger, J., Jörimann, M., Las, L., Hörpel, S. G., Wolfer, D. P., Slomianka, L., & Amrein, I. (2025). Traces of phylogeny and ecology in hippocampal neuron numbers. PNAS Nexus, 4(9), pgaf261. https://doi.org/10.1093/pnasnexus/pgaf261"
+sequence,
+DOI if different from article or doi Alt,10.5061/dryad.kd51c5bht
+Item number,EcoEvoHippo Ecological Factors
+1st Author,Maliković
+other author(s),etal
+year,2025
+Publication name,Maliković_etal_2025
+DOI (or Alt),10.5061%2Fdryad.kd51c5bht
+Item name,Maliković_etal_2025_EcoEvoHippoEcologicalFactors
+Item encoded,10.5061%2Fdryad.kd51c5bht_EcoEvoHippoEcologicalFactors
+DOI URL,https://doi.org/10.5061/dryad.kd51c5bht
+Item full original title,Traces of phylogeny and ecology in hippocampal neuron numbers
+"Source format (table, figure, text; legibility notes)",table (electronic workbook; one species per row)
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"Ecological-factor workbook in the same Dryad deposit (doi:10.5061/dryad.kd51c5bht), file EcoEvoHippo_Ecological_Factors.xlsx: diet breadth, habitat breadth, home range, social group size and trophic level with per-factor sources. Values were taken from PanTHERIA and extensively vetted and, where necessary, adjusted by the authors. Found data cover 56 species; for 8 species group size / home range were estimated from related evidence (e.g. bat flight distance for home range), and the human values are estimates by construction — the paper runs its analyses at both 56 and 65 species. Scouted 2026-12-04 (AI assistant)."
+Progress stage,"Built 2026-12-04 (Python parity; R run 2026-12-05, outputs byte-identical): untouched Dryad workbook read under its own name (values from 'data'; colours and Reference from 'data_annotated', read with tidyxl), R reader, analysis CSV (65 species), table checks, public TSV, definitions, references; internal check vs the neuron-number workbook; restricted cross-check vs PanTHERIA"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-04
+Snashot locked,untouched Dryad download; frozen
+Snapshot filename (only if not <Item name>_snapshot),EcoEvoHippo_Ecological_Factors.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Estimated cells (8 species plus Homo sapiens) must be flagged in the build and never pooled as measured values | Build 2026-12-04 (R run 2026-12-05, outputs byte-identical to the Python mirror): 73 table checks, 72 pass; the 56/65 species sets, the 9 estimated home ranges (8 species + humans), the colour legend and the 53 references reproduce; each value's colour is in a *_status column; internal check vs the neuron-number workbook 138/138."
+Flags possible,"Overlaps existing pooled traits (Home_range, Social_group_size, diet) — its value to Evo-M1 is the author-vetted/adjusted values and per-factor provenance, not new pooling; do not double-pool against PanTHERIA-derived rows already in the merges. | 2026-12-04: Glis glis HomeRange 0.029775 but HomeRange_plus_estimate 0.29775 (10x; the other 55 printed home ranges are equal in both columns). Restricted cross-check vs PanTHERIA: 313 of 325 values behave as their colour says; 5 uncoloured values differ from PanTHERIA and 7 coloured as supplemented equal it."
+Flags active (skips),
+Topic,Ecology of hippocampal neuron numbers; life-history correlates
+Taxon,Mammals; 65 species (56 with found data)
+Main Trait(s),Diet breadth; habitat breadth; home range; social group size; trophic level
+Other Trait(s),
+"Material type (e.g. histological, MRI)","Published species-level literature compilation (PanTHERIA-derived, author-vetted)"
+Method,Compilation with documented author adjustments and estimations; per-factor sources in the file
+Measure type,"Species values (mixed: counts, areas, categorical trophic level)"
+Team,Amrein/Slomianka
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),"PanTHERIA (Jones et al. 2009), vetted and adjusted by Maliković et al.; per-factor sources listed in the workbook"
+recommendation,Build as a provenance/check layer beside the body-ecology and behaviour merges; do not pool as a new primary source for home range or group size.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

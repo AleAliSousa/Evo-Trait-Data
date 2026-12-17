@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Collins, C. E., Leitch, D. B., Wong, P., Kaas, J. H., & Herculano-Houzel, S. (2013). Faster scaling of visual neurons in cortical areas relative to subcortical structures in non-human primate brains. Brain Structure and Function, 218, 805–816. https://doi.org/10.1007/s00429-012-0430-5"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Collins
+other author(s),etal
+year,2013
+Publication name,Collins_etal_2013
+DOI (or Alt),10.1007%2Fs00429-012-0430-5
+Item name,Collins_etal_2013_Table1
+Item encoded,10.1007%2Fs00429-012-0430-5_Table1
+DOI URL,https://doi.org/10.1007/s00429-012-0430-5
+Item full original title,Table 1 Variation in absolute mass and neuronal composition of visual structures
+"Source format (table, figure, text; legibility notes)",table; local EndNote PDF; text-layer capture checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Source paper and author list corrected 2026-11-26: the printed Table 1 concerns visual structures. Two erroneous Wong auditory-paper rows were removed; this is the one canonical Collins item.
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Primary versus secondary columns separated by row; single-hemisphere scope retained.
+Flags possible,Check specimen overlap with Collins 2010 and Herculano-Houzel before merge.
+Flags active (skips),
+Topic,Visual system cell counts
+Taxon,Ten primate species
+Main Trait(s),"SC, LGN, V1 and MT masses and neuron counts"
+Other Trait(s),Whole brain and cortical gray matter reference values
+"Material type (e.g. histological, MRI)",Dissected brain tissue
+Method,Isotropic fractionator
+Measure type,Mass (g) and neuron count; SD where printed
+Team,Kaas; Herculano-Houzel
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),"Whole brain and GM values from Herculano-Houzel et al. 2007, 2008; Gabi et al. 2010; selected masses from Stephan et al. 1981"
+recommendation,P2 B06 built; overlap review before merging
+Human visual check of snapshot,Pending human RA; AI checked EndNote PDF page 3 on 2026-11-23
+Data series,SC; LGN; V1; MT; Brain; GM
+Series role,"visual structures primary, brain/GM secondary"
+"role other than data (metadata, internal check, cross-check)",

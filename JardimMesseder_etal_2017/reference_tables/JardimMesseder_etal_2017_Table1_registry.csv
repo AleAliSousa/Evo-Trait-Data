@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jardim-Messeder, D., Lambert, K., Noctor, S., Pestana, F. M., de Castro Leal, M. E., Bertelsen, M. F., Alagaili, A. N., Mohammad, O. B., Manger, P. R., & Herculano-Houzel, S. (2017). Dogs Have the Most Neurons, Though Not the Largest Brain: Trade-Off between Body Mass and Number of Neurons in the Cerebral Cortex of Large Carnivoran Species. Front Neuroanat, 11, 118. https://doi.org/10.3389/fnana.2017.00118"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,JardimMesseder
+other author(s),etal
+year,2017
+Publication name,JardimMesseder_etal_2017
+DOI (or Alt),10.3389%2Ffnana.2017.00118
+Item name,JardimMesseder_etal_2017_Table1
+Item encoded,10.3389%2Ffnana.2017.00118_Table1
+DOI URL,https://doi.org/10.3389/fnana.2017.00118
+Item full original title,TABLE 1 | Summary of the cellular composition of the major brain structures of eight carnivoran species.
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Carnivores & other companion mammals
+Main Trait(s),"Cell numbers, region size"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

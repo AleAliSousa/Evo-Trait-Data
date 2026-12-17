@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Stacho, M., Häusler, A. N., Brandstetter, A., Iannilli, F., Mohlberg, H., Schiffer, C., Smaers, J. B., & Amunts, K. (2024). Phylogenetic reduction of the magnocellular red nucleus in primates and inter-subject variability in humans. Frontiers in Neuroanatomy, 18, 1331305. https://doi.org/10.3389/fnana.2024.1331305"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Stacho
+other author(s),etal
+year,2024
+Publication name,Stacho_etal_2024
+DOI (or Alt),10.3389%2Ffnana.2024.1331305
+Item name,Stacho_etal_2024_Table2
+Item encoded,10.3389%2Ffnana.2024.1331305_Table2
+DOI URL,https://doi.org/10.3389/fnana.2024.1331305
+Item full original title,Table 2. Overview of postmortem non-human primate brains
+"Source format (table, figure, text; legibility notes)","table (born-digital full text, PMC; cross-checked against the Frontiers JATS XML)"
+"Source filetype (pdf, xlsx, csv…)",html
+N.B.,"Specimen list of the 25 non-human primate brains (taxon, species, archive name, sex, section plane, staining); no measurements. Registered because the specimen crosswalk cites it: Hylobates lar '3_97' is the gibbon Disco (ZILLES-HYLOBATES-GPZ-5542) by the /97 cohort pattern -- 1_97 (bonobo), 2_97 and 5_97 (orangutans) and 4_97 (chimpanzee) are the named Zahlia, Harry, Briggs and Bathsheba of de Sousa et al. (2010) -- and 'YN81-146' is the second Hylobates lar, YN81 of Semendeferi et al. (2011) Table 1. One species is printed 'Cercopithecus Spec.'."
+Progress stage,"Built 2026-11-23 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot captured from the PMC full text and cross-checked cell-by-cell against the Frontiers JATS XML. Not yet wired into any merge."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23 (PMC full-text capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC10976583/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),Specimen inventory (archive labels)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,specimen record (archive label)
+Measure type,specimen inventory
+Team,Amunts
+Collection,"Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf (Vogt Collection)"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

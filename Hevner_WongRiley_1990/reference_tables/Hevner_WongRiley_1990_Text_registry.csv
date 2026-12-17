@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hevner, R. F., & Wong-Riley, M. T. (1990). Regulation of cytochrome oxidase protein levels by functional activity in the macaque monkey visual system. J Neurosci, 10(4), 1331-1340. https://doi.org/10.1523/JNEUROSCI.10-04-01331.1990"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,Hevner
+other author(s),WongRiley
+year,1990
+Publication name,Hevner_WongRiley_1990
+DOI (or Alt),10.1523%2FJNEUROSCI.10-04-01331.1990
+Item name,Hevner_WongRiley_1990_Text
+Item encoded,10.1523%2FJNEUROSCI.10-04-01331.1990_Text
+DOI URL,https://doi.org/10.1523/JNEUROSCI.10-04-01331.1990
+Item full original title,"Values printed in RESULTS, Densitometric analyses (p. 1335 right column; p. 1337 left column): percent CO enrichment of puffs over interpuffs (32 % histochemistry, 19 % immunohistochemistry; p < 0.001) and percent decrease of TTX-eye light columns relative to dark columns in layer 4C (20 % histochemistry, 21 % immunohistochemistry; p < 0.001)."
+"Source format (table, figure, text; legibility notes)","Running text only (no table for the percentage form). Constructed snapshot, one row per printed value with page, location, verbatim sentence and the printed significance sentence; hand transcription (HOWTO method 5) by an AI assistant (Claude) on 2026-11-18 from 200-dpi renders of PDF pages 5 and 7 (OCR layer breaks the digits: 2 1%, 0.00 1)."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Expected Item name per folder Hevner_etal_1990_Text; expected Item encoded 10.1523%2FJNEUROSCI.10-04-01331.1990_Text. Four values, all exact restatements of Table 1 ratios (1.32 -> 32 %, 1.19 -> 19 %, 0.80 -> -20 %, 0.79 -> -21 %); value_status = restatement_of_Table1_ratio. Prefer the Table1 item for analysis; do not double-count. NAME MISMATCH: the registry formula yields Publication name Hevner_WongRiley_1990 (a citation-only placeholder row Hevner_WongRiley_1990_ already exists), but the folder and all files are Hevner_etal_1990_*; after this paste J will read Hevner_WongRiley_1990_<Item> and the build script (item_name from its filename) will not find it. Owner to rename the folder/files/key rows to Hevner_WongRiley_1990 or reconcile the registry name before the public TSV can be written."
+Progress stage,"Built 2026-11-18: snapshot script, frozen constructed snapshot (5 x 11), build R, analysis CSV (4 rows x 26 cols), definitions, README, internal check, registry row (this). validate_dataset_item(): csv / readme / definitions / frozen_source pass; registry_row and public TSV pending this paste and the name-mismatch decision. Awaiting: human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Cross-item check internal_checks/Hevner_etal_1990_Text_internal_check.csv: 4 pass, 0 mismatch (percentages equal the Table 1 ratios exactly). No in-script table_checks possible from this snapshot alone."
+Flags possible,"Restates Table 1 (same data, percentage form): exclude one of the two items from any merge. Pooled-species TTX group; folder/registry name mismatch (see N.B.)."
+Flags active (skips),
+Topic,brain energetics; cytochrome oxidase (CO) histochemistry / immunohistochemistry as a layer- and compartment-resolved proxy of oxidative metabolic capacity
+Taxon,Macaca fascicularis (7 normal adults; control rows); pooled TTX-treated group of 3 = 2 Macaca radiata + 1 M. fascicularis (resolved to Macaca sp.)
+Main Trait(s),"Percent difference in CO staining relative optical density between compartments (CO_relOD_pct_difference): puff vs interpuff (layers 2-3, control), light vs dark ocular dominance column (layer 4C, TTX)"
+Other Trait(s),"significance statements (p < 0.001, Student t test, 2-tailed)"
+"Material type (e.g. histological, MRI)","histological: CO histochemistry (DAB, Wong-Riley 1979) and CO immunohistochemistry (anti-CO IgG, indirect immunoperoxidase) on 20-30 µm tangential frozen sections of striate cortex; optical densitometry (Zeiss PI-2 photometer)"
+Method,"As Table 1 (optical densitometry of adjacent CO-histochemically and CO-immunohistochemically stained tangential sections, 25 regions per type per section, normalised within section); percentages computed by the authors from the normalised means."
+Measure type,"CO_relOD_pct_difference (signed percent difference of group means; + puff over interpuff, - light below dark column)"
+Team,Wong-Riley (Medical College of Wisconsin)
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Documentation of the printed percentages; for analysis use Hevner_etal_1990_Table1 (identical information). Exclude from merges if the Table1 item is merged.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-18 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

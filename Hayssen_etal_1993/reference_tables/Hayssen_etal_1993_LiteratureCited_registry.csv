@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hayssen, V., van Tienhoven, A., & van Tienhoven, A. (1993). Asdell's patterns of mammalian reproduction: A compendium of species-specific data. Cornell University Press. ISBN 0-8014-1753-8."
+sequence,
+DOI if different from article or doi Alt,ISBN:9780801417535
+Item number,LiteratureCited
+1st Author,Hayssen
+other author(s),etal
+year,1993
+Publication name,Hayssen_etal_1993
+DOI (or Alt),ISBN%3A9780801417535
+Item name,Hayssen_etal_1993_LiteratureCited
+Item encoded,ISBN%3A9780801417535_LiteratureCited
+DOI URL,
+Item full original title,"Asdell's Patterns of Mammalian Reproduction -- Literature Cited (printed pp. 705-990), one row per reference number"
+"Source format (table, figure, text; legibility notes)","book, OCR text layer; slice Hayssen_etal_1993_21_LiteratureCited.pdf; two-column pages read per column, sequence-constrained entry grammar"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"12814 rows (bare numbers 1-12139 with 3 printed gaps, letter- and subscript-suffixed inserts). Join target of ref_numbers in every Hayssen_etal_1993_<Order> item (split ref_numbers on ';'). Definitions: reference_tables/Hayssen_etal_1993_references_definitions.csv."
+Progress stage,BUILT (R run 2026-10-23; public TSV written by Hayssen_etal_1993_orders.R)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),pdf_by_order/Hayssen_etal_1993_21_LiteratureCited.pdf (frozen slice)
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://www.cornellpress.cornell.edu/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,bibliography
+Taxon,Mammalia (all orders)
+Main Trait(s),"none (reference list: number, authors, year, title, journal/publisher, volume, pages)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,OCR transcription with sequence-constrained parsing; 18 damaged number tokens resolved by position
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),the book's own bibliography
+recommendation,Lookup table for the per-order items; roadmap for primary ingestion
+Human visual check of snapshot,Page images checked for the 3 declared headers and the 18 damaged number tokens (see README 'Reference table')
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",references

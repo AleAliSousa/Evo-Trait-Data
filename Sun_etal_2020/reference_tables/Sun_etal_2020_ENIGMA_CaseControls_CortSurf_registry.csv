@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sun, D., Ching, C. R. K., Lin, A., Forsyth, J. K., Kushan, L., Vajdi, A., Jalbrzikowski, M., Hansen, L., Villalon-Reina, J. E., Qu, X., Jonas, R. K., van Amelsvoort, T., Bakker, G., Kates, W. R., Antshel, K. M., Fremont, W., Campbell, L. E., McCabe, K. L., Daly, E., … Bearden, C. E. (2020). Large-scale mapping of cortical alterations in 22q11.2 deletion syndrome: Convergence with idiopathic psychosis and effects of deletion size. Molecular Psychiatry, 25, 1822–1834. https://doi.org/10.1038/s41380-018-0078-5"
+sequence,
+DOI if different from article or doi Alt,
+Item number,ENIGMA_CaseControls_CortSurf
+1st Author,Sun
+other author(s),etal
+year,2020
+Publication name,Sun_etal_2020
+DOI (or Alt),10.1038%2Fs41380-018-0078-5
+Item name,Sun_etal_2020_ENIGMA_CaseControls_CortSurf
+Item encoded,10.1038%2Fs41380-018-0078-5_ENIGMA_CaseControls_CortSurf
+DOI URL,https://doi.org/10.1038/s41380-018-0078-5
+Item full original title,ENIGMA Toolbox 22q_case-controls_CortSurf.csv
+"Source format (table, figure, text; legibility notes)",table; born-digital; downloaded without transformation
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,Published adjusted group contrast; no new test or spatial null. Generic d_icv header does not define covariates; metric comes from file name and loader.
+Progress stage,Built and checked; master registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://raw.githubusercontent.com/MICA-MNI/ENIGMA/b08974b55243060cbc1fad12c87048037446e8f7/enigmatoolbox/datasets/summary_statistics/22q_case-controls_CortSurf.csv
+Flags pre-addressed,Size covariates and effect metric explicit; source hashes recorded.
+Flags possible,Not a species-level anatomical measurement; do not pool across contrasts.
+Flags active (skips),
+Topic,Human regional cortical size variation in clinical/genetic conditions
+Taxon,Homo sapiens
+Main Trait(s),Regional cortical surface area; cortical thickness; standardized group contrasts
+Other Trait(s),
+"Material type (e.g. histological, MRI)",T1-weighted MRI
+Method,FreeSurfer; ENIGMA QC; Desikan-Killiany atlas
+Measure type,Standardized effect sizes; group comparisons
+Team,ENIGMA
+Collection,Human cortical size conditions
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Sun, D., et al. (2020). Large-scale mapping of cortical alterations in 22q11.2 deletion syndrome: Convergence with idiopathic psychosis and effects of deletion size. Molecular Psychiatry, 25, 1822–1834. https://doi.org/10.1038/s41380-018-0078-5"
+recommendation,Use summary contrasts only; exclude from comparative species-volume/cell-count merges.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,Sun_etal_2020
+Series role,regional group contrast
+"role other than data (metadata, internal check, cross-check)",

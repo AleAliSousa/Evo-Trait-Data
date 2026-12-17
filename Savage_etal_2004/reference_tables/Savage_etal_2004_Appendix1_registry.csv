@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Savage, V. M., Gillooly, J. F., Woodruff, W. H., West, G. B., Allen, A. P., Enquist, B. J., & Brown, J. H. (2004). The predominance of quarter-power scaling in biology. Functional Ecology, 18(2), 257–282. https://doi.org/10.1111/j.0269-8463.2004.00856.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Appendix 1
+1st Author,Savage
+other author(s),etal
+year,2004
+Publication name,Savage_etal_2004
+DOI (or Alt),10.1111%2Fj.0269-8463.2004.00856.x
+Item name,Savage_etal_2004_Appendix1
+Item encoded,10.1111%2Fj.0269-8463.2004.00856.x_Appendix1
+DOI URL,https://doi.org/10.1111/j.0269-8463.2004.00856.x
+Item full original title,Appendix 1. Mammalian basal metabolic rate and body mass data (species averages)
+"Source format (table, figure, text; legibility notes)","journal table (born-digital text layer), 14 pages"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Snapshot extracted from PDF word boxes by Savage_etal_2004_Appendix1_extract_snapshot.R (margin footer removed by glyph height). 1,006 measurement rows, 626 species averages (= Methods count); all 626 averages reproduce from printed rows (mass to 0.05 g, BMR to 0.001 W). 2 proposed errata. Feeds Amniote adult_body_mass_g as ""BC mammals - Savage et al., 2004"" (~3,200 cells)."
+Progress stage,BUILT (R run 2026-10-23; public TSV written; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Errata E001 Cervus elaphus printed under Canidae; E002 Perameles gunnii printed twice (Peramelidae and Peroryctidae)
+Flags active (skips),
+Topic,metabolism / body size
+Taxon,"Mammalia (626 species, 21 orders incl. monotremes, marsupials, bats)"
+Main Trait(s),basal metabolic rate (W); body mass (g)
+Other Trait(s),species averages (geometric means) and per-measurement values
+"Material type (e.g. histological, MRI)",
+Method,"literature compilation (Heusner 1991; Lovegrove 2000, 2003; White & Seymour 2003; others), duplicates removed"
+Measure type,mass (g); power (W)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"White & Seymour 2003 (547 rows), Lovegrove 2000 (171), Heusner 1991 (156), Lovegrove 2003 (67), Hart 1971 (36), McNab 1969 (21), 7 others"
+recommendation,Use is_species_avg_row rows for species-level BMR/mass; one row per measurement otherwise
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

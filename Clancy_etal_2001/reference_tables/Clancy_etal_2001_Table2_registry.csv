@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Clancy, B., Darlington, R. B., & Finlay, B. L. (2001). Translating developmental time across mammalian species. Neuroscience, 105(1), 7-17. https://doi.org/10.1016/s0306-4522(01)00171-3"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Clancy
+other author(s),etal
+year,2001
+Publication name,Clancy_etal_2001
+DOI (or Alt),10.1016%2Fs0306-4522(01)00171-3
+Item name,Clancy_etal_2001_Table2
+Item encoded,10.1016%2Fs0306-4522(01)00171-3_Table2
+DOI URL,https://doi.org/10.1016/s0306-4522(01)00171-3
+Item full original title,Table 2. Translating time across species (rat days to equivalent post-conception / postnatal days in eight other species)
+"Source format (table, figure, text; legibility notes)",table (constructed transcribed snapshot)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Model-derived translation table, not observations; macaque and human have limbic/other/cortex columns; gestation times in headings."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"Mammals (hamster, mouse, rat, rabbit, spiny mouse, ferret, cat, macaque, human)"
+Main Trait(s),cross-species translation of neural developmental time; gestation length
+Other Trait(s),birth stage across species
+"Material type (e.g. histological, MRI)",model predictions
+Method,regression model (Table 1)
+Measure type,developmental timing
+Team,
+Collection,
+Data role (primary/secondary/both),derived
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

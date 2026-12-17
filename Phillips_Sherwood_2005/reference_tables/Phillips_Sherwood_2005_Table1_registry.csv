@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Phillips, K. A., & Sherwood, C. C. (2005). Primary motor cortex asymmetry is correlated with handedness in capuchin monkeys (Cebus apella). Behavioral Neuroscience, 119(6), 1701-1704. https://doi.org/10.1037/0735-7044.119.6.1701"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Phillips
+other author(s),Sherwood
+year,2005
+Publication name,Phillips_Sherwood_2005
+DOI (or Alt),10.1037%2F0735-7044.119.6.1701
+Item name,Phillips_Sherwood_2005_Table1
+Item encoded,10.1037%2F0735-7044.119.6.1701_Table1
+DOI URL,https://doi.org/10.1037/0735-7044.119.6.1701
+Item full original title,"Table 1. Simple Reaching Handedness Index (HI), Tube Task Mean HI, and Asymmetry Quotients (AQ) for Central Sulcus Depth for Each Monkey"
+"Source format (table, figure, text; legibility notes)","table (publisher PDF held in the repo; APA watermark text interleaved in the body text layer, table geometry clean)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Per-individual data for the 7 male Hiram College capuchins (coded CA003, H03, CA9207, H04, CG29, H02, H06): simple reaching HI and z, tube-task mean HI and z, and the asymmetry quotient (AQ) for central sulcus depth from MRI. AQ only -- no per-hemisphere depths are printed. Sign conventions as printed in the table note: negative HI = left-hand preference; positive central-sulcus AQ = right-hemisphere dominance. As printed, the simple-reaching z-scores do not always carry the sign of the simple-reaching HI (e.g. CA003: HI -0.84, z 6.52); captured verbatim, not corrected. The 7 coded animals are the same individuals as 7 of the named animals in Phillips_Sherwood_2007_Table1, identifiable by exact tube-task MHI/z matches (CA003=Vincent, H03=Alou, CA9207=Miro, H04=Shoeless, CG29=Carlos, H02=Sosa, H06=DiMaggio; probable-grade inference from exact value matches, recorded in the item README, codes kept as printed here)."
+Progress stage,"Built 2026-11-23 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot captured programmatically from the publisher PDF held in the repo (pdftotext -bbox geometry) and cross-checked against an independent extraction. Not yet wired into any merge."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23 (publisher PDF capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"Brain asymmetry (central sulcus), handedness"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",MRI
+Method,MRI morphometry (central sulcus depth); coordinated bimanual (tube) task
+Measure type,asymmetry quotient; handedness index
+Team,Phillips
+Collection,"Hiram College capuchin laboratory, Hiram, Ohio"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

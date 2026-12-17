@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hrvoj-Mihic, B., Stimpson, C. D., Cree, M. A., Hillegas, M. E., Wicinski, B., Preuss, T. M., Hof, P. R., Raghanti, M. A., Edler, M. K., Guevara, E. E., Hopkins, W. D., & Sherwood, C. C. (2026). Brain weight across the adult lifespan in great apes. Proceedings of the National Academy of Sciences, 123(41), e2609260123. https://doi.org/10.1073/pnas.2609260123"
+sequence,
+DOI if different from article or doi Alt,
+Item number,SD
+1st Author,HrvojMihic
+other author(s),etal
+year,2026
+Publication name,HrvojMihic_etal_2026
+DOI (or Alt),10.1073%2Fpnas.2609260123
+Item name,HrvojMihic_etal_2026_SD
+Item encoded,10.1073%2Fpnas.2609260123_SD
+DOI URL,https://doi.org/10.1073/pnas.2609260123
+Item full original title,"Dataset S1 (brain weight, sex, age in adult gorillas, orangutans, bonobos, chimpanzees) and Dataset S2 (chimpanzees aged 15+, with body weight) -- combined as one per-individual item"
+"Source format (table, figure, text; legibility notes)","digital-native (journal supplementary data, 2 files: sd01 + sd02)"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"sd02 (chimpanzee 15+) is a verified full subset of sd01 chimpanzee codes (146/146 F, 130/130 M); joined as an extra column, not double-counted."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,brain weight; life-history; aging
+Taxon,Gorilla gorilla; Pongo pygmaeus; Pan paniscus; Pan troglodytes
+Main Trait(s),"brain weight (individual-level, across adult lifespan)"
+Other Trait(s),body weight (chimpanzee 15+ subset only); sex; age
+"Material type (e.g. histological, MRI)",postmortem brain weight
+Method,necropsy weighing
+Measure type,mass
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

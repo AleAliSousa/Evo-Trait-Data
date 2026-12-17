@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jacobs, B., Harland, T., Kennedy, D., Schall, M., Wicinski, B., Butti, C., Hof, P. R., Sherwood, C. C., & Manger, P. R. (2015). The neocortex of cetartiodactyls. II. Neuronal morphology of the visual and motor cortices in the giraffe (Giraffa camelopardalis). Brain Struct Funct, 220(5), 2851-2872. https://doi.org/10.1007/s00429-014-0830-9"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Jacobs
+other author(s),etal
+year,2015
+Publication name,Jacobs_etal_2015
+DOI (or Alt),10.1007%2Fs00429-014-0830-9
+Item name,Jacobs_etal_2015_Table1
+Item encoded,10.1007%2Fs00429-014-0830-9_Table1
+DOI URL,https://doi.org/10.1007/s00429-014-0830-9
+Item full original title,"Table 1 Laminar and cortical thickness (in lm, mean ± SD) in giraffe cortex"
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

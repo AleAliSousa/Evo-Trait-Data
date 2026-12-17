@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Norbury, G. L., Norbury, D. C., & Heyward, R. P. (1998). Space use and denning behaviour of wild ferrets (Mustela furo) and cats (Felis catus). New Zealand Journal of Ecology, 22(2), 149–159. https://newzealandecology.org/nzje/2045"
+sequence,
+DOI if different from article or doi Alt,NZJEcol:22:149-159
+Item number,Den Summary
+1st Author,Norbury
+other author(s),etal
+year,1998
+Publication name,Norbury_etal_1998
+DOI (or Alt),NZJEcol%3A22%3A149-159
+Item name,Norbury_etal_1998_DenSummary
+Item encoded,NZJEcol%3A22%3A149-159_DenSummary
+DOI URL,
+Item full original title,
+"Source format (table, figure, text; legibility notes)",derived row: mean den occupancy from the Den Census snapshot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Registry row added 2026-11-09 (Copilot) for an item built earlier without one. No DOI: alt code NZJEcol:22:149-159 in column C.
+Progress stage,"Built 2026-10-23/31 by an AI session (snapshot, R, CSV, definitions, README; app label via __merging_supplementary path mapping). Registry row added 2026-11-09; public TSV written 2026-11-09 by a Python mirror of the R (R NOT RUN) - rerun the item R to confirm."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Norbury_etal_1998_DenCensus_snapshot.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://newzealandecology.org/nzje/2045
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mustela furo
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

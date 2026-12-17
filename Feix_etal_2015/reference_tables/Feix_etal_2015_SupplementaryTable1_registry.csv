@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Feix, T., Kivell, T. L., Pouydebat, E., & Dollar, A. M. (2015). Estimating thumb–index finger precision grip and manipulation potential in extant and fossil primates. Journal of the Royal Society Interface, 12(106), 20150176. https://doi.org/10.1098/rsif.2015.0176"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table 1
+1st Author,Feix
+other author(s),etal
+year,2015
+Publication name,Feix_etal_2015
+DOI (or Alt),10.1098%2Frsif.2015.0176
+Item name,Feix_etal_2015_SupplementaryTable1
+Item encoded,10.1098%2Frsif.2015.0176_SupplementaryTable1
+DOI URL,https://doi.org/10.1098/rsif.2015.0176
+Item full original title,Supplementary Table 1. Position of the peak workspace and object size for the full comparative sample.
+"Source format (table, figure, text; legibility notes)",table; open author PDF supplement; text-layer capture checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"45 modeled taxon rows; seven fossil rows include four paired Pan/Human ROM model variants, not independent individuals. N differs from raw Table S2 specimen counts."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.eng.yale.edu/grablab/pubs/Feix_Interface2015.pdf
+Flags pre-addressed,Printed historical and misspelled labels retained; fossil model variants flagged.
+Flags possible,Avoid pooling modeled output with raw Table S2 or secondary Liu/Baker reuse.
+Flags active (skips),
+Topic,Hand morphology and dexterity
+Taxon,Primates and fossil hominins
+Main Trait(s),Peak workspace and object size model outputs
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Hand bone measurements and kinematic models
+Method,Thumb–index kinematic modeling
+Measure type,Relative scale; object radius mm
+Team,Feix
+Collection,General
+Data role (primary/secondary/both),primary modeled output
+Source (if secondary),
+recommendation,P1 J01 modeled table complete
+Human visual check of snapshot,Pending human RA; AI checked author PDF supplement 2026-11-23
+Data series,Thumb and index workspace
+Series role,taxon model summary and fossil variant
+"role other than data (metadata, internal check, cross-check)",

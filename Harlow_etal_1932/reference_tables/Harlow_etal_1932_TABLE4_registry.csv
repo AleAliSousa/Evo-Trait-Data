@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Harlow, H. F., Uehling, H., & Maslow, A. H. (1932). Comparative behavior of primates. I. Delayed reaction tests on primates from the lemur to the orang-outan. J Comp Psychol, 13(3), 313-343. https://doi.org/10.1037/h0073864"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 4
+1st Author,Harlow
+other author(s),etal
+year,1932
+Publication name,Harlow_etal_1932
+DOI (or Alt),10.1037%2Fh0073864
+Item name,Harlow_etal_1932_TABLE4
+Item encoded,10.1037%2Fh0073864_TABLE4
+DOI URL,https://doi.org/10.1037/h0073864
+Item full original title,TABLE 4 Effect of previous responses
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

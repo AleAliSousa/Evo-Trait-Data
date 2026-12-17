@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Rivara, C.-B., Sherwood, C. C., Bouras, C., & Hof, P. R. (2003). Stereologic characterization and spatial distribution patterns of Betz cells in the human primary motor cortex. Anatomical Record Part A, 270A(2), 137–151. https://doi.org/10.1002/ar.a.10015"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Rivara
+other author(s),etal
+year,2003
+Publication name,Rivara_etal_2003
+DOI (or Alt),10.1002%2Far.a.10015
+Item name,Rivara_etal_2003_TABLE1
+Item encoded,10.1002%2Far.a.10015_TABLE1
+DOI URL,https://doi.org/10.1002/ar.a.10015
+Item full original title,TABLE 1. Betz cell and pyramidal cell numbers and volumes
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Candidate A06 (P1; M1 output: corticospinal & pyramidal tract; region: M1) from 'Evo-M1 primary-data candidates (Sep 2026).xlsx'. Gap it fills: The human row behind Jacobs et al. 2018 — already noted as missing in your roadmap. Holdings: Not held. Already appears: Quoted only in the Jacobs et al. 2018 notes (human Betz count 125,290; ~10% of layer Vb; 86,685 µm³ soma), which mark it absent. Flagged in your roadmap. Sequenced-species overlap: Homo sapiens. EndNote: not in library (checked 2026-09-30). Item number is PROVISIONAL (paper not read) - set to the printed table/figure on build."
+Progress stage,built and R-validated; human visual check and scientific HOLD pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); not yet built.
+Flags possible,"Jacobs 2018 human values may derive from it: resolve, never average."
+Flags active (skips),
+Topic,corticospinal tract
+Taxon,6 neurologically normal elderly humans.
+Main Trait(s),"M1 (area 4): Betz & layer Vb pyramidal cell number, soma volume, spatial distribution"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,stereology (optical fractionator; nucleator)
+Measure type,cell count; soma volume
+Team,Hof/Sherwood
+Collection,Hof
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Priority 1. Access: Subscription (Wiley). Suggested home: __merging_cellcounts (regional M1); __merging_cell_morphology. Registry/roadmap status at scouting: Not registered — flagged in your roadmap.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

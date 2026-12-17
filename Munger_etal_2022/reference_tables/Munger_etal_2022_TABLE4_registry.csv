@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Munger, E. L., Edler, M. K., Hopkins, W. D., Hof, P. R., Sherwood, C. C., & Raghanti, M. A. (2022). Comparative analysis of astrocytes in the prefrontal cortex of primates: Insights into the evolution of human brain energetics. J Comp Neurol. https://doi.org/10.1002/cne.25387"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 4
+1st Author,Munger
+other author(s),etal
+year,2022
+Publication name,Munger_etal_2022
+DOI (or Alt),10.1002%2Fcne.25387
+Item name,Munger_etal_2022_TABLE4
+Item encoded,10.1002%2Fcne.25387_TABLE4
+DOI URL,https://doi.org/10.1002/cne.25387
+Item full original title,TABLE 4 Descriptive statistics for all variables with the mean and standard deviation for each species
+"Source format (table, figure, text; legibility notes)",table (born-digital; clear text layer)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"48 cells = 12 variables x 4 species, printed mean ± SD (n); Brodmann area 9 layer I and adjacent white matter (GLUT1 in grey matter). n = 6, 6, 7, 6 (chimpanzee EAAT2 rows: 4)."
+Progress stage,"Built 2026-11-04 (AI assistant): R extracting the PDF text layer to a frozen snapshot (owner decision revised 2026-11-04), long analysis CSV, public TSV, definitions, README. Confirmed by the owner's R run on 2026-11-04. App: source-table browser; 7 labels in Cell counts (histology) and 5 in Supplementary sources."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-04
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Two PDF readers agree (0 mismatches in 144 values). Wrapped labels and the two-line GLUT1 cells are joined by the script; the printed cell is kept in value_printed.
+Flags possible,"Discussion p. 12 gives chimpanzee WM glia density 287,469/mm3; Table 4 prints 267,012 (table kept). Humans 120,833 vs 120,832. GLUT1-ir vessel volume printed in mm3 but values are ~1e8: unit doubtful, kept, not converted. GFAPv/Gv rows are means of per-animal ratios."
+Flags active (skips),
+Topic,glia and astrocyte density; astrocyte soma volume; glucose transport (prefrontal area 9)
+Taxon,"Primates: Macaca nemestrina, Papio anubis, Pan troglodytes, Homo sapiens"
+Main Trait(s),"total glia density; GFAP-ir astrocyte density, GFAPv/Gv ratio and soma volume (layer I, WM)"
+Other Trait(s),EAAT2-ir astrocyte density and soma volume (WM); GLUT1-ir vessel volume and area fraction
+"Material type (e.g. histological, MRI)","histological sections (Nissl; GFAP, EAAT2, GLUT1 immunohistochemistry)"
+Method,"stereology: optical fractionator, nucleator, area fraction fractionator (StereoInvestigator)"
+Measure type,"Density.N_mm3; Vol.um3; ratio; pct.area; Vol.as_printed (mean, SD, n)"
+Team,Raghanti/Sherwood/Hof
+Collection,Washington National Primate Research Center (macaques); Southwest National Primate Research Center (baboons); National Chimpanzee Brain Resource (chimpanzees); NIH NeuroBioBank (humans)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Species means of the TABLE 1 individuals. Area 9, not M1. Interim app route: __merging_supplementary; long-term owners __merging_cell_morphology (soma volume) and a regional cell-count product (densities)."
+Human visual check of snapshot,Pending human RA; AI compared extracted snapshot with page renders on 2026-11-04
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

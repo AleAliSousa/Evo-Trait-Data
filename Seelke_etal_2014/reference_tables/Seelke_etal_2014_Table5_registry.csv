@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Seelke, A. M. H., Dooley, J. C., & Krubitzer, L. A. (2014). The cellular composition of the marsupial neocortex. Journal of Comparative Neurology, 522(10), 2286-2298. https://doi.org/10.1002/cne.23534"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 5
+1st Author,Seelke
+other author(s),etal
+year,2014
+Publication name,Seelke_etal_2014
+DOI (or Alt),10.1002%2Fcne.23534
+Item name,Seelke_etal_2014_Table5
+Item encoded,10.1002%2Fcne.23534_Table5
+DOI URL,https://doi.org/10.1002/cne.23534
+Item full original title,Table 5. Cellular Density
+"Source format (table, figure, text; legibility notes)",table (constructed transcribed snapshot)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Group means (n=5) of cell / neuron / non-neuron densities per g of cortex region. Isotropic fractionator. Lewitus 2014 ref 61.
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Monodelphis domestica (short-tailed opossum)
+Main Trait(s),"cell, neuron and non-neuron density per g"
+Other Trait(s),cortical region
+"Material type (e.g. histological, MRI)","fixed brain tissue (paraformaldehyde-perfused), dissociated nuclei"
+Method,isotropic fractionator (DAPI nuclei count + NeuN flow cytometry)
+Measure type,C.p.g; N.p.g; O.p.g
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

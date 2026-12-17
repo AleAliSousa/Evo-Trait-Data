@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wong-Riley, M., & Carroll, E. W. (1984). Effect of impulse blockage on cytochrome oxidase activity in monkey visual system. Nature, 307, 262–264. https://doi.org/10.1038/307262a0"
+sequence,
+DOI if different from article or doi Alt,
+Item number,PuffDimensions
+1st Author,WongRiley
+other author(s),Carroll
+year,1984
+Publication name,WongRiley_Carroll_1984
+DOI (or Alt),10.1038%2F307262a0
+Item name,WongRiley_Carroll_1984_PuffDimensions
+Item encoded,10.1038%2F307262a0_PuffDimensions
+DOI URL,https://doi.org/10.1038/307262a0
+Item full original title,Normal supragranular puff dimensions
+"Source format (table, figure, text; legibility notes)","Text, results passages with printed observations"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"The two dimensions describe the same normal puffs; printed order is preserved. The text does not assign anatomical axes, species-specific values or a denominator. Controls included M. mulatta and M. fascicularis. Spacing and treated tissue are outside this extract."
+Progress stage,Built; source-page transcription checked by assistant
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Striate cortical puff dimensions
+Taxon,macaque
+Main Trait(s),Striate cortical puff dimensions
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Cytochrome oxidase histochemistry in tangential sections of normal macaque striate cortex
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

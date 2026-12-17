@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mesulam, M. M., Van Hoesen, G. W., Pandya, D. N., & Geschwind, N. (1977). Limbic and sensory connections of the inferior parietal lobule (area PG) in the rhesus monkey: a study with a new method for horseradish peroxidase histochemistry. Brain Res 136, 393–414. https://doi.org/10.1016/0006-8993(77)90066-X"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Connectivity
+1st Author,Mesulam
+other author(s),etal
+year,1977
+Publication name,Mesulam_etal_1977
+DOI (or Alt),10.1016%2F0006-8993(77)90066-X
+Item name,Mesulam_etal_1977_Connectivity
+Item encoded,10.1016%2F0006-8993(77)90066-X_Connectivity
+DOI URL,https://doi.org/10.1016/0006-8993(77)90066-X
+Item full original title,Cortical connectivity observations
+"Source format (table, figure, text; legibility notes)","Text. Qualitative anatomy in source passages, with supporting tables or section maps where identified"
+"Source filetype (pdf, xlsx, csv…)",pdf / html
+N.B.,Retrogradely labelled cells projecting to area PG in the original macaque series.
+Progress stage,Source comparison completed at documented scope; see primary records and citation audit
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://doi.org/10.1016/0006-8993(77)90066-X
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Primate cerebral cortex
+Taxon,Macaca mulatta
+Main Trait(s),Interareal anatomical connectivity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Methods, cases and anatomical labels in the source records"
+Measure type,"Directed projection, laminar distribution or evidence of presence"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

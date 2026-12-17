@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Holliday, M. A., Potter, D., Jarrah, A., & Bearg, S. (1967). The relation of metabolic rate to body weight and organ size. Pediatric Research, 1(3), 185-195. https://doi.org/10.1203/00006450-196705000-00005"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table III
+1st Author,Holliday
+other author(s),etal
+year,1967
+Publication name,Holliday_etal_1967
+DOI (or Alt),10.1203%2F00006450-196705000-00005
+Item name,Holliday_etal_1967_TableIII
+Item encoded,10.1203%2F00006450-196705000-00005_TableIII
+DOI URL,https://doi.org/10.1203/00006450-196705000-00005
+Item full original title,"Table III. Relation of organ weight to body weight in 9 species (Data from BRODY [8]), p. 191."
+"Source format (table, figure, text; legibility notes)","Printed table in a scanned journal reprint with NO text layer. Hand transcription (method 5) by an AI assistant (Claude) on 2026-11-03 from 200-dpi renders of PDF page 7, typed into `Holliday_etal_1967_extract_snapshot.R` (freezes; refuses to overwrite); re-read against the earlier working transcription (no difference)."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-03: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README, references, errata. validate_dataset_item(): see README. Awaiting: owner registry paste; human visual check; owner sign-off on the appended _keys/General rows."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-03
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks: 14 pass, 4 mismatch, 0 not evaluable of 18. Snapshot frozen BEFORE comparison with the working transcriptions / compilations."
+Flags possible,"Errata Holliday_etal_1967-E004..E007 (proposed): Hog total 3890 vs 3870; ratio row Dog 9.44, Guinea pig 6.25, Rat 8.16 differ from recomputed."
+Flags active (skips),
+Topic,brain energetics; whole-body and organ energy partition (classic compilation)
+Taxon,"Dog, guinea pig, hog, horse, human, monkey, rat, sheep, steer (common names; Monkey and Rat unresolved)"
+Main Trait(s),"organ weights (brain, heart, kidneys, liver, lung; g), body weight, organ-to-body ratio"
+Other Trait(s),"brain weight (mg), body mass (g)"
+"Material type (e.g. histological, MRI)",Brody (1945) reference-animal values (secondary)
+Method,Compiled from literature; printed values; derived sums/ratios
+Measure type,species reference values (9 rows)
+Team,Holliday / Potter / Jarrah / Bearg (UCSF)
+Collection,not applicable (secondary compilation)
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Caption: Data from Brody [8] (Bioenergetics and growth, 1945) for the whole table."
+recommendation,Organ-weight table only (no metabolic rate); Secondary compilation: do NOT merge into __merging_cerebral_metabolic_rate as a primary. Use only to compare compilation shares (brain % of body O2/energy) and as a roadmap to the cited primaries.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

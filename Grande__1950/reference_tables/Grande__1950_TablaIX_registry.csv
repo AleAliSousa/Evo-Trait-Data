@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Grande, F. (1950). El consumo de oxígeno del cerebro. Revista Clínica Española, 39(1), 1-17."
+sequence,
+DOI if different from article or doi Alt,RevClinEsp:39:1-17
+Item number,Tabla IX
+1st Author,Grande
+other author(s),
+year,1950
+Publication name,Grande__1950
+DOI (or Alt),RevClinEsp%3A39%3A1-17
+Item name,Grande__1950_TablaIX
+Item encoded,RevClinEsp%3A39%3A1-17_TablaIX
+DOI URL,
+Item full original title,TABLA IX. Metabolismo de distintos órganos humanos (expresado en consumo de oxígeno).
+"Source format (table, figure, text; legibility notes)","Printed table in a 1950 scanned journal (OCR text layer unusable). Hand transcription (method 5) by an AI assistant (Claude) on 2026-11-03, verbatim block in Grande__1950_extract_snapshot.R (freezes; refuses to overwrite). Heading BMR digit smudged, recorded '2?0'."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-03: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, references, README, errata. validate_dataset_item(): see README/report; registry_row pending this paste. Awaiting: human visual check; adoption of Grande__1950_species_key_proposed.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-03
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),none (print only; PDF kept in the item folder)
+Flags pre-addressed,"Table checks: 16 pass, 3 mismatch, 1 not evaluable of 20 (muscle and heart % body weight; brain Fick 3.40 vs 3.30; errata E002-E004)."
+Flags possible,"BMR in the heading is smudged ('2?0'); recorded as printed, 250 used only in checks."
+Flags active (skips),
+Topic,brain energetics; brain share of whole-body oxygen consumption
+Taxon,Homo sapiens (organ partition of an adult human; heart from dog data)
+Main Trait(s),organ O2 consumption per 100 g and total; organ share of basal O2 uptake (brain 19 %)
+Other Trait(s),organ blood flow; arterio-venous O2 difference; % of body weight
+"Material type (e.g. histological, MRI)",literature compilation (no new material)
+Method,literature compilation (brain Kety & Schmidt 1948; kidney Bradley & Helperin 1948; liver Myers 1947; muscle Asmussen et al. 1939; heart dog data of Goodale et al.)
+Measure type,MR.umol_O2_100g_min; MR.umol_O2_min; pct.BMR; pct.body_mass
+Team,Grande (Madrid)
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Footnotes under the table: Kety & Schmidt 1948 (brain), Bradley & Helperin 1948 (kidney), Myers 1947 (liver), Asmussen, Christensen & Nielsen 1939 (muscle), Goodale et al. (heart; footnote 1948, bibliography 1949)."
+recommendation,Do not merge; ingest the named primaries. Use the brain row only as a record of Grande's 19 % brain share of BMR (printed 19; recomputes 18.4 from 46/250).
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) transcribed and re-read every cell against zoomed page images on 2026-11-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

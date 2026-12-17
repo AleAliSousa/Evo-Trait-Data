@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Morelli, A. M., Saada, A., & Scholkmann, F. (2025). Myelin: A possible proton capacitor for energy storage during sleep and energy supply during wakefulness. Progress in Biophysics and Molecular Biology, 196, 91-101. https://doi.org/10.1016/j.pbiomolbio.2025.03.001"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 5
+1st Author,Morelli
+other author(s),etal
+year,2025
+Publication name,Morelli_etal_2025
+DOI (or Alt),10.1016%2Fj.pbiomolbio.2025.03.001
+Item name,Morelli_etal_2025_Figure5
+Item encoded,10.1016%2Fj.pbiomolbio.2025.03.001_Figure5
+DOI URL,https://doi.org/10.1016/j.pbiomolbio.2025.03.001
+Item full original title,Fig. 5.Allometric scaling between white matter volume and sleep time.
+"Source format (table, figure, text; legibility notes)",figure annotations (born-digital; constructed snapshot of printed labels)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"9 of 23 plotted mammals carry printed annotations 'WMV: ~n mm3 / ST: n%' (Bat, Mouse, Rat, Pig, Hedgehog, Human, Dolphin, Elephant, Horse); only these were transcribed. 14 unlabelled points not digitised (no species identity printed). Figure prints r = 0.5561, text r = 0.5562."
+Progress stage,Built; registry row exists - update descriptive columns
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Common names only: Mouse/Rat -> genus; Hedgehog/Dolphin/Elephant -> species unspecified; Bat -> Noctilio leporinus by WMV value match to Zhang & Sejnowski 2000.
+Flags possible,Secondary compilation; sources listed for all points without per-animal attribution; Chudler table cited but not in bibliography; legend misspells Zhang as 'Thang'.
+Flags active (skips),
+Topic,sleep; white matter; allometry
+Taxon,Mammalia
+Main Trait(s),Total sleep time (% of 24 h)
+Other Trait(s),cerebral white matter volume
+"Material type (e.g. histological, MRI)",compiled (literature)
+Method,compilation from literature (Chudler sleep table; Zhang & Sejnowski 2000; Mota et al. 2019)
+Measure type,volume; percentage of day
+Team,Morelli/Saada/Scholkmann
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Zhang & Sejnowski 2000; Mota et al. 2019; Chudler (web table) after Aserinsky 1999, Campbell & Tobler 1984, Gravett et al. 2017, Kryger et al. 1989, Siegel 2022, Tobler 1989"
+recommendation,"Do not merge as primary; ingest the cited sources (Zhang_Sejnowski_2000, Siegel__2022 are in the repo)."
+Human visual check of snapshot,AI-assisted transcription verified against 400-dpi figure render (28102026); human visual check pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

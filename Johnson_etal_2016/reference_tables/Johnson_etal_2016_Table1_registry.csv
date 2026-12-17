@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Johnson, C. B., Schall, M., Tennison, M. E., Garcia, M. E., Shea-Shumsky, N. B., Raghanti, M. A., Lewandowski, A. H., Bertelsen, M. F., Waller, L. C., Walsh, T., Roberts, J. F., Hof, P. R., Sherwood, C. C., Manger, P. R., & Jacobs, B. (2016). Neocortical neuronal morphology in the Siberian tiger (Panthera tigris altaica) and the clouded leopard (Neofelis nebulosa). Journal of Comparative Neurology, 524, 3641–3665. https://doi.org/10.1002/cne.24022"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Johnson
+other author(s),etal
+year,2016
+Publication name,Johnson_etal_2016
+DOI (or Alt),10.1002%2Fcne.24022
+Item name,Johnson_etal_2016_Table1
+Item encoded,10.1002%2Fcne.24022_Table1
+DOI URL,https://doi.org/10.1002/cne.24022
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://www.coloradocollege.edu/dotAsset/17493d76-5085-4a01-a757-d992278a9eaf.pdf
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,cortical layers
+Taxon,Felidae
+Main Trait(s),cortical-layer thickness
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,volumetry
+Measure type,absolute cortical-layer thickness
+Team,Jacobs
+Collection,Jacobs
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

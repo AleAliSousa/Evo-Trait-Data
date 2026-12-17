@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kelly, J. B., Kavanagh, G. L., & Dalton, J. C. H. (1986). Hearing in the ferret (Mustela putorius): Thresholds for pure tone detection. Hear Res, 24(3), 269-275. https://doi.org/10.1016/0378-5955(86)90025-0"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Kelly
+other author(s),etal
+year,1986
+Publication name,Kelly_etal_1986
+DOI (or Alt),10.1016%2F0378-5955(86)90025-0
+Item name,Kelly_etal_1986_ResultsText
+Item encoded,10.1016%2F0378-5955(86)90025-0_ResultsText
+DOI URL,https://doi.org/10.1016/0378-5955(86)90025-0
+Item full original title,Ferret (Mustela putorius) 60-dB hearing range and best-sensitivity region (2 subjects)
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Registry row added 2026-09-27. Built same day; TSV upload pending (connector timeout, retry later)."
+Progress stage,BUILT (TSV upload pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

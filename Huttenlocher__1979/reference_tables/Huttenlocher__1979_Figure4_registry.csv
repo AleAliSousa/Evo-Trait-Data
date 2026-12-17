@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Huttenlocher, P. R. (1979). Synaptic density in human frontal cortex: Developmental changes and effects of aging. Brain Research, 163(2), 195–205. https://doi.org/10.1016/0006-8993(79)90349-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 4
+1st Author,Huttenlocher
+other author(s),
+year,1979
+Publication name,Huttenlocher__1979
+DOI (or Alt),10.1016%2F0006-8993(79)90349-4
+Item name,Huttenlocher__1979_Figure4
+Item encoded,10.1016%2F0006-8993(79)90349-4_Figure4
+DOI URL,https://doi.org/10.1016/0006-8993(79)90349-4
+Item full original title,Figure 4. Neuronal density in layer 3 of middle frontal gyrus as a function of age
+"Source format (table, figure, text; legibility notes)",figure; scatterplot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Open circles are present-study data; closed circles are values from Schade and van Groenigen. Confidence limits are ±1 SD. Keep the two source series distinct.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Marker-source distinction stated in caption
+Flags possible,Mixed provenance within one figure; values derived from another publication must retain separate source attribution
+Flags active (skips),
+Topic,human cortical development; neuronal density
+Taxon,Homo sapiens
+Main Trait(s),neuronal density in layer 3 middle frontal gyrus
+Other Trait(s),age trajectory
+"Material type (e.g. histological, MRI)",postmortem histology
+Method,7-µm paraffin sections; hematoxylin and eosin or toluidine blue; Abercrombie correction
+Measure type,neurons/mm3 by age
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Schade & van Groenigen 1961 for closed-circle series
+recommendation,Optional separate item. Extract present-study and prior-study markers into separate source-labelled series.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

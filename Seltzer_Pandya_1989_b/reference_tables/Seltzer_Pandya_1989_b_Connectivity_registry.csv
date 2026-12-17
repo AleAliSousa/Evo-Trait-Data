@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Seltzer, B., & Pandya, D. N. (1989). Intrinsic connections and architectonics of the superior temporal sulcus in the rhesus monkey. The Journal of comparative neurology, 290, 451-471. https://doi.org/10.1002/cne.902900402"
+sequence,b
+DOI if different from article or doi Alt,
+Item number,Connectivity
+1st Author,Seltzer
+other author(s),Pandya
+year,1989
+Publication name,Seltzer_Pandya_1989_b
+DOI (or Alt),10.1002%2Fcne.902900402
+Item name,Seltzer_Pandya_1989_b_Connectivity
+Item encoded,10.1002%2Fcne.902900402_Connectivity
+DOI URL,https://doi.org/10.1002/cne.902900402
+Item full original title,Cortical connectivity observations
+"Source format (table, figure, text; legibility notes)","Text. Qualitative anatomy in source passages, with supporting tables or section maps where identified"
+"Source filetype (pdf, xlsx, csv…)",pdf / html
+N.B.,Laminar origins and endings of reciprocal connections between successive rostrocaudal sectors of upper-bank TPO.
+Progress stage,Source comparison completed at documented scope; see primary records and citation audit
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://doi.org/10.1002/cne.902900402
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Primate cerebral cortex
+Taxon,Macaca mulatta
+Main Trait(s),Interareal anatomical connectivity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Methods, cases and anatomical labels in the source records"
+Measure type,"Directed projection, laminar distribution or evidence of presence"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

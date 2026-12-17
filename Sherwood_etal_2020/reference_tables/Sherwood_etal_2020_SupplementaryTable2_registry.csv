@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sherwood, C. C., Miller, S. B., Karl, M., Stimpson, C. D., Phillips, K. A., Jacobs, B., Hof, P. R., Raghanti, M. A., & Smaers, J. B. (2020). Invariant synapse density and neuronal connectivity scaling in primate neocortical evolution. Cerebral Cortex, 30(10), 5604-5615. https://doi.org/10.1093/cercor/bhaa149"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table 2
+1st Author,Sherwood
+other author(s),etal
+year,2020
+Publication name,Sherwood_etal_2020
+DOI (or Alt),10.1093%2Fcercor%2Fbhaa149
+Item name,Sherwood_etal_2020_SupplementaryTable2
+Item encoded,10.1093%2Fcercor%2Fbhaa149_SupplementaryTable2
+DOI URL,https://doi.org/10.1093/cercor/bhaa149
+Item full original title,
+"Source format (table, figure, text; legibility notes)","Publisher supplementary workbook suppl_table_2_bhaa149.xlsx, copy-renamed untouched as the frozen snapshot."
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,Species means; 25 rows.
+Progress stage,"Built (assistant); snapshot, R, CSV and definitions on disk. Public TSV pending this registry row. No human visual sign-off."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Species means, including for the two species with two sampled individuals - NOT additional individual specimens, and not added to the specimen crosswalk. The four synapses-per-neuron columns are formulas in the publisher workbook; the build uses their saved values and checks each against synapse density / neuron density. Underscored species names retained in species_as_published."
+Flags possible,"Probable specimen reuse with Karl et al. 2024 (lemur, squirrel monkey, chimpanzee matched on species, sex, age and hemisphere; no shared accession) - see Sherwood2020_Karl2024_specimen_comparison.csv. Do not count the two papers as independent biological replicates. Sherwood reports volumetric densities (counts/mm3), Karl areal densities (counts/mm2); the two cannot be differenced."
+Flags active (skips),
+Topic,synapse density; neuronal connectivity
+Taxon,25 primate species
+Main Trait(s),brain mass (g); synapse density; neuron density; synapses per neuron
+Other Trait(s),
+"Material type (e.g. histological, MRI)","histological (immersion-fixed, electron microscopy)"
+Method,electron microscopy; stereology
+Measure type,g; count/mm^3; dimensionless
+Team,Sherwood
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

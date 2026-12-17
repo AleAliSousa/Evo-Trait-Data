@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bjugn, R., & Gundersen, H. J. G. (1993). Estimate of the total number of neurons and glial and endothelial cells in the rat spinal cord by means of the optical disector. Journal of Comparative Neurology, 328(3), 406–414. https://doi.org/10.1002/cne.903280307"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 6
+1st Author,Bjugn
+other author(s),Gundersen
+year,1993
+Publication name,Bjugn_Gundersen_1993
+DOI (or Alt),10.1002%2Fcne.903280307
+Item name,Bjugn_Gundersen_1993_Table6
+Item encoded,10.1002%2Fcne.903280307_Table6
+DOI URL,https://doi.org/10.1002/cne.903280307
+Item full original title,"Volumes of ventral horns, middle portion and dorsal horns with corresponding numbers of cells"
+"Source format (table, figure, text; legibility notes)",table; local exact PDF; manual transcription checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"One rat (animal 1), only through mid-lumbar segments; category 1/2 neuron percentages retained."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Source text, units and summary/individual distinction retained."
+Flags possible,Check specimen and source overlap before downstream merge.
+Flags active (skips),
+Topic,Spinal-cord cell counts
+Taxon,Rattus norvegicus
+Main Trait(s),Gray-matter compartment cell counts and neuron classes
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Histological spinal-cord sections
+Method,Optical disector stereology
+Measure type,Volume (mm3); cells (10^6); percent
+Team,Bjugn
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,P1 F01 animal 1 partial-cord compartments
+Human visual check of snapshot,Pending human RA; AI checked source PDF table 2026-11-24
+Data series,white/gray and spinal region
+Series role,source table rows; source summary separated
+"role other than data (metadata, internal check, cross-check)",

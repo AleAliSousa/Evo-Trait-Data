@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heesy, C. P. (2004). On the relationship between orbit orientation and binocular visual field overlap in mammals. The Anatomical Record Part A, 281A, 1104-1110. https://doi.org/10.1002/ar.a.20116"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Heesy
+other author(s),
+year,2004
+Publication name,Heesy__2004
+DOI (or Alt),10.1002%2Far.a.20116
+Item name,Heesy__2004_Table1
+Item encoded,10.1002%2Far.a.20116_Table1
+DOI URL,https://doi.org/10.1002/ar.a.20116
+Item full original title,Table 1. Orbit convergence and binocular visual field overlap
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Orbit convergence primary (Heesy morphometrics); visual-field values secondary, compiled from cited sources — lookup in Heesy__2004_References.csv"
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory vision
+Taxon,Mammals
+Main Trait(s),orbit convergence; binocular visual field overlap
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,3D cranial landmark morphometrics plus literature compilation
+Measure type,angle (degrees)
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

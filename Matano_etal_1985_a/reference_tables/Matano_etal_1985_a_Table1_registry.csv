@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Matano, S., Baron, G., Stephan, H., & Frahm, H. D. (1985). Volume comparisons in the cerebellar complex of primates. II. Cerebellar nuclei. Folia Primatol (Basel), 44(3-4), 182-203. https://doi.org/10.1159/000156212"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Matano
+other author(s),etal
+year,1985
+Publication name,Matano_etal_1985_a
+DOI (or Alt),10.1159%2F000156212
+Item name,Matano_etal_1985_a_Table1
+Item encoded,10.1159%2F000156212_Table1
+DOI URL,https://doi.org/10.1159/000156212
+Item full original title,"Table I. Body weights (BoW); volumes of total cerebellar nuclei (TCN), of medial (MCN), interpositus (ICN), and lateral (LCN) cerebellar nuclei; [Snapshot: body-weight and the four nuclear volume columns only; the size-index/ratio/percentage columns are derived and recomputed downstream.]"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"Insectivora, Scandentia & Primates"
+Main Trait(s),cerebellar nuclei volume
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -76,3 +76,11 @@
 # Source-audit HTTP bodies and archived native HTML are hashed as downloaded.
 /_audits/figure_snapshot_2026-12/reference_sources/**/*.response -text whitespace=cr-at-eol
 /_audits/figure_snapshot_2026-12/reference_sources/heffner_wayback_2005/*.html -text whitespace=cr-at-eol
+
+# step 52 (17 December 2026): the registry is held in per-item records (plain text, LF line ends on every checkout).
+# __ReadMe.xlsx and __ReadMeAddON.xlsx are generated views (_tools/registry/assemble_registry.py) and stay binary.
+*_registry.csv text eol=lf
+/_SOURCE_DISPOSITION/registry_source_disposition.csv text eol=lf
+/_tools/registry/legacy_name_rule_exceptions.csv text eol=lf
+/__ReadMe.xlsx binary
+/__ReadMeAddON.xlsx binary

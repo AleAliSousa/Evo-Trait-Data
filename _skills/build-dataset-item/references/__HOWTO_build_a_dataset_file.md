@@ -65,7 +65,7 @@ the curator's judgement and the shape of the source table.
           if the download is paywalled or otherwise not publicly retrievable, use form (a). Give the
           URL in the README, and in the registry's `Source URL (if not DOI URL)` when it is not the
           DOI URL;
-       2. **the digital-native filename is listed in `__ReadMe.xlsx`** (Sheet1,
+       2. **the digital-native filename is listed in the item's registry record** (field
           `Snapshot filename (only if not <Item name>_snapshot)`);
        3. **the item's `<Item>.R` reads that exact file** (2 and 3 as in Burger SD1:
           `gyz043_suppl_Supplement_Data.csv`).
@@ -88,7 +88,7 @@ the curator's judgement and the shape of the source table.
 4. **Project units** in the analysis CSV (volume mm³, body g, brain mg), with the conversion shown
    in a comment. *(§6)*
 5. A **`definitions.csv`** with the fixed 10-column schema. *(§8)*
-6. The **`Data role`** (primary/secondary/both) is set in `__ReadMe.xlsx`, and only primary data is
+6. The **`Data role`** (primary/secondary/both) is set in the item's registry record, and only primary data is
    merged. *(§9)*
 
 **Allowed variation (curator's choice — pick what fits the table):**
@@ -160,9 +160,9 @@ Printed-table examples: **`Stephan_etal_1982`** (hierarchy in one species column
 journal CSV/XLSX/TSV), there is nothing to transcribe: keep the download verbatim and either
 copy-rename it to `<Item name>_snapshot.<original ext>`, or — only when the data are publicly
 available at a URL without a paywall — keep the original filename, list it in
-`__ReadMe.xlsx` (`Snapshot filename (only if not <Item name>_snapshot)`) and point the `.R` at it.
+the item's registry record (`Snapshot filename (only if not <Item name>_snapshot)`) and point the `.R` at it.
 Either way there is no PDF-to-snapshot visual check: record `Not applicable: tabulated and
-digital already` in the `Human visual check of snapshot` column of `__ReadMe.xlsx` (a check inside
+digital already` in the `Human visual check of snapshot` field of the item's registry record (a check inside
 the table, §7a, still applies if the table has one). The steps below apply to **printed/scanned/OCR**
 sources, where the snapshot is the frozen copy.
 
@@ -237,10 +237,22 @@ item_encoded <- filecodes$"Item encoded"[match(item_name, filecodes$"Item name")
 write.table(df, paste0(tsv_dir, item_encoded, ".tsv"), sep = "\t", row.names = FALSE)
 ```
 
+Since step 52 (17 December 2026) an item is registered by its **record file**,
+`<item directory>/reference_tables/<stem>_registry.csv` (one line per registry field).
+`__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are generated
+views of the records: `_tools/registry/assemble_registry.py` writes them whole and they are
+never edited by hand. The lookup above reads the generated workbook, so for a new item
+write the record and run the assembler before the build. Commit the record, never the
+generated files (the owner's build on `main` commits those). `Item name` and `Item encoded`
+are stored in the record and enforced by the naming rule: a record that fails stops the
+assembler before a TSV is written. The legacy names listed in
+`_tools/registry/legacy_name_rule_exceptions.csv` wait for the new naming rule. Record
+format, tools and procedure: `_tools/registry/README.md`.
+
 Sheet1 has one row per registered item. Use the current field names when
-preparing a registry row. Keep the owner's `sequence`, DOI override, `Item
-number` and `Item full original title` when updating an existing item. Keep
-the calculated naming and public-file lookup fields intact.
+writing a registry record. Keep the owner's `sequence`, DOI override, `Item
+number` and `Item full original title` when updating an existing item. The
+public-file lookup field (`Public TSV match …`) is not stored in a record: the assembler computes it.
 
 - `Source format (table, figure, text; legibility notes)` records the form of
   the evidence. `Source filetype (pdf, xlsx, csv…)` gives its file extension.
@@ -475,7 +487,7 @@ table-numbered one under `reference_tables/` and delete the stray. (The 7–8 co
 
 Many tables **re-use earlier data under new labels** and should **not** be merged as if new.
 
-- **The flag** is the **`Data role`** column in `__ReadMe.xlsx` (`primary` / `secondary` / `both`).
+- **The flag** is the **`Data role`** field of the item's registry record (`primary` / `secondary` / `both`; shown in `__ReadMe.xlsx`).
   Set `secondary` (or `both` for a mix), and name the primary source in `Source (if secondary)` (col AH) / a `Flags`
   cell (e.g. Smaers 2017 primary-visual = "de Sousa 2010 = Frahm 1984 area striata").
 - **Confirm by value** when you suspect re-use: `__merging_volumes/crosspub_value_match.R` matches a
@@ -547,7 +559,7 @@ applies this rubric.
 - [ ] the `.R` **reads** the frozen source — no table values hardcoded in the script, and the
       snapshot is not just the clean CSV under another name
 - [ ] the source location and observation can be matched across the snapshot and analysis output
-- [ ] the visual check is recorded under `Human visual check of snapshot` in `__ReadMe.xlsx` (`DDMMYYYY_initials`), or
+- [ ] the visual check is recorded under `Human visual check of snapshot` in the item's registry record (`DDMMYYYY_initials`), or
       `Not applicable: tabulated and digital already` for a born-digital source
 - [ ] where the table prints its own totals (or another checkable relation): the reader checks them
       into `table_checks` and the ReadMe has a `## Table checks` section (§7a)
@@ -561,7 +573,9 @@ applies this rubric.
       species — definitions `Method:observation_level` row + README note
 - [ ] analysis CSV and TSV contain the expected observations at the documented level,
       with identifiers, units, qualifiers and variable definitions sufficient to interpret them
-- [ ] **DOI/PMID TSV in `__Public/comparative-data/`**; `Item number` set in `__ReadMe.xlsx` *(invariant)*
+- [ ] **DOI/PMID TSV in `__Public/comparative-data/`**; `Item number` set in the item's registry record *(invariant)*
+- [ ] registry record written and the assembler run without a validation error; the record is in the commit, the
+      generated `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are not
 - [ ] printed species name preserved; rows added to `species_key.csv`
 - [ ] comparison = **0 value mismatches** *(when a curated source exists)*; `csv_only`/`snapshot_only` explained
 - [ ] `definitions.csv` complete (10 cols; canonical Structure + Measure; role/taxon)
@@ -602,3 +616,9 @@ per-table **registry** (`Sheet1`: Item number, codes, Data role, progress column
 `__Public/comparative-data/*.tsv`. So the method lives in one canonical place (Markdown), the
 directory remains the sole source of truth, and the spreadsheet stays a tracker rather than a
 second manually maintained list.
+
+Since step 52 (17 December 2026) the spreadsheet is not maintained by hand at all. The registry is
+the set of per-item record files; `__ReadMe.xlsx` (with its `AUTO_Public_TSV_FileList` sheet),
+`__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are generated from them by
+`_tools/registry/assemble_registry.py`, and `_tools/file_list.R` stops at a guard
+(`_tools/registry/README.md`).

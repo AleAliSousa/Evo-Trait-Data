@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mace, G. M., Harvey, P. H., & Cluttonbrock, T. H. (1981). Brain size and ecology in small mammals. J Zool, 193(3), 333-354. https://doi.org/10.1111/j.1469-7998.1981.tb03449.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table I
+1st Author,Mace
+other author(s),etal
+year,1981
+Publication name,Mace_etal_1981
+DOI (or Alt),10.1111%2Fj.1469-7998.1981.tb03449.x
+Item name,Mace_etal_1981_TableI
+Item encoded,10.1111%2Fj.1469-7998.1981.tb03449.x_TableI
+DOI URL,https://doi.org/10.1111/j.1469-7998.1981.tb03449.x
+Item full original title,"Table 1 Ecological classifications, body weight, body length and brain weight data for species used in the analysis"
+"Source format (table, figure, text; legibility notes)",table / frozen snapshot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"278 rows; brain weights estimated from measured skull capacity, not weighed brains"
+Progress stage,Built and validated 2026-10-29; registry metadata update
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Secondary lineage explicit; numeric lexemes preserved; excluded from primary brain pooling
+Flags possible,Human PDF transcription review pending
+Flags active (skips),
+Topic,"Comparative brain size, body size and ecology"
+Taxon,Mammalia
+Main Trait(s),Brain size
+Other Trait(s),Body mass; body length; ecology
+"Material type (e.g. histological, MRI)",Skulls (braincase capacities)
+Method,2 mm glass beads or skull X-ray integration; derived weight estimates
+Measure type,"ECV-derived brain-weight estimate (mg), body mass g, body length mm"
+Team,Mace_etal_1981
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Own skull measurements reported as weight estimates; literature body/ecology
+recommendation,Retain source-provenance build; resolve original source/method before independent-source pooling
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

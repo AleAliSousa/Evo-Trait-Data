@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Elston, G. N., Tweedale, R., & Rosa, M. G. (1999). Cellular heterogeneity in cerebral cortex: a study of the morphology of pyramidal neurones in visual areas of the marmoset monkey. J Comp Neurol, 415(1), 33-51. https://doi.org/10.1002/(sici)1096-9861(19991206)415:1<33::aid-cne3>3.0.co;2-m."
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 6
+1st Author,Elston
+other author(s),etal
+year,1999
+Publication name,Elston_etal_1999
+DOI (or Alt),10.1002%2F(sici)1096-9861(19991206)415%3A1%3C33%3A%3Aaid-cne3%3E3.0.co;2-m.
+Item name,Elston_etal_1999_TABLE6
+Item encoded,10.1002%2F(sici)1096-9861(19991206)415%3A1%3C33%3A%3Aaid-cne3%3E3.0.co;2-m._TABLE6
+DOI URL,https://doi.org/10.1002/(sici)1096-9861(19991206)415:1<33::aid-cne3>3.0.co;2-m.
+Item full original title,TABLE 6. Comparison of Sampling Area of Layer III Pyramidal Neurones and Receptive Field Area
+"Source format (table, figure, text; legibility notes)","table; publisher PDF (Wiley) with text layer; footnote superscripts run into values in plain text ('2042' = 204²), separated using word boxes"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,The printed 'Percentage sampled (×10⁻⁴ %)' values are the sampled fraction × 10⁴ (kept as printed; table checks 15/15 pass on that reading).
+Progress stage,"Built 2026-12-03 (Python parity; R NOT RUN): snapshot script, frozen snapshot, R reader, analysis CSV, public TSV, definitions, README. Awaiting: R run, human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,R NOT RUN: snapshot and CSV/TSV written by a Python parity of the R scripts (2026-12-03). AI comparison with page renders is not human visual curation.
+Flags possible,V2 dendritic field area 51.4 vs 51.1 × 10³ in the text.
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology
+Taxon,marmoset monkey (as printed; Callithrix jacchus proposed)
+Main Trait(s),visual-area surface area (mm²); average basal dendritic field area (µm²); receptive-field area (deg²)
+Other Trait(s),share of area sampled per neurone; ratios to V1
+"Material type (e.g. histological, MRI)",250 µm tangential sections of flattened cortex; intracellular Lucifer yellow injection; DAB immunohistochemistry
+Method,camera lucida drawings; basal dendritic field = polygon joining outermost distal dendritic tips; Sholl circles 25 µm apart; spines per 10 µm along horizontally projecting basal dendrites
+Measure type,cell morphology
+Team,Elston
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),surface and RF areas: Fritsches & Rosa 1996; Rosa et al. 1997; Rosa & Elston 1998; Rosa & Schmid 1995
+recommendation,
+Human visual check of snapshot,Pending human RA. AI assistant (Copilot) compared the snapshot with page renders on 2026-12-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

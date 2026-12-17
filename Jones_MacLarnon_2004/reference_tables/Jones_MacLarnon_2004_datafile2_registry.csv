@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jones, K. E., & MacLarnon, A. M. (2004). Affording larger brains: testing hypotheses of mammalian brain evolution on bats. Am Nat, 164(1), E20-31. https://doi.org/10.1086/421334"
+sequence,
+DOI if different from article or doi Alt,
+Item number,datafile2
+1st Author,Jones
+other author(s),MacLarnon
+year,2004
+Publication name,Jones_MacLarnon_2004
+DOI (or Alt),10.1086%2F421334
+Item name,Jones_MacLarnon_2004_datafile2
+Item encoded,10.1086%2F421334_datafile2
+DOI URL,https://doi.org/10.1086/421334
+Item full original title,
+"Source format (table, figure, text; legibility notes)",tab-delimited
+"Source filetype (pdf, xlsx, csv…)",txt
+N.B.,148 original references; 34 as-cited-in chains retained
+Progress stage,Built and validated 2026-10-29; registry metadata update
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",txt
+Source URL (if not DOI URL),https://www.journals.uchicago.edu/doi/suppl/10.1086/421334/suppl_file/datafile2.txt
+Flags pre-addressed,Citation roles separated from original measurements
+Flags possible,Abbreviated as-cited-in entries not full primary identities
+Flags active (skips),
+Topic,Source provenance
+Taxon,Chiroptera
+Main Trait(s),Reference / source metadata
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published supplementary references
+Method,Published text/reference extraction
+Measure type,Bibliographic metadata
+Team,Jones_MacLarnon_2004
+Collection,General
+Data role (primary/secondary/both),info
+Source (if secondary),Variable-specific numbered source map in datafile2
+recommendation,Bind citations to the measurement item; not additional observations
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",references

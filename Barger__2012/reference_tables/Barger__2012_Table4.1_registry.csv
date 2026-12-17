@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Barger, N. L. (2012). Social behavior from a comparative neuroanatomical perspective: The amygdala in human evolution [Doctoral dissertation, University of California, San Diego]. Mixed-source limbic volume tables; primary journal and Stephan data take precedence."
+sequence,
+DOI if different from article or doi Alt,UCSD2012Barger
+Item number,Table 4.1
+1st Author,Barger
+other author(s),
+year,2012
+Publication name,Barger__2012
+DOI (or Alt),UCSD2012Barger
+Item name,Barger__2012_Table4.1
+Item encoded,UCSD2012Barger_Table4.1
+DOI URL,
+Item full original title,Table 4.1. Subcortical limbic structures available in both datasets
+"Source format (table, figure, text; legibility notes)",table; all 22 source rows; PDF grid plus rendered-page check of final row
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,22 rows: 18 named/coded specimens and four unnamed taxon rows. Disco explicitly paired with Hylobates concolor. Amygdala repeated in journal; dissertation hippocampus 0.998 differs from 2014 journal 0.950 cc.
+Progress stage,"Built complete: snapshot, R, CSV, public TSV, definitions; reference only; 2026-11-26"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,Yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,All 22 rows retained in source order; last row manually captured from page image; source dashes/blanks and names preserved; Disco taxon conflict documented.
+Flags possible,Source ID 0I visually ambiguous; Disco hippocampus 0.998 vs 2014 0.950 unresolved; Table 3.1 right neuron sample does not set laterality of Table 4.1 volumes.
+Flags active (skips),REFERENCE ONLY: do not merge dissertation volumes as independent measurements; use original peer-reviewed journal/Stephan sources.
+Topic,Comparative limbic volumes; mixed-source provenance
+Taxon,Homo; Pan; Gorilla; Pongo; Hylobates as printed
+Main Trait(s),Amygdala and nuclei; hippocampus; schizocortex; hippocampal formation volumes
+Other Trait(s),Specimen or taxon as printed; source reference code
+"Material type (e.g. histological, MRI)",postmortem histology; compiled earlier tables
+Method,Dissertation table transcription; values in cc; source code retained
+Measure type,"22 source rows; 18 named/coded, four unnamed; volumes in cc; reference only"
+Team,Barger / Semendeferi; Stephan source data
+Collection,"K.S./Zilles-Semendeferi and earlier compiled datasets, by source row"
+Data role (primary/secondary/both),secondary
+Source (if secondary),Barger et al. 2007/2014; Stephan et al. 1981/1987; other codes as printed in Table 4.1
+recommendation,Use as a complete reference and identity/provenance index. Prefer the original published studies for measurements; preserve source taxon labels and do not count repeated specimens.
+Human visual check of snapshot,AI checked 22 rows against rendered PDF p. 194 on 2026-11-26; human signoff pending
+Data series,Barger 2012 dissertation Table 4.1 full mixed-source table
+Series role,source-specific reference and specimen identity
+"role other than data (metadata, internal check, cross-check)","data, metadata"

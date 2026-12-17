@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Muchlinski, M. N. (2010). A comparative analysis of vibrissa count and infraorbital foramen area in primates and other mammals. Journal of Human Evolution, 58(6), 447–473. https://doi.org/10.1016/j.jhevol.2010.01.012"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Muchlinski
+other author(s),
+year,2010
+Publication name,Muchlinski__2010
+DOI (or Alt),10.1016%2Fj.jhevol.2010.01.012
+Item name,Muchlinski__2010_Table1
+Item encoded,10.1016%2Fj.jhevol.2010.01.012_Table1
+DOI URL,https://doi.org/10.1016/j.jhevol.2010.01.012
+Item full original title,Table 1. Infraorbital foramen area (IOF) and geometric mean (GM) of cranial length and width for 527 mammal species
+"Source format (table, figure, text; legibility notes)","table; publisher PDF (Elsevier), printed pp. 450–459; transcribed from rendered page images (220 dpi)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate M02. 4103 analysis rows (523 printed species rows x up to 8 printed statistics: IOF area mean/min/max/SD and cranial GM mean/min/max/SD), all primary: IOF area and cranial dimensions measured for this study on adult osteological museum specimens (the printed n values sum to 3476; the caption's 527 species and the Methods' 3488 specimens do not match the table as printed, which carries 523 species rows -- see the item README). IOF area is the paper's proxy for vibrissal innervation; GM = sqrt(cranial length x maximum bizygomatic width) is its body-size proxy. New somatosensory axis (touch periphery) for the sensory merge; term definitions proposed in the item's reference_tables. Table 3 (Wilcoxon rank-sum results) not built: derived statistics only."
+Progress stage,"Built 2026-12-09 (Buddy): manual snapshot from page images, R reader run on the VM; in-reader checks pass with the documented warnings (3 printed means outside their printed ranges; 62 printed SDs above the mathematical maximum for the printed n and range; a few implied-middle inconsistencies -- all kept as printed). validate_dataset_item() gives the expected pre-registration profile (FAIL only on tsv; registry_row SKIP -- not yet registered). Public TSV withheld until registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Anomalies pre-addressed, all values kept as printed: (1) the caption/Methods counts (527 species, 3488 specimens) do not match the table as printed (523 species rows, printed n summing to 3476) -- the build follows the table; (2) Cricetomys emini is printed twice (under Muridae, n = 4, and under Nesomyidae, n = 1) with different values -- both printings built as separate samples; (3) three printed means fall outside their printed [min, max] (Cebus albifrons IOF area; Cercocebus albigena GM; Solenodon paradoxus IOF area); (4) 62 printed SDs exceed the maximum possible for the printed n and range (worst Otonycteris hemprichii and Cynocephalus volans IOF area); (5) Saguinus oedipus is listed with n = 3 but all value cells blank, and Emballonura atrata / Peropteryx kappleri print GM values only -- blanks built as absent; (6) the genus of Connochaete taurinus is printed without its final s -- kept in the snapshot, harmonised in the species column and the proposed species key."
+Flags possible,
+Flags active (skips),
+Topic,infraorbital foramen area; cranial geometric mean; vibrissae (somatosensory / touch periphery)
+Taxon,"523 mammal species rows (522 distinct names) from 25 orders (8 metatherian, 17 eutherian), as printed in Table 1"
+Main Trait(s),"infraorbital foramen area (IOF area, mm2): species mean, minimum, maximum, SD; cranial length-width geometric mean (GM, mm): species mean, minimum, maximum, SD"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",osteological (adult museum skulls; infraorbital foramen moulds sectioned and photographed)
+Method,infraorbital foramen area measured from moulds of the foramen; GM = sqrt(cranial length (prosthion-opisthocranion) x maximum bizygomatic width)
+Measure type,species statistics (mean/min/max/SD over the printed n specimens)
+Team,Muchlinski
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

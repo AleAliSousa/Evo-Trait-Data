@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Morrogh-Bernard, H. C., Husson, S. J., Knott, C. D., Wich, S. A., van Schaik, C. P., van Noordwijk, M. A., Lackman-Ancrenaz, I., Marshall, A. J., Kanamori, T., Kuze, N., & bin Sakong, R. (2008). Orangutan activity budgets and diet: A comparison between species, populations and habitats. In S. A. Wich et al. (Eds.), Orangutans: Geographic Variation in Behavioral Ecology and Conservation (pp. 119–134). Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199213276.003.0008"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 8.1
+1st Author,MorroghBernard
+other author(s),etal
+year,2008
+Publication name,MorroghBernard_etal_2008
+DOI (or Alt),10.1093%2Facprof%3Aoso%2F9780199213276.003.0008
+Item name,MorroghBernard_etal_2008_Figure8.1
+Item encoded,10.1093%2Facprof%3Aoso%2F9780199213276.003.0008_Figure8.1
+DOI URL,https://doi.org/10.1093/acprof:oso/9780199213276.003.0008
+Item full original title,Figure 8.1. Activity budgets from nine sites; minutes of a 12-hour day.
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"35 analysis rows; site × figure bar segment. Digitization needed; values are minutes of a standardized 12-hour day, distinct from measured active period. Overlaps age-sex budgets."
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),"overall feeding, moving, resting and other activity"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,PDF vector digitization; approximate values
+Measure type,site × figure bar segment
+Team,MorroghBernard_etal_2008
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Pending owner/RA visual check; machine source inspection 2026-10-21
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

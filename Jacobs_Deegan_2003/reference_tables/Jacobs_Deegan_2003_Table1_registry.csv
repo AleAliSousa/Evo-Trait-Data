@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jacobs, G. H., & Deegan, J. F. (2003). Cone pigment variations in four genera of new world monkeys. Vision Research, 43(3), 227–236. https://doi.org/10.1016/S0042-6989(02)00565-5"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Jacobs
+other author(s),Deegan
+year,2003
+Publication name,Jacobs_Deegan_2003
+DOI (or Alt),10.1016%2FS0042-6989(02)00565-5
+Item name,Jacobs_Deegan_2003_Table1
+Item encoded,10.1016%2FS0042-6989(02)00565-5_Table1
+DOI URL,https://doi.org/10.1016/S0042-6989(02)00565-5
+Item full original title,Table 1. ERG estimates of spectral peak locations (in nm) of M/L pigments obtained from dichromatic platyrrhine monkeys of the family Cebidae.
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,17 analysis rows; common-name cohort × pigment position. Mixed newly measured and reused estimates; retain evidence from Methods/Results for each row. Some common-name groups require taxonomic resolution.
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),"M/L pigment spectral peaks, SD, sample sizes"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Source transcription / structured extraction; see README
+Measure type,common-name cohort × pigment position
+Team,Jacobs_Deegan_2003
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Pending owner/RA visual check; machine source inspection 2026-10-21
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

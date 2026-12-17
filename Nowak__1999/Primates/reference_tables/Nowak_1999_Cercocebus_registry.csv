@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Cercocebus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Cercocebus
+Item encoded,10.56021%2F9780801857898_Cercocebus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Cercocebus (mangabeys): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 577-579)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as ten section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy -- the three-species paragraph (C. agilis, C. galeritus and C. torquatus, with their distributions and the joint citation string) and the Dandelot/Groves/atys paragraph; description -- the measurements and colour paragraph; morphology -- the comparison-with-guenons paragraph; ecology_577 and ecology_578 -- the torquatus habitat and Quris agilis paragraph, split at the pp. 577-578 page turn itself, mid-sentence, exactly as printed; galeritus -- the Homewood 1975 Tana River paragraph; plate_578 -- the p. 578 photo caption at its printed position (it covers Lophocebus plates as well as Cercocebus ones); reproduction and status -- the account's p. 579 matter, one printed paragraph split at a sentence boundary into its breeding matter and its conservation matter, so no token is gained or lost) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 577-579 (it begins mid-page on p. 577, after the end of the ALLENOPITHECUS account; the following genus is LOPHOCEBUS). 16 statements: 4 genus-level and 12 species-level. Genus-level: head-body about 382-888 mm, tail about 434-764 mm and weight about 3-20 kg, uncited, the printed 'about' preserved -- the figures look unusually large for mangabeys but are what is printed (checked in an enlarged crop at transcription) and are carried as printed; litter size 1 ('Apparently, a single young is born at a time', uncited). Species-level: torquatus group size 14-23 (Jones and Sabater Pi 1968); torquatus gestation as ONE GestationLen_d row spanning the three recorded births 164, 173 and 175 days, the three values standing verbatim in value_as_printed (Stevenson 1973; the Saguinus value-set precedent); the Yerkes captive figures printed for C. torquatus atys (Gust, Busse, and Gordon 1990), carried under torquatus with the atys subspecies and captive context in their qualifiers -- females first gave birth at an average age of 56.5 months under AgeAtFirstBreeding_mo (a first-breeding statement, not a maturity age -- the Dicerorhinus precedent; printed in months and carried in the month form) and an average interbirth interval of 16.6 months under InterbirthInterval_mo; agilis density 6.7-12.5/sq km, one troop's home range of 1.98 sq km under HomeRange_km2, and troop size printed as subranges '8-9 to 17-18' carried as ONE SocialGroupSize row spanning 8-18 with both subranges verbatim in value_as_printed (Quris 1975); galeritus densities PER HECTARE under PopulationDensity_n_per_ha (Homewood 1975; the Hypogeomys precedent) -- about 3/ha in optimal diverse evergreen forest as a point row, and the poor-woodland figure, printed elliptically as 'fewer than 1/2 ha.', one-sided (low NA, high 0.5 per ha) with the printed phrase verbatim in value_as_printed and the reading (fewer than 1 individual per 2 ha) explained in the qualifier -- with home ranges of as little as 15 ha (optimal) and 50-100 ha (poor woodland), and group size 13-36, the paragraph's temporary rain-season associations of 40-50 standing in that row's qualifier only, not as rows or bounds (the Ateles aggregation precedent). NOT extracted: the seated height of 35-40 cm (no seated-height variable exists in the Nowak vocabulary); 'Females more than 22 years old were still reproductively active' (Gust et al. 1990) -- NOT a longevity figure, and no MaxLongevity row stands, the account printing no longevity figure for any species; the calls audible up to 1,000 meters; the birth seasons (December-February for agilis; all months, predominantly March to August, at Yerkes); the galeritus population estimates (about 600 to 1,200 individuals); the 730-ha Tana River forest area; and the status classifications (appendix 2 of the CITES for all species, appendix 1 for galeritus; IUCN and USDI designations). Species key: the three species as_printed, with their distributions; atys stands as a note under torquatus (a subspecies in the account's treatment, sometimes split), NOT as a fourth species, and carries no species row of its own. The snapshot was transcribed verbatim from the page images (transcriptions/Cercocebus_pp577-579.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

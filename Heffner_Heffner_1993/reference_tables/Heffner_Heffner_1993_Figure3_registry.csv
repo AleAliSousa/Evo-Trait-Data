@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., & Heffner, H. E. (1993). Degenerate hearing and sound localization in naked mole rats (Heterocephalus glaber), with an overview of central auditory structures. Journal of Comparative Neurology, 331(3), 418-433. https://doi.org/10.1002/cne.903310311"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 3
+1st Author,Heffner
+other author(s),Heffner
+year,1993
+Publication name,Heffner_Heffner_1993
+DOI (or Alt),10.1002%2Fcne.903310311
+Item name,Heffner_Heffner_1993_Figure3
+Item encoded,10.1002%2Fcne.903310311_Figure3
+DOI URL,https://doi.org/10.1002/cne.903310311
+Item full original title,"Figure 3. Temporal summation: detection thresholds for broadband noise bursts of 100, 400, 600 and 1000 ms in four naked mole rats and two chinchillas; letters indicate individual animals"
+"Source format (table, figure, text; legibility notes)",figure; publisher PDF scan (printed p. 423); digitised from the page render; letter centres measured by component centroids / grid-crop inspection; y axis calibrated on the printed ticks (max residual 0.09 dB); x axis categorical (printed duration columns)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate L04 (conditional source request: obtain the article only if the original audiogram or sound-localization measures are needed; the owner's Dec 9, 2026 instruction to carry on building the list treats the condition as met, as for Kojima 1990 and the other Heffner hearing papers). 20 analysis rows: detection thresholds (dB SPL) for broadband noise (200 Hz-12 kHz), ALL primary - both species were measured for this study (mole rats A-D at 100/400/600/1000 ms; chinchillas A and B, comparison subjects, at 100/1000 ms only). Text facts verified: mole-rat improvement 100->1000 ms 8.8 dB (text 8.5); chinchilla improvement 1.8 dB (text 2); gap at 1000 ms 34.97 dB. The digitised gap at 100 ms is 41.9 dB vs the text's rounded '35-40 dB at all durations' - documented soft discrepancy, kept as digitised. Internal checks 4/5, the one FALSE being that documented gap."
+Progress stage,"Built 2026-12-09 (Buddy): frozen manual digitisation snapshot from page images, R reader run on the VM, in-reader checks pass with the one documented warning (100 ms gap); public TSV withheld pending this registration. validate_dataset_item() could not be run for this build (repo clone blocked by a Dec 9, 2026 system security notice; not routed around) - validation to be completed at registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Reading precision 1 dB isolated, 2 dB where two letters merge."
+Flags possible,The text's 35-40 dB sensitivity-gap range is a rounded summary; the 100 ms gap digitises about 2 dB wider. Documented in the item README.
+Flags active (skips),
+Topic,hearing; temporal summation
+Taxon,Heterocephalus glaber; Chinchilla laniger
+Main Trait(s),"detection threshold (broadband noise) by burst duration (temporal summation), individual animals"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",live animals (behavioural audiometry)
+Method,behavioural audiometry; threshold = lowest intensity giving a corrected detection rate of 0.50; noise bandpass 200 Hz-12 kHz; digitised from the letter symbols of Fig. 3 with axis calibration
+Measure type,individual-animal detection thresholds digitised from a figure
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

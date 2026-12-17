@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Iwaniuk, A. N., Pellis, S. M., & Whishaw, I. Q. (1999). Is digital dexterity really related to corticospinal projections?: a re-analysis of the Heffner and Masterton data set using modern comparative statistics. Behav Brain Res, 101(2), 173-187. https://doi.org/10.1016/s0166-4328(98)00151-x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,References
+1st Author,Iwaniuk
+other author(s),etal
+year,1999
+Publication name,Iwaniuk_etal_1999
+DOI (or Alt),10.1016%2Fs0166-4328(98)00151-x
+Item name,Iwaniuk_etal_1999_References
+Item encoded,10.1016%2Fs0166-4328(98)00151-x_References
+DOI URL,https://doi.org/10.1016/s0166-4328(98)00151-x
+Item full original title,References
+"Source format (table, figure, text; legibility notes)",reference list
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),forelimb use / dexterity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,behavioural (forelimb use)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",references

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Erbaba, B., Sinha, M., Guevara, E. E., Hecht, E. E., Hopkins, W. D., & Sherwood, C. C. (2025). Insights From Language-Trained Apes: Brain Network Plasticity and Communication. Evolutionary Anthropology, 34, e70018. https://doi.org/10.1002/evan.70018"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Erbaba
+other author(s),etal
+year,2025
+Publication name,Erbaba_etal_2025
+DOI (or Alt),10.1002%2Fevan.70018
+Item name,Erbaba_etal_2025_Table1
+Item encoded,10.1002%2Fevan.70018_Table1
+DOI URL,https://doi.org/10.1002/evan.70018
+Item full original title,List of language-trained apes.
+"Source format (table, figure, text; legibility notes)",table; born-digital PDF; transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Named individual apes; current ages are publication-time statements
+Progress stage,PREPARED
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Language training; neuroplasticity
+Taxon,Apes (Hominoidea)
+Main Trait(s),Language-training history; age of first symbolic exposure
+Other Trait(s),Sex; age at death/current age
+"Material type (e.g. histological, MRI)",
+Method,review compilation
+Measure type,categorical; age
+Team,"Hopkins, Sherwood"
+Collection,Language-trained apes
+Data role (primary/secondary/both),secondary compilation
+Source (if secondary),
+recommendation,Suitable as specimen-history/context table; do not treat as primary neuroanatomical measurement
+Human visual check of snapshot,Page 3 visually checked against source
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

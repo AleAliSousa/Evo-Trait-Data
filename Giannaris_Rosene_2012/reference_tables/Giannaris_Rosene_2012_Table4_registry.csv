@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Giannaris, E. L., & Rosene, D. L. (2012). A stereological study of the numbers of neurons and glia in the primary visual cortex across the lifespan of male and female rhesus monkeys. J Comp Neurol, 520(15), 3492-3508. https://doi.org/10.1002/cne.23101"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Giannaris
+other author(s),Rosene
+year,2012
+Publication name,Giannaris_Rosene_2012
+DOI (or Alt),10.1002%2Fcne.23101
+Item name,Giannaris_Rosene_2012_Table4
+Item encoded,10.1002%2Fcne.23101_Table4
+DOI URL,https://doi.org/10.1002/cne.23101
+Item full original title,Estimated Volume of Area 17 and Laminar Zones
+"Source format (table, figure, text; legibility notes)",table; born-digital PDF; transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,26 individual rhesus macaques; pair with Table 5 by subject
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,primary visual cortex; Charvet 2013 Figure 7
+Taxon,Macaca mulatta
+Main Trait(s),area 17 volume
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Cavalieri volume estimate
+Measure type,primary measurement
+Team,Giannaris
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

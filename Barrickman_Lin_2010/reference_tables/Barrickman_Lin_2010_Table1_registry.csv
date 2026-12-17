@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Barrickman, N. L., & Lin, M. J. (2010). Encephalization, expensive tissues, and energetics: An examination of the relative costs of brain size in strepsirrhines. American Journal of Physical Anthropology, 143(4), 579-590. https://doi.org/10.1002/ajpa.21354"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Barrickman
+other author(s),Lin
+year,2010
+Publication name,Barrickman_Lin_2010
+DOI (or Alt),10.1002%2Fajpa.21354
+Item name,Barrickman_Lin_2010_Table1
+Item encoded,10.1002%2Fajpa.21354_Table1
+DOI URL,https://doi.org/10.1002/ajpa.21354
+Item full original title,"Table 1. Averages of brain mass, resting metabolic rate, intestinal mass, and intestinal surface area (26 strepsirrhines)"
+"Source format (table, figure, text; legibility notes)",table (constructed transcribed snapshot; text layer scrambled)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Gestation and weaning are divided by 2 for 7 twinning species (do not pool with raw values). RMR is primary for D. madagascariensis, L. catta, P. coquereli (measured by this study). Added because Lewitus et al. 2014 cites it (ref 28) for 12 species RMR."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Strepsirrhine primates
+Main Trait(s),resting metabolic rate; brain and body mass; gestation; weaning age; intestinal size
+Other Trait(s),intestinal mass and surface area
+"Material type (e.g. histological, MRI)",live animals (Duke Lemur Center) and literature
+Method,literature compilation plus respirometry (Sable Systems TR-1)
+Measure type,metabolic / brain-body scaling
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Isler et al. 2008; Gordon 2006; Kappeler & Pereira 2003; Isler & van Schaik 2006b; Hanna 2006; Campbell et al. 2000/2003
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

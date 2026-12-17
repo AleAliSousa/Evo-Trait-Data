@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wagstyl, K., Larocque, S., Cucurull, G., Lepage, C., Cohen, J. P., Bludau, S., Palomero-Gallagher, N., Lewis, L. B., Funck, T., Spitzer, H., Dickscheid, T., Fletcher, P. C., Romero, A., Zilles, K., Amunts, K., Bengio, Y., & Evans, A. C. (2020). BigBrain 3D atlas of cortical layers: Cortical and laminar thickness gradients diverge in sensory and motor cortices. PLoS Biology, 18(4), e3000678. https://doi.org/10.1371/journal.pbio.3000678"
+sequence,
+DOI if different from article or doi Alt,
+Item number,S2 Data
+1st Author,Wagstyl
+other author(s),etal
+year,2020
+Publication name,Wagstyl_etal_2020
+DOI (or Alt),10.1371%2Fjournal.pbio.3000678
+Item name,Wagstyl_etal_2020_S2Data
+Item encoded,10.1371%2Fjournal.pbio.3000678_S2Data
+DOI URL,https://doi.org/10.1371/journal.pbio.3000678
+Item full original title,"S2 Data (PLOS file label, pbio.3000678.s007.csv). Content = von Economo & Koskinas total (crown_min) and layer I-VI thicknesses (ve_1..ve_6, ve_sum) beside BigBrain total (bigbrain) and layer I-VI thicknesses (bigbrain_layer_1..6) and region area (area) for 38 von Economo areas -- i.e. the content the paper captions as 'S1 Data. Cortical and laminar thickness values for von Economo areas and corresponding BigBrain areas. (CSV)'; the printed 'S2 Data' caption describes the HCP MRI table (see N.B.)"
+"Source format (table, figure, text; legibility notes)",born-digital supporting data table (PLOS CSV); no transcription; snapshot = byte-identical copy-rename of the download
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"Supporting-information label vs content: PLOS serves pbio.3000678.s006.csv as 'S1 Data' and .s007.csv as 'S2 Data', but the paper's SI captions are the other way round ('S1 Data. Cortical and laminar thickness values for von Economo areas and corresponding BigBrain areas'; 'S2 Data. Cortical thickness values for MRI data from Human Connectome Project and from corresponding BigBrain areas'). Items follow the PLOS file labels; READMEs document the swap. Units: file header has none; thickness in mm per the paper's text; 'area' unit not stated (Fig 3B: point size proportional to region area, correlations area-weighted). 'crown_min' not explained in the paper (equals the lower bound of the von Economo ranges the paper quotes for FA 3.5 and OC 1.8 mm). BigBrain hemisphere not stated (single column; paper reports left/right separately)."
+Progress stage,"Built 2026-11-18: snapshot (copy-rename), build R with table_checks (ve_sum = sum of ve_1..6: 38 pass, 0 mismatch), analysis CSV (608 rows = 38 areas x 16 source columns, long), definitions (19 rows), README, public TSV 10.1371%2Fjournal.pbio.3000678_S2Data.tsv written with the EXPECTED Item encoded (registry row pending paste); all 608 values verified verbatim/numeric round-trip"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://doi.org/10.1371/journal.pbio.3000678.s007
+Flags pre-addressed,"SI label/content swap documented; ve_sum arithmetic verified 38/38; bigbrain total vs layer sum NOT a claimed relation (differences -0.76 to +0.35 mm, reported for information); von Economo rows flagged data_role = secondary; species 'human' from paper text, key row in _keys/Stephan/species_key.csv"
+Flags possible,"hemisphere of BigBrain values not stated; crown_min and area meaning/unit not stated; shrinkage status of tabulated BigBrain values not stated (FA total 2.86 mm here vs '>4.5 mm when adjusted for shrinkage' in the text for the precentral gyrus); area-weighted r(bigbrain, crown_min) = 0.85 vs paper 0.86/0.86"
+Flags active (skips),
+Topic,cortical thickness; cortical layers (laminar thickness); BigBrain; histology vs MRI
+Taxon,"Homo sapiens (BigBrain: one post-mortem brain, male aged 65; von Economo & Koskinas 1925 atlas values)"
+Main Trait(s),laminar (layers I-VI) and total cortical thickness (mm) per von Economo & Koskinas area: BigBrain histology (primary) and von Economo & Koskinas atlas (secondary)
+Other Trait(s),region area (unit not stated; Fig 3B weight)
+"Material type (e.g. histological, MRI)","histological (BigBrain: one post-mortem brain, 20-micron cell-body-stained 3D reconstruction, Amunts et al. 2013)"
+Method,"BigBrain: 1D convolutional network segments 6 layers on intensity profiles -> layer surfaces -> total (pial-white) and laminar (adjacent surfaces) thickness; von Economo & Koskinas areas as a surface-based parcellation [8,64] coregistered to BigBrain; allocortex excluded"
+Measure type,"Thickness.mm (total and per layer; regional value, statistic not stated); region_area (unit not stated)"
+Team,"Wagstyl/Evans (McGill, MNI) with Amunts/Zilles/Palomero-Gallagher/Dickscheid (INM-1, Juelich)"
+Collection,Zilles
+Data role (primary/secondary/both),both
+Source (if secondary),"vonEconomo_Koskinas rows (crown_min, ve_1..ve_6, ve_sum): von Economo & Koskinas (1925) [8] via the surface atlas of Scholtens et al. (2018) [64]"
+recommendation,"Use dataset = BigBrain rows (layer I-VI and total) for histological laminar thickness by von Economo area (single specimen, hemisphere not stated); von Economo rows are the 1925 atlas, keep them secondary. Pair with Wagstyl_etal_2020_S1Data for HCP-MMP1.0 parcels. Confirm shrinkage status with the owner before mixing with Dickscheid_etal_2021 (uncorrected micron) layer thicknesses."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

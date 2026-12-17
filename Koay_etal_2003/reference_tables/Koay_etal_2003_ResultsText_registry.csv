@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Koay, G., Heffner, R. S., Bitter, K. S., & Heffner, H. E. (2003). Hearing in American leaf-nosed bats. II: Carollia perspicillata. Hear Res, 178(1-2), 27-34. https://doi.org/10.1016/S0378-5955(03)00025-X"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Koay
+other author(s),etal
+year,2003
+Publication name,Koay_etal_2003
+DOI (or Alt),10.1016%2FS0378-5955(03)00025-X
+Item name,Koay_etal_2003_ResultsText
+Item encoded,10.1016%2FS0378-5955(03)00025-X_ResultsText
+DOI URL,https://doi.org/10.1016/S0378-5955(03)00025-X
+Item full original title,"Short-tailed fruit bat (Carollia perspicillata) audiogram, second paper in Heffner-lab Phyllostomidae series"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Registry row added 2026-09-27. Built same day; TSV upload pending (connector timeout, retry later)."
+Progress stage,BUILT (TSV upload pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

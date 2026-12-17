@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hopkins, W. D., Phillips, K. A., Bania, A., Calcutt, S. E., Gardner, M., Russell, J., Schaeffer, J., Lonsdorf, E. V., Ross, S. R., & Schapiro, S. J. (2011). Hand preferences for coordinated bimanual actions in 777 great apes: Implications for the evolution of handedness in hominins. Journal of Human Evolution, 60, 605–611. https://doi.org/10.1016/j.jhevol.2010.12.008"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Hopkins
+other author(s),etal
+year,2011
+Publication name,Hopkins_etal_2011
+DOI (or Alt),10.1016%2Fj.jhevol.2010.12.008
+Item name,Hopkins_etal_2011_Table1
+Item encoded,10.1016%2Fj.jhevol.2010.12.008_Table1
+DOI URL,https://doi.org/10.1016/j.jhevol.2010.12.008
+Item full original title,Demographic information of great ape sample
+"Source format (table, figure, text; legibility notes)",table; author-manuscript PDF text; manually transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,4 great-ape taxa; total sample 777; includes earlier cohort
+Progress stage,Analysis CSV built; owner registry/public TSV and human visual signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,manual snapshot; do not regenerate silently
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Printed taxon/column order preserved; totals and partitions checked
+Flags possible,Previously tested subjects may overlap earlier Hopkins reports; Pongo source concept is historical; Methods says 41 new bonobos versus Table 1 value 40
+Flags active (skips),Do not double count earlier cohort
+Topic,Great-ape hand preference
+Taxon,"Pongo pygmaeus; Gorilla gorilla; Pan troglodytes; Pan paniscus, as published"
+Main Trait(s),Cohort demographics
+Other Trait(s),Age/sex counts
+"Material type (e.g. histological, MRI)",behavioral observations
+Method,Coordinated bimanual tube task; combined old/new cohorts
+Measure type,species-group counts
+Team,Hopkins et al. 2011
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Earlier Hopkins cohort as identified in paper
+recommendation,Preserve cohort overlap and printed values; reconcile before species-level merge
+Human visual check of snapshot,Pending human RA; Codex PDF page and count checks 2026-11-26
+Data series,four ape species/groups
+Series role,taxon rows
+"role other than data (metadata, internal check, cross-check)",metadata

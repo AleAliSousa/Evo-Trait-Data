@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hevner, R. F., & Wong-Riley, M. T. (1992). Entorhinal cortex of the human, monkey, and rat: metabolic map as revealed by cytochrome oxidase. J Comp Neurol, 326(3), 451-469. https://doi.org/10.1002/cne.903260310"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,Hevner
+other author(s),WongRiley
+year,1992
+Publication name,Hevner_WongRiley_1992
+DOI (or Alt),10.1002%2Fcne.903260310
+Item name,Hevner_WongRiley_1992_Text
+Item encoded,10.1002%2Fcne.903260310_Text
+DOI URL,https://doi.org/10.1002/cne.903260310
+Item full original title,"Values printed in running text: ABSTRACT (p. 451), MATERIALS AND METHODS (p. 452) and RESULTS (pp. 453, 455, 459). The paper prints no table and no densitometry."
+"Source format (table, figure, text; legibility notes)","Running text in a scanned two-column journal PDF (Wiley, OCR layer interleaves columns; um garbled). CONSTRUCTED snapshot, one row per printed value lexeme with page, section and the quoted sentence; every number read from page renders."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Expected Item name Hevner_WongRiley_1992_Text; expected Item encoded 10.1002%2Fcne.903260310_Text. NEW row (the owner's existing row for this paper has a blank Item number). Sibling: Hevner_WongRiley_1992_OrdinalLaminar.
+Progress stage,"Built 2026-11-18: snapshot script, frozen snapshot (39 values), build R, analysis CSV (39 x 31), definitions, README, table checks (4 pass), species-key rows (9), registry row. Awaiting registration + public TSV + human check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Table checks: macaque species 2+2+2 = 6; three macaque species; 224 counted islands within the abstract's ~200-250; hemispheres >= individuals. Number words parsed in the build; ranges kept as printed.
+Flags possible,Qualitative paper: no CO value at all; human sex not printed; island counts are stated underestimates; '~200-250' approximate.
+Flags active (skips),
+Topic,"brain energetics; cytochrome oxidase histochemistry of entorhinal cortex - specimens, methods, module dimensions and counts"
+Taxon,"Homo sapiens (4 individuals, 6 hemispheres, 3 days to 80 years, sex not printed); Macaca fascicularis, M. radiata, M. mulatta (2 each, adult male and female, 2.7-6.7 kg); Rattus norvegicus (7 adult male Sprague-Dawley, 300-400 g)"
+Main Trait(s),"specimen n, body mass, age, postmortem interval (12-24 h), fixation (4-6 h immersion; perfusion for rats), section thickness (30 / 30-40 / 40-60 um), CO island diameter 200-800 um (layers I-II), island count ~200-250 / 224, surface dark spots 247"
+Other Trait(s),"anesthesia doses; antibody dilution 1:1,000-1:4,000; EC field counts (7; 5 visible)"
+"Material type (e.g. histological, MRI)","histological: cytochrome-oxidase histochemistry and immunohistochemistry on fixed entorhinal cortex (coronal, sagittal, horizontal, tangential)"
+Method,"CO histochemistry (Wong-Riley 1979) and indirect immunoperoxidase CO immunohistochemistry (Hevner & Wong-Riley 1989, 1990); counts from photographs (Fig. 3); no densitometry"
+Measure type,n (count); Body_Mass (g/kg range); Age (range ends); Thickness.mm; Length.mm (range); Count
+Team,Wong-Riley (Medical College of Wisconsin)
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use for specimen metadata behind Hevner_WongRiley_1992_OrdinalLaminar (n per species) and for the CO-island size/count of human EC layers I-II. No CO intensity values exist in this paper.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-18 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

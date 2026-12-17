@@ -1,0 +1,45 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Simmen, B., & Charlot, S. (2003). A comparison of taste thresholds for sweet and astringent-tasting compounds in great apes. Comptes Rendus Biologies, 326(4), 449–455. https://doi.org/10.1016/S1631-0691(03)00122-7"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure1
+1st Author,Simmen
+other author(s),Charlot
+year,2003
+Publication name,Simmen_Charlot_2003
+DOI (or Alt),10.1016%2FS1631-0691(03)00122-7
+Item name,Simmen_Charlot_2003_Figure1
+Item encoded,10.1016%2FS1631-0691(03)00122-7_Figure1
+DOI URL,https://doi.org/10.1016/S1631-0691(03)00122-7
+Item full original title,Figure1
+"Source format (table, figure, text; legibility notes)",Constructed exact endpoint snapshot
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Constructed endpoint snapshot from exact reported intervals; response curves not digitized. No midpoint imputation. Gorilla tannin avoidance did not yield a statistically established threshold; do not code a failure or zero. Fructose results overlap later compilations.
+Exact reported endpoints; full response curves not digitized."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),Fructose_preference.mM
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Brief two-bottle tests
+Measure type,Behavioural gustatory response (retain endpoint and compound)
+Team,Simmen_Charlot_2003
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

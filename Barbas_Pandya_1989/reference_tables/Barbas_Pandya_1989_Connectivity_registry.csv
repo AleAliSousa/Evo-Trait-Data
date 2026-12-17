@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Barbas, H., & Pandya, D. N. (1989). Architecture and intrinsic connections of the prefrontal cortex in the rhesus monkey. J Comp Neurol 286:353–375. https://doi.org/10.1002/cne.902860306"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Connectivity
+1st Author,Barbas
+other author(s),Pandya
+year,1989
+Publication name,Barbas_Pandya_1989
+DOI (or Alt),10.1002%2Fcne.902860306
+Item name,Barbas_Pandya_1989_Connectivity
+Item encoded,10.1002%2Fcne.902860306_Connectivity
+DOI URL,https://doi.org/10.1002/cne.902860306
+Item full original title,Cortical connectivity observations
+"Source format (table, figure, text; legibility notes)","Text. Qualitative anatomy in source passages, with supporting tables or section maps where identified"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Ipsilateral projection from dorsal 8 to dorsal 46. The terminal image has no layer boundary annotations.
+Progress stage,Source comparison completed at documented scope; see primary records and citation audit
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.bu.edu/neural/Final/Publications/1989/J%20Comp%20Neurol.%201989%20Aug%2015.%20286%283%29353-75.pdf
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Primate cerebral cortex
+Taxon,Macaca mulatta
+Main Trait(s),Interareal anatomical connectivity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Methods, cases and anatomical labels in the source records"
+Measure type,"Directed projection, laminar distribution or evidence of presence"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

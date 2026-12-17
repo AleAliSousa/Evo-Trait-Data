@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Galago
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Galago
+Item encoded,10.56021%2F9780801857898_Galago
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,"Galago (galagos, bushbabies): genus account"
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 500-502)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as six section blocks following the account's own paragraph structure: heading -- the order/family line, the genus heading, the common name and the three-species list, and the systematics paragraph; description; the p. 501 plate caption; ecology; reproduction, with the second plate caption at its printed position between the fragments of the sentence split across the pp. 501-502 page turn; status) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 500-502. 17 statements: 9 species-level, 8 genus-level. Genus-level: head-body 88-210 mm, tail 180-303 mm, weight about 95-300 grams (Nash, Bearder, and Olson 1989) carried as 0.095-0.3 kg; mammae two pairs carried as TeatNumber 4; estrous cycle averaging about 32 days; litter size commonly one or two, occasionally three (carried 1-3); litters per year at least two (one-sided, lower bound only), from the printed 'two pregnancies per year' under LittersPerYear (the Hystrix / Sus variable). AS-PRINTED GESTATION: the gestation is printed '120-42 days', in descending order, and is kept verbatim in the dataset with NO numeric bounds -- it is not reordered or corrected (the Tragulus precedent). Species-level: moholi population density 95-200/sq km in favorable habitat and family group size about two to seven (Doyle and Bearder 1977); moholi home ranges of 1.5-22.9 ha. for males and 4.4-11.7 ha. for females under HomeRange_male_ha / HomeRange_female_ha (Harcourt and Bearder 1989; the sentence closes the account's moholi paragraph and names no other species); birth weights about 9.5 grams (moholi) and about 12 grams (senegalensis), carried in kg with the printed gram values preserved; senegalensis weaning at 11 weeks (laboratory study), sexual maturity at about 10 months for both sexes, and the galagine longevity record of 18 years and 10 months in captivity (Marvin L. Jones, pers. comm., 1995) under MaxLongevity_yr_mo. The reproduction rows carry the paragraph's closing seven-author citation string. NOT extracted: the average nightly movement of about 2.1 km (no day/night-range variable in the Nowak vocabulary), the estrus length of 2-7 days (a duration, not the cycle), the birth-season months, the nest-leaving at 10-11 days and insect-catching at 4 weeks (milestones), and the group composition wordings. Species key: all three species as_printed, with the note that Euoticus, Otolemur, and Galagoides sometimes are considered subgenera or synonyms of Galago and that Groves (in Wilson and Reeder 1993) included within Galago what are here treated as Euoticus matschiei and Galagoides alleni. The snapshot was transcribed verbatim from the page images (transcriptions/Galago_pp500-502.md) and matches it token-for-token; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

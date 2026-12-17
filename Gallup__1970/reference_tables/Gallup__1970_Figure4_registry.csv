@@ -1,0 +1,45 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gallup, G. G., Jr. (1970). Chimpanzees: Self-Recognition. Science, 167(3914), 86–87. https://doi.org/10.1126/science.167.3914.86"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure4
+1st Author,Gallup
+other author(s),
+year,1970
+Publication name,Gallup__1970
+DOI (or Alt),10.1126%2Fscience.167.3914.86
+Item name,Gallup__1970_Figure4
+Item encoded,10.1126%2Fscience.167.3914.86_Figure4
+DOI URL,https://doi.org/10.1126/science.167.3914.86
+Item full original title,Figure4
+"Source format (table, figure, text; legibility notes)",Constructed exact endpoint snapshot
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Constructed cohort endpoint record; graph heights not digitized. The experimental response is reported at cohort level, so 4 is sample size, not a newly inferred count of passing subjects. Mirror-exposure controls kept separate.
+Exact reported endpoints; full response curves not digitized."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),subjects.N
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Mirror exposure followed by concealed dye marking
+Measure type,"Behavioural observation (retain endpoint, individual and condition)"
+Team,Gallup__1970
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

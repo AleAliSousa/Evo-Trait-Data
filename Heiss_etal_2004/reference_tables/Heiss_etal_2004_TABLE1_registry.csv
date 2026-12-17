@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heiss, W. D., Habedank, B., Klein, J. C., Herholz, K., Wienhard, K., Lenox, M., & Nutt, R. (2004). Metabolic rates in small brain nuclei determined by high-resolution PET. J Nucl Med, 45(11), 1811-1815. https://www.ncbi.nlm.nih.gov/pubmed/15534048"
+sequence,
+DOI if different from article or doi Alt,PMID:15534048
+Item number,TABLE 1
+1st Author,Heiss
+other author(s),etal
+year,2004
+Publication name,Heiss_etal_2004
+DOI (or Alt),PMID%3A15534048
+Item name,Heiss_etal_2004_TABLE1
+Item encoded,PMID%3A15534048_TABLE1
+DOI URL,
+Item full original title,TABLE 1 rCMRGlc Values
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://karger.com/bbe/article-pdf/86/3-4/145/2264694/000437413.pdf
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Humans
+Main Trait(s),regional cerebral metabolic rates for glucose
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,"metabolic (regional cerebral glucose, PET)"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

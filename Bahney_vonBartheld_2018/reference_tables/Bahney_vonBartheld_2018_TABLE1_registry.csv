@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bahney, J., & von Bartheld, C. S. (2018). The cellular composition and glia–neuron ratio in the spinal cord of a human and a nonhuman primate: Comparison with other species and brain regions. Anatomical Record, 301(4), 697–710. https://doi.org/10.1002/ar.23728"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Bahney
+other author(s),von Bartheld
+year,2018
+Publication name,Bahney_vonBartheld_2018
+DOI (or Alt),10.1002%2Far.23728
+Item name,Bahney_vonBartheld_2018_TABLE1
+Item encoded,10.1002%2Far.23728_TABLE1
+DOI URL,https://doi.org/10.1002/ar.23728
+Item full original title,TABLE 1. Estimates of cell numbers and ratios in the cynomolgus monkey spinal cord
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Candidate F03 (P1; Spinal cord; region: Spinal cord) from 'Evo-M1 primary-data candidates (Sep 2026).xlsx'. Gap it fills: First human spinal-cord counts; revises the high glia–neuron ratio of Burish 2010. Holdings: PDF in EndNote, not built. Already appears: On your EndNote gap list with PDF (group 'traits evo M1'); nothing extracted. Sequenced-species overlap: Homo sapiens; genus only: Macaca (M. fascicularis). EndNote: record 4598, PDF attached (Bahney-2018-The Cellular Composition and Glia-.pdf). Item number = printed label read from the paper on 2026-09-30. Other tables: Table 3 = glia-neuron ratios across CNS parts and species (compiled); Table 4 = non-neuron:neuron ratios (compiled)."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); not yet built.
+Flags possible,Keep as a separate team from Burish 2010 (registered).
+Flags active (skips),
+Topic,spinal cord
+Taxon,Human and cynomolgus macaque.
+Main Trait(s),"spinal cord: neurons, glia, endothelial cells by segment; glia–neuron ratio"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",tissue homogenate & histological sections
+Method,isotropic fractionator & stereology
+Measure type,cell count; glia–neuron ratio
+Team,von Bartheld
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Priority 1. Access: Open (PMC5845477). Suggested home: __merging_cellcounts (spinal cord). Registry/roadmap status at scouting: Not registered.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

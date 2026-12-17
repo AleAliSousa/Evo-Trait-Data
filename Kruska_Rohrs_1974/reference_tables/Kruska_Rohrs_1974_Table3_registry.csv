@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kruska, D., & Rohrs, M. (1974). Comparative--quantitative investigations on brains of feral pigs from the Galapagos Islands and of European domestic pigs. Z Anat Entwicklungsgesch, 144(1), 61-73. https://doi.org/10.1007/bf00518633"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Kruska
+other author(s),Rohrs
+year,1974
+Publication name,Kruska_Rohrs_1974
+DOI (or Alt),10.1007%2Fbf00518633
+Item name,Kruska_Rohrs_1974_Table3
+Item encoded,10.1007%2Fbf00518633_Table3
+DOI URL,https://doi.org/10.1007/bf00518633
+Item full original title,"Table 3. Data on volume sizes of the fundamental brain sections, the allocortical subdivisions, the total brains (in mm3) and brain weights (in g) of the domestic pigs"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Source paper and target table identified
+Flags possible,"Verify taxonomy, specimen metadata, units, and structure ontology before merge"
+Flags active (skips),
+Topic,comparative brain volumes
+Taxon,Artiodactyla
+Main Trait(s),brain volume; medulla oblongata; cerebellum; mesencephalon; diencephalon; telencephalon; neocortex; striatum; allocortex; olfactory and limbic structures
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Serial sections and enlarged photographs; values corrected to fresh volume using Stephan-method procedures
+Measure type,fresh-tissue volume (mm³); brain mass (g)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Directly compatible with Stephan-style volumetric structure definitions and methods.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

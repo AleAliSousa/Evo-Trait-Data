@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Tragulus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Tragulus
+Item encoded,10.56021%2F9780801857898_Tragulus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,"Nowak (1999) Genus TRAGULUS Brisson, 1762 (Asiatic Chevrotains, or Asiatic Mouse Deer), pp. 1082-1084"
+"Source format (table, figure, text; legibility notes)","text; read in the Internet Archive BookReader from a borrowed copy of the 1999 6th edition, volume 2 (item walkersmammalsof0002nowa_d2q4), December 2026; transcribed from the PAGE IMAGES only because this scan's text layer splits the rn glyph pair and is not trusted for names or figures; hand transcription (HOWTO method 5) by an AI assistant (Buddy) on 2026-12-07, frozen as Nowak_1999_Tragulus_snapshot.csv"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (3 printed pages, p. 1083 a photo plate with caption only) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. PanTHERIA cites Nowak 1999 per-datapoint for two Tragulus species (29 datapoints: T. napu 15, T. javanicus 14). Mass, length and mammae count are stated at genus level only; birth weight (about 375 g) and maturity by 5 months are stated at genus level; gestation is printed 140-77 days (evident misprint, kept as printed with NA bounds); Moschiola is discussed as sometimes a subgenus of Tragulus, with no species rows."
+Progress stage,Partial - Draft
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

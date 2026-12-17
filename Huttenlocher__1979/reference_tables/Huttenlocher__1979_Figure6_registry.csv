@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Huttenlocher, P. R. (1979). Synaptic density in human frontal cortex: Developmental changes and effects of aging. Brain Research, 163(2), 195–205. https://doi.org/10.1016/0006-8993(79)90349-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 6
+1st Author,Huttenlocher
+other author(s),
+year,1979
+Publication name,Huttenlocher__1979
+DOI (or Alt),10.1016%2F0006-8993(79)90349-4
+Item name,Huttenlocher__1979_Figure6
+Item encoded,10.1016%2F0006-8993(79)90349-4_Figure6
+DOI URL,https://doi.org/10.1016/0006-8993(79)90349-4
+Item full original title,Figure 6. Total weights of brains from which study data were obtained
+"Source format (table, figure, text; legibility notes)",figure; scatterplot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Total brain weight by age for the studied brains; confidence limits are ±1 SD.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Trait and confidence limits stated in caption
+Flags possible,Confirm whether every plotted point can be linked unambiguously to Figure 3 cases
+Flags active (skips),
+Topic,human brain development; brain growth
+Taxon,Homo sapiens
+Main Trait(s),total brain weight
+Other Trait(s),age trajectory
+"Material type (e.g. histological, MRI)",postmortem gross anatomy
+Method,brain weighing; figure digitisation
+Measure type,brain weight by age
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Optional additional item; retain as a separate gross-anatomy trait dataset.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

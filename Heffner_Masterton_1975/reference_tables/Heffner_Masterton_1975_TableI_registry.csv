@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R., & Masterton, B. (1975). Variation in form of the pyramidal tract and its relationship to digital dexterity. Brain Behav Evol, 12(3), 161-200. https://doi.org/10.1159/000124401"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table I
+1st Author,Heffner
+other author(s),Masterton
+year,1975
+Publication name,Heffner_Masterton_1975
+DOI (or Alt),10.1159%2F000124401
+Item name,Heffner_Masterton_1975_TableI
+Item encoded,10.1159%2F000124401_TableI
+DOI URL,https://doi.org/10.1159/000124401
+Item full original title,Table I. Animals and anatomical data on which all correlations are based
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://karger.com/bbe/article-pdf/86/3-4/145/2264694/000437413.pdf
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),digital dexterity
+Other Trait(s),area of pyramidal tract; deepest lamina
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,behavioural (digital dexterity) + corticospinal tract
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

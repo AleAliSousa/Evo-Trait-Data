@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"McGuire, L. P., & Ratcliffe, J. M. (2011). Light enough to travel: Migratory bats have smaller brains, but not larger hippocampi, than sedentary species. Biology Letters, 7, 233–236. https://doi.org/10.1098/rsbl.2010.0744"
+sequence,
+DOI if different from article or doi Alt,
+Item number,"Electronic Supplementary Material 1, Table 1"
+1st Author,McGuire
+other author(s),Ratcliffe
+year,2011
+Publication name,McGuire_Ratcliffe_2011
+DOI (or Alt),10.1098%2Frsbl.2010.0744
+Item name,"McGuire_Ratcliffe_2011_ElectronicSupplementaryMaterial1,Table1"
+Item encoded,"10.1098%2Frsbl.2010.0744_ElectronicSupplementaryMaterial1,Table1"
+DOI URL,https://doi.org/10.1098/rsbl.2010.0744
+Item full original title,"Electronic Supplementary Material 1, Table 1"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Source paper and target table identified
+Flags possible,"Verify taxonomy, specimen metadata, units, and structure ontology before merge"
+Flags active (skips),
+Topic,comparative neuroanatomy
+Taxon,Chiroptera
+Main Trait(s),Body mass; whole brain; neocortex; hippocampus; medulla oblongata; cerebellum; migration category
+Other Trait(s),body mass; whole brain; neocortex; hippocampus; medulla oblongata; cerebellum; migration category
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,volume (mm³); body mass (g)
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,Extract with provenance codes. Deduplicate against original bat sources and flag converted whole-brain volumes.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Semendeferi, K., Lu, A., Schenker, N., & Damasio, H. (2002). Humans and great apes share a large frontal cortex. Nat Neurosci, 5(3), 272-276. https://doi.org/10.1038/nn814"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Semendeferi
+other author(s),etal
+year,2002
+Publication name,Semendeferi_etal_2002
+DOI (or Alt),10.1038%2Fnn814
+Item name,Semendeferi_etal_2002_Table1
+Item encoded,10.1038%2Fnn814_Table1
+DOI URL,https://doi.org/10.1038/nn814
+Item full original title,Table 1. The relative size of the frontal cortex
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Apes & humans
+Main Trait(s),frontal lobe volume
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,Zilles
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

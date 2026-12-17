@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kazu, R. S., Maldonado, J., Mota, B., Manger, P. R., & Herculano-Houzel, S. (2014). Cellular scaling rules for the brain of Artiodactyla include a highly folded cortex with few neurons. Front Neuroanat, 8, 128. https://doi.org/10.3389/fnana.2014.00128"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Kazu
+other author(s),etal
+year,2014
+Publication name,Kazu_etal_2014
+DOI (or Alt),10.3389%2Ffnana.2014.00128
+Item name,Kazu_etal_2014_Table1
+Item encoded,10.3389%2Ffnana.2014.00128_Table1
+DOI URL,https://doi.org/10.3389/fnana.2014.00128
+Item full original title,Table 1 | Cellular composition of Artiodactyla brains.
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),superseded by Kazu_etal_2015_TABLE1 - do not merge
+Topic,
+Taxon,Artiodactyla
+Main Trait(s),"cellular composition of artiodactyl brains, by sub-structure"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count
+Team,HH
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"5 species x 46 columns. DO NOT MERGE AS BUILT. (1) All five species are already in cellcounts_wide.csv from HerculanoHouzel_etal_2015_Table1-5, at full precision. (2) This is the 2014 printing; the 2015 corrigendum changes 71 of 195 cells (36%), including N_BR for every species - N_BR = N_CXT+N_CB+N_RoB fails for 4/5 here and the corrigendum's values are what make it hold. What this table genuinely adds is the SUB-STRUCTURES (hippocampus, cortical grey, diencephalon+basal ganglia, mesencephalon, pons+medulla), and 9 of those cells also changed - so they should come from a Kazu_etal_2015_ build, not from here."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

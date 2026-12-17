@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Lewitus, E., Kelava, I., & Huttner, W. B. (2013). Conical expansion of the outer subventricular zone and the role of neocortical folding in evolution and development. Front Hum Neurosci, 7, 424. https://doi.org/10.3389/fnhum.2013.00424"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table A1
+1st Author,Lewitus
+other author(s),etal
+year,2013
+Publication name,Lewitus_etal_2013
+DOI (or Alt),10.3389%2Ffnhum.2013.00424
+Item name,Lewitus_etal_2013_TableA1
+Item encoded,10.3389%2Ffnhum.2013.00424_TableA1
+DOI URL,https://doi.org/10.3389/fnhum.2013.00424
+Item full original title,Table A1 | Neuroanatomical parameters in 40 mammal species*
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,cortical development (outer SVZ)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

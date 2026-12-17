@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Salvesen, L., Ullerup, B. H., Sunay, F. B., Brudek, T., Løkkegaard, A., Agander, T. K., Winge, K., & Pakkenberg, B. (2015). Changes in total cell numbers of the basal ganglia in patients with multiple system atrophy - A stereological study. Neurobiology of Disease, 74, 104-113. https://doi.org/10.1016/j.nbd.2014.11.008"
+sequence,
+DOI if different from article or doi Alt,
+Item number,text
+1st Author,Salvesen
+other author(s),etal
+year,2015
+Publication name,Salvesen_etal_2015
+DOI (or Alt),10.1016%2Fj.nbd.2014.11.008
+Item name,Salvesen_etal_2015_text
+Item encoded,10.1016%2Fj.nbd.2014.11.008_text
+DOI URL,https://doi.org/10.1016/j.nbd.2014.11.008
+Item full original title,"Results text p. 110: overall mean volumes (range) of putamen, caudate nucleus, globus pallidus, subthalamic nucleus and red nucleus in control and MSA brains (paraffin-embedded tissue)"
+"Source format (table, figure, text; legibility notes)","text (Results prose, p. 110); constructed snapshot csv built from the text layer by script (anchored sentence regex; source sentences kept verbatim); read against the page render"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,NOT YET REGISTERED (TSV skipped until pasted). Volumes NOT shrinkage-corrected (paraffin). Bilateral inferred from Table 4 N/Nv. SN volume not reported. Converted to mm3 (cm3 x 1000).
+Progress stage,"Built 2026-11-11 (AI assistant): constructed frozen snapshot (csv 10 rows), build R (clean run OK), CSV 10 rows, definitions, README, errata E003. Awaiting: registry paste, TSV, human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,No printed relation to check; Table 4 control N/Nv reproduces PU/CN/GP/STN volumes within 1-2% (RN 9%).
+Flags possible,Errata Salvesen_etal_2015-E003: putamen difference printed '0.9 mm3' (should be cm3); volumes unaffected.
+Flags active (skips),none
+Topic,structure volume; basal ganglia
+Taxon,Humans
+Main Trait(s),"volume of putamen, caudate nucleus, globus pallidus, subthalamic nucleus, red nucleus"
+Other Trait(s),range; p-value
+"Material type (e.g. histological, MRI)","postmortem human hemispheres, paraffin-embedded"
+Method,stereology (Cavalieri; uncorrected for shrinkage)
+Measure type,volume
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Paraffin-basis volumes: apply a shrinkage factor before pooling with fresh or shrinkage-corrected volumes (K11 mean 46.7% in comparable tissue).
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) extracted from the PDF text layer by script and read every snapshot cell against 300-dpi page renders on 11112026.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

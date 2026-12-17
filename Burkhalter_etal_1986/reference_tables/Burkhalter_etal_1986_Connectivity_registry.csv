@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Burkhalter, A., Felleman, D. J., Newsome, W. T., & Van Essen, D. C. (1986). Anatomical and physiological asymmetries related to visual areas V3 and VP in macaque extrastriate cortex. Vision Res 26:63–80. https://doi.org/10.1016/0042-6989(86)90071-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Connectivity
+1st Author,Burkhalter
+other author(s),etal
+year,1986
+Publication name,Burkhalter_etal_1986
+DOI (or Alt),10.1016%2F0042-6989(86)90071-4
+Item name,Burkhalter_etal_1986_Connectivity
+Item encoded,10.1016%2F0042-6989(86)90071-4_Connectivity
+DOI URL,https://doi.org/10.1016/0042-6989(86)90071-4
+Item full original title,Cortical connectivity observations
+"Source format (table, figure, text; legibility notes)","Text. Qualitative anatomy in source passages, with supporting tables or section maps where identified"
+"Source filetype (pdf, xlsx, csv…)",pdf / html
+N.B.,Laminar origin of V1 input to V3. The anterograde lesion/proline hemisphere count applies to different experiments.
+Progress stage,Source comparison completed at documented scope; see primary records and citation audit
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://doi.org/10.1016/0042-6989(86)90071-4
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Primate cerebral cortex
+Taxon,Macaca sp.
+Main Trait(s),Interareal anatomical connectivity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Methods, cases and anatomical labels in the source records"
+Measure type,"Directed projection, laminar distribution or evidence of presence"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

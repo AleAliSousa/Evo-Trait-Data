@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kaskan, P. M., Franco, E. C., Yamada, E. S., Silveira, L. C., Darlington, R. B., & Finlay, B. L. (2005). Peripheral variability and central constancy in mammalian visual system evolution. Proc Biol Sci, 272(1558), 91-100. https://doi.org/10.1098/rspb.2004.2925"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 2
+1st Author,Kaskan
+other author(s),etal
+year,2005
+Publication name,Kaskan_etal_2005
+DOI (or Alt),10.1098%2Frspb.2004.2925
+Item name,Kaskan_etal_2005_Figure2
+Item encoded,10.1098%2Frspb.2004.2925_Figure2
+DOI URL,https://doi.org/10.1098/rspb.2004.2925
+Item full original title,Figure 2. Cortical area scaling.
+"Source format (table, figure, text; legibility notes)","figure legend (constructed snapshot; printed equations, no data points in the figure)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Built 2026-10-31. Figure 2 plots only fitted lines - there is nothing to digitise. What it publishes is the eight regression equations and r2 printed in its legend (p.94), built here, plus the three printed slope-difference tests in reference_tables/Kaskan_etal_2005_Figure2_slope_comparisons.csv. CAUTION: the legend states the drawn intercepts were adjusted for visualisation, so only the printed equations are usable. Regressions of phylogenetically independent contrasts. Transcribed from a 400 dpi page image because the text layer renders '=' as U+00BC and '.' as ':'. Check: the legend's 'visual slopes are greatest' claim holds in both panels. Human visual curation pending."
+Progress stage,built; human visual check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,cortical area scaling
+Taxon,Mammals (phylogenetically independent contrasts)
+Main Trait(s),"regression slope and intercept of log cortical area on log total neocortex, per primary area and per modality total"
+Other Trait(s),"r2; printed slope-difference tests (V1 vs S1, V1 vs A1, Vtot vs Atot)"
+"Material type (e.g. histological, MRI)",compiled published cortical areas (see Electronic Appendix A / TableS1)
+Method,OLS regression on phylogenetically independent contrasts
+Measure type,regression slope (dimensionless); r2
+Team,Finlay/Darlington
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Per-species areas compiled in Kaskan_etal_2005_TableS1 and its source_match table
+recommendation,Fitted contrast statistics - excluded from every measurement merge per PROJECT_SCOPE_AND_DATASET_ROADMAP.md.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

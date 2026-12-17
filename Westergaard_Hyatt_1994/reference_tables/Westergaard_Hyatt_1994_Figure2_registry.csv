@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Westergaard, G. C., & Hyatt, C. W. (1994). The responses of bonobos (Pan paniscus) to their mirror images: Evidence of selfrecognition. Human Evolution, 9(4), 273–279. https://doi.org/10.1007/BF02435514"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 2
+1st Author,Westergaard
+other author(s),Hyatt
+year,1994
+Publication name,Westergaard_Hyatt_1994
+DOI (or Alt),10.1007%2FBF02435514
+Item name,Westergaard_Hyatt_1994_Figure2
+Item encoded,10.1007%2FBF02435514_Figure2
+DOI URL,https://doi.org/10.1007/BF02435514
+Item full original title,
+"Source format (table, figure, text; legibility notes)",Existing EndNote full-text verified; no dataset extraction
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"2026-11-26: six behaviors retained, five numeric plotted contrasts and one illegible bar as NA; snapshot, R reader, CSV/public TSV, separate replot and source comparison in item README. Human signoff pending."
+Progress stage,BUILT — Figure 2 bonobo relative-duration differences
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"Nine bonobos; four inspected otherwise invisible body regions. This is mirror-guided self-inspection evidence, not a standard mark-test pass rate. Retain age class and behavioural categories."
+Flags active (skips),
+Topic,Mirror recognition
+Taxon,Primates
+Main Trait(s),Bonobo mirror-on/off differences in behavioural durations
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Alternating reflective and non-reflective mirror surfaces
+Measure type,"Behavioural observation (retain endpoint, individual and condition)"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Review/compilation coverage has not been checked at observation level. Keep as a reference pointer. Extract only a required species, individual, condition or endpoint absent from the chosen compilation, or to resolve a specific ambiguity. No primary extraction is queued. Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold."
+Human visual check of snapshot,Pending — no snapshot created
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

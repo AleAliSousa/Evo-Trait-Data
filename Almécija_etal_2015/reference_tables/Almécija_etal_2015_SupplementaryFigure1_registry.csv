@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Almécija, S., Smaers, J. B., & Jungers, W. L. (2015). The evolution of human and ape hand proportions. Nature Communications, 6, 7717. https://doi.org/10.1038/ncomms8717"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Figure 1
+1st Author,Almécija
+other author(s),etal
+year,2015
+Publication name,Almécija_etal_2015
+DOI (or Alt),10.1038%2Fncomms8717
+Item name,Almécija_etal_2015_SupplementaryFigure1
+Item encoded,10.1038%2Fncomms8717_SupplementaryFigure1
+DOI URL,https://doi.org/10.1038/ncomms8717
+Item full original title,"Extrinsic hand proportions of humans, apes and other anthropoid primates"
+"Source format (table, figure, text; legibility notes)","figure; supplement PDF, p. 1; fossil bars digitised from the native embedded bitmap (1020 x 435 px); extant bars not digitised"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate J02. Owner decision 2026-12-09: digitise the fossil hand proportions from the figures. 33 analysis rows (6 fossil bars x 6 elements, minus the 3 thumb elements Hi. laietanus does not preserve): 15 primary (Ho. neanderthalensis, Pr. heseloni, Hi. laietanus) and 18 secondary (Au. sediba ex Kivell et al. 2011; Ar. ramidus L and S ex Lovejoy et al. 2009). Reading precision +/- 0.3 units per element. Cross-checked against an independent re-read of main-text Fig. 2b (all 18 shared segments within 0.29 units); Fig. 2b itself not built (duplicate display)."
+Progress stage,"Built 2026-12-09 (Buddy): constructed snapshot from located pixels, R reader run on the VM, in-reader checks pass (Ar. ramidus S/L segment ratios 1.078-1.167 vs 1.1245 expected; cross-check vs Figure 1 item max |difference| 0.0053)"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,frozen; digitised
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Ar. ramidus L and S bars are two body-mass iterations (50.8 / 35.7 kg) of the same specimen ARA-VP-6/500, not independent observations; the iteration is carried in each row. Hi. laietanus has no thumb bar (no thumb elements preserved)."
+Flags possible,Qafzeh 9 has no bar in this figure (the Homo sapiens bar is the extant species mean); its proportion is in the Figure 1 item.
+Flags active (skips),
+Topic,hand proportions
+Taxon,Homo neanderthalensis; Australopithecus sediba; Ardipithecus ramidus; Proconsul heseloni; Hispanopithecus laietanus
+Main Trait(s),"extrinsic hand proportions: relative lengths (element length in mm / cube root of body mass in kg) of the pollical metacarpal, pollical proximal phalanx, pollical distal phalanx, fourth metacarpal, fourth proximal phalanx and fourth intermediate phalanx"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",osteological (manual ray long bones)
+Method,figure digitisation (axis-calibrated pixel reading of stacked-bar segment boundaries)
+Measure type,body-mass-adjusted relative length (species mean)
+Team,Almécija; Smaers; Jungers
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Kivell et al. (2011); Lovejoy et al. (2009)
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

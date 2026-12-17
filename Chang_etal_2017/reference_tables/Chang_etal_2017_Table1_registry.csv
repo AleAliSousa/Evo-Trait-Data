@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Chang, L., Zhang, S., Poo, M.-M., & Gong, N. (2017). Spontaneous expression of mirror self-recognition in monkeys after learning precise visual-proprioceptive association for mirror images. Proceedings of the National Academy of Sciences, 114(12), 3258–3263. https://doi.org/10.1073/pnas.1620764114"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Chang
+other author(s),etal
+year,2017
+Publication name,Chang_etal_2017
+DOI (or Alt),10.1073%2Fpnas.1620764114
+Item name,Chang_etal_2017_Table1
+Item encoded,10.1073%2Fpnas.1620764114_Table1
+DOI URL,https://doi.org/10.1073/pnas.1620764114
+Item full original title,Spontaneous mirror-induced self-directed behaviors
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,NA
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,mirror
+Taxon,Mammalia
+Main Trait(s),C1_count; C2_count; C3_count; M1_count; M2_count; M3_count
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Visual-proprioceptive association training followed by mirror tests
+Measure type,"Behavioural observation (retain endpoint, individual and condition)"
+Team,Chang_etal_2017
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

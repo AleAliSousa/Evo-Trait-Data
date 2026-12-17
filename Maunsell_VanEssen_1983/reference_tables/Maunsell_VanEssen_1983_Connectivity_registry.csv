@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Maunsell, J. H. R., & Van Essen, D. C. (1983). The connections of the middle temporal visual area (MT) and their relationship to a cortical hierarchy in the macaque monkey. J Neurosci 3, 2563–2586. https://doi.org/10.1523/JNEUROSCI.03-12-02563.1983"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Connectivity
+1st Author,Maunsell
+other author(s),Van Essen
+year,1983
+Publication name,Maunsell_VanEssen_1983
+DOI (or Alt),10.1523%2FJNEUROSCI.03-12-02563.1983
+Item name,Maunsell_VanEssen_1983_Connectivity
+Item encoded,10.1523%2FJNEUROSCI.03-12-02563.1983_Connectivity
+DOI URL,https://doi.org/10.1523/JNEUROSCI.03-12-02563.1983
+Item full original title,Cortical connectivity observations
+"Source format (table, figure, text; legibility notes)","Text. Qualitative anatomy in source passages, with supporting tables or section maps where identified"
+"Source filetype (pdf, xlsx, csv…)",pdf / html
+N.B.,Native ipsilateral pathways of MT. Table I orders cortical layers by involvement. MST was undivided.
+Progress stage,Source comparison completed at documented scope; see primary records and citation audit
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://doi.org/10.1523/JNEUROSCI.03-12-02563.1983
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Primate cerebral cortex
+Taxon,Macaca fascicularis
+Main Trait(s),Interareal anatomical connectivity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Methods, cases and anatomical labels in the source records"
+Measure type,"Directed projection, laminar distribution or evidence of presence"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

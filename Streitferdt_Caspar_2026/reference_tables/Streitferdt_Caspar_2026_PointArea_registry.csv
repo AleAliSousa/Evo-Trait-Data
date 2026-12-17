@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Streitferdt, C. S., & Caspar, K. R. (2026). Photoprotective demands predict external eye pigmentation in terrestrial mammals. Ecol Evol, 16, e74783. https://doi.org/10.1002/ece3.74783"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Point Area
+1st Author,Streitferdt
+other author(s),Caspar
+year,2026
+Publication name,Streitferdt_Caspar_2026
+DOI (or Alt),10.1002%2Fece3.74783
+Item name,Streitferdt_Caspar_2026_PointArea
+Item encoded,10.1002%2Fece3.74783_PointArea
+DOI URL,https://doi.org/10.1002/ece3.74783
+Item full original title,"point_area.csv: grey-scale data on peri-iridal brightness for six species (n = 90) from plot profiles of rectangular regions of interest and from freely demarcated areas, to evaluate how closely the two methods match"
+"Source format (table, figure, text; legibility notes)","table (semicolon-separated CSV; one row per photograph, 4 columns); digital, fully legible"
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,Method comparison (Methods 2.2; Fig. A1): 90 photographs of 6 species measured by plot profile (point; the study method) and as the mean of a free area (area). Scouted 2026-12-08 (AI assistant).
+Progress stage,"Built 2026-12-08 (Python parity; R NOT RUN): untouched OSF file read under its own name, R reader, analysis CSV (90 rows), table checks, public TSV, definitions; internal check vs the article, README.txt and the main file"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-08
+Snashot locked,untouched OSF download; frozen
+Snapshot filename (only if not <Item name>_snapshot),point_area.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://osf.io/nfu85 (file of OSF project VMPYC)
+Flags pre-addressed,"R NOT RUN (Python parity, 2026-12-08). 3/3 table checks pass. Internal check 11/11: n = 90, the six species, adjusted R2 0.92 (Fig. A1) reproduce; point values = the main file's brightness of the same species."
+Flags possible,"README.txt describes 'area' under a duplicated label ('area: point: ...'); id runs 1-15 per species, so the file links to the main file only by value."
+Flags active (skips),
+Topic,external eye pigmentation; peri-iridal (conjunctival) brightness and photoprotection
+Taxon,"Cynictis penicillata, Didelphis virginiana, Hemigalus derbyanus, Macropus giganteus, Tapirus terrestris, Tragulus kanchil: 6 species"
+Main Trait(s),peri-iridal brightness by two methods (plot profile; area mean)
+Other Trait(s),
+"Material type (e.g. histological, MRI)","publicly available photographs of adult animals (mostly Flickr, iStock, Alamy, iNaturalist; URL per row)"
+Method,grey-scale luminosity in ImageJ by one coder: plot profile of a rectangular region of interest on the temporal peri-iridal tissue (most temporal visible conjunctiva to the pupil); mean of the minimum and maximum grey value; here also the mean grey value of a freely drawn peri-iridal area (area)
+Measure type,grey value 0-255 per photograph (one eye)
+Team,Streitferdt/Caspar
+Collection,not applicable (public photographs; no specimen collection)
+Data role (primary/secondary/both),both
+Source (if secondary),point = peri_iridal_brightness of Streitferdt_Caspar_2026_DatasetMammalPeri-iridalColoration (same paper)
+recommendation,Method comparison only; do not pool point with the main item.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sherwood, C. C., Stimpson, C. D., Raghanti, M. A., Wildman, D. E., Uddin, M., Grossman, L. I., Goodman, M., Redmond, J. C., Bonar, C. J., Erwin, J. M., & Hof, P. R. (2006). Evolution of increased glia–neuron ratios in the human frontal cortex. Proceedings of the National Academy of Sciences USA, 103(37), 13606–13611. https://doi.org/10.1073/pnas.0605843103"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Sherwood
+other author(s),etal
+year,2006
+Publication name,Sherwood_etal_2006
+DOI (or Alt),10.1073%2Fpnas.0605843103
+Item name,Sherwood_etal_2006_Table2
+Item encoded,10.1073%2Fpnas.0605843103_Table2
+DOI URL,https://doi.org/10.1073/pnas.0605843103
+Item full original title,"Table 2. Glia-neuron ratios in layer II/III of different areas in frontal cortex (areas 4, 9L, 32, 44; human, chimpanzee, macaque)"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Table 2 only: three species, four paired frontal regions, mean (standard error), n=6 biological specimens per species. Dimensionless original-author derived ratios; not counts/densities. Glia pool astrocytes+oligodendrocytes; microglia excluded."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Actual PDF/Table 2 source-string, Python-preview, schema/context and static-reader checks only; AI review is not human visual curation. Independent source/schema/static review passed; R NOT RUN. Existing article DOI already correct; no DOI correction. AI is not human visual curation."
+Flags possible,Specimen overlap with Raghanti/shared collections unresolved; taxonomy/anatomy review pending; same six specimens paired across four areas; ratio aggregation order unresolved; fixation heterogeneous.
+Flags active (skips),"HOLD: derived ratios, correlated regions and specimen/Raghanti overlap; anatomy/taxonomy/method and human review; R NOT RUN; no independent count/density merge or publication."
+Topic,frontal cortical glia-neuron ratios
+Taxon,Homo sapiens; Pan troglodytes; Macaca maura (Table 2 only)
+Main Trait(s),"Dimensionless pooled-astrocyte/oligodendrocyte-to-neuron ratio in left combined layer II/III of areas 4, 9L, 32, 44; mean and SE; only Area 4 is M1"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",left postmortem hemisphere; Nissl-stained histological sections
+Method,optical disector; corrected cellular Nv using number-weighted mean section thickness; three 400-um-spaced sections; 30x30-um frames; 6-um disector; minimum 2-um guard zones
+Measure type,"dimensionless original-derived ratio summary (mean and standard error), not cell counts/densities or percent"
+Team,Sherwood
+Collection,"Sherwood, Hof"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

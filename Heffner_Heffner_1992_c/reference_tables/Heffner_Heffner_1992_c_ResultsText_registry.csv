@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., & Heffner, H. E. (1992). Hearing and sound localization in blind mole rats (Spalax ehrenbergi). Hearing Research, 62(2), 206–216. https://doi.org/10.1016/0378-5955(92)90188-S"
+sequence,c
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Heffner
+other author(s),Heffner
+year,1992
+Publication name,Heffner_Heffner_1992_c
+DOI (or Alt),10.1016%2F0378-5955(92)90188-S
+Item name,Heffner_Heffner_1992_c_ResultsText
+Item encoded,10.1016%2F0378-5955(92)90188-S_ResultsText
+DOI URL,https://doi.org/10.1016/0378-5955(92)90188-S
+Item full original title,Results text. Audiogram and sound localization in Spalax ehrenbergi
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Blind mole rat (n = 2): LF limit 54 Hz, HF limit 5.9 kHz (60 dB SPL), lowest threshold 32 dB at 1 kHz; cannot localize brief sounds; ~29° threshold only with long-duration noise; eyes ~1 mm, vestigial."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,localization threshold not comparable to brief-sound MAAs
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Spalax ehrenbergi
+Main Trait(s),hearing limits; lowest threshold; sound localization
+Other Trait(s),eye size
+"Material type (e.g. histological, MRI)",
+Method,conditioned avoidance
+Measure type,Hz; dB SPL; degrees
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Extract; flag localization as long-signal.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

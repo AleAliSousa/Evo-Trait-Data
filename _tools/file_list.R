@@ -1,3 +1,16 @@
+# ---- step 52 (17 December 2026): RETIRED. DEPRECATED tombstone: the sweep skips it --------------------------------------------------------------------
+# __ReadMe.xlsx and __ReadMeAddON.xlsx are now GENERATED views of the per-item registry records
+# (<item directory>/reference_tables/<stem>_registry.csv). This script would write into a generated file, so it
+# stops here. Use instead:
+#   python3 _tools/registry/assemble_registry.py   writes both workbooks (with the public-TSV list and the
+#                                                  'Public TSV match' column) and _checks/registry_snapshot.csv
+#   python3 _tools/registry/new_record.py          registers a new item (computes Item name and Item encoded)
+#   python3 _tools/registry/apply_edits.py         applies a list of edits to the records
+# The code below is kept unchanged: it is the record of the naming rule that the new tools follow.
+stop("_tools/file_list.R is retired (step 52): __ReadMe.xlsx is generated from the per-item registry records. ",
+     "Run: python3 _tools/registry/assemble_registry.py  (new item: python3 _tools/registry/new_record.py; ",
+     "edits: python3 _tools/registry/apply_edits.py).", call. = FALSE)
+# ---------------------------------------------------------------------------------------------------------------
 # file_list.R
 # -----------------------------------------------------------------------------
 # 1. Validates the Sheet1 E:L naming/check formula family and fills only missing

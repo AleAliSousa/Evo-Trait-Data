@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Baron, G., Stephan, H., & Frahm, H. D. (1996). Comparative Neurobiology in Chiroptera: Macromorphology, Brain Structures, Tables, and Atlases. Birkhäuser."
+sequence,
+DOI if different from article or doi Alt,ISBN:9783764353704
+Item number,Table 42
+1st Author,Baron
+other author(s),etal
+year,1996
+Publication name,Baron_etal_1996
+DOI (or Alt),ISBN%3A9783764353704
+Item name,Baron_etal_1996_Table42
+Item encoded,ISBN%3A9783764353704_Table42
+DOI URL,
+Item full original title,Lütgemeier's area measurements of the semicortex (in mm2)
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Build only with Tables 39 and 45. Secondary (Lütgemeier 1962).
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"Structure list, species count and the table's size/index role confirmed against the book's own Table 1 key (PDF pp. 264-265) and the printed column header, 2026-08-31."
+Flags possible,"Reprinted from another author's work, not a Frankfurt-collection measurement. Register as secondary and keep the original author attribution in the item note; check the upstream publication before treating any value as primary. Inherits the whole-source merge gate already recorded for Tables 10/32: seven historical taxon concepts in MANUAL_REVIEW, and source rows that collapse to the same species must be averaged within the item before Tier-1 recency resolution. Resolving that gate once unblocks every Baron item, so build order need not wait on it."
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),semicortex surface areas (mm2)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,Lütgemeier (1962) planimetry of cortical regions
+Measure type,cortical surface area
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

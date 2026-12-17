@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Pithecia
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Pithecia
+Item encoded,10.56021%2F9780801857898_Pithecia
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Pithecia (sakis): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 545-546)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as nine section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy -- the five-species lead-in and list (Bodini and Perez-Hernandez 1987; Hershkovitz 1979, 1987b: P. pithecia, P. monachus, P. irrorata, P. aequatorialis, P. albicans); taxonomy_note -- the Hershkovitz paragraph on the old names (monachus long called hirsuta; aequatorialis previously identified as monachus); description -- the measurements paragraph; colour -- the colour paragraph; ecology -- the habitat line and the natural-history paragraph's p. 545 fragment, ending mid-word at the page turn ('com-'); plate_546 -- the p. 546 photo caption, printed between the fragments; ecology_546 -- the paragraph's p. 546 continuation (the Vessey and Happel group sizes, the Johns albicans note, the Shoemaker passage, the gestation and the Jones longevity); status -- the closing conservation paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 545-546. 13 statements: 4 genus-level and 9 species-level (8 under P. pithecia, 1 under P. monachus); P. irrorata, P. aequatorialis and P. albicans carry no figure. Genus-level: head-body 300-705 mm, tail 255-545 mm and adult weight generally 700-1,700 grams carried as 0.7-1.7 kg (all uncited); and the population density of 7.5-30.0 per sq km in Peru (Neville et al. 1976), whose sentence names no species, so the row stands at genus scope with Peru in the qualifier. Species-level (pithecia): density 40 per sq km in Brazil and group home ranges 8-13.5 ha (Oliveira et al. 1985); group size as two rows on Vessey, Mortenson, and Muckenhirn 1978 (Guyana) -- the range 1 to 5 and the average 3.3 as a separate point row (the Colobus precedent); the estrous cycle estimated at 18 days (Shoemaker 1982b, captive study); the litter size of a single young under a PASSAGE SCOPE flag -- 'A single young is produced' names no species and cites no authority but stands inside the Shoemaker pithecia sequence, between his estrous-cycle sentence and the individual-infant sentence, so it is carried under pithecia with nowak_source empty and the basis in the qualifier (the Erythrocebus passage precedent); the gestation printed '163-76 days' EXPANDED to 163-176 (Eisenberg 1989; the Galagoides / Saguinus compressed-form precedent, the printed form standing in value_as_printed); and the longevity as a one-sided MaxLongevity_yr (low 35, high NA) -- the Pittsburgh Zoo specimen was approximately 35 years old at the end of 1994 and still living (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995). Species-level (monachus): the mean group size of 4.5 as a point row, from four groups observed in Peru (Happel 1982). NOT extracted: the elevations of 210-750 meters and Happel's canopy heights (15-24 meters resting and feeding; 10-19 meters travel) -- vertical positions, absence table-checked; the albicans young's independence after 6 months (Johns 1986) -- a development milestone standing on no weaning row; the individual infant born to a male about 35 months old and a female about 26 months old -- an individual breeding record standing on no maturity or first-breeding row; all birth months and seasons; and the status matter (appendix 2 of the CITES; the subspecies P. monachus milleri vulnerable). One page-turn break: the natural-history paragraph mid-word at pp. 545-546 ('com-' / 'prising'), the p. 546 caption between the fragments; the Chiropotes caption at the foot of p. 546 belongs to the following account and is not in the snapshot. Species key: the five species as printed, with their distributions; irrorata, aequatorialis and albicans recorded as carrying no figure, and the status classifications as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Pithecia_pp545-546.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

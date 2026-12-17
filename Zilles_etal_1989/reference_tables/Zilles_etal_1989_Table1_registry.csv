@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Zilles, K., Armstrong, E., Moser, K. H., Schleicher, A., & Stephan, H. (1989). Gyrification in the cerebral cortex of primates. Brain, Behavior and Evolution, 34(3), 143–150. https://doi.org/10.1159/000116500"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Zilles
+other author(s),etal
+year,1989
+Publication name,Zilles_etal_1989
+DOI (or Alt),10.1159%2F000116500
+Item name,Zilles_etal_1989_Table1
+Item encoded,10.1159%2F000116500_Table1
+DOI URL,https://doi.org/10.1159/000116500
+Item full original title,Table 1 primate brain size and right/left gyrification indices
+"Source format (table, figure, text; legibility notes)",table; scanned PDF; manual printed-layout transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Earlier provisional row 1321 merged into this completed Table 1 entry on 2026-11-26. GI primary; size covariates retain their secondary provenance.
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,GI primary; size columns secondary or unspecified; 56 rows are not species means.
+Flags possible,Check sample and source overlap before merge.
+Flags active (skips),
+Topic,Cortical gyrification
+Taxon,Primates
+Main Trait(s),Right and left gyrification index
+Other Trait(s),"Body mass, brain mass and neopallium volume"
+"Material type (e.g. histological, MRI)",Histological brain sections
+Method,Digitized cortical contours
+Measure type,GI ratio; g; mg; mm3
+Team,Zilles
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,P1 E01 complete; merge review pending
+Human visual check of snapshot,Pending human RA; prior AI source check 2026-10-10
+Data series,Cerebral cortex
+Series role,"GI primary, size secondary"
+"role other than data (metadata, internal check, cross-check)",

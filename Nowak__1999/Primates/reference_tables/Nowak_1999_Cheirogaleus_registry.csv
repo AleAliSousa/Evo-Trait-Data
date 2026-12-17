@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Cheirogaleus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Cheirogaleus
+Item encoded,10.56021%2F9780801857898_Cheirogaleus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Cheirogaleus (dwarf lemurs): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 507-509)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as ten section blocks following the account's own structure and printed positions: heading -- the order/family/genus line with the author line, and the common name; taxonomy -- the two-species lead-in ending with a colon at the foot of p. 507; plate_508a -- the medius photo caption, printed between the lead-in and the species list; species_list -- C. major and C. medius with their distributions; taxonomy_note -- the Groves paragraph (C. crossleyi recognised by Groves 1989 but included by him within C. major in Wilson and Reeder 1993; a note only in the species key, no rows); description -- the measurements and pelage paragraph; ecology -- the natural-history paragraph's p. 508 fragment, also carrying the wild litter-size sentence and the Hayssen C. major sentence, ending mid-sentence at the page turn ('In a'); plate_508b -- the major photo caption between the fragments; reproduction -- the p. 509 continuation, the Foerg medius colony set through the Jones longevity sentence; status -- the closing sentences) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 507-509. 16 statements: 6 genus-level, 10 species-level (4 major, 6 medius). Genus-level: head-body 167-264 mm, tail 195-310 mm and weight 177-600 grams carried as 0.177-0.6 kg (Tattersall 1982); teat number 4 from 'Females have two pairs of mammae' (pairs converted to a count, the Sus precedent; the sentence is uncited); litter size 2-3 in the wild (Klopfer and Boskoff 1979; Mittermeier et al. 1994; Van Horn and Eaton 1979); and the longevity (see below). Major: density 75-110 per sq km (Pollock 1979); estrus 2-3 days, gestation 70 days and lactation about 45 days under WeaningAge_d with the printed word standing in the qualifier (Hayssen, Van Tienhoven, and Van Tienhoven 1993 -- the sentence names C. major for the estrus and carries the other two in the same breath under the same citation). Medius: densities 200 and 350 per sq km as two separate point rows (Hladik, Charles-Dominique, and Petter 1980); the captive North Carolina colony set (Foerg 1982): estrous cycle averaging 19.7 days, gestation 61 days, litter size one to four, female sexual maturity 10-14 months under SexualMaturityAge_female_mo, the colony context in each qualifier. SCOPE JUDGEMENT -- the longevity: 'One captive specimen was still living at 19 years and 2 months' (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995) names NO species; the sentence stands in the medius-colony paragraph but the specimen is a San Diego animal, not one of Foerg's colony, so the record is carried at GENUS scope as a one-sided MaxLongevity_yr_mo (19 + 2/12, high NA), its qualifier headed 'SCOPE JUDGEMENT' so the flag travels with the row. NOT extracted: the medius range diameter of 200 meters (a diameter is not an area, not converted -- the Microcebus precedent); the 100-gram estivation weight loss (Petter 1978); the groups of 3-5 that estivated together (an estivation aggregation, not a social group size -- no SocialGroupSize row stands); the population estimates of more than 100,000 per species; the season months; and the status classifications (both species endangered by the USDI, appendix 1 of the CITES). Two page-turn breaks: the species list across pp. 507-508 with the medius caption between, and the natural-history paragraph across pp. 508-509 ('In a' / 'captive colony ...') with the major caption between the fragments. Species key: the two species as_printed with their distributions, figures and status notes, and crossleyi as a note-only row (included_in_other_species, within major). The snapshot was transcribed verbatim from the page images (transcriptions/Cheirogaleus_pp507-509.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

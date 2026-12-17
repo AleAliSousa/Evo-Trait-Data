@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Schleifenbaum, C. (1973). Untersuchungen zur postnatalen Ontogenese des Gehirns von Großpudeln und Wölfen. Z Anat Entwicklungsgesch, 141(2), 179-205. https://doi.org/10.1007/BF00519885"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Tables 1-2
+1st Author,Schleifenbaum
+other author(s),
+year,1973
+Publication name,Schleifenbaum__1973
+DOI (or Alt),10.1007%2FBF00519885
+Item name,Schleifenbaum__1973_Tables1-2
+Item encoded,10.1007%2FBF00519885_Tables1-2
+DOI URL,https://doi.org/10.1007/BF00519885
+Item full original title,"Tables 1-2. Individual metadata, brain weight, and absolute regional volumes"
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)","data, metadata"

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Rilling, J. K. (1998). Comparative neuroanatomy of anthropoid primates using magnetic resonance imaging: Insights into human and non-human primate brain evolution [Doctoral dissertation, Emory University]. UMI No. 9901872."
+sequence,
+DOI if different from article or doi Alt,UMI9901872
+Item number,Table 2-1
+1st Author,Rilling
+other author(s),
+year,1998
+Publication name,Rilling__1998
+DOI (or Alt),UMI9901872
+Item name,Rilling__1998_Table2-1
+Item encoded,UMI9901872_Table2-1
+DOI URL,
+Item full original title,Table 2-1
+"Source format (table, figure, text; legibility notes)",table; UMI scan; manually transcribed and checked against PDF page 95
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"44 individually named/coded MRI subjects; Table 2-1 is in the 1998 dissertation, although requested as 1996. Dates and weight-date strings retained as printed. Journal articles report species means only."
+Progress stage,"Built: snapshot, R, CSV, public TSV, definitions, identity audit; 2026-11-24"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,Yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,1998 dissertation year checked on title page; source spelling and dates preserved
+Flags possible,Journal cohort membership inferred; some reported species means and sex counts differ
+Flags active (skips),
+Topic,Specimen metadata and MRI cohort provenance
+Taxon,11 anthropoid primate species
+Main Trait(s),Individual subject identity; age; body mass
+Other Trait(s),Scan date; date of birth; sex
+"Material type (e.g. histological, MRI)",In vivo MRI subjects
+Method,Dissertation Table 2-1 subject roster; dates and body weights from study records
+Measure type,"Individual age (years); body mass (g, converted from kg)"
+Team,Rilling / Insel
+Collection,Yerkes and Zoo Atlanta nonhuman subjects; Emory human volunteers
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use as the 44-subject identity roster; do not count it as an independent cohort from Rilling & Insel 1998/1999.
+Human visual check of snapshot,AI checked against dissertation PDF page 95 on 2026-11-24; human signoff pending
+Data series,Rilling 44-subject MRI cohort
+Series role,subject roster
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Matano, S., Stephan, H., & Baron, G. (1985). Volume comparisons in the cerebellar complex of primates. I. Ventral pons. Folia Primatol (Basel), 44(3-4), 171-181. https://doi.org/10.1159/000156211"
+sequence,b
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Matano
+other author(s),etal
+year,1985
+Publication name,Matano_etal_1985_b
+DOI (or Alt),10.1159%2F000156211
+Item name,Matano_etal_1985_b_Table1
+Item encoded,10.1159%2F000156211_Table1
+DOI URL,https://doi.org/10.1159/000156211
+Item full original title,"Table I. Body weights (BoW); ventral pons volumes; size indices of ventral pons (VPo), neocortex (NEO), and cerebellum (CER); ratios of VPo relative to NEO and CER; and percentage of VPo relative to brain stem."
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,
+Measure type,
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

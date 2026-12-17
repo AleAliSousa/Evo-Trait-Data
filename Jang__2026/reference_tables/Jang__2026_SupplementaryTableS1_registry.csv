@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jang, Y. J. (2026). Dendritic caliber scales with brain mass across mammals. Brain Struct Funct, 232(1). https://doi.org/10.1007/s00429-026-03243-0"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table S1
+1st Author,Jang
+other author(s),
+year,2026
+Publication name,Jang__2026
+DOI (or Alt),10.1007%2Fs00429-026-03243-0
+Item name,Jang__2026_SupplementaryTableS1
+Item encoded,10.1007%2Fs00429-026-03243-0_SupplementaryTableS1
+DOI URL,https://doi.org/10.1007/s00429-026-03243-0
+Item full original title,Supplementary Table S1. Species cohort and per-species values.
+"Source format (table, figure, text; legibility notes)","table; born-digital PDF (ESM 1, Word export) with a clean text layer; values read from PDF word boxes"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"ESM 1 (429_2026_3243_MOESM1_ESM.pdf) p. 2. Journal citation: Brain Struct Funct (2027) 232:3 (online 2026). Within-species mean ± SD split into _mean/_sd; brain mass g → mg; the Note's manatee and human sentences carried onto those rows. 'All species' row used for checks, not written."
+Progress stage,"Built 2026-12-03 (Python parity; R NOT RUN): snapshot script, frozen snapshot, R reader, analysis CSV, public TSV, definitions, references, README. Awaiting: R run, human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"R NOT RUN: snapshot and CSV/TSV written by a Python parity of the R scripts (2026-12-03). Snapshot reader tested with exact, truncated and rounded PDF word positions (same snapshot). AI comparison with page renders is not human visual curation."
+Flags possible,"Table checks 9/9 pass (n sum 1,733; 25 species; 9 orders; across-species mean and SD of the 3 measures). Brain masses credited to Jacobs et al. 2018 differ from Jacobs_etal_2018_Table3 for all 5 shared species (e.g. baboon 148 vs 214.4 g). Manatee brain mass from Jacobs et al. 2014 (same animal not stated); human from 1 of 6 individuals. 50% distance defined for 1,717 of 1,733 neurons."
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology; dendritic caliber allometry
+Taxon,"Mammalia: 25 species, 9 orders (Rodentia, Carnivora, Primates, Lagomorpha, Diprotodontia, Artiodactyla, Sirenia, Perissodactyla, Cetacea)"
+Main Trait(s),"dendritic caliber (length-weighted mean dendritic diameter, µm; within-species mean ± SD)"
+Other Trait(s),brain mass (compiled); 50% voltage-attenuation distance and electrotonic extent (passive cable model outputs); n neurons
+"Material type (e.g. histological, MRI)",rapid Golgi-stained neocortical pyramidal neurons; 3-D reconstructions from NeuroMorpho.Org (Jacobs laboratory archive)
+Method,"secondary analysis of archived reconstructions imaged at 60× oil: length-weighted mean diameter from SWC radii (basal + apical dendrites); passive multicompartment simulations in NEURON (Rm 10,000 Ω·cm², Ra 150 Ω·cm, Cm 1.0 µF·cm⁻²)"
+Measure type,length (µm); model output; mass (compiled)
+Team,Jang
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Brain mass: Jacobs et al. 2018; Johnson et al. 2016; Nguyen et al. 2020; Jacobs et al. 2015; Jacobs et al. 2014; Butti et al. 2015 (Brain source column). Neurons: Jacobs laboratory archive on NeuroMorpho.Org (publications in Table S3).
+recommendation,"Merge caliber as primary (archive-specific absolute values; pooled across regions and depths, see Table S3). Do not merge brain mass as new data; trace it to the source publications. Treat 50% distance and electrotonic extent as model outputs."
+Human visual check of snapshot,Pending human RA. AI assistant (Copilot) compared the snapshot with page renders on 2026-12-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

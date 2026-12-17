@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"West, M. J., & Gundersen, H. J. G. (1990). Unbiased stereological estimation of the number of neurons in the human hippocampus. Journal of Comparative Neurology, 296, 1–22. https://doi.org/10.1002/cne.902960102"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table2
+1st Author,West
+other author(s),Gundersen
+year,1990
+Publication name,West_Gundersen_1990
+DOI (or Alt),10.1002%2Fcne.902960102
+Item name,West_Gundersen_1990_Table2
+Item encoded,10.1002%2Fcne.902960102_Table2
+DOI URL,https://doi.org/10.1002/cne.902960102
+Item full original title,Table 2. Data from the five subdivisions of the five hippocampi
+"Source format (table, figure, text; legibility notes)",table; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"See item README for unit, sample, hemisphere and provenance constraints."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Five donors; neuron-containing layer volumes only; no bilateral or fresh-volume inference
+Topic,Hippocampal neurons and reference layers
+Taxon,Homo sapiens
+Main Trait(s),Hippocampal neurons and reference layers
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Optical disector and Cavalieri stereology
+Measure type,
+Team,West
+Collection,West
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared PDF table on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

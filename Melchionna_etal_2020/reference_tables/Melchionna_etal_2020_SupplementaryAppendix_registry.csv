@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Melchionna, M., Mondanaro, A., Serio, C., Castiglione, S., Di Febbraro, M., Rook, L., Diniz-Filho, J. A. F., Manzi, G., Profico, A., Sansalone, G., & Raia, P. (2020). Macroevolutionary trends of brain mass in Primates. Biological Journal of the Linnean Society, 129(1), 14–25. https://doi.org/10.1093/biolinnean/blz161"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Appendix
+1st Author,Melchionna
+other author(s),etal
+year,2020
+Publication name,Melchionna_etal_2020
+DOI (or Alt),10.1093%2Fbiolinnean%2Fblz161
+Item name,Melchionna_etal_2020_SupplementaryAppendix
+Item encoded,10.1093%2Fbiolinnean%2Fblz161_SupplementaryAppendix
+DOI URL,https://doi.org/10.1093/biolinnean/blz161
+Item full original title,Appendix 1
+"Source format (table, figure, text; legibility notes)","table (sheet 'Appendix 1' of the journal supplementary workbook, cited in the article as Supporting Information Appendix S1; born-digital, fully legible; no title row and no units printed (g and cm3 inferred from the EQ equation); reference cells hold full citations with no-break spaces and line breaks; no formulas)"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"317 rows = species (248 extant, 69 extinct): body mass, ECV and EQ = ECV / e^(0.60 ln BM - 1.402), each with the full reference of the body mass and of the ECV; 3 body masses are the authors' own estimates."
+Progress stage,"Built 2026-11-10 (AI assistant): R, analysis CSV, public TSV, definitions, references, README. Outputs written by a Python mirror of the R script; R NOT RUN. 317 rows x 13 columns; 317 printed names (1 unresolved), 313 accepted species; table checks 320 pass, 0 mismatch, 0 not evaluable; references 39 works; species key: new General rows for Melchionna_etal_2020 in out/_keys_General_new_rows_Melchionna_etal_2020.csv (317 rows, 1 unresolved) - append before running the script."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),blz161_suppl_supplementary_appendix.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Units inferred (g, cm3) and documented; ECV cm3 kept and mm3 added; citation white space normalised; fossil taxa kept as printed with ncbi_taxid blank."
+Flags possible,Table checks: EQ reproduced on all 317 rows; totals 317 / 248 / 69 match the Methods. Units are not printed (inferred).
+Flags active (skips),
+Topic,Brain size evolution
+Taxon,Primates (extant and fossil; 317 species)
+Main Trait(s),body mass; endocranial volume
+Other Trait(s),encephalization quotient (EQ)
+"Material type (e.g. histological, MRI)",Literature compilation (journal supplementary xlsx)
+Method,Body mass and ECV compiled from the literature; three body masses estimated by the authors from mandible size (Raia et al. 2018); EQ after Grabowski et al. (2016).
+Measure type,Mass.g; Vol.mm3; size.index
+Team,Melchionna/Raia
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Literature compilation: the works printed per row in 'body mass ref' and 'ECV ref' (reference_tables/Melchionna_etal_2020_SupplementaryAppendix_references.csv, 39 works)"
+recommendation,Secondary: do not merge as primary. Compare with Püschel_etal_2026 S1 Data ecv_cm3 (66 rows cite this paper).
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

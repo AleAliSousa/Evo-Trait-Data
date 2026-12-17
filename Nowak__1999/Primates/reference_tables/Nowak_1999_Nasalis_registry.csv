@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Nasalis
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Nasalis
+Item encoded,10.56021%2F9780801857898_Nasalis
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Nasalis (proboscis monkey): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 595-596)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as fourteen section blocks following the account's own structure and printed positions: heading -- the order/family/genus line with the author line, and the common name; taxonomy -- the single-species paragraph; description -- the measurements paragraph; ecology -- the habitat, activity and diet paragraph; density_home_range -- the Kern densities and home ranges, the Kawabe and Mano troops and the Macdonald group sizes paragraph; social -- the calls and the Bennett and Sebastian harems paragraph, ending mid-sentence at the page turn ('Each harem had a single adult male'); plate_595 -- the p. 595 photo caption, printed between the fragments; plate_596 -- the p. 596 photo caption at the head of p. 596; social_596 -- the split sentence's completion and the female-transfer sentences; yeager -- the Yeager averages paragraph; social_organization -- the bands and one-male groups paragraph; reproduction -- the breeding-season, gestation and weaning sentences; captivity -- the captive-keeping paragraph with the Jones longevity record; status -- the closing paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 595-596. 22 statements, ALL species-level under Nasalis larvatus and none genus-level: the account recognises a single species and attributes every figure to it (the Allenopithecus / Erythrocebus / Lemur precedent). Ranges in this account stand with printed HYPHENS (660-762, 12-27, 2-63) and the hyphens stand in value_as_printed. Measurements (UNCITED), printed by sex and carried as pooled rows with the sex leading each qualifier (the vocabulary carries no sex-specific form for these units; the sex is start-anchored in the qualifier): males head-body 660-762 mm and weight 16.0-22.5 kg; females head-body 533-609 mm and weight 7-11 kg; tail 559-762 mm printed for both sexes together, no sex in its qualifier. Densities: Kern (1964) about 9 per sq km; Bennett and Sebastian (1988) 5.93 per sq km (Samunsam River, Sarawak); Yeager (1989, 1990, 1991, 1992 -- the full printed string) an average of 63 per sq km. Home ranges: Kern (1964) three troops each at about 2 sq km (HomeRange_km2 point, troops in the qualifier); Yeager an average group home range of 130.3 ha (HomeRange_ha point) -- each in its printed unit, neither converted. Group sizes, averages and ranges as SEPARATE rows (the Lemur average precedent): Kern (1964) average 20 (point) and range 12-27; Kawabe and Mano (1972) troops 11-32; Macdonald (1982) 2-63 in full, his suggestion that larger parties were temporary foraging aggregations standing in the qualifier and not used to trim the range; Bennett and Sebastian (1988) HAREM sizes -- average 9 (point) and range 6-16, the harem (the basic social unit) named in both qualifiers; Yeager average 12 (point) and range 3-23. Reproduction: litter size 1 ('a single young is the rule', UNCITED); gestation about 166 days (Schultz 1942, point); weaning complete at 7 months (Hayssen, Van Tienhoven, and Van Tienhoven 1993). Longevity: one captive individual lived for about 23 years (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995) as a MaxLongevity_yr POINT (23, 23) at species scope -- a completed lifespan, unlike the Lemur still-living record. NOT extracted: the harems' average length of 6.4 km of river (a LINEAR measure, not an area -- the Miopithecus river-spacing precedent; a table check enforces that no 6.4 bound stands); the composition figures (one-male units with 1-9 females; harems with 2-7 adult females -- compositions, not group sizes); the daily movements (an average of 1,312 meters, Salter et al. 1985; a daily average of 483 meters, Bennett and Sebastian 1988); the 600 meters the groups stayed within the river; the dive from about 16 meters; the animals spread over about 0.5 km; the diet percentages (95 percent leaves, Kern 1964; 52 percent leaves and 40 percent fruits, Yeager 1989); the zoo counts (16 held, 14 captive-born); and the habitat areas (19,622 to 10,438 sq km) with the population estimate of 260,950 individuals (MacKinnon 1986). One page-turn break: the harem sentence mid-sentence at pp. 595-596 ('Each harem had a single adult male' / 'and 2-7 adult females'), the two photo captions between the fragments. Species key: the single species as_printed, with its distribution, figures and status notes. The snapshot was transcribed verbatim from the page images (transcriptions/Nasalis_pp595-596.md) and is token-identical to it (945 tokens); human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ziege, M., Bierbach, D., Bischoff, S., Brandt, A.-L., Brix, M., Greshake, B., Merker, S., Wenninger, S., Wronski, T., & Plath, M. (2016). Importance of latrine communication in European rabbits shifts along a rural-to-urban gradient. BMC Ecology, 16, 29. https://doi.org/10.1186/s12898-016-0083-y"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Population
+1st Author,Ziege
+other author(s),etal
+year,2016
+Publication name,Ziege_etal_2016
+DOI (or Alt),10.1186%2Fs12898-016-0083-y
+Item name,Ziege_etal_2016_Population
+Item encoded,10.1186%2Fs12898-016-0083-y_Population
+DOI URL,https://doi.org/10.1186/s12898-016-0083-y
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table (Table 1: 15 population means) and Methods; constructed snapshot from the PMC XML
+"Source filetype (pdf, xlsx, csv…)",xml
+N.B.,Registry row added 2026-11-09 (Copilot) for an item built earlier without one. Re-reports the 2015 census study (doi:10.1111/jzo.12207) by the same team.
+Progress stage,"Built 2026-10-23/31 by an AI session (snapshot, R, CSV, definitions, README; app label via __merging_supplementary path mapping). Registry row added 2026-11-09; public TSV written 2026-11-09 by a Python mirror of the R (R NOT RUN) - rerun the item R to confirm."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Ziege_etal_2016_Table1_snapshot.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Oryctolagus cuniculus
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

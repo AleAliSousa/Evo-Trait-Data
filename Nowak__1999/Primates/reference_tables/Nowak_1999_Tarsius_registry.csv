@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Tarsius
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Tarsius
+Item encoded,10.56021%2F9780801857898_Tarsius
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Tarsius (tarsiers): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 534-537)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as seven section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, the common name and the five-species intro sentence; plate_535; species_list -- the five species lines, the pelengensis / sangirensis note and the measurements paragraph; ecology -- the habitat, prey, MacKinnon census and bancanus home-range paragraphs; plate_536; ecology_536; reproduction -- the closing p. 537 paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 534-537. 15 statements: 5 genus-level, 10 species-level (bancanus 6, spectrum 2, syrichta 2; pumilus and dianae are named in the list with distributions only and have no rows). Genus-level: head-body 85-160 mm, tail 135-275 mm and adult weight 80-165 grams carried as 0.08-0.165 kg (printed in grams, carried in kg; the Galago precedent), all uncited; litter size 1 ('in this genus', Van Horn and Eaton 1979); birth weight approximately 20-31 grams carried as 0.02-0.031 kg at GENUS scope -- the p. 537 young paragraph names no species, so scoping it to bancanus (whose gestation sentence precedes it) would invent an attribution, and duplicating it under bancanus and syrichta would double-count one statement (the Otolemur precedent); the sentence carries no citation and the row carries none. Bancanus: density at an average of 50/sq km and spectrum 200/sq km (MacKinnon 1986), BOTH carried with Nowak's printed caveat in their qualifiers ('such figures may not account for widely varying habitat conditions and human disturbances and thus could be highly excessive'; the Alouatta caveat precedent); home ranges 1-2 ha (Niemitz 1977) and 2-3 ha (Fogden 1974); gestation 178 days, estrous cycle 18-27 days and estrus 1-3 days under EstrusDuration_d (Izard, Wright, and Simons 1985; Wright, Izard, and Simons 1986). Spectrum: family-group home range approximately 1 ha (MacKinnon and MacKinnon 1980). Syrichta: estrous cycle about 25-28 days (Van Horn and Eaton 1979); captive longevity 13 years and 5 months under MaxLongevity_yr_mo (Jones 1982; the Galago year-month precedent). NOT extracted: the questioned report of a 6-month gestation in a syrichta specimen (Van Horn and Eaton 1979 questioned it and the account supersedes it with the bancanus work -- a table check enforces its absence); any weaning age ('begins to capture prey at 42 days and is weaned shortly thereafter' prints no weaning age, and 42 days is the prey-capture milestone, not a weaning age -- absence enforced); any maturity age (Fogden's adult weight attained at 15-18 months is a growth milestone); the eyeball diameter of approximately 16 mm; the dental formula; the leap distances; the MacKinnon census totals (9,912,500 and 14,146,000) and habitat areas; the developmental milestones (23, 26 and 42 days); the breeding seasons; the fossil discussion. Two page-turn breaks: the home-range paragraph mid-word at pp. 535-536 ('tar-' / 'siers', the p. 536 caption between the fragments) and the spectrum paragraph mid-sentence at pp. 536-537. Species key: the five species as_printed, with the pelengensis and sangirensis forms and the status classifications as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Tarsius_pp534-537.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

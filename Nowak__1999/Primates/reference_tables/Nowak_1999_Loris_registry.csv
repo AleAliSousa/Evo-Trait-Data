@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Loris
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Loris
+Item encoded,10.56021%2F9780801857898_Loris
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Loris (slender loris): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 496-497)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as seven section blocks following the account's own structure and printed positions: plate_496 -- the photo caption at the top of p. 496, printed above the heading; heading -- the order/family/genus line and author line, the common name, and the taxonomy paragraph (a single species, L. tardigradus, recognised by Petter and Petter-Rousseaux 1979 and Corbet and Hill 1992; Groves 1989 and in Wilson and Reeder 1993 suggested the three Sri Lankan subspecies might represent full species); description -- the measurements and colour paragraph; ecology -- the habitat paragraph with the Hladik individual range; reproduction -- the social-habits paragraph with the estrus, the mating and birth seasons, the narrative litter statement and the Izard and Rasmussen captive-colony parameter list, breaking off mid-word at the page turn ('in fe-'); reproduction_497 -- the continuation (the male maturity age and the Jones longevity sentence); status -- the closing paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 496-497. 13 statements, ALL species-level under Loris tardigradus and none genus-level: the account is monotypic. Species-level: head-body 175-264 mm, uncited; NO EXTERNAL TAIL carried as TailLen 0 -- 'there is no external tail' states an absence plainly, a true anatomical zero (the Hylobates / Pan / Gorilla precedent), deliberately unlike Arctocebus on the preceding pages, whose tail 'is only a slight protuberance' and carries no tail row; weight 85-348 grams carried as 0.085-0.348 kg, uncited; individual home range approximately 1 ha in Sri Lanka (Hladik 1979) -- a per-individual area for a solitary animal, not a group home range, the basis in the qualifier; estrus duration 'about a week' carried as 7 days under EstrusDuration_d, uncited narrative (the Roonwal and Mohnot 1977 framing at the paragraph's head covers its solitary-habits sentences, not this one); and the captive-colony set (Izard and Rasmussen 1985, the captive context in every qualifier): estrous cycle 29-40 days; gestation printed '166-69 days' EXPANDED to 166-169 (the Galagoides compressed-form precedent, named in the README; the printed form stands in value_as_printed); interbirth interval 9.5 months; litter size 1 -- the colony's measured parameter, with the account's general narrative statement 'There may be one or two young per birth' standing in the row's qualifier, NOT as a second row; lactation 6-7 months under WeaningAge_mo with the printed word preserved; sexual maturity under the sex-specific month forms, females 10 months (p. 496) and males about 18 months (p. 497 -- the colony sentence breaks across the page turn mid-word, '10 months in fe-' / 'males ...'); longevity 15 years and 5 months in captivity under MaxLongevity_yr_mo as a single point row (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995) -- that individual 'lived' the span, a completed lifespan; the second individual, still living after 14 years and 5 months, is younger and incomplete and stands in the qualifier, not as a row. NOT extracted: the twice-a-year estrus frequency (a cycle frequency, not a litters-per-year figure; no LittersPerYear row); any group size -- the loris 'usually lives alone or with a mate' prints no numeral (no SocialGroupSize row); the mating months (April-May and October-November) and Sri Lanka birth months (May and December); the range limit below about 15 degrees N; and the status classifications (vulnerable; CITES appendix 2). One page-turn break: the colony sentence mid-word at pp. 496-497 ('in fe-' / 'males ...'). Species key: the single species as_printed, with its distribution, the Groves subspecies suggestion and the Goonan note, and the status classifications as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Loris_pp496-497.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nelson, E. L., Figueroa, A., Albright, S. N., & Gonzalez, M. F. (2015). Evaluating handedness measures in spider monkeys. Animal Cognition, 18(1), 345–353. https://doi.org/10.1007/s10071-014-0805-5"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Nelson
+other author(s),etal
+year,2015
+Publication name,Nelson_etal_2015
+DOI (or Alt),10.1007%2Fs10071-014-0805-5
+Item name,Nelson_etal_2015_Table1
+Item encoded,10.1007%2Fs10071-014-0805-5_Table1
+DOI URL,https://doi.org/10.1007/s10071-014-0805-5
+Item full original title,Table 1 Individual hand-use data and HI scores on the TUBE and REACH tasks
+"Source format (table, figure, text; legibility notes)",table; open author PDF; text-layer capture checked against printed page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Ten named Ateles fusciceps rufiventris individuals, two tasks each. Counts and published HI/class kept; task-specific observations must not be pooled indiscriminately."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://faculty.fiu.edu/~elnelson/2015%20-%20Nelson%2C%20Figueroa%2C%20Albright%2C%20Gonzalez%20-%20Animal%20Cognition%20-%20Evaluating%20handedness%20measures%20in%20spider%20monkeys.pdf
+Flags pre-addressed,Subspecies source label retained; species-level Ateles fusciceps key.
+Flags possible,Püschel MHI/MABSHI summary provenance and task choice still to compare.
+Flags active (skips),
+Topic,Primate manual laterality
+Taxon,Ateles fusciceps
+Main Trait(s),TUBE and REACH left/right counts and HI
+Other Trait(s),"Sex, age, rearing and preference class"
+"Material type (e.g. histological, MRI)",Live spider monkeys
+Method,Coordinated bimanual tube and unimanual reach tasks
+Measure type,Counts; HI index
+Team,Nelson
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Püschel priority 3 source; compare species summary separately
+Human visual check of snapshot,Pending human RA; AI checked author PDF Table 1 on 2026-11-23
+Data series,TUBE; REACH
+Series role,two individual task series
+"role other than data (metadata, internal check, cross-check)",

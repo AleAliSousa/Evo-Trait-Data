@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Slomianka, L., Drenth, T., Cavegn, N., Menges, D., Lazic, S. E., Phalanndwa, M., Chimimba, C. T., & Amrein, I. (2013). The hippocampus of the eastern rock sengi: cytoarchitecture, markers of neuronal function, principal cell numbers, and adult neurogenesis. Frontiers in Neuroanatomy, 7, 34. https://doi.org/10.3389/fnana.2013.00034"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table2
+1st Author,Slomianka
+other author(s),etal
+year,2013
+Publication name,Slomianka_etal_2013
+DOI (or Alt),10.3389%2Ffnana.2013.00034
+Item name,Slomianka_etal_2013_Table2
+Item encoded,10.3389%2Ffnana.2013.00034_Table2
+DOI URL,https://doi.org/10.3389/fnana.2013.00034
+Item full original title,Table 2. Unilateral hippocampal principal cell numbers
+"Source format (table, figure, text; legibility notes)",table; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"See item README for unit, sample, hemisphere and provenance constraints."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Overlapping all/female/male summaries; retain hemisphere and cell phenotype
+Topic,Hippocampal cellular anatomy
+Taxon,Elephantulus myurus
+Main Trait(s),Hippocampal cellular anatomy
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Optical fractionator; histology and immunohistochemistry
+Measure type,
+Team,Slomianka/Amrein
+Collection,Slomianka
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared PDF table on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

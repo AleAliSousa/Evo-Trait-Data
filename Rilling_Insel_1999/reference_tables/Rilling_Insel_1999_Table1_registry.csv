@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Rilling, J. K., & Insel, T. R. (1999). The primate neocortex in comparative perspective using magnetic resonance imaging. J Hum Evol, 37(2), 191-223. https://doi.org/10.1006/jhev.1999.0313"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Rilling
+other author(s),Insel
+year,1999
+Publication name,Rilling_Insel_1999
+DOI (or Alt),10.1006%2Fjhev.1999.0313
+Item name,Rilling_Insel_1999_Table1
+Item encoded,10.1006%2Fjhev.1999.0313_Table1
+DOI URL,https://doi.org/10.1006/jhev.1999.0313
+Item full original title,Table 1 Data on 11 species of anthropoid primates
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,anthropoid primates
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",MRI
+Method,volumetry
+Measure type,volume
+Team,Rilling
+Collection,Rilling-Semendeferi MRIs
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

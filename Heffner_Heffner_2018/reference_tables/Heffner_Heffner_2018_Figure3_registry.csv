@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, H. E., & Heffner, R. S. (2018). The evolution of mammalian hearing. AIP Conference Proceedings, 1965(1), 130001. https://doi.org/10.1063/1.5038516"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 3
+1st Author,Heffner
+other author(s),Heffner
+year,2018
+Publication name,Heffner_Heffner_2018
+DOI (or Alt),10.1063%2F1.5038516
+Item name,Heffner_Heffner_2018_Figure3
+Item encoded,10.1063%2F1.5038516_Figure3
+DOI URL,https://doi.org/10.1063/1.5038516
+Item full original title,FIGURE 3. Relationship between the width of the field of best vision (75% isodensity contour) and sound-localization thresholds for 22 species of mammals
+"Source format (table, figure, text; legibility notes)",figure (raster bitmap); constructed snapshot by pixel digitisation
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Values already digitised from this figure in the Bath sensory compilation (value_origin = digitised_from_figure). Figure is modified from Heffner & Heffner (2016). Use figure values only where no published table/text value exists (Heffner & Heffner 1992a Table 1; Heffner et al. 2015 Table I; Heffner et al. 1999/2008 text). Figs 1 and 4 not used. | Built 2026-10-28: 22/22 markers digitised from the embedded 1144x812 bitmap (piecewise log calibration on 7+7 printed ticks; calibration spread within ±4%); all labels assigned (high). 5 points traced to original studies via Heffner_etal_1999 (value-confirmed). Chinchilla point 15.4° vs text 17° (erratum proposed). Figure is from Heffner & Heffner (2016).
+Progress stage,"Built: snapshot (digitised), R, CSV, TSV, definitions, references; 2026-10-28"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"digitisation method, calibration and uncertainty documented in README; overlay check PNG"
+Flags possible,digitised values; figure reproduced from Heffner & Heffner (2016)
+Flags active (skips),
+Topic,sensory hearing; sensory vision
+Taxon,Mammals (22 spp)
+Main Trait(s),width of field of best vision (deg); sound-localization threshold (deg)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,figure digitisation
+Measure type,degrees
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Heffner & Heffner (2016)
+recommendation,Keep existing digitisation; published values take precedence.
+Human visual check of snapshot,Pending human RA; AI digitised and checked overlay against the figure on 2026-10-28
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

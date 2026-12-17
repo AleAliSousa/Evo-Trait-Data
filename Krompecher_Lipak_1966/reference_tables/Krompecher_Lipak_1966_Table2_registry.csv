@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Krompecher, S., & Lipak, J. (1966). A simple method for determining cerebralization. Brain weight and intelligence. J Comp Neurol, 127(1), 113-120. https://doi.org/10.1002/cne.901270108"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Krompecher
+other author(s),Lipak
+year,1966
+Publication name,Krompecher_Lipak_1966
+DOI (or Alt),10.1002%2Fcne.901270108
+Item name,Krompecher_Lipak_1966_Table2
+Item encoded,10.1002%2Fcne.901270108_Table2
+DOI URL,https://doi.org/10.1002/cne.901270108
+Item full original title,The brain-spinal cord-weight proportion of vertebrates
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Vertebrates
+Main Trait(s),spinal cord weight
+Other Trait(s),body weight; brain weight; brain/spinal-cord ratio
+"Material type (e.g. histological, MRI)",fresh postmortem tissue
+Method,"fresh weight, dura removed, pia retained"
+Measure type,mass
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Latimer; Ziehen
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

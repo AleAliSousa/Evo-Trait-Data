@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Naumann, R. K., Ray, S., Prokop, S., Las, L., Heppner, F. L., & Brecht, M. (2016). Conserved size and periodicity of pyramidal patches in layer 2 of medial/caudal entorhinal cortex. The Journal of Comparative Neurology, 524(4), 783–806. https://doi.org/10.1002/cne.23865"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Naumann
+other author(s),etal
+year,2016
+Publication name,Naumann_etal_2016
+DOI (or Alt),10.1002%2Fcne.23865
+Item name,Naumann_etal_2016_Table4
+Item encoded,10.1002%2Fcne.23865_Table4
+DOI URL,https://doi.org/10.1002/cne.23865
+Item full original title,"Patch Number, Patch Size, and Spacing"
+"Source format (table, figure, text; legibility notes)",table; open full-text XML; direct table extraction
+"Source filetype (pdf, xlsx, csv…)",xml
+N.B.,Five species summaries. Printed ± values retained; Table 4 does not identify SD or SEM. Shrew diameter differs between table (103 ± 23 µm) and prose (104 ± 25 µm); table retained.
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-11-23"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5014138/fullTextXML
+Flags pre-addressed,Table/prose shrew discrepancy documented; ± type unspecified
+Flags possible,Patch counts depend on stain and boundary assessment
+Flags active (skips),
+Topic,Entorhinal cortex comparative anatomy
+Taxon,Mammals (five species)
+Main Trait(s),"Medial/caudal entorhinal pyramidal patch number, size, and density"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Histological brain tissue
+Method,Staining and patch enumeration/measurement in entorhinal cortex
+Measure type,"Species summary counts, diameter µm, linear density /mm, areal density /mm2; ± as printed"
+Team,Naumann et al.
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,High-priority accessible primary table; use with sampling caveat
+Human visual check of snapshot,Pending human RA; AI checked source XML Table 4 against snapshot on 2026-11-23
+Data series,five species summaries
+Series role,primary observations
+"role other than data (metadata, internal check, cross-check)",

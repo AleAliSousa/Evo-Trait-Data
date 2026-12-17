@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sherwood, C. C., Wahl, E., Erwin, J. M., Hof, P. R., & Hopkins, W. D. (2007). Histological asymmetries of primary motor cortex predict handedness in chimpanzees (Pan troglodytes). Journal of Comparative Neurology, 503(4), 525-537. https://doi.org/10.1002/cne.21399"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Sherwood
+other author(s),etal
+year,2007
+Publication name,Sherwood_etal_2007
+DOI (or Alt),10.1002%2Fcne.21399
+Item name,Sherwood_etal_2007_Table1
+Item encoded,10.1002%2Fcne.21399_Table1
+DOI URL,https://doi.org/10.1002/cne.21399
+Item full original title,Table 1. Individual Subject Data
+"Source format (table, figure, text; legibility notes)",table (PMC author-manuscript HTML; Europe PMC full-text XML unavailable for this article)
+"Source filetype (pdf, xlsx, csv…)",html
+N.B.,"Per-individual data for 18 Yerkes chimpanzees (8 F, 10 M; identified by Yerkes code only, never named): sex, age at death, handedness index (HI, coordinated bimanual tube task) and handedness classification (R/L/A), then ASYMMETRY QUOTIENTS ONLY for 11 neuroanatomical variables of the primary motor cortex hand representation (hand knob volume; neuron and glia density, areal fraction and layer thicknesses; PV-ir and NPNFP-ir measures). No per-hemisphere raw values are printed anywhere in the paper. AQ = (R - L)/((R + L) x 0.5), positive = right-hemisphere dominance. Methods prose slip, table unaffected: the Methods describe HI as subtracting right-handed from left-handed responses, but the printed formula HI = (R - L)/(R + L), the sign statement and Table 1's classifications all agree with each other; the formula governs. All 18 animals reappear in Sherwood_etal_2010_Table1 with identical HIs, but three demographic conflicts stand between the two papers, carried as printed in both and flagged: C0576 is F, 20 y here but M, 19 y in 2010; C0573 is 15 y here but 28 y in 2010; C0406 is 41 y here but 42 y in 2010. None of the 18 codes appears in the specimen crosswalk."
+Progress stage,"Built 2026-11-23 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot captured programmatically from the PMC author-manuscript HTML and cross-checked against an independent extraction. Not yet wired into any merge."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23 (PMC full-text HTML capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC2680156/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"Primary motor cortex microstructure asymmetry, handedness"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections; MRI
+Method,histology and immunohistochemistry of primary motor cortex (hand representation); MRI (hand knob); coordinated bimanual (tube) task
+Measure type,asymmetry quotient; handedness index
+Team,Sherwood
+Collection,"Yerkes National Primate Research Center, Atlanta, Georgia"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

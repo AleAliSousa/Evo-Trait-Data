@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Poulsen, P. H., Smith, D. F., Østergaard, L., Danielsen, E. H., Gee, A., Hansen, S. B., Astrup, J., & Gjedde, A. (1997). In vivo estimation of cerebral blood flow, oxygen consumption and glucose metabolism in the pig by [15O]water injection, [15O]oxygen inhalation and dual injections of [18F]fluorodeoxyglucose. Journal of Neuroscience Methods, 77(2), 199–209. https://doi.org/10.1016/S0165-0270(97)00127-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Poulsen
+other author(s),etal
+year,1997
+Publication name,Poulsen_etal_1997
+DOI (or Alt),10.1016%2FS0165-0270(97)00127-1
+Item name,Poulsen_etal_1997_Table2
+Item encoded,10.1016%2FS0165-0270(97)00127-1_Table2
+DOI URL,https://doi.org/10.1016/S0165-0270(97)00127-1
+Item full original title,Table 2. Blood flow and metabolism: average (standard deviation in brackets (n = 7))
+"Source format (table, figure, text; legibility notes)",table; typeset 1997 journal PDF whose text layer interleaves headers and cells and renders ± as 9; hand transcription (method 5) by an AI assistant (Claude) 2026-11-11 from 300/400-dpi page renders; prose values in a constructed reference_tables/..._data_from_text_snapshot.csv
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,NEW row (item not yet in Sheet1). Units per 100 cm3 tissue VOLUME (not per 100 g). Hemisphere ROI = cerebral hemispheres (not whole brain). Build writes the CSV only until this row is registered.
+Progress stage,"Built 2026-11-11: extract script, frozen snapshots (.csv), build R with table checks (29 pass, 3 mismatch of 32), analysis CSV (2 rows x 22 cols), definitions, errata (3), species_key_proposed, README; public TSV pending registration"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,(2nd) CMRglc cells unlabelled in print: method assigned by printed line and confirmed by Abstract and Results 3.3.
+Flags possible,"Errata E001 (CBF SD: Table 2 '37 (4)' vs Abstract '37 ± 3'), E002 (Results 3.2 CBF range 33-54 impossible for mean 37, SD 4, n 7), E003 (OEF 0.46 vs CMRO2/(CBF x CaO2) = 0.81). All publication_ambiguity, proposed; printed values kept."
+Flags active (skips),
+Topic,brain energetics; cerebral metabolic rate; cerebral blood flow
+Taxon,"Pig (printed 'pig', Danish Yorkshire land race; proposed Sus scrofa domesticus)"
+Main Trait(s),"CBF (ml/100 cm3/min), CMRO2 and CMRglc (µmol/100 cm3/min), cerebral hemisphere and basal ganglia"
+Other Trait(s),"PaCO2; CMRglc by session (1, 2) and analysis (multilinear, graphical)"
+"Material type (e.g. histological, MRI)","in vivo PET (Siemens ECAT Exact HR47), anaesthetised ventilated animals"
+Method,"[15O]water bolus (CBF), single-breath [15O]O2 (CMRO2), FDG double injection with multilinear and graphical analysis (CMRglc); midazolam + ketamine + pancuronium anaesthesia"
+Measure type,"metabolic (regional cerebral glucose and oxygen, PET) and perfusion; ROI x cohort mean, SD; n = 7"
+Team,Gjedde (Aarhus PET Centre)
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Primary item for __merging_cerebral_metabolic_rate provenance only (anaesthetised: rule 4). Governs the Kaufman 2004 Table A14 reprint (which averages the four CMRglc cells to 25.25 and uses the Abstract CBF SD). Basal Ganglia maps to Basal_ganglia; Hemisphere has no canonical region. Per-volume units need an explicit density decision.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) transcribed/extracted and checked against 300-dpi page renders on 2026-11-11 (see item README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

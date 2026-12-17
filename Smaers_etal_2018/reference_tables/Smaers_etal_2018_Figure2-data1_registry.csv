@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Smaers, J. B., Turner, A. H., Gómez-Robles, A., & Sherwood, C. C. (2018). A cerebellar substrate for cognition evolved multiple times independently in mammals. eLife, 7, e35696. https://doi.org/10.7554/eLife.35696"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 2 - data 1
+1st Author,Smaers
+other author(s),etal
+year,2018
+Publication name,Smaers_etal_2018
+DOI (or Alt),10.7554%2FeLife.35696
+Item name,Smaers_etal_2018_Figure2-data1
+Item encoded,10.7554%2FeLife.35696_Figure2-data1
+DOI URL,https://doi.org/10.7554/eLife.35696
+Item full original title,Cerebellum and cerebrotype volumes across mammals.
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),cerebellum / cerebrotype volumes
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,
+Collection,"Stephan Collection and Zilles Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

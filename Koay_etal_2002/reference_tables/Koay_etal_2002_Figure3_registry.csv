@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Koay, G., Bitter, K. S., Heffner, H. E., & Heffner, R. S. (2002). Hearing in American leaf-nosed bats. I: Phyllostomus hastatus. Hear Res, 171, 96-102. https://doi.org/10.1016/s0378-5955(02)00458-6"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 3
+1st Author,Koay
+other author(s),etal
+year,2002
+Publication name,Koay_etal_2002
+DOI (or Alt),10.1016%2Fs0378-5955(02)00458-6
+Item name,Koay_etal_2002_Figure3
+Item encoded,10.1016%2Fs0378-5955(02)00458-6_Figure3
+DOI URL,https://doi.org/10.1016/s0378-5955(02)00458-6
+Item full original title,Behavioral audiogram of P. hastatus compared to thresholds
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Not built -- see Resultstext item (priority 1) for this folder's built data.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),"Koay_etal_2002_Figure3_snapshot.csv (constructed: own digitisation, see extract_snapshot.py)"
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Phyllostomus hastatus
+Main Trait(s),audiogram thresholds; 60-dB hearing limits
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,conditioned suppression/avoidance
+Measure type,threshold (dB SPL) by frequency (kHz)
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),"Grinnell (1970), for the inferior-colliculus series only"
+recommendation,extract if full curve/individuals wanted
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

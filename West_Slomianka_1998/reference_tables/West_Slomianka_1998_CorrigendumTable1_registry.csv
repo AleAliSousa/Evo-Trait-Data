@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"West, M. J., & Slomianka, L. (1998). Total number of neurons in the layers of the human entorhinal cortex. Hippocampus, 8(1), 69–82. https://doi.org/10.1002/(SICI)1098-1063(1998)8:1<69::AID-HIPO7>3.0.CO;2-2"
+sequence,
+DOI if different from article or doi Alt,10.1002/(SICI)1098-1063(1998)8:4<426::AID-HIPO11>3.0.CO;2-2
+Item number,Corrigendum Table 1
+1st Author,West
+other author(s),Slomianka
+year,1998
+Publication name,West_Slomianka_1998
+DOI (or Alt),10.1002%2F(SICI)1098-1063(1998)8%3A4%3C426%3A%3AAID-HIPO11%3E3.0.CO;2-2
+Item name,West_Slomianka_1998_CorrigendumTable1
+Item encoded,10.1002%2F(SICI)1098-1063(1998)8%3A4%3C426%3A%3AAID-HIPO11%3E3.0.CO;2-2_CorrigendumTable1
+DOI URL,https://doi.org/10.1002/(SICI)1098-1063(1998)8:4<426::AID-HIPO11>3.0.CO;2-2
+Item full original title,TABLE 1. Total Number of Neurons in Layers of Human Entorhinal Cortex (in Millions)
+"Source format (table, figure, text; legibility notes)","table; text of the one-page Wiley corrigendum PDF (Hippocampus 8:426) as served online, listed column by column; laid out like the article's Table 3 (corrigendum PDF not yet in the folder)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate H07. Corrected optical-fractionator neuron numbers (millions) in layers II, III, V, VI of the left human entorhinal cortex, 5 males, with totals, group mean, CV, mean CE. Supersedes the article's Table 3 (1.66 times too large; kept only as a reference snapshot, not published). Column C = corrigendum DOI."
+Progress stage,"Built 2026-12-04 (Python parity; R run 2026-12-05, outputs byte-identical): manual snapshot, R reader, analysis CSV, checks, public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-04
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://onlinelibrary.wiley.com/doi/pdf/10.1002/(SICI)1098-1063(1998)8:4<426::AID-HIPO11>3.0.CO;2-2
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror. Layers sum to the donor totals; group means and CVs recompute; CVs and CEs equal the article's; article value / corrected value fits 1.66 in 29 of 30 cells; means and SDs match Piguet et al. 2018 Table 3 (human, corrected) exactly."
+Flags possible,Donor 1 layer VI (4.71 / 2.82) needs a factor of at least 1.6655; all 25 donor cells fit one factor of 1.6655-1.6688 (stated as 1.66). Corrigendum PDF to add and compare.
+Flags active (skips),
+Topic,entorhinal cortex (layers)
+Taxon,Homo sapiens
+Main Trait(s),entorhinal neuron number by layer
+Other Trait(s),
+"Material type (e.g. histological, MRI)","histological (glycolmethacrylate sections, modified Giemsa)"
+Method,optical fractionator
+Measure type,cell number
+Team,West/Slomianka
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

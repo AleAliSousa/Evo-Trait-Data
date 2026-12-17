@@ -1,0 +1,50 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mink, J. W., Blumenschine, R. J., & Adams, D. B. (1981). Ratio of central nervous system to body metabolism in vertebrates: its constancy and functional basis. Am J Physiol, 241(3), R203-212. https://doi.org/10.1152/ajpregu.1981.241.3.R203"
+sequence,
+DOI if different from article or doi Alt,
+Item number,REFERENCES
+1st Author,Mink
+other author(s),etal
+year,1981
+Publication name,Mink_etal_1981
+DOI (or Alt),10.1152%2Fajpregu.1981.241.3.R203
+Item name,Mink_etal_1981_REFERENCES
+Item encoded,10.1152%2Fajpregu.1981.241.3.R203_REFERENCES
+DOI URL,https://doi.org/10.1152/ajpregu.1981.241.3.R203
+Item full original title,REFERENCES
+"Source format (table, figure, text; legibility notes)","Printed reference list in a 1981 scanned journal, pp. R211-R212, two columns per page. Manually transcribed (snapshot HOWTO method 5) from 400-dpi page renders into the frozen snapshot. The PDF text layer is OCR and was used only as a cross-read, not trusted (it reads 1970 for the 1978 of entry 11)."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"UPDATE proposal for the existing Sheet1 row (Item name Mink_etal_1981_REFERENCES).
+
+TAXON (cell was blank). Proposed 'Not applicable (bibliography; no taxa)'. Reasoning: the item is the paper's printed reference list - 92 numbered entries - and carries no species column, no measurements and no traits. The works it lists are the sources behind the 42 vertebrate species of TABLE 1, but the item itself has no taxon. A taxon string here would be a statement about TABLE 1, not about this item.
+
+DATA ROLE (cell was blank). Proposed 'secondary'. Reasoning: a bibliography holds no data of its own, so neither 'primary' nor 'both' can be true; 'secondary' is the value that keeps it out of every merge while recording that it exists for provenance. Its function is to make TABLE 1's per-cell citations resolvable: TABLE 1 prints a reference number in parentheses in columns A-G and inside footnotes j-y, and those numbers index this list. 54 of the 92 entries are cited by TABLE 1 and all 54 resolve.
+
+ALSO PROPOSED, for column M (Item full original title), which is left blank here because E-M are generated: 'REFERENCES' - that is the printed heading, p. R211."
+Progress stage,"Built 2026-10-31: frozen snapshot (.csv), R, analysis CSV (92 rows x 3 cols), public TSV, definitions, README. validate_dataset_item() all invariants pass. Awaiting: human visual check of the snapshot."
+Snapshot frozen date (script is frozen OR no script / manual),2026-10-31
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"ref_number asserted to be 1:92 in printed order, so the build fails if an entry is ever lost. Parsed year cross-checked against the last four-digit run in each entry: 0 disagreements on 92 rows, range 1878-1978."
+Flags possible,"Three printed typographic errors kept verbatim and not corrected: ref 1 'Anatomie comparee' printed with an acute on the o, ref 41 'oxygen untake' (for uptake), ref 48 'Oberflaecheroregel' (for Oberflaechenregel). They affect no value, so they are recorded in the README rather than in the errata file. En dashes in page ranges are transcribed as plain hyphens; all other non-ASCII characters are preserved, so read the file as UTF-8."
+Flags active (skips),
+Topic,bibliography; provenance lookup for Mink_etal_1981_TABLE1
+Taxon,Not applicable (bibliography; no taxa)
+Main Trait(s),none (reference list)
+Other Trait(s),none (reference list)
+"Material type (e.g. histological, MRI)",not applicable (printed reference list)
+Method,"Verbatim transcription of the 92 printed numbered entries, in printed order. The build parses one derived field, the publication year, as the last four-digit year in each entry."
+Measure type,not applicable (no measurements)
+Team,Mink / Blumenschine / Adams
+Collection,not applicable (bibliography)
+Data role (primary/secondary/both),secondary
+Source (if secondary),"This IS the source list. Mink_etal_1981_TABLE1.R reads this item's CSV to build reference_tables/Mink_etal_1981_TABLE1_references.csv, the item-scoped subset of the 54 entries TABLE 1 cites."
+recommendation,Build order matters: this item must be built before Mink_etal_1981_TABLE1. Use it as the ingestion roadmap for the primary metabolic and organ-weight sources behind TABLE 1.
+Human visual check of snapshot,"Pending human RA. AI assistant (Claude) transcribed and checked on 2026-10-31: 92/92 entries in printed order, years cross-checked, three printed typos confirmed at 2x zoom as being on the page."
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",references

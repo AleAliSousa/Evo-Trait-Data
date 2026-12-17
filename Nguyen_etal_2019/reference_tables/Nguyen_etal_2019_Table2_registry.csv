@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nguyen, V. T., Uchida, R., Warling, A., Sloan, L. J., Saviano, M. S., Wicinski, B., Hard, T., Bertelsen, M. F., Stimpson, C. D., Bitterman, K., Schall, M., Hof, P. R., Sherwood, C. C., Manger, P. R., Spocter, M. A., & Jacobs, B. (2019). Comparative neocortical neuromorphology in felids: African lion (Panthera leo leo), African leopard (Panthera pardus pardus), and cheetah (Acinonyx jubatus jubatus). J Comp Neurol. https://doi.org/10.1002/cne.24823"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Nguyen
+other author(s),etal
+year,2019
+Publication name,Nguyen_etal_2019
+DOI (or Alt),10.1002%2Fcne.24823
+Item name,Nguyen_etal_2019_Table2
+Item encoded,10.1002%2Fcne.24823_Table2
+DOI URL,https://doi.org/10.1002/cne.24823
+Item full original title,Table 2. Species by cortical region by neuron-type neuromorphology summary statistics
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

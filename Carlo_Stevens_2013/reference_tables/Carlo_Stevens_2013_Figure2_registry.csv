@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Carlo, C. N., & Stevens, C. F. (2013). Structural uniformity of neocortex, revisited. Proceedings of the National Academy of Sciences USA, 110(4), 1488–1493. https://doi.org/10.1073/pnas.1221398110"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 2
+1st Author,Carlo
+other author(s),Stevens
+year,2013
+Publication name,Carlo_Stevens_2013
+DOI (or Alt),10.1073%2Fpnas.1221398110
+Item name,Carlo_Stevens_2013_Figure2
+Item encoded,10.1073%2Fpnas.1221398110_Figure2
+DOI URL,https://doi.org/10.1073/pnas.1221398110
+Item full original title,"Fig. 2. Cell numbers under 1 mm2 of cortical surface as a function of cortical thickness (A all cells, B neurons, C glia) for four cortical areas in mouse, rat, cat, monkey"
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Candidate B02 (P1; Cortical neuron & glia counts; region: M1 + V1) from 'Evo-M1 primary-data candidates (Sep 2026).xlsx'. Gap it fills: Modern stereological replication with glia counts; independent of Rockel's team. Holdings: Not held. Already appears: No trace in either folder. Sequenced-species overlap: Mus musculus, Rattus norvegicus, Felis catus; genus only: Macaca (species not stated). EndNote: record 2079, PDF attached (Carlo-2013-Structural uniformit.pdf). Item number = printed label read from the paper on 2026-09-30. Other tables: values are plotted only; Table S1 = specimen details."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); not yet built.
+Flags possible,"Independent team from B01, so values can sit side by side under your team rules."
+Flags active (skips),
+Topic,cortical cell counts
+Taxon,"Mouse, rat, cat, macaque."
+Main Trait(s),M1 & V1 (Rockel areas): neurons & glia under 1 mm² cortical surface; cortical thickness
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,stereology
+Measure type,cell count per mm² & density
+Team,Carlo/Stevens
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Priority 1. Access: Open (PMC3557031). Suggested home: __merging_cellcounts (regional M1/V1). Registry/roadmap status at scouting: Not registered.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

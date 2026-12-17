@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Powell, V. C. R., Barr, W. A., Hammond, A. S., & Wood, B. A. (2024). Behavioral and phylogenetic correlates of limb length proportions in extant apes and monkeys: Implications for interpreting hominin fossils. Journal of Human Evolution, 190, 103494. https://doi.org/10.1016/j.jhevol.2024.103494"
+sequence,
+DOI if different from article or doi Alt,
+Item number,SOM Table S2
+1st Author,Powell
+other author(s),etal
+year,2024
+Publication name,Powell_etal_2024
+DOI (or Alt),10.1016%2Fj.jhevol.2024.103494
+Item name,Powell_etal_2024_SOMTableS2
+Item encoded,10.1016%2Fj.jhevol.2024.103494_SOMTableS2
+DOI URL,https://doi.org/10.1016/j.jhevol.2024.103494
+Item full original title,SOM Table S2. Descriptive Statistics for anthropoid genera in this study.
+"Source format (table, figure, text; legibility notes)","table (sheet 'SOM Table S2' of the journal SOM workbook mmc2; born-digital, fully legible; 27 blocks of a heading row plus four bone rows; footnote row; no formulas; values to ~15 significant digits)"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"108 rows = 27 taxa (26 genera and Homo sapiens) x 4 bones (fem, tib, hum, rad): n, minimum, maximum, range, mean, variance, coefficient of variation (SD/mean), standard error, SD of the unscaled maximum lengths."
+Progress stage,"Built 2026-11-10 (AI assistant): R, analysis CSV, public TSV, definitions, references, README. Outputs written by a Python mirror of the R script; R NOT RUN. 108 rows x 15 columns; 27 printed names (0 unresolved), 27 accepted species; table checks 972 pass, 0 mismatch, 0 not evaluable; references 0 works; species key: new General rows for Powell_etal_2024 in out/_keys_General_new_rows_Powell_etal_2024.csv (67 rows, 0 unresolved) - append before running the script."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),1-s2.0-S0047248424000022-mmc2.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,Heading rows folded into species_as_published; footnote row dropped; data_role per row from the pooled SOM Table S1 specimens.
+Flags possible,Table checks: all 972 statistics recomputed from SOM Table S1 (variance with n - 1; CV = SD / mean); 'Aloutta' misspelt.
+Flags active (skips),
+Topic,Limb proportions; locomotion
+Taxon,Anthropoidea (26 genera and Homo sapiens)
+Main Trait(s),long-bone maximum lengths: descriptive statistics by genus
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Summary statistics of skeletal measurements (derived from SOM Table S1)
+Method,Descriptive statistics of the SOM Table S1 lengths by genus (recomputed exactly).
+Measure type,Length.mm; ratio; count
+Team,Powell/Wood
+Collection,see SOM Table S1 (AMNH; CMNH; MCZ; NMK; NMNH; PCM; RMAC; Zürich Zoo; Goldman Osteometric Dataset)
+Data role (primary/secondary/both),both
+Source (if secondary),"Pooled over SOM Table S1 specimens, including the Goldman Osteometric Dataset (Homo sapiens)"
+recommendation,Derived summary of SOM Table S1: prefer the specimen-level item for any analysis; genus pools (e.g. Cebus incl. C. apella).
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

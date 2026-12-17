@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kamiya, T., & Pirlot, P. (1988). The brain of the Malayan bear (Helarctos malayanus). Zeitschrift für Zoologische Systematik und Evolutionsforschung, 26(3), 225–235. https://doi.org/10.1111/j.1439-0469.1988.tb00312.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Kamiya
+other author(s),Pirlot
+year,1988
+Publication name,Kamiya_Pirlot_1988
+DOI (or Alt),10.1111%2Fj.1439-0469.1988.tb00312.x
+Item name,Kamiya_Pirlot_1988_Table1
+Item encoded,10.1111%2Fj.1439-0469.1988.tb00312.x_Table1
+DOI URL,https://doi.org/10.1111/j.1439-0469.1988.tb00312.x
+Item full original title,Table 1. Progression indices
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

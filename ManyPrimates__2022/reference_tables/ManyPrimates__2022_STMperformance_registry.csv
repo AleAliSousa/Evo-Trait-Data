@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"ManyPrimates, Aguenounon, G., Allritz, M., Altschul, D., Ballesta, S., Beaud, A., Bohn, M., Bornbusch, S., Brandão, A., Brooks, J., Bugnyar, T., Burkart, J., Bustamante, L., Call, J., Canteloup, C., Cao, C., Caspar, K., da Silva, D., de Sousa, A., . . . Zablocki-Thomas, P. (2022). The Evolution of Primate Short-Term Memory. Animal Behavior and Cognition, 9(4), 428-516. https://doi.org/10.26451/abc.09.04.06.2022"
+sequence,
+DOI if different from article or doi Alt,
+Item number,STM performance
+1st Author,ManyPrimates
+other author(s),
+year,2022
+Publication name,ManyPrimates__2022
+DOI (or Alt),10.26451%2Fabc.09.04.06.2022
+Item name,ManyPrimates__2022_STMperformance
+Item encoded,10.26451%2Fabc.09.04.06.2022_STMperformance
+DOI URL,https://doi.org/10.26451/abc.09.04.06.2022
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://github.com/ManyPrimates/mp1_short_term_memory
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"short-term memory performance (proportion correct, delayed three-cup choice task)"
+Other Trait(s),"trial-level covariates (age, site, test situation) not carried into the species table"
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,behavioural (cognition / short-term memory)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

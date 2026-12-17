@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Lázaro, J., Nováková, L., Hertel, M., Taylor, J. R. E., Muturi, M., Zub, K., & Dechmann, D. K. N. (2021). Geographic patterns in seasonal changes of body mass, skull, and brain size of common shrews. Ecology and Evolution, 11, 2431–2448. https://doi.org/10.1002/ece3.7238"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Lázaro
+other author(s),etal
+year,2021
+Publication name,Lázaro_etal_2021
+DOI (or Alt),10.1002%2Fece3.7238
+Item name,Lázaro_etal_2021_Table3
+Item encoded,10.1002%2Fece3.7238_Table3
+DOI URL,https://doi.org/10.1002/ece3.7238
+Item full original title,Summary of morphological changes between the stages of Dehnel’s Phenomenon in the four studied populations
+"Source format (table, figure, text; legibility notes)",table; rotated PDF page; manually transcribed and checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Nine population-measure rows with stage means ± SE and printed percent changes. Overlaps raw-data items; not independent evidence. Gugny BCH percent changes conflict with printed stage means.
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Seasonal shrew brain and body change
+Taxon,Sorex araneus
+Main Trait(s),Braincase height; corrected brain mass; body mass by season and population
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Skull and brain specimens
+Method,Population-season comparison
+Measure type,n; mean ± SE; percent change
+Team,Lázaro et al.
+Collection,General
+Data role (primary/secondary/both),primary grouped summary; overlaps raw data
+Source (if secondary),
+recommendation,Use as paper summary; do not pool with raw-data items as independent observations.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

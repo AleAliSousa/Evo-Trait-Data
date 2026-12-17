@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Elia, M. (1992). Organ and tissue contribution to metabolic rate. In J. M. Kinney & H. N. Tucker (Eds.), Energy metabolism: Tissue determinants and cellular corollaries (pp. 61-79). Raven Press. ISBN 978-0-88167-871-0"
+sequence,
+DOI if different from article or doi Alt,ISBN:9780881678710
+Item number,TABLE 1
+1st Author,Elia
+other author(s),
+year,1992
+Publication name,Elia__1992
+DOI (or Alt),ISBN%3A9780881678710
+Item name,Elia__1992_TABLE1
+Item encoded,ISBN%3A9780881678710_TABLE1
+DOI URL,
+Item full original title,"TABLE 1. Contribution of different organs and tissues to body weight and basal metabolic rate in the reference male, reference female, and a child, p. 63."
+"Source format (table, figure, text; legibility notes)","Printed table in a British Library photocopy of a book chapter (pp. 61-77); OCR text layer garbled. Hand-transcribed from 200-800-dpi renders into a verbatim printed-layout block in Elia__1992_extract_snapshot.R (freezes the snapshot, refuses to overwrite)."
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,"Built 2026-11-03: extract script, frozen snapshot (.csv), R, analysis CSV (24 rows x 24 cols), public TSV, definitions, references lookup, errata, README. Awaiting: owner registry paste; human visual check; adoption of reference_tables/Elia__1992_species_key_proposed.csv into _keys/General/species_key.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-03
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://books.google.com/books/about/Energy_Metabolism.html?id=589qAAAAMAAJ
+Flags pre-addressed,"Table checks re-run: 55 pass, 5 mismatch of 60 (female Miscellaneous % body weight 32.58 vs 32.56; footnote b reference-female per-kg 23.3 vs 23.1; two child % rounding-direction cases; child organ rows sum to 332 kcal/day vs printed 390). Printed values kept; errata Elia__1992-E001..E004."
+Flags possible,"Footnote b prints the unit ""kcal/day"" for per-kg values; footnote text prints ""timed"" (sic). The scan is sideways with a publisher overprint; two yellow highlights over the brain cells are a reader's marks, not print. CMRO2_derived uses 4.9 kcal/L O2 (not printed)."
+Flags active (skips),
+Topic,organ and tissue contribution to energy metabolism; brain share of metabolic rate
+Taxon,"Homo sapiens (reference male 70 kg, reference female 58 kg, child 0.5 y 7.5 kg)"
+Main Trait(s),organ metabolic rate (kcal/kg/day); brain share of basal metabolic rate (% total); brain weight
+Other Trait(s),"organ weights (kg, % body weight); total basal metabolic rate (kcal/day)"
+"Material type (e.g. histological, MRI)","literature compilation (reference man/woman/child scenario; weights from ICRP 23 and others, organ rates from in vivo arteriovenous O2 studies)"
+Method,Compilation. Weights taken from ref. 2 (ICRP 23) and refs 7-9; organ metabolic rates are Elia's synthesis; % of metabolic rate = weight x organ rate / total; Miscellaneous by difference.
+Measure type,Mass.kg; Mass.g; Mass.mg (brain); MR.kcal_kg_day; MR.kcal_day; pct.body_mass; pct.metabolic_rate; CMRO2_derived.umol_100g_min (derived)
+Team,Elia
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Weights: ref 2 Snyder et al. 1975 (ICRP 23) for reference male/female; refs 2, 7 (Boyd 1942), 8 (Korenchevsky 1961), 9 (Coppoletta & Wolbach 1933) for the child; organ rates cite nothing in the table (footnote c cites refs 10-13 for the liver share). reference_tables/Elia__1992_TABLE1_references.csv maps the keys."
+recommendation,"Provenance roadmap, not a data source: do not merge. Ingest the primaries (ICRP 23; the in vivo organ O2 studies behind the 240 kcal/kg/day brain value, e.g. Kety & Schmidt)."
+Human visual check of snapshot,"Pending human RA. AI assistant (Claude) transcribed 2026-11-03 from page renders and re-ran the table's arithmetic (table_checks); the OCR layer of the scan is unusable, so there was no second reading from it."
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

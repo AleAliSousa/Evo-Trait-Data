@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Benson-Amram, S., Dantzer, B., Stricker, G., Swanson, E. M., & Holekamp, K. E. (2016). Brain size predicts problem-solving ability in mammalian carnivores. Proceedings of the National Academy of Sciences, 113(9), 2532–2537. https://doi.org/10.1073/pnas.1505913113"
+sequence,
+DOI if different from article or doi Alt,
+Item number,DatasetS1
+1st Author,BensonAmram
+other author(s),etal
+year,2016
+Publication name,BensonAmram_etal_2016
+DOI (or Alt),10.1073%2Fpnas.1505913113
+Item name,BensonAmram_etal_2016_DatasetS1
+Item encoded,10.1073%2Fpnas.1505913113_DatasetS1
+DOI URL,https://doi.org/10.1073/pnas.1505913113
+Item full original title,Dataset S1. Data used in the analyses (sheet table s1 revised)
+"Source format (table, figure, text; legibility notes)",journal-supplied
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"495 trials; 140 individuals; 39 species. Repeated species anatomy is secondary, never 495 independent brain measurements."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-25"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Anatomy covariates excluded from primary volume merge; first-trial-only scores retain missingness
+Topic,Cognition
+Taxon,Carnivora
+Main Trait(s),"Puzzle-box success, approach latency, working time, behavioral diversity, dexterity"
+Other Trait(s),"Secondary body mass, brain/endocast volumes and group size"
+"Material type (e.g. histological, MRI)",Captive behavioral trials
+Method,Experimental puzzle-box task
+Measure type,Trial-level binary response; seconds; scores
+Team,Holekamp
+Collection,Holekamp
+Data role (primary/secondary/both),both
+Source (if secondary),Finarelli and Flynn 2009; Swanson et al. 2012; group size sources in article
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

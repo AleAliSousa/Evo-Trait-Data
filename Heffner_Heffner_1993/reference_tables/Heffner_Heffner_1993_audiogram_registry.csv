@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., & Heffner, H. E. (1993). Degenerate hearing and sound localization in naked mole rats (Heterocephalus glaber), with an overview of central auditory structures. Journal of Comparative Neurology, 331(3), 418-433. https://doi.org/10.1002/cne.903310311"
+sequence,
+DOI if different from article or doi Alt,
+Item number,audiogram
+1st Author,Heffner
+other author(s),Heffner
+year,1993
+Publication name,Heffner_Heffner_1993
+DOI (or Alt),10.1002%2Fcne.903310311
+Item name,Heffner_Heffner_1993_audiogram
+Item encoded,10.1002%2Fcne.903310311_audiogram
+DOI URL,https://doi.org/10.1002/cne.903310311
+Item full original title,Figure 2. Audiograms of the four naked mole rats (A-D); letters indicate individual animals; the drawn line and dots are the mean audiogram and are not extracted
+"Source format (table, figure, text; legibility notes)",figure; publisher PDF scan (PDF p. 5 = printed p. 422); digitised from a 600-dpi page render; letter centres measured by component centroids / grid-crop inspection; axes calibrated on the printed ticks (max residuals 0.022 octaves / 0.17 dB)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate L04 (conditional source request: obtain the article only if the original audiogram or sound-localization measures are needed; the owner's Dec 9, 2026 instruction to carry on building the list treats the condition as met, as for Kojima 1990 and the other Heffner hearing papers). 52 analysis rows: absolute pure-tone thresholds (dB SPL re 20 uPa; threshold = corrected detection rate 0.50) for 4 naked mole rats x 13 frequencies (8 Hz-16 kHz), ALL primary. The letters are the data; the mean line/dots are not extracted (Heffner_Masterton_1980 precedent). The compiled dataset holds the summary limits only second-hand via Heffner_Heffner_1992_c Table I (low 0.065 kHz; high 11.484417 kHz, the latter also via Koay et al. 1998); this item is their primary source and the full curve exists nowhere else. Text facts verified: mean at 4 kHz 35.9 dB (text 35), interpolated low limit 66.3 Hz (text 65). The stated high-frequency limit (12.8 kHz) is NOT reproduced from the printed letters (interpolated 11.7 kHz; the held second-hand 11.48 kHz matches the individual-crossing mean) - documented, not adjusted. Methods (p. 420) name tones only to 8 kHz plus 11,200 Hz, but Fig. 2 plots a 16 kHz cluster and the Results state responses to 16 kHz; the figure governs (13 frequencies). Internal checks 6/7, the one FALSE being the documented 12.8 kHz interpolation."
+Progress stage,"Built 2026-12-09 (Buddy): frozen manual digitisation snapshot from page images, R reader run on the VM, in-reader checks pass with the one documented warning (12.8 kHz interpolation); public TSV withheld pending this registration. validate_dataset_item() could not be run for this build (repo clone blocked by a Dec 9, 2026 system security notice; not routed around) - validation to be completed at registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"The 11.2 kHz B letter (48.0 dB), printed down at 8-kHz height, is assigned to 11.2 kHz on glyph count, x-position and curve smoothness; carried with 3 dB reading precision. Reading precision 1 dB isolated, 2 dB merged."
+Flags possible,The stated 12.8 kHz high-frequency limit cannot be reproduced by interpolating the printed letters (authors computed it from raw thresholds); documented in the item README rather than treated as a digitisation error.
+Flags active (skips),
+Topic,hearing; audiograms
+Taxon,Heterocephalus glaber
+Main Trait(s),"absolute auditory threshold (pure tone) by frequency (audiogram), individual animals"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",live animals (behavioural audiometry)
+Method,behavioural audiometry; threshold = lowest intensity giving a corrected detection rate of 0.50; tones pulsed 400 ms on / 100 ms off x5; digitised from the letter symbols of Fig. 2 with axis calibration
+Measure type,individual-animal absolute thresholds digitised from a figure
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

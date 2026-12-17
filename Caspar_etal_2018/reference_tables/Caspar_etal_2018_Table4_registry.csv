@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Caspar, K. R., Mader, L., Pallasdies, F., Lindenmeier, M., & Begall, S. (2018). Captive gibbons (Hylobatidae) use different referential cues in an object-choice task: Insights into lesser ape cognition and manual laterality. PeerJ, 6, e5348. https://doi.org/10.7717/peerj.5348"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Caspar
+other author(s),etal
+year,2018
+Publication name,Caspar_etal_2018
+DOI (or Alt),10.7717%2Fpeerj.5348
+Item name,Caspar_etal_2018_Table4
+Item encoded,10.7717%2Fpeerj.5348_Table4
+DOI URL,https://doi.org/10.7717/peerj.5348
+Item full original title,Summary of tube task results as well as OCT results regarding the expression of hand preference.
+"Source format (table, figure, text; legibility notes)",table; local open-access PDF; manually transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Individual observations: 18 tube-task rows and 11 object-choice task rows. Repeated subjects are retained as separate task observations. Printed p-values retained alongside numeric conversions.
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-11-23"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://peerj.com/articles/5348/
+Flags pre-addressed,Source task blocks and abbreviated species mappings retained
+Flags possible,Some printed z/p values repeat across different subjects; retained verbatim
+Flags active (skips),
+Topic,Primate manual laterality
+Taxon,Hylobatidae (six species)
+Main Trait(s),Handedness index and hand preference
+Other Trait(s),Tube bouts and insertions; z scores and p values
+"Material type (e.g. histological, MRI)",Captive gibbon behavior
+Method,Bimanual tube task and object-choice task
+Measure type,Individual-task handedness index; counts; z and two-sided p values
+Team,Caspar et al.
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Accessible primary individual data; preserve task identity
+Human visual check of snapshot,Pending human RA; AI checked PDF page 15 against snapshot on 2026-11-23
+Data series,tube task; object-choice task
+Series role,two primary task series
+"role other than data (metadata, internal check, cross-check)",

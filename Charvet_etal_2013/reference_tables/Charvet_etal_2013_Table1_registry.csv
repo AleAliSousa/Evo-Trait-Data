@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Charvet, C. J., Cahalane, D. J., & Finlay, B. L. (2013). Systematic, cross-cortex variation in neuron numbers in rodents and primates. Cerebral Cortex. Advance online publication. https://doi.org/10.1093/cercor/bht214"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Charvet
+other author(s),etal
+year,2013
+Publication name,Charvet_etal_2013
+DOI (or Alt),10.1093%2Fcercor%2Fbht214
+Item name,Charvet_etal_2013_Table1
+Item encoded,10.1093%2Fcercor%2Fbht214_Table1
+DOI URL,https://doi.org/10.1093/cercor/bht214
+Item full original title,"Information about specimens used in our analyses, correction values derived from 3D reconstructions of the isocortex, number of sampled sites as well as number of sampled"
+"Source format (table, figure, text; legibility notes)",table; selectable PDF; transcribed from published specimen table and rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Six individual specimens; specimen ID, sex, hemisphere, brain weight, section and guard-zone thickness, curvature correction range/mean/SD, sampled sites/sections and sampled neuron counts. Hamster brain weight carries a Chalfin et al. (2007) footnote. Article appeared online 2013 and in the 2015 journal issue."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table common-name labels, source footnote and missing hamster specimen ID retained; kg not used; brain g converted to mg."
+Flags possible,Methods prose calls Cebus apella a black howler although Table 1 says capuchin; do not infer a different specimen identity. Hamster brain weight is secondary.
+Flags active (skips),
+Topic,Cross-cortex neuron counts and stereology
+Taxon,"Six specimens: three primates, three rodents"
+Main Trait(s),Specimen brain weight; sampled supra- and infragranular neuron counts
+Other Trait(s),"Specimen ID, sex, hemisphere, section thickness, guard zone, correction factors, sample sites and sections"
+"Material type (e.g. histological, MRI)",Nissl-stained brain sections
+Method,Optical disector stereology with 3D curvature correction
+Measure type,Individual-specimen metadata and counts
+Team,Charvet et al.
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),Hamster brain weight footnote: Chalfin et al. (2007)
+recommendation,Use specimen details directly; keep hamster brain weight provenance separate.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)","data, metadata"

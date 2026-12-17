@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Macaca
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Macaca
+Item encoded,10.56021%2F9780801857898_Macaca
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Macaca (macaques): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 580-588)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as seven section blocks following the account's own paragraph structure: heading -- the order/family line, the genus heading, the common name and the 20-species list in five groups, the systematics paragraph and the smallest-species paragraph; the plate pages and captions at their printed positions; description; ecology; reproduction; status) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 580-588. 32 statements: 22 species-level, 10 genus-level. Species-level: sinica head-body 367-528 mm and weight about 2.5-6.1 kg (Fooden 1979); home ranges in sq km as printed for six species (fuscata 0.2-22.0, Furuya 1969; mulatta 0.1-5.6, Lindburg 1971; radiata 0.4-5.2, Sugiyama 1971; sinica 0.2-3.6, Dittus 1977b; arctoides 0.5-3.9, Fooden 1988; silenus 0.2-2.3, Green and Minkowski 1977); population densities per sq km as printed (Southwick and Siddiqi 1977: mulatta 0.7, radiata 1.3, nemestrina 5, fascicularis 2, sinica 0.6; the census counts and survey areas behind them not extracted); sexual maturity in years under SexualMaturityAge_yr with the sex in the qualifier (females: fascicularis about 5.5, mulatta about 3.5, fuscata about 5.0, Lindburg 1971; males: mulatta about 4.5, Lindburg 1971; fuscata 4.5-6.5, Kawai 1965; fascicularis 4.5, Fooden 1979); mulatta captive longevity record about 39 years (Jones 1982). DISPLACED FRAGMENT: the sentence printed without a species name after the life-span paragraph ('The performing monkey of southern India, group size is about 7-76, and home range size is about 0.2-5.2 sq km (Fooden 1988)') is carried under radiata -- the bonnet macaque of peninsular India -- with the printed wording in the qualifier and the identification explained as an interpretation in the item README; its home range stands separately from the Sugiyama 1971 radiata range (0.4-5.2), not merged. Genus-level: one-sided maxima (head-body up to 764 mm; weight up to 18 kg; upper bounds only); troop size about 10 to 100; the 300-ha. core area (Fooden 1976b) under HomeRange_ha; estrous cycle 28-34 days (Hafez 1971); gestation about 165 days and litter size usually 1 (Rowell, Hinde, and Spencer-Booth 1964); mammae a single pair, carried as TeatNumber 2; nursing up to 1 year under WeaningAge_mo (12 months, upper bound only; the 2-year suckling extreme recorded in the qualifier); captive life span generally about 20-30 years (Lindburg 1971) flagged as a hedged general range. Tail lengths are given only as proportions of head and body length and are NOT extracted, nor are the sex mass ratio, time budgets, troop composition counts, twin-birth percentages, urban and census counts, the 4,000 m elevation, the Mauritius population and island area, or the fuscata removals. Species key: all 20 species as_printed in the five printed groups, with the pagensis-in-nemestrina inclusion and the Groves (1980c) Sulawesi subspecies treatments as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Macaca_pp580-588.md); human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

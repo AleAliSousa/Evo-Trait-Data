@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Grabowski, M., Kopperud, B. T., Tsuboi, M., & Hansen, T. F. (2023). Both diet and sociality affect primate brain-size evolution. Systematic Biology, 72(2), 404–418. https://doi.org/10.1093/sysbio/syac075"
+sequence,
+DOI if different from article or doi Alt,10.5061/dryad.2547d7wpg
+Item number,Data File S1 Group Size Activity
+1st Author,Grabowski
+other author(s),etal
+year,2023
+Publication name,Grabowski_etal_2023
+DOI (or Alt),10.5061%2Fdryad.2547d7wpg
+Item name,Grabowski_etal_2023_DataFileS1GroupSizeActivity
+Item encoded,10.5061%2Fdryad.2547d7wpg_DataFileS1GroupSizeActivity
+DOI URL,https://doi.org/10.5061/dryad.2547d7wpg
+Item full original title,Group Size and Activity Period Data. Columns in green and also denoted with asterisk contain data used in main analysis.
+"Source format (table, figure, text; legibility notes)","table (sheet 'Group Size and Activity Data' of the Dryad Data File S1 workbook; born-digital, fully legible; column L formulas read as cached values; two rows look shifted by one column in G-J)"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"363 rows = species: combined average group size used in the analysis*, DeCasien et al. 2017 group-size columns (average, min, max, count), Powell et al. 2017 group-size columns (foraging group size, range, combined, source) and activity period (Diurnality 1/0, Activity.Period.DN*)."
+Progress stage,"Built 2026-11-10 (AI assistant): R, analysis CSV, public TSV, definitions, references, README. Outputs written by a Python mirror of the R script; R NOT RUN. 363 rows x 19 columns; 363 printed names (8 unresolved), 327 accepted species; table checks 787 pass, 0 mismatch, 1 not evaluable; references 185 works; species key: new General rows for Grabowski_etal_2023 in out/_keys_General_new_rows_Grabowski_etal_2023.csv (364 rows, 8 unresolved) - append before running the script."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Grabowski_SB_Data_File_S1.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://doi.org/10.5061/dryad.2547d7wpg
+Flags pre-addressed,Words printed in numeric columns moved to *_note columns (not parsed); numbers printed in text columns kept as text; cached FALSE in L305 kept as printed; formula cells read as cached values.
+Flags possible,Table checks: combined group size reproduces the B1 rule on all 275 rows; activity period reproduces its formula (L305 not evaluable); min <= average <= max holds. Rows 41 (Callimico goeldii) and 49 (Cebus apella) look column-shifted in G-J.
+Flags active (skips),
+Topic,Brain size evolution; sociality; activity period
+Taxon,Primates (363 species rows incl. genus-level rows)
+Main Trait(s),average group size; activity period
+Other Trait(s),min / max group size; foraging group size
+"Material type (e.g. histological, MRI)",Literature compilation (Dryad data file)
+Method,"Group sizes from Powell et al. (2017) and DeCasien et al. (2017); activity period from Powell et al. (2017), Santini et al. (2015), Shultz et al. (2011), Mittermeier & Wilson (2013)."
+Measure type,GroupSize (count of individuals); categorical
+Team,Grabowski/Hansen
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),Powell et al. (2017) and DeCasien et al. (2017) compilations; reference_tables/Grabowski_etal_2023_DataFileS1GroupSizeActivity_references.csv
+recommendation,Secondary: do not merge as primary; Powell et al. 2017 and DeCasien et al. 2017 are the primary compilations.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

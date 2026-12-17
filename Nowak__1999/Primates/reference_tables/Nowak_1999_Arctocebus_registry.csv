@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Arctocebus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Arctocebus
+Item encoded,10.56021%2F9780801857898_Arctocebus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,"Arctocebus (golden potto, or angwantibo): genus account"
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 495-496)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as seven section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, the common name, and the taxonomy paragraph (Petter and Petter-Rousseaux 1979 recognized a single species, A. calabarensis; Groves 1989 and in Wilson and Reeder 1993 accepted a second, allopatric species, A. aureus, south of the Sanaga River); description -- the measurements and colour paragraph; ecology -- the habitat and population-density paragraph; reproduction -- the solitary-habits paragraph with the estrous cycle, gestation, birth weight, litter, weaning, maturity age and the Jones longevity record; status -- the closing paragraph's first fragment, ending mid-sentence at the page turn ('It is'); plate_495 -- the p. 495 photo caption, printed between the fragments; status_496 -- the p. 496 continuation) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 495-496. 11 statements, ALL genus-level and none species-level: the account recognises two species but attributes no figure to either. Genus-level: head-body 229-305 mm, uncited; weight 266-465 grams carried as 0.266-0.465 kg (Napier and Napier 1967; printed in grams, carried in kg); population density 2 per sq km in primary forest and 7 per sq km in clearings and secondary forest as two point rows with the habitat in each qualifier (Charles-Dominique 1977; Charles-Dominique and Bearder 1979; Hladik 1979; Walker 1979, the joint string of the sentence); estrous cycle 36-45 days, recorded in a captive female (Van Horn and Eaton 1979); gestation printed '131-36 days' EXPANDED to 131-136 (the Galagoides compressed-form precedent, named in the README; the printed form stands in value_as_printed), uncited; birth weight 24-30 grams carried as 0.024-0.03 kg, uncited; litter size one young per birth, uncited; weaning at about 3-4 months under WeaningAge_mo -- the figure is the clinging period ('It clings to the belly of the female for about 3-4 months, after which time it is weaned'), carried as the weaning age with the printed wording in the qualifier (the Macaca / Colobus lactation precedent), uncited; sexual maturity at 8-10 months under the pooled SexualMaturityAge_mo (Charles-Dominique 1977); record longevity 13 years under MaxLongevity_yr (Jones 1982). NOT extracted: any tail figure -- 'the tail is only a slight protuberance' prints no number and no TailLen row is fabricated (the Microcebus precedent; a table check enforces the absence); the height limits (never above 15 meters in primary forest, generally below 5 meters -- vertical positions, not traits); the claim that females 'apparently can breed more than once a year' (a frequency claim printing no number, so no LittersPerYear row stands on it); the birth-season minimum from June to August; and the status classifications (CITES appendix 2; both species near threatened). One page-turn break: the closing paragraph mid-sentence at pp. 495-496 ('It is' / 'on appendix 2 of the CITES ...'), the p. 495 caption between the fragments. Species key: the two species as_printed, with their distributions, the Petter and Petter-Rousseaux single-species arrangement and the Groves two-species arrangement, and the status classifications as notes only; neither species carries any figure. The snapshot was transcribed verbatim from the page images (transcriptions/Arctocebus_pp495-496.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

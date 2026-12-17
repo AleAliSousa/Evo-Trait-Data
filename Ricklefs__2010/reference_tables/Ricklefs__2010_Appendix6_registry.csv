@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ricklefs, R. E. (2010). Life-history connections to rates of aging in terrestrial vertebrates. Proceedings of the National Academy of Sciences, 107(22), 10314–10319. https://doi.org/10.1073/pnas.1005862107"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Appendix 6
+1st Author,Ricklefs
+other author(s),
+year,2010
+Publication name,Ricklefs__2010
+DOI (or Alt),10.1073%2Fpnas.1005862107
+Item name,Ricklefs__2010_Appendix6
+Item encoded,10.1073%2Fpnas.1005862107_Appendix6
+DOI URL,https://doi.org/10.1073/pnas.1005862107
+Item full original title,SI Appendix 6. Life history variables for the species used in this analysis (data from AnAge)
+"Source format (table, figure, text; legibility notes)","journal supplement (born-digital text layer), SI pp. 19-29"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Snapshot from SI word boxes (same extract script as Appendix 4); 425 rows = text-layer line count; 3 sections with different columns mapped to shared analysis columns. Values copied from AnAge c. 2009-2010 = source of Amniote ""Ricklefs, 2010b"" cells (3,287 records). Bird k header unit misprint (E009)."
+Progress stage,BUILT (R run 2026-10-23; public TSV written; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC2890449/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,life history
+Taxon,"terrestrial vertebrates: 168 mammals, 206 birds, 51 reptiles/amphibians"
+Main Trait(s),female age at maturity; adult mass; neonate/weaning/egg mass; gestation; weaning; incubation; growth rate k; maximum longevity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,compiled from AnAge
+Measure type,"time (d, y); mass (g); length (m); rate (1/d)"
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),AnAge (de Magalhães & Costa 2009) c. 2009-2010
+recommendation,Dated AnAge extract: compare with deMagalhães_etal_2024 Build 15; do not merge as primary
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

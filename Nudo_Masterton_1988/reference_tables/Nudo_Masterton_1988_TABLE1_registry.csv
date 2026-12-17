@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nudo, R. J., & Masterton, R. B. (1988). Descending pathways to the spinal cord: A comparative study of 22 mammals. Journal of Comparative Neurology, 277(1), 53–79. https://doi.org/10.1002/cne.902770105"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Nudo
+other author(s),Masterton
+year,1988
+Publication name,Nudo_Masterton_1988
+DOI (or Alt),10.1002%2Fcne.902770105
+Item name,Nudo_Masterton_1988_TABLE1
+Item encoded,10.1002%2Fcne.902770105_TABLE1
+DOI URL,https://doi.org/10.1002/cne.902770105
+Item full original title,TABLE 1. Species and Genera Represented
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Candidate A03 (P3; M1 output: corticospinal & pyramidal tract; region: Other) from 'Evo-M1 primary-data candidates (Sep 2026).xlsx'. Gap it fills: Non-cortical motor pathways for the M1-vs-brainstem contrast. Holdings: Not held. Already appears: No trace in either folder or on your EndNote gap list. Sequenced-species overlap: None named in title/abstract — check the species list. EndNote: record 9048, PDF attached (Nudo-1988-Descending pathways to the spinal co.pdf). Item number = printed label read from the paper on 2026-09-30. Other tables: Table 2 = presence/absence of descending pathways by vertebrate class; per-species cell counts appear in text/figures only."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); not yet built.
+Flags possible,Same laboratory lineage as A01/A02.
+Flags active (skips),
+Topic,corticospinal tract
+Taxon,"22 mammal species, 8 orders."
+Main Trait(s),descending pathways: 27 supraspinal cell groups projecting to the cord; per-species cell counts
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections (HRP retrograde labelling)
+Method,HRP retrograde tracing
+Measure type,cell count
+Team,Nudo/Masterton
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Priority 3. Access: Subscription (Wiley). Suggested home: New descending-pathways block (rubro-, reticulo-, vestibulospinal). Registry/roadmap status at scouting: Not registered."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

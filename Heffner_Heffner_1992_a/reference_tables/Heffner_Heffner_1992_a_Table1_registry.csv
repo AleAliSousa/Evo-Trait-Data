@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., & Heffner, H. E. (1992). Visual factors in sound localization in mammals. J Comp Neurol, 317(3), 219-232. https://doi.org/10.1002/cne.903170302"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Heffner
+other author(s),Heffner
+year,1992
+Publication name,Heffner_Heffner_1992_a
+DOI (or Alt),10.1002%2Fcne.903170302
+Item name,Heffner_Heffner_1992_a_TABLE1
+Item encoded,10.1002%2Fcne.903170302_TABLE1
+DOI URL,https://doi.org/10.1002/cne.903170302
+Item full original title,TABLE 1. Values of Parameters Examined as Predictors of Sound Localization Acuity in Mammals
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"First Route-A sensory source folder. '1992a' in the Bath compilation's short codes. Audited vs SensoryData_compiled_check (81 agree, 0 mismatches) and the Bath student extraction (77 agree, 0 mismatches); 6 compilation rows found misassigned (Delphinus/Hemiechinus/Inia) - see README"
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"Mammalia (24 rows, 23 spp)"
+Main Trait(s),sound localization threshold; functional interaural distance; width of field of best vision; visual acuity; binocular field; trophic level
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,sensory performance / psychophysics
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

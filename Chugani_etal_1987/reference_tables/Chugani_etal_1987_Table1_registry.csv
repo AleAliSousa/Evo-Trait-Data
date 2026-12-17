@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Chugani, H. T., Phelps, M. E., & Mazziotta, J. C. (1987). Positron emission tomography study of human brain functional development. Annals of Neurology, 22(4), 487–497. https://doi.org/10.1002/ana.410220408"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Chugani
+other author(s),etal
+year,1987
+Publication name,Chugani_etal_1987
+DOI (or Alt),10.1002%2Fana.410220408
+Item name,Chugani_etal_1987_Table1
+Item encoded,10.1002%2Fana.410220408_Table1
+DOI URL,https://doi.org/10.1002/ana.410220408
+Item full original title,Table 1. Patient summary
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Subject-level metadata for 29 children aged 5 days to 15.1 years: age, sex, clinical information, laboratory data, medication on study day, and follow-up. Use exact ages as the X values for Figure 2."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Exact sample size and age range stated
+Flags possible,Age-unit harmonisation is required; clinical metadata should remain separate from trait values
+Flags active (skips),
+Topic,human brain development; subject metadata
+Taxon,Homo sapiens
+Main Trait(s),age at PET study
+Other Trait(s),clinical and medication metadata
+"Material type (e.g. histological, MRI)",clinical PET study
+Method,table transcription
+Measure type,subject metadata; exact age
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Transcribe as the subject lookup/provenance table and link rows by ordered subject age to individual Figure 2 observations.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

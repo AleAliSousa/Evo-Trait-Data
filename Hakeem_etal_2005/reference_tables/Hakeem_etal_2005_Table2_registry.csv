@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hakeem, A. Y., Hof, P. R., Sherwood, C. C., Switzer, R. C., III, Rasmussen, L. E. L., & Allman, J. M. (2005). Brain of the African elephant (Loxodonta africana): Neuroanatomy from magnetic resonance images. The Anatomical Record Part A, 287A, 1117–1127. https://doi.org/10.1002/ar.a.20255"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Hakeem
+other author(s),etal
+year,2005
+Publication name,Hakeem_etal_2005
+DOI (or Alt),10.1002%2Far.a.20255
+Item name,Hakeem_etal_2005_Table2
+Item encoded,10.1002%2Far.a.20255_Table2
+DOI URL,https://doi.org/10.1002/ar.a.20255
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Source paper and target table identified
+Flags possible,"Verify taxonomy, specimen metadata, units, and structure ontology before merge"
+Flags active (skips),
+Topic,comparative brain volumes
+Taxon,Proboscidea
+Main Trait(s),Whole brain; neocortical gray matter; neocortical white matter; cerebellar gray matter; cerebellar white matter
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Postmortem MRI; manual and semiautomated segmentation in Amira
+Measure type,volume (cm³)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Extract as a separate MRI source. Preserve gray/white matter components and create aggregated neocortex/cerebellum only with explicit formulas. Stephan-compatible brain structure volumes
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

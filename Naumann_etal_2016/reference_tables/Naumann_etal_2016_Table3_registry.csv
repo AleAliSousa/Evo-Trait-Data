@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Naumann, R. K., Ray, S., Prokop, S., Las, L., Heppner, F. L., & Brecht, M. (2016). Conserved size and periodicity of pyramidal patches in layer 2 of medial/caudal entorhinal cortex. The Journal of Comparative Neurology, 524(4), 783–806. https://doi.org/10.1002/cne.23865"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Naumann
+other author(s),etal
+year,2016
+Publication name,Naumann_etal_2016
+DOI (or Alt),10.1002%2Fcne.23865
+Item name,Naumann_etal_2016_Table3
+Item encoded,10.1002%2Fcne.23865_Table3
+DOI URL,https://doi.org/10.1002/cne.23865
+Item full original title,"Brain Weight, Neuron Number in Somatosensory Barrels and Total Neuron Number in Entorhinal Cortex"
+"Source format (table, figure, text; legibility notes)",table; open full-text XML; direct source extraction
+"Source filetype (pdf, xlsx, csv…)",xml
+N.B.,"Five species and three measures; most cells cite earlier publications, two measured in this paper, one is an author estimate. Approximate values and ranges retained."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5014138/fullTextXML
+Flags pre-addressed,
+Flags possible,Do not ingest cited values as new primary estimates; printed Irizzary/Blinkow spellings differ from bibliography.
+Flags active (skips),
+Topic,Comparative brain and cortical modularity
+Taxon,Five mammal species
+Main Trait(s),"Brain size, barrel/finger neurons and entorhinal neurons"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Histological and literature-derived estimates
+Method,Mixed; optical fractionator and cited stereological sources
+Measure type,"mg and neuron count; approximation, ranges and SD retained"
+Team,Naumann et al.
+Collection,General
+Data role (primary/secondary/both),both; per-row source reference
+Source (if secondary),Per-value citations in reference_tables/Naumann_etal_2016_Table3_references.csv
+recommendation,Use as source roadmap and only merge the two this-study observations after method review.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,brain size; barrel/finger neurons; entorhinal neurons
+Series role,five species x three measures
+"role other than data (metadata, internal check, cross-check)",

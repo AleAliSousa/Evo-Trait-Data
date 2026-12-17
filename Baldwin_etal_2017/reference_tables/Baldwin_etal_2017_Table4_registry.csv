@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Baldwin, M. K. L., Cooke, D. F., & Krubitzer, L. (2017). Intracortical microstimulation maps of motor, somatosensory, and posterior parietal cortex in tree shrews (Tupaia belangeri) reveal complex movement representations. Cerebral Cortex, 27(2), 1439–1456. https://doi.org/10.1093/cercor/bhv329"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Baldwin
+other author(s),etal
+year,2017
+Publication name,Baldwin_etal_2017
+DOI (or Alt),10.1093%2Fcercor%2Fbhv329
+Item name,Baldwin_etal_2017_Table4
+Item encoded,10.1093%2Fcercor%2Fbhv329_Table4
+DOI URL,https://doi.org/10.1093/cercor/bhv329
+Item full original title,Table 4 Average thresholds across areas and across cases (μA) with LT-ICMS
+"Source format (table, figure, text; legibility notes)",table; open PMC PDF; manual transcription checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Ten cases by six cortical areas plus printed across-case average row. n/a and nm retained distinctly; site n sums agree with printed totals.
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC6075024/pdf/bhv329.pdf
+Flags pre-addressed,"Printed Average row is a source summary, not an independent case."
+Flags possible,Case/area thresholds complement but do not replace map-figure digitization.
+Flags active (skips),
+Topic,ICMS movement mapping
+Taxon,Tupaia belangeri
+Main Trait(s),Cortical area stimulation thresholds
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Cortical stimulation sites
+Method,Long-train intracortical microstimulation
+Measure type,Mean current threshold (μA); site n
+Team,Baldwin
+Collection,General
+Data role (primary/secondary/both),primary plus source summary
+Source (if secondary),
+recommendation,P1 I01 threshold component built; map figures pending
+Human visual check of snapshot,Pending human RA; AI checked PMC PDF page 13 2026-11-23
+Data series,"M, 3a, 3b, Sc, PP, S2/Pv"
+Series role,case by cortical area
+"role other than data (metadata, internal check, cross-check)",

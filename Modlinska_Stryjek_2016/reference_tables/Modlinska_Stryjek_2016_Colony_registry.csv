@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Modlinska, K., & Stryjek, R. (2016). Food neophobia in wild rats (Rattus norvegicus) inhabiting a changeable environment—A field study. PLoS ONE, 11(6), e0156741. https://doi.org/10.1371/journal.pone.0156741"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Colony
+1st Author,Modlinska
+other author(s),Stryjek
+year,2016
+Publication name,Modlinska_Stryjek_2016
+DOI (or Alt),10.1371%2Fjournal.pone.0156741
+Item name,Modlinska_Stryjek_2016_Colony
+Item encoded,10.1371%2Fjournal.pone.0156741_Colony
+DOI URL,https://doi.org/10.1371/journal.pone.0156741
+Item full original title,
+"Source format (table, figure, text; legibility notes)","text (Materials and Methods, Animals: approximate colony size); constructed snapshot from the PMC XML"
+"Source filetype (pdf, xlsx, csv…)",xml
+N.B.,Registry row added 2026-11-09 (Copilot) for an item built earlier without one.
+Progress stage,"Built 2026-10-23/31 by an AI session (snapshot, R, CSV, definitions, README; app label via __merging_supplementary path mapping). Registry row added 2026-11-09; public TSV written 2026-11-09 by a Python mirror of the R (R NOT RUN) - rerun the item R to confirm."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Rattus norvegicus
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

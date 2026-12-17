@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kastak, D., & Schusterman, R. J. (1999). In-air and underwater hearing sensitivity of a northern elephant seal (Mirounga angustirostris). Canadian Journal of Zoology, 77(11), 1751-1758. https://doi.org/10.1139/z99-151"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Kastak
+other author(s),Schusterman
+year,1999
+Publication name,Kastak_Schusterman_1999
+DOI (or Alt),10.1139%2Fz99-151
+Item name,Kastak_Schusterman_1999_ResultsText
+Item encoded,10.1139%2Fz99-151_ResultsText
+DOI URL,https://doi.org/10.1139/z99-151
+Item full original title,"Northern elephant seal in-air vs underwater hearing summary (best frequency/threshold, upper frequency cutoff)"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Registry row added 2026-09-27. Built same day; TSV upload pending (connector timeout, retry later)."
+Progress stage,BUILT (TSV upload pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

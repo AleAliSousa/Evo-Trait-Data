@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Van Essen, D. C., & Drury, H. A. (1997). Structural and functional analyses of human cerebral cortex using a surface-based atlas. J Neurosci, 17(18), 7079-7102. https://doi.org/10.1523/JNEUROSCI.17-18-07079.1997"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,VanEssen
+other author(s),Drury
+year,1997
+Publication name,VanEssen_Drury_1997
+DOI (or Alt),10.1523%2FJNEUROSCI.17-18-07079.1997
+Item name,VanEssen_Drury_1997_Text
+Item encoded,10.1523%2FJNEUROSCI.17-18-07079.1997_Text
+DOI URL,https://doi.org/10.1523/JNEUROSCI.17-18-07079.1997
+Item full original title,Results: Estimating the extent of cortical areas
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"13 rows: every surface-area value printed in the Results text (Visible Man V1 and estimated visual cortex, left/right; macaque case 79-0 neocortex 72 cm2 and buried 59%; buried, frontal and occipital shares, macaque vs Visible Man; the human V1 ranges quoted from Stensaas et al. 1974 and Filiminoff 1932, reference only). Owner snapshot 9 Nov 2026. Text checks against the Table 1 hemisphere totals: 12/12 pass."
+Progress stage,"Built 2026-11-10 (AI assistant): R rewritten for the 13-row snapshot (finds its own folder; no fixed row count), analysis CSV, public TSV, definitions, README. Outputs written by a Python mirror; R NOT RUN."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Filiminoff 1932 scan found in local EndNote and copied to paper folder.
+Flags possible,Stensaas 1974 PDF missing; no primary case-level data independently verified.
+Flags active (skips),
+Topic,primary visual cortex; source provenance
+Taxon,Homo sapiens (Visible Man); Macaca sp. (case 79-0)
+Main Trait(s),"cortical surface area: V1, estimated visual cortex, total and buried cortex, frontal and occipital shares"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,"surface area (cm2, mm2); percent of neocortex; cited ranges"
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Rademacher et al. 1993 (V1 extent); Drury et al. 1996a (macaque case 79-0); Filiminoff 1932; Stensaas et al. 1974
+recommendation,"Do not pool the cited ranges (not case-level). The macaque 72 cm2 is the whole case 79-0 cortex, including non-neocortex (see Drury_etal_1996_Table2)."
+Human visual check of snapshot,Checked snapshot 09112026 AdS
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

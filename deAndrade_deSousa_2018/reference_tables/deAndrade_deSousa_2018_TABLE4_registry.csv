@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"de Andrade, A. C., & de Sousa, A. B. (2018). Hand preferences and differences in extractive foraging in seven capuchin monkey species. American Journal of Primatology, 80(8), e22901. https://doi.org/10.1002/ajp.22901"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 4
+1st Author,deAndrade
+other author(s),de Sousa
+year,2018
+Publication name,deAndrade_deSousa_2018
+DOI (or Alt),10.1002%2Fajp.22901
+Item name,deAndrade_deSousa_2018_TABLE4
+Item encoded,10.1002%2Fajp.22901_TABLE4
+DOI URL,https://doi.org/10.1002/ajp.22901
+Item full original title,TABLE 4 Hand preference based on the HI cut-points (p. 7).
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Cited by Püschel et al. 2026 S1 Data — handedness (MHI, MABSHI) (handedness_reference): 3 rows, Sapajus apella, Sapajus flavius, Sapajus xanthosternos. 2 of 3 row(s) reproduced inside a Caspar 2022 Table 1 species total. Sapajus apella row (55) is inside an ambiguous Caspar 2022 match (rows 59 and 60 print identical values)."
+Progress stage,"Built 2026-11-04: snapshot, R script, analysis CSV, public TSV, README, definitions (AI build; owner check pending) Public TSV was missing online; written 2026-11-09 from the CSV by a Python mirror (R NOT RUN)."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Handedness / manual lateralization (tube task)
+Taxon,"Primates: Sapajus apella, Sapajus flavius, Sapajus xanthosternos"
+Main Trait(s),"Hand preference (individual handedness index, tube task)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Behavioural testing
+Method,
+Measure type,HandednessIndex
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Built; compare with Puschel_etal_2026 S1 Data (restricted_checks/Puschel_etal_2026/comparison) when needed
+Human visual check of snapshot,Pending: AI transcription compared with page renders; owner to check snapshot against the PDF
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

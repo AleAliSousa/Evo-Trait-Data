@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Leontopithecus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Leontopithecus
+Item encoded,10.56021%2F9780801857898_Leontopithecus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Leontopithecus (lion tamarins): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 567-569)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as thirteen section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy -- the four-species paragraph; taxonomy_note -- the Leontideus / Hershkovitz paragraph; description -- the measurements and pelage paragraph; habitat -- the forest-preference paragraph, ending mid-word at the page turn ('primarily in-'); plate_568 -- the p. 568 photo caption, printed between the fragments; habitat_568 -- the split paragraph's continuation; ecology -- the long paragraph carrying the densities, home ranges, territory sizes, group sizes and the whole reproduction set; status -- the endangered paragraph; rosalia -- the L. rosalia paragraph, ending mid-word at the page turn ('popula-'); rosalia_569 -- its continuation; chrysomelas -- the L. chrysomelas paragraph; caissara -- the closing L. caissara paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 567-569. 18 statements: 15 genus-level and 3 species-level. Genus-level: measurements (Kleiman 1981) -- head-body about 200-336 mm, tail 315-400 mm, adult weight 600-800 grams carried as 0.6-0.8 kg; density about 1-17 per sq km and home ranges up to 200 ha. as a one-sided row (low NA, high 200) (Rylands 1993a); group size 2-11 UNCITED (the sentence carries no citation -- the paragraph's citation string attaches to the dispersal comparison -- with 'usually 3-7' and the temporary associations of 15-16 in the qualifier only, never as a bound); estrous cycle averaging about 2-3 weeks (uncited); gestation as TWO rows (the Mandrillus precedent) -- the average of 128 days as a point and the range 125 to 132 days, both uncited, the average inside the range; litter size 1-3 (Kleiman 1977b) with the National Zoo birth counts verbatim in the qualifier (116 twins, 41 single, 8 triplets of 165 recorded births); birth weight averaging 60.6 grams carried as 0.0606 kg (Kleiman 1981); weaning complete at 12 weeks (Hayssen, Van Tienhoven, and Van Tienhoven 1993); maturity under the sex-specific month forms (Eisenberg 1977) -- males about 24 months, females 18 months; captive life span 'can be 15 years or longer' (uncited) as a one-sided MaxLongevity_yr (15, high NA). Species-level: territory size averaging 75 ha. for L. chrysomelas and 42 ha. for L. rosalia (Dietz, De Sousa, and Da Silva 1994) as point rows under HomeRange_ha with 'territory' in each qualifier (the Hapalemur territory precedent); and the L. rosalia longevity record -- a specimen still living in December 1995 at 28 years and 2 months (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995) as a one-sided MaxLongevity_yr_mo (28 + 2/12, high NA; still living, so a lower bound on the record, the Cheirogaleus precedent). L. chrysopygus and L. caissara carry NO species-level figure. NOT extracted: the daily forage path of about 1,300-2,600 meters; the tree heights of 3-10 meters; the 17 types of vocalization; the birth months (September to March; January to June in captivity); the carrying milestones; all reserve and park areas (5,500 ha.; 11,400 ha. authorized with about 7,000 ha. purchased; 21,500 ha.; 3,000 ha. -- protected areas, not home ranges); the 105 sq km occupied habitat and 37,500 sq km remaining range; the 20-25 percent captive growth rate; and every population and captive count (560; 4,500-8,500; about 200; about 1,000 wild / 80 captive; about 370; just over 500; about 130). Place names stand unaccented as printed (Sao Paulo, Parana, Sao Joao). Species key: the four species as_printed, with their distributions, figures and status notes. The snapshot was transcribed verbatim from the page images (transcriptions/Leontopithecus_pp567-569.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

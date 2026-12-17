@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Herculano-Houzel, S., Avelino-de-Souza, K., Neves, K., Porfirio, J., Messeder, D., Mattos Feijo, L., Maldonado, J., & Manger, P. R. (2014). The elephant brain in numbers. Front Neuroanat, 8, 46. https://doi.org/10.3389/fnana.2014.00046"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,HerculanoHouzel
+other author(s),etal
+year,2014
+Publication name,HerculanoHouzel_etal_2014
+DOI (or Alt),10.3389%2Ffnana.2014.00046
+Item name,HerculanoHouzel_etal_2014_Table1
+Item encoded,10.3389%2Ffnana.2014.00046_Table1
+DOI URL,https://doi.org/10.3389/fnana.2014.00046
+Item full original title,Cellular composition of the African elephant brain
+"Source format (table, figure, text; legibility notes)",table; printed in article
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Single African elephant. Printed masses (g) for whole brain, cerebral cortex (GM+WM), cortical GM and WM, cerebellum, rest of brain, hippocampus, amygdala, striatum, diencephalon, mesencephalon, pons, medulla and olfactory bulb, alongside neuron and other-cell counts/densities. Values are twice those measured from one half-brain. Cortex and its GM/WM and hippocampus/amygdala rows are nested; do not sum them. No normative/condition groups."
+Progress stage,"Built 2026-11-22: frozen PDF-table snapshot, R script, analysis CSV, DOI-coded TSV, definitions and README; builder validation passed; not merged"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (PDF text capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Printed Rest of brain O/N 36,948 retained and flagged; cortical GM N/mg 3.661 retained as printed."
+Flags possible,No control/condition comparison; possible cross-publication duplication.
+Flags active (skips),
+Topic,comparative brain structure size; cellular composition
+Taxon,Loxodonta africana
+Main Trait(s),whole-brain and structure mass
+Other Trait(s),neuron and non-neuronal cell counts
+"Material type (e.g. histological, MRI)",postmortem brain tissue
+Method,dissection and isotropic fractionator
+Measure type,mass (g); cell count; cells/mg
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Built as a single-specimen source; audit overlap with Herculano-Houzel et al. 2015 before merging.
+Human visual check of snapshot,Pending human RA; AI checked snapshot against PDF p. 2 on 2026-11-22
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

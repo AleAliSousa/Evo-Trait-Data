@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Palomero-Gallagher, N., & Zilles, K. (2018). Differences in cytoarchitecture of Broca’s region between human, ape and macaque brains. Cortex. https://doi.org/10.1016/j.cortex.2018.09.008"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S3
+1st Author,PalomeroGallagher
+other author(s),Zilles
+year,2018
+Publication name,PalomeroGallagher_Zilles_2018
+DOI (or Alt),10.1016%2Fj.cortex.2018.09.008
+Item name,PalomeroGallagher_Zilles_2018_TableS3
+Item encoded,10.1016%2Fj.cortex.2018.09.008_TableS3
+DOI URL,https://doi.org/10.1016/j.cortex.2018.09.008
+Item full original title,"Supplementary table 3: Mean GLI (volume proportion of cell bodies per volume tissue) over all cortical layers, as well as in the supragranular, granular and infragranular strata of areas 44 and 45. Data pertaining figure 12."
+"Source format (table, figure, text; legibility notes)","digital-native (journal supplementary file mmc1.xlsx, sheet 'Table S3')"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"Per-specimen GLI summary; human 4 specimens, macaque 2-3, others single-specimen. Companion Tables S1/S2 (depth profiles, Figs. 10/11) not built in this item."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),PalomeroGallagher_Zilles_2018_TableS3_snapshot.xlsx (byte-identical copy-rename of 1-s2.0-S0010945218302958-mmc1.xlsx)
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,cytoarchitecture; grey level index
+Taxon,Homo sapiens; Pan paniscus; Pan troglodytes; Gorilla gorilla; Pongo pygmaeus; Hylobates lar; Macaca fascicularis
+Main Trait(s),"grey level index (GLI, %), areas 44 and 45 (Broca-region homologs), by cortical stratum, per specimen"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological (cell-body stained sections)
+Method,layer-specific GLI image analysis
+Measure type,pct.GLI
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"This paper already has a stub row in Sheet1 (Citation starts 'Palomero-Gallagher, N., & Zilles, K. (2018)...', Item name 'PalomeroGallagher_Zilles_2018_' trailing underscore, Item number blank) - fill that row's Item number to 'TableS3' rather than appending a duplicate row."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

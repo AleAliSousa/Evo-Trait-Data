@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Shoshani, J., Kupsky, W. J., & Marchant, G. H. (2006). Elephant brain. Part I: Gross morphology, functions, comparative anatomy, and evolution. Brain Research Bulletin, 70(2), 124-157. https://doi.org/10.1016/j.brainresbull.2006.03.016"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Shoshani
+other author(s),etal
+year,2006
+Publication name,Shoshani_etal_2006
+DOI (or Alt),10.1016%2Fj.brainresbull.2006.03.016
+Item name,Shoshani_etal_2006_Table1
+Item encoded,10.1016%2Fj.brainresbull.2006.03.016_Table1
+DOI URL,https://doi.org/10.1016/j.brainresbull.2006.03.016
+Item full original title,Table 1. Brains and endocasts of proboscideans and other taxa examined or available for comparison in this study
+"Source format (table, figure, text; legibility notes)","table (born-digital, scrambled text layer; constructed transcribed snapshot)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Per-specimen rows (44): elephants (7 examined here, 15 literature), 7 illustration-only records, 4 extinct endocasts, 11 non-elephant specimens. Added because Lewitus et al. 2014 cites it (ref 54). Sample 6 body weight prints 1793.300."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Proboscidea; comparison mammals
+Main Trait(s),"brain weight, body weight, cerebellum weight, EQ"
+Other Trait(s),dura mater weight; age; sex; captive/wild
+"Material type (e.g. histological, MRI)",fixed whole brains (formaldehyde) and literature records
+Method,gross weighing; literature compilation
+Measure type,brain weight; encephalization
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),"Literature refs [4],[10],[21],[22],[23],[32],[48],[62],[66],[72],[76],[81],[87],[94],[104],[106],[117],[120],[125] (rows 8-33); EQ rows 34-44 adapted from a literature source"
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

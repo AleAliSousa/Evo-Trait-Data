@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Frahm, H. D., & Zilles, K. (1994). Volumetric comparison of hippocampal regions in 44 primate species. J Hirnforsch, 35(3), 343-354. https://www.ncbi.nlm.nih.gov/pubmed/7983368"
+sequence,
+DOI if different from article or doi Alt,PMID:7983368
+Item number,Table 1
+1st Author,Frahm
+other author(s),Zilles
+year,1994
+Publication name,Frahm_Zilles_1994
+DOI (or Alt),PMID%3A7983368
+Item name,Frahm_Zilles_1994_Table1
+Item encoded,PMID%3A7983368_Table1
+DOI URL,
+Item full original title,Table 1. Body weight (in g) and volumes (in mm³) of main regions of the hippocampus.*
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"Insectivora, Scandentia & Primates"
+Main Trait(s),hippocampal region volumes
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

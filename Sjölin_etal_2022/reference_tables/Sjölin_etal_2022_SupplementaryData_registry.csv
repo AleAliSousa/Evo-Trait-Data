@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sjölin, K., Kultima, K., Larsson, A., Freyhult, E., Zjukovskaja, C., Alkass, K., & Burman, J. (2022). Distribution of five clinically important neuroglial proteins in the human brain. Mol Brain, 15(1), 52. https://doi.org/10.1186/s13041-022-00935-6"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Data
+1st Author,Sjölin
+other author(s),etal
+year,2022
+Publication name,Sjölin_etal_2022
+DOI (or Alt),10.1186%2Fs13041-022-00935-6
+Item name,Sjölin_etal_2022_SupplementaryData
+Item encoded,10.1186%2Fs13041-022-00935-6_SupplementaryData
+DOI URL,https://doi.org/10.1186/s13041-022-00935-6
+Item full original title,
+"Source format (table, figure, text; legibility notes)","table (journal-supplied supplement; born-digital, one row per sample)"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"Additional file 2 of the paper. Additional file 1 (.docx) carries the extraction protocol (lysing buffer 1 mL per 100 mg tissue = 10 mL/g, the basis of the per-g-tissue conversion), the warm/cold-time regression tables S1-S6 and the assay validation figures."
+Progress stage,"BUILT; WIRED LOCALLY (snapshot, R, CSV, TSV, definitions, README, __merging_supplementary 102 labels); validation passed 2026-10-28; hosted app not published in this batch"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Unit conversion documented and checked: published supernatant concentrations x 0.01 = per g wet CNS tissue; recomputed regional geometric means reproduce all 102 printed cells of the paper's Table 2 within 4.5% (two-significant-figure rounding).
+Flags possible,Single species (Homo sapiens): the 102 region x analyte labels populate the compiled-database and coverage views but cannot support a cross-species regression on their own. Values here are unadjusted; the paper's Table 2 additionally adjusts MBP and NFL for donor warm time (hippocampus excepted).
+Flags active (skips),
+Topic,regional protein composition of the human CNS
+Taxon,Humans
+Main Trait(s),"tissue concentration of GFAP, MBP, NFL, tau (total), UCHL1 and total protein in 17 CNS regions"
+Other Trait(s),"donor age, sex, cause of death, warm/cold time and total post-mortem interval"
+"Material type (e.g. histological, MRI)","post-mortem tissue homogenate (fresh-frozen, 10 donors)"
+Method,"ELISA (GFAP, MBP, NFL, tau, UCHL1); BCA assay (total protein); samples run in duplicate"
+Measure type,protein concentration (published ng/mL and µg/mL of supernatant; derived µg/g and mg/g of wet CNS tissue)
+Team,Sjölin/Burman
+Collection,KI Donatum (Karolinska Institutet post-mortem donation programme)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Use as the human regional protein map; one row per donor x region, so pool across donors as a geometric mean (log-normal) before any species-level use. Not a comparative dataset: do not treat the 102 region labels as independent cross-species traits."
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

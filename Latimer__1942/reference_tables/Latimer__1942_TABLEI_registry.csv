@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Latimer, H. B. (1942). The weights of the brain and of its parts, and the weight and length of the spinal cord in the dog. Growth, 39-57."
+sequence,
+DOI if different from article or doi Alt,Growth:6:39-57
+Item number,TABLE I
+1st Author,Latimer
+other author(s),
+year,1942
+Publication name,Latimer__1942
+DOI (or Alt),Growth%3A6%3A39-57
+Item name,Latimer__1942_TABLEI
+Item encoded,Growth%3A6%3A39-57_TABLEI
+DOI URL,
+Item full original title,"TABLE 1 MEASUREMENTS AND COEFFICIENTS OF VARIATION OF THE BRAIN AND OF ITS DIVISIONS, AND OF THE SPINAL CORD IN THE DOG"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Dog
+Main Trait(s),"spinal cord weight; spinal cord length; brain weight; brain division weight (olfactory bulbs, hemispheres+diencephalon, prosencephalon, mesencephalon, cerebellum, medulla, rhombencephalon)"
+Other Trait(s),body weight; body length
+"Material type (e.g. histological, MRI)",fresh postmortem tissue
+Method,fresh weight and direct length measurement
+Measure type,mass; length
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

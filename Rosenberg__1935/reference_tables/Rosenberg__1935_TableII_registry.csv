@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Rosenberg, J. (1935). Métabolisme du tissu nerveux de la grenouille (« Rana esculenta L. ») pendant le repos. Archives Internationales de Physiologie, 41, 434–445."
+sequence,
+DOI if different from article or doi Alt,ArchIntPhysiol41_434-445
+Item number,Table II
+1st Author,Rosenberg
+other author(s),
+year,1935
+Publication name,Rosenberg__1935
+DOI (or Alt),ArchIntPhysiol41_434-445
+Item name,Rosenberg__1935_TableII
+Item encoded,ArchIntPhysiol41_434-445_TableII
+DOI URL,
+Item full original title,Tableau II. Respiration du tissu nerveux de grenouilles d’hiver et de grenouilles de printemps
+"Source format (table, figure, text; legibility notes)",table; scanned page; OCR unreliable; manually transcribed from image
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Six experiment rows and one printed mean per winter/spring x four tissues; experiment numbers are not specimen IDs.
+Progress stage,"Built: snapshot, R, CSV, public TSV, definitions, Mink citation audit; 2026-11-25"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-25
+Snashot locked,Yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Original Rana esculenta label and 20 C isolated-tissue basis preserved; Mink cross-species extrapolation identified.
+Flags possible,Human page-image signoff pending; no individual animal identifiers.
+Flags active (skips),Do not treat printed means as extra animals or as direct Rana pipiens rates.
+Topic,Comparative neuroenergetics; Mink 1981 citation audit
+Taxon,Rana esculenta L. (as published)
+Main Trait(s),Winter and spring brain and spinal cord oxygen consumption
+Other Trait(s),Cerebrospinal axis and sciatic nerve oxygen consumption
+"Material type (e.g. histological, MRI)",Isolated frog nerve tissue
+Method,Respiration measurements normalized by source to 20 C
+Measure type,Tissue oxygen consumption (mm3 O2/g/h; converted cm3 O2/100g/min)
+Team,Rosenberg
+Collection,Polish frogs; exact collection not specified
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Corroborates approximate 90% spinal/brain tissue ratio; keep separate from Mink inferred Rana pipiens rate.
+Human visual check of snapshot,AI compared transcription to PDF page images on 2026-11-25; human signoff pending
+Data series,48 experiment cells plus eight printed means
+Series role,primary tissue measurements and printed summaries
+"role other than data (metadata, internal check, cross-check)",

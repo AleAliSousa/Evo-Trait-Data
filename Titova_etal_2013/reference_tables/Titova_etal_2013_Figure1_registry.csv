@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Titova, O. E., Hjorth, O. C., Schioth, H. B., & Brooks, S. J. (2013). Anorexia nervosa is linked to reduced brain structure in reward and somatosensory regions: a meta-analysis of VBM studies. BMC Psychiatry, 13(1), 110. https://doi.org/10.1186/1471-244X-13-110"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 1
+1st Author,Titova
+other author(s),etal
+year,2013
+Publication name,Titova_etal_2013
+DOI (or Alt),10.1186%2F1471-244X-13-110
+Item name,Titova_etal_2013_Figure1
+Item encoded,10.1186%2F1471-244X-13-110_Figure1
+DOI URL,https://doi.org/10.1186/1471-244X-13-110
+Item full original title,Difference in GM volume between anorexia nervosa and control group
+"Source format (table, figure, text; legibility notes)",figure; forest plot in article
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Study-level and pooled effect estimates with confidence intervals for global gray-matter volume in current anorexia nervosa versus healthy controls. The meta-analysis used author-corrected volumetric data, but this figure reports comparative effects, not absolute patient and control volumes. Included-study sample sizes are in Table 1; do not treat the meta-analysis as independent primary observations."
+Progress stage,"Built 2026-11-22: frozen source, R reader, analysis CSV, DOI-coded TSV, definitions and README; builder validation passed; not merged"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (PDF figure/table capture)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Secondary meta-analysis Cohen D and CI, not absolute gray-matter volumes; p=0 retained as printed text."
+Flags possible,
+Flags active (skips),
+Topic,anorexia nervosa; brain-volume difference
+Taxon,Homo sapiens
+Main Trait(s),global gray-matter difference
+Other Trait(s),study-level and pooled effect estimates
+"Material type (e.g. histological, MRI)",MRI/VBM meta-analysis
+Method,forest-plot extraction
+Measure type,effect estimate; confidence interval (as plotted)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Seven primary MRI studies listed in Titova Table 1.
+recommendation,Built as secondary comparative effect; seek cited primary studies for absolute patient/control means.
+Human visual check of snapshot,Pending human RA; AI checked PDF forest plot and replot on 2026-11-22
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

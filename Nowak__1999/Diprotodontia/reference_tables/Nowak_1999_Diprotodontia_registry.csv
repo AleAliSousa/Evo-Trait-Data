@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Diprotodontia
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Diprotodontia
+Item encoded,10.56021%2F9780801857898_Diprotodontia
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Diprotodontia: order account
+"Source format (table, figure, text; legibility notes)","text (order account, vol. 1, pp. 84-146)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Order item: assembled Dec 12, 2026 under FILING_PLAN.md S2 (per-order filing grain, decided Dec 12, 2026) from the 40 per-genus builds, which remain on disk as the audit layer; no re-extraction from the book. 624 datapoints, all data_role secondary (Nowak 1999 is a secondary compilation). Snapshot: scripted concatenation of the 40 genera's frozen snapshots in printed order (vol. 1, pp. 84-146), 285 sections, token-identical to the concatenation of the per-genus snapshots (37,965 tokens); the reader regenerates the item CSV byte-identically and its order-level table checks all pass. GroupSize to SocialGroupSize standardisation applied at assembly (DECIDED, S6.3): 11 rows remapped (GroupSize to SocialGroupSize in Bettongia 1, Lagorchestes 1, Macropus 4, Cercartetus 1, Pseudocheirus 1, Petropseudes 1, Dactylopsila 1; GroupSize_max to SocialGroupSize_max in Lagorchestes 1); the assembled item carries 43 SocialGroupSize rows and 1 SocialGroupSize_max row and no GroupSize form; the audit builds keep the as-built forms. Population-form check: all 624 rows carry the standardised population-form qualifier prefix (POPULATION_FORM_SPEC.md), 0 failures, no retrofit needed in this order. Dual-tree reconciliation: six genera (Dactylopsila, Dendrolagus, Distoechurus, Dorcopsis, Pseudochirops, Pseudochirulus) exist in both the single-underscore and two-underscore trees and were counted from the two-underscore tree per the Dec 12, 2026 recount; for the five genera whose candidates disagree (Dactylopsila 11, Dendrolagus 9, Distoechurus 5, Pseudochirops 5, Pseudochirulus 8) the counted files carry exactly the tally's current_rows and the single-underscore candidates (9, 21, 7, 4, 7) are superseded texts, not used. ASSEMBLY NOTES: Pseudocheirus freezes its snapshot in a (section, source_locator, text) layout, mapped onto the standard layout at assembly; Phascolarctos names its scope/page columns taxonomic_scope / nowak_page, mapped by column name; four species keys use variant formats and were mapped onto the standard four columns with every note preserved verbatim (merged key 244 rows); the merged definitions file (187 de-duplicated rows) covers the 17 genera whose definitions stand in the exemplar 10-column format, the other 23 genera's definitions files use other schemas and remain in the audit layer; eighteen definitions rows across 8 genera carried unquoted commas in the Note and/or Source Note fields in the source files and were reconstructed and properly quoted in the merge. SUPERSEDES: this item retires the order's five live per-genus items (Nowak__1999_Dendrolagus, Nowak__1999_Macropus, Nowak__1999_Petaurus, Nowak__1999_Phalanger, Nowak__1999_Thylogale), removed from __ReadMe.xlsx Sheet1 (rows 981, 999, 1010, 1011, 1023 in the Dec 12, 2026 pull) in the same PR, each retirement logged in _SOURCE_DISPOSITION_REGISTER.md; four of the five live items (all but Macropus) were built from a different edition's text. The order item is assembled from the verified builds, never from the live items' data. Human visual check: Pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

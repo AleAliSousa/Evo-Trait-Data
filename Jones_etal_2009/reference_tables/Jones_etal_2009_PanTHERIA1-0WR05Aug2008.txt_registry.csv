@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jones, K. E., Bielby, J., Cardillo, M., Fritz, S. A., O'Dell, J., Orme, C. D. L., Safi, K., Sechrest, W., Boakes, E. H., Carbone, C., Connolly, C., Cutts, M. J., Foster, J. K., Grenyer, R., Habib, M., Plaster, C. A., Price, S. A., Rigby, E. A., Rist, J.,…Michener, W. K. (2009). PanTHERIA: a species-level database of life history, ecology, and geography of extant and recently extinct mammals. Ecology, 90(9), 2648-2648. https://doi.org/10.1890/08-1494.1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,PanTHERIA_1-0_WR05_Aug2008.txt
+1st Author,Jones
+other author(s),etal
+year,2009
+Publication name,Jones_etal_2009
+DOI (or Alt),10.1890%2F08-1494.1
+Item name,Jones_etal_2009_PanTHERIA1-0WR05Aug2008.txt
+Item encoded,10.1890%2F08-1494.1_PanTHERIA1-0WR05Aug2008.txt
+DOI URL,https://doi.org/10.1890/08-1494.1
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"UPDATE proposal 2026-10-31 for the EXISTING row with Item name = Jones_etal_2009_PanTHERIA1-0WR05Aug2008.txt. Change Progress stage (col P) only. DIAGNOSIS: the script did write a public file, but named it with the bare Item encoded and no .tsv suffix, so __Public/comparative-data/10.1890%2F08-1494.1_PanTHERIA1-0WR05Aug2008.txt existed while the conforming .tsv did not, and tsv_name_match failed. FIXED: the target is now paste0(item_encoded, '.tsv'), still a byte-identical copy of the tab-delimited publication file (md5 identity asserted by the script). ACTION FOR OWNER: the old extensionless file is STILL in __Public/comparative-data/ and should be deleted - nothing in this pass deletes repo files. Reference join verified (3143 references parsed; all 3114 cited numbers resolve) and recorded in the definitions Note. na = '-999' convention kept."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

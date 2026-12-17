@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mangold-Wirz, K. (1966). Cerebralisation und Ontogenesemodus bei Eutherien. Acta Anatomica, 63(4), 449–508. https://doi.org/10.1159/000142809"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table II
+1st Author,MangoldWirz
+other author(s),
+year,1966
+Publication name,MangoldWirz__1966
+DOI (or Alt),10.1159%2F000142809
+Item name,MangoldWirz__1966_TableII
+Item encoded,10.1159%2F000142809_TableII
+DOI URL,https://doi.org/10.1159/000142809
+Item full original title,Cerebralisation und Ontogenesemodus bei Eutherien
+"Source format (table, figure, text; legibility notes)",scanned; transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",tsv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Comparative cerebralisation / regional proportions
+Taxon,Eutherian mammals
+Main Trait(s),Regional cerebralisation indices and percentages
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Derived comparative indices
+Measure type,Indices and ratios derived from regional brain quantities
+Team,Dimensionless index and percent
+Collection,Wirz / Mangold-Wirz
+Data role (primary/secondary/both),
+Source (if secondary),info
+recommendation,
+Human visual check of snapshot,Do not pool with regional volumes
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

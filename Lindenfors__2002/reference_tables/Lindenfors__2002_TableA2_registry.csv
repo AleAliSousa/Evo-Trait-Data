@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Lindenfors, P. (2002). Sexually antagonistic selection on primate size. Journal of Evolutionary Biology, 15(4), 595–607. https://doi.org/10.1046/j.1420-9101.2002.00422.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table A2
+1st Author,Lindenfors
+other author(s),
+year,2002
+Publication name,Lindenfors__2002
+DOI (or Alt),10.1046%2Fj.1420-9101.2002.00422.x
+Item name,Lindenfors__2002_TableA2
+Item encoded,10.1046%2Fj.1420-9101.2002.00422.x_TableA2
+DOI URL,https://doi.org/10.1046/j.1420-9101.2002.00422.x
+Item full original title,Table A2 (Appendix 2; supplementary data; no descriptive caption printed)
+"Source format (table, figure, text; legibility notes)",table; publisher supplementary legacy Word file; direct cell extraction to frozen CSV
+"Source filetype (pdf, xlsx, csv…)",doc
+N.B.,"203 listed primate species, including nine name-only rows with no traits. 18 source traits: mating system, male/female body mass, group size, reproductive timing and rate, litter size, lifespan, neonate/weaning mass, fetal/postnatal growth. Body and weaning weights converted from kg to g in analysis. Growth-rate units are not printed in the appendix. Secondary compilation with variable-level, not per-species, citations."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.lindenfors.se/publications/Lindenfors%202002%20Sexually%20antagonistic%20selection%20on%20primate%20size%20Appendix.htm
+Flags pre-addressed,Historical species spellings and name-only rows preserved verbatim; missing cells remain missing.
+Flags possible,Underlying literature overlaps Harvey & Clutton-Brock 1985 and other compilations; taxon concepts and primary values require source tracing before pooling.
+Flags active (skips),
+Topic,"Primate body size, life history, reproductive ecology, and growth"
+Taxon,Primates; 203 historical species labels
+Main Trait(s),Male and female adult body mass; neonate mass; weaning mass; fetal and postnatal growth rate
+Other Trait(s),Mating system; group size; female maturity and first birth; gestation; litter size; interbirth interval; birth rate; maximum lifespan; weaning age
+"Material type (e.g. histological, MRI)",Published species-level literature compilation
+Method,Comparative synthesis of published body-mass and life-history estimates
+Measure type,"Species estimate, categorical mating system, or maximum recorded lifespan; source growth-rate units unspecified"
+Team,Lindenfors
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Variable-level literature source list in publisher supplement; no per-species attribution
+recommendation,Use for comparison and primary-source tracing; do not merge as independent primary data.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,45 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Laska, M., Persson Suorra, J., Rivas Bautista, R. M., & Hernandez Salazar, L. T. (2008). Taste difference thresholds for monosodium glutamate and sodium chloride in pigtail macaques (Macaca nemestrina) and spider monkeys (Ateles geoffroyi). American Journal of Primatology, 70(9), 839–847. https://doi.org/10.1002/ajp.20558"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure5
+1st Author,Laska
+other author(s),etal
+year,2008
+Publication name,Laska_etal_2008
+DOI (or Alt),10.1002%2Fajp.20558
+Item name,Laska_etal_2008_Figure5
+Item encoded,10.1002%2Fajp.20558_Figure5
+DOI URL,https://doi.org/10.1002/ajp.20558
+Item full original title,Figure5
+"Source format (table, figure, text; legibility notes)",Constructed exact endpoint snapshot
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Constructed summary of the exact published ranges across individuals and reference concentrations. Not a species mean; condition-specific curves remain in the paper. NaCl at 200/400 mM was not tested successfully in spider monkeys.
+Exact reported endpoints; full response curves not digitized."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),Weber_ratio_range
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Brief two-bottle concentration discrimination tests
+Measure type,Behavioural gustatory response (retain endpoint and compound)
+Team,Laska_etal_2008
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

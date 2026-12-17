@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Insectivora
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Insectivora
+Item encoded,10.56021%2F9780801857898_Insectivora
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Insectivora: order account
+"Source format (table, figure, text; legibility notes)","text (order account, vol. 1, pp. 169-243)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Order item: assembled Dec 12, 2026 under FILING_PLAN.md S2 (per-order filing grain, decided Dec 12, 2026) from the 68 per-genus builds, which remain on disk as the audit layer; no re-extraction from the book. 534 datapoints, all data_role secondary (Nowak 1999 is a secondary compilation). Snapshot: scripted concatenation of the 68 genera's frozen snapshots in printed order (vol. 1, pp. 169-243), 436 sections, token-identical to the concatenation of the per-genus snapshots (40,260 tokens); the reader regenerates the item CSV byte-identically and its order-level table checks all pass. Two nil returns stand in the item: Nesophontes and Nesiotites (extinct; no target figure in print) contribute snapshot sections and zero rows. DECIDED PATCHES APPLIED BEFORE ASSEMBLY (S2 step 2; S6.3 rulings, Dec 12, 2026): Blarina's GestationLen_mean_d row struck in blarina-v2 (the form does not stand in variable_map.csv; the 17-22 d GestationLen_d range row stands; genus total 15) and Neomys's InterbirthInterval_mo row added in neomys-v2 ('about 2 months', Michalak 1983; genus total 14); the patches net to zero and the order total is unchanged. GroupSize to SocialGroupSize standardisation checked at assembly: the order carries 0 GroupSize rows (23 SocialGroupSize), so no remapping was applied. Population-form check: all 534 rows carry the standardised population-form qualifier prefix (POPULATION_FORM_SPEC.md), 0 failures, no retrofit needed in this order. ASSEMBLY NOTES: three builds (Sorex, Blarina, Neomys) freeze snapshots in a four-column layout whose per-section notes are not carried into the merged snapshot (the standard layout has no note column) and remain in the audit layer; the merged definitions file (726 de-duplicated rows) excludes Sorex and Myosorex, whose definitions files are not in the exemplar 10-column format (conversions owed in the audit layer); fourteen definitions rows across 10 genera carried unquoted commas in the Note field in the source files and were reconstructed and properly quoted in the merge. The merged species key holds 538 rows. This order has NO live per-genus items in the registry (verified Dec 12, 2026), so this item supersedes nothing. Human visual check: Pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

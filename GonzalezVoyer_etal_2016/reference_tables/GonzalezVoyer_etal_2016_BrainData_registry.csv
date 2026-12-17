@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gonzalez-Voyer, A., González-Suárez, M., Vilà, C., & Revilla, E. (2016). Larger brain size indirectly increases vulnerability to extinction in mammals. Evolution, 70(6), 1364–1375. https://doi.org/10.1111/evo.12943"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Brain Data
+1st Author,GonzalezVoyer
+other author(s),etal
+year,2016
+Publication name,GonzalezVoyer_etal_2016
+DOI (or Alt),10.1111%2Fevo.12943
+Item name,GonzalezVoyer_etal_2016_BrainData
+Item encoded,10.1111%2Fevo.12943_BrainData
+DOI URL,https://doi.org/10.1111/evo.12943
+Item full original title,Data from: Larger brain size indirectly increases vulnerability to extinction in mammals (Dryad data package)
+"Source format (table, figure, text; legibility notes)",table; born-digital repository download (Dryad)
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,
+Progress stage,"Built 2026-11-18 (AI assistant): digital-native build per _skills/build-dataset-item (no snapshot; source file listed in the registry under its original name and read directly by the R script, run and verified against the committed outputs 2026-11-18); analysis CSV, definitions and public TSV in Evo-Trait-Data main; registry fields completed 2026-11-18 via _tools/registry_apply.R"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Gonzalez-Voyer_et_al_Evolution_Brain_Data.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),brain mass; body mass
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,"mass (g), compiled species means"
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Per-row literature sources named in the References column (keys into the package README reference list)
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

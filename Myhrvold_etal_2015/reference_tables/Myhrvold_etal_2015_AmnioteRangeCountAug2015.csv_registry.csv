@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Myhrvold, N. P., Baldridge, E., Chan, B., Sivam, D., Freeman, D. L., & Ernest, S. K. M. (2015). An amniote life‐history database to perform comparative analyses with birds, mammals, and reptiles. Ecology, 96(11), 3109-3109. https://doi.org/10.1890/15-0846r.1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Amniote_Range_Count_Aug_2015.csv
+1st Author,Myhrvold
+other author(s),etal
+year,2015
+Publication name,Myhrvold_etal_2015
+DOI (or Alt),10.1890%2F15-0846r.1
+Item name,Myhrvold_etal_2015_AmnioteRangeCountAug2015.csv
+Item encoded,10.1890%2F15-0846r.1_AmnioteRangeCountAug2015.csv
+DOI URL,https://doi.org/10.1890/15-0846r.1
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"UPDATE proposal 2026-10-31 for the EXISTING row with Item name = Myhrvold_etal_2015_AmnioteRangeCountAug2015.csv. Built this pass in R. 107605 rows x 15 cols; snapshot is a byte-identical copy-rename of the download (md5 8095602c7d10befc52feaf22db8e6c76). validate_dataset_item(): 9/9 PASS. NEW ERRATA Myhrvold_etal_2015-E003..E023: 21 cells, all trait female_svl, print count > 0 with min = -999. The publication computed min() and count() over the record pool with the -999 sentinel counted as an observation - count = n_records + 1, reproduced for all 21 against the Sparse Table, and max reproduces the true maximum exactly. issue_type publication_error, status proposed, printed value kept, recoverable true minimum given as proposed_value. Same .csv-in-Item-name naming flag as the other two new Myhrvold items."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Myhrvold_etal_2015_AmnioteRangeCountAug2015_snapshot.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Felleman, D. J., & Van Essen, D. C. (1991). Distributed hierarchical processing in the primate cerebral cortex. Cerebral Cortex, 1(1), 1-47. https://doi.org/10.1093/cercor/1.1.1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Felleman
+other author(s),Van Essen
+year,1991
+Publication name,Felleman_VanEssen_1991
+DOI (or Alt),10.1093%2Fcercor%2F1.1.1
+Item name,Felleman_VanEssen_1991_Table2
+Item encoded,10.1093%2Fcercor%2F1.1.1_Table2
+DOI URL,https://doi.org/10.1093/cercor/1.1.1
+Item full original title,
+"Source format (table, figure, text; legibility notes)",manually transcribed two-page printed table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,One synthetic/composite macaque hemisphere map; source states individual-area estimates are accurate only to about a factor of two.
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Retained Macaca sp.; source does not identify species. Component/total mismatch documented, not corrected."
+Flags possible,Printed listed neocortical components sum 200 mm² below printed total neocortex.
+Flags active (skips),
+Topic,cortical surface area; visual cortex
+Taxon,Macaca sp.
+Main Trait(s),about 60 cortical areas and totals in mm² and percent of visual/neocortical/cerebral cortex
+Other Trait(s),visual hierarchy grouping
+"Material type (e.g. histological, MRI)",secondary cortical map synthesis
+Method,surface measurements from Figure 2 two-dimensional map
+Measure type,surface area mm2; percent
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Composite map and areal boundaries synthesized from prior publications cited in the paper, including Van Essen & Maunsell (1980)."
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

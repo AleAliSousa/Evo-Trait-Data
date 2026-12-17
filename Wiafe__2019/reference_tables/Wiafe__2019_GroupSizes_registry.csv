@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wiafe, E. D. (2019). Encounter rates and group sizes of diurnal primate species of Mole National Park, Ghana. Journal of Threatened Taxa, 11(5), 13523–13530. https://doi.org/10.11609/jott.4026.11.5.13523-13530"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Group Sizes
+1st Author,Wiafe
+other author(s),
+year,2019
+Publication name,Wiafe__2019
+DOI (or Alt),10.11609%2Fjott.4026.11.5.13523-13530
+Item name,Wiafe__2019_GroupSizes
+Item encoded,10.11609%2Fjott.4026.11.5.13523-13530_GroupSizes
+DOI URL,https://doi.org/10.11609/jott.4026.11.5.13523-13530
+Item full original title,
+"Source format (table, figure, text; legibility notes)",text and table (Results: observed group sizes); constructed snapshot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Registry row added 2026-11-09 (Copilot) for an item built earlier without one.
+Progress stage,"Built 2026-10-23/31 by an AI session (snapshot, R, CSV, definitions, README; app label via __merging_supplementary path mapping). Registry row added 2026-11-09; public TSV written 2026-11-09 by a Python mirror of the R (R NOT RUN) - rerun the item R to confirm."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"primates of Mole National Park, Ghana"
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

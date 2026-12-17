@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Charvet, C. J., Cahalane, D. J., & Finlay, B. L. (2013). Systematic, cross-cortex variation in neuron numbers in rodents and primates. Cerebral Cortex. Advance online publication. https://doi.org/10.1093/cercor/bht214"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Charvet
+other author(s),etal
+year,2013
+Publication name,Charvet_etal_2013
+DOI (or Alt),10.1093%2Fcercor%2Fbht214
+Item name,Charvet_etal_2013_Table4
+Item encoded,10.1093%2Fcercor%2Fbht214_Table4
+DOI URL,https://doi.org/10.1093/cercor/bht214
+Item full original title,Mean and standard errors of neuron numbers in the most rostrally and most caudally selected regions of the isocortex in the 6 species
+"Source format (table, figure, text; legibility notes)","table; selectable PDF; transcribed against rendered page with original mean, SE and ratio strings"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Six species; rostral and caudal total, layers II–IV and layers V–VI neuron means and standard errors, plus printed Varies by ratios. Source arithmetic discrepancies retained. Article appeared online 2013 and in the 2015 journal issue."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Source order, mean/SE values, ratio rows and unusual printed number spacing preserved in frozen snapshot."
+Flags possible,"Paca caudal total SE prints 47 494 (larger than mean); Capuchin infragranular, Paca supragranular, and Paca infragranular printed ratios differ from caudal/rostral; retain and flag."
+Flags active (skips),
+Topic,Rostral-caudal variation in cortical neuron counts
+Taxon,Three primates and three rodents
+Main Trait(s),"Rostral and caudal total, supragranular and infragranular neurons per mm2 of cortical surface"
+Other Trait(s),Standard errors and printed caudal/rostral ratios
+"Material type (e.g. histological, MRI)",Nissl-stained brain sections
+Method,Optical disector stereology with 3D curvature correction
+Measure type,"Regional mean, standard error and printed ratio"
+Team,Charvet et al.
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use printed means with documented discrepancies; do not silently correct unusual SE or ratios.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

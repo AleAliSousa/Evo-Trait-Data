@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Callicebus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Callicebus
+Item encoded,10.56021%2F9780801857898_Callicebus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Callicebus (titi monkeys): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 549-551)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as ten section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy_549 -- the thirteen-species head line and the list through C. personatus; taxonomy_550 -- the list's last entry, C. torquatus, over the page turn, and the Hershkovitz (1963c) three-species paragraph; description -- the measurements, weights and diagnostic paragraph; plate_550 -- the p. 550 photo caption at its printed position; ecology and ecology_551 -- the arboreal-habits paragraph and the daily-rhythm paragraph, the latter broken across the pp. 550-551 turn hyphenated mid-word in print ('morn-' / 'ing'), the fragments standing at their printed positions; ranges -- the densities, daily movement and home-range paragraph; reproduction -- the groups paragraph with the litter size, the birth weight, the Hayssen set and the Jones longevity; status -- the closing paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites where he cites one; all rows data_role secondary. The account is in VOLUME 1, pp. 549-551 (it starts at the foot of p. 549 and ends in the left-hand column of p. 551; the following genus is AOTUS). 13 statements: 9 genus-level and 4 species-level. Genus-level: head-body 230-460 mm and tail 260-560 mm (uncited); the genus weight maximum 'up to 2,000 grams' under AdultBodyMass_kg one-sided (low NA, high 2.0 kg; Hershkovitz 1990c), printed in grams and carried in kg, kept SEPARATE from the moloch range -- a different statement, about a different scope, from a different authority; densities 2-31 per sq km (Wolfheim 1983); group size two to seven (Jones and Anderson 1978; Kinzey 1977; Mittermeier and Coimbra-Filho 1977); litter size one (uncited); and the Hayssen, Van Tienhoven, and Van Tienhoven (1993) set -- gestation 5-6 months, lactation 12-16 weeks under WeaningAge_wk in the printed weeks with the word 'lactation' standing in the qualifier (the Macaca / Callithrix lactation precedents), and interbirth interval 1 year. Species-level: under Callicebus moloch, the weight range 510-730 grams (Jones and Anderson 1978) carried in kg; the birth weight of about 70 grams carried in kg -- a SCOPE JUDGEMENT, recorded in the row's qualifier: its sentence names no species and stands immediately after 'Births in wild C. moloch occur from December to April', in a passage whose only named subject is moloch; and the captive longevity of at least 25 years under MaxLongevity_yr one-sided (low 25, high NA; Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995; the Aotus trivirgatus precedent). Under Callicebus torquatus, the group home range of about 20 ha (Kinzey et al. 1977), printed in hectares. NOT extracted: the three C. moloch group home ranges printed in square meters (3,201, 5,093, and 4,762 sq meters, Mason 1968) -- three point observations in a unit the Nowak vocabulary does not carry, and no hectare range is manufactured from them (the Microcebus diameter precedent); a table check enforces their absence; the daily movement of 315-570 meters for C. moloch (no day-range variable stands; the Cercopithecus precedent); the 20 percent range-overlap figure; 'adult weight is attained at around 10 months' (a growth milestone, not a maturity age -- no SexualMaturity row stands); the 3-8 meter occurrence heights; the December-to-April birth season; and the status matter (CITES appendix 2; the IUCN classifications; the 95 percent Atlantic-forest loss). Species key: the thirteen species as_printed, with their distributions; only moloch (three rows) and torquatus (one row) carry figures. The snapshot was transcribed verbatim from the page images (transcriptions/Callicebus_pp549-551.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nimchinsky, E. A., Gilissen, E., Allman, J. M., Perl, D. P., Erwin, J. M., & Hof, P. R. (1999). A neuronal morphologic type unique to humans and great apes. Proc Natl Acad Sci U S A, 96(9), 5268-5273. https://doi.org/10.1073/pnas.96.9.5268"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Nimchinsky
+other author(s),etal
+year,1999
+Publication name,Nimchinsky_etal_1999
+DOI (or Alt),10.1073%2Fpnas.96.9.5268
+Item name,Nimchinsky_etal_1999_Table2
+Item encoded,10.1073%2Fpnas.96.9.5268_Table2
+DOI URL,https://doi.org/10.1073/pnas.96.9.5268
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Extraction script bug (PMC served a non-article page during an unattended fetch, so section#T1/#T2 selectors failed and produced an empty first/species column) was fixed 2026-09-18 per script_repairs_20260918.md: fetch now goes through curl::curl_fetch_memory with a status check and retry, and freezes the page as Nimchinsky_etal_1999_PMC21853.html (now in the folder). Also trimmed a trailing space baked into this row's DOI in column A, which had been propagating into Item encoded/TSV columns. Output re-verified 2026-09-26: Table1.csv has 28 species rows, Table2.csv has 5 species rows, first column fully populated in both, matching the frozen snapshot's bolded taxa. Status corrected from BROKEN CODE - FIRST COLUMN EMPTY to FINISHED. Public TSV mirror upload to __Public/comparative-data still pending."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

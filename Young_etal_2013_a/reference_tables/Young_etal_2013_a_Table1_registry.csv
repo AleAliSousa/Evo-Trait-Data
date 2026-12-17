@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Young, N. A., Collins, C. E., & Kaas, J. H. (2013). Cell and neuron densities in the primary motor cortex of primates [Original Research]. Front Neural Circuits, 7(30), 30. https://doi.org/10.3389/fncir.2013.00030"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Young
+other author(s),etal
+year,2013
+Publication name,Young_etal_2013_a
+DOI (or Alt),10.3389%2Ffncir.2013.00030
+Item name,Young_etal_2013_a_Table1
+Item encoded,10.3389%2Ffncir.2013.00030_Table1
+DOI URL,https://doi.org/10.3389/fncir.2013.00030
+Item full original title,Table 1. Cell and neuron densities in the primary motor cortex (M1) of primates
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

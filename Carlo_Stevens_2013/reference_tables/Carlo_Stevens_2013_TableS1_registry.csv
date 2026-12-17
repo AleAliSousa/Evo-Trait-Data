@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Carlo, C. N., & Stevens, C. F. (2013). Structural uniformity of neocortex, revisited. Proceedings of the National Academy of Sciences USA, 110(4), 1488–1493. https://doi.org/10.1073/pnas.1221398110"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Carlo
+other author(s),Stevens
+year,2013
+Publication name,Carlo_Stevens_2013
+DOI (or Alt),10.1073%2Fpnas.1221398110
+Item name,Carlo_Stevens_2013_TableS1
+Item encoded,10.1073%2Fpnas.1221398110_TableS1
+DOI URL,https://doi.org/10.1073/pnas.1221398110
+Item full original title,Table S1. Species characteristics
+"Source format (table, figure, text; legibility notes)",table (SI)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,7 specimen rows from pnas.201221398si.pdf p.1. Non-frontal entries (24) = the 24 Figure 2 points.
+Progress stage,"Built 2026-10-28 (snapshot, R build run clean in evom1-r, CSV, public TSV, definitions, README); owner registry update + visual check pending"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); built 2026-10-28; printed species names kept + harmonised via _keys/General/species_key.csv
+Flags possible,
+Flags active (skips),
+Topic,cortical cell counts (specimen metadata)
+Taxon,"Mouse, rat, cat, rhesus macaque"
+Main Trait(s),"specimen sex, age, section thickness, regions sampled"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,metadata
+Team,Carlo/Stevens
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending owner/RA visual check; AI-assistant transcription verified against page renders 2026-10-28
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

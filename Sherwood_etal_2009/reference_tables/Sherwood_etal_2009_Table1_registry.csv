@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sherwood, C. C., Stimpson, C. D., Butti, C., Bonar, C. J., Newton, A. L., Allman, J. M., & Hof, P. R. (2009). Neocortical neuron types in Xenarthra and Afrotheria: Implications for brain evolution in mammals. Brain Structure and Function, 213(3), 301-328. https://doi.org/10.1007/s00429-008-0198-9"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Sherwood
+other author(s),etal
+year,2009
+Publication name,Sherwood_etal_2009
+DOI (or Alt),10.1007%2Fs00429-008-0198-9
+Item name,Sherwood_etal_2009_Table1
+Item encoded,10.1007%2Fs00429-008-0198-9_Table1
+DOI URL,https://doi.org/10.1007/s00429-008-0198-9
+Item full original title,Table 1. Specimens used in the study
+"Source format (table, figure, text; legibility notes)",table (constructed transcribed snapshot; text layer scrambled)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Specimen-level (7 brains). Giant anteater brain mass 76 g is not measured (Bush & Allman 2004 volumetric, x1.036). Immunohistochemistry study, not isotropic fractionator."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"Xenarthra and Afrotheria (sloth, anteaters, hyrax, elephant shrew)"
+Main Trait(s),brain mass; body mass of specimens
+Other Trait(s),sex; age; fixation length
+"Material type (e.g. histological, MRI)",histological (formalin-fixed brains)
+Method,specimen records
+Measure type,Mass.g; Mass.kg
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"DeCasien, A. R., & Higham, J. P. (2019). Primate mosaic brain evolution reflects selection on sensory and cognitive specialization. Nat Ecol Evol, 3(10), 1483-1493. https://doi.org/10.1038/s41559-019-0969-0"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Social System Data
+1st Author,DeCasien
+other author(s),Higham
+year,2019
+Publication name,DeCasien_Higham_2019
+DOI (or Alt),10.1038%2Fs41559-019-0969-0
+Item name,DeCasien_Higham_2019_SocialSystemData
+Item encoded,10.1038%2Fs41559-019-0969-0_SocialSystemData
+DOI URL,https://doi.org/10.1038/s41559-019-0969-0
+Item full original title,Supplementary Data 1-Social System
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),41559_2019_969_MOESM3_ESM.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://www.nature.com/articles/s41559-019-0969-0#Sec13
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),Social System
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,ecology (social system)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

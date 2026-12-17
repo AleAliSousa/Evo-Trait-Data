@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gatome, C. W., Mwangi, D. K., Lipp, H.-P., & Amrein, I. (2010). Hippocampal neurogenesis and cortical cellular plasticity in Wahlberg's epauletted fruit bat: A qualitative and quantitative study. Brain, Behavior and Evolution, 76(2), 116–127. https://doi.org/10.1159/000320210"
+sequence,c
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Gatome
+other author(s),etal
+year,2010
+Publication name,Gatome_etal_2010_c
+DOI (or Alt),10.1159%2F000320210
+Item name,Gatome_etal_2010_c_Table2
+Item encoded,10.1159%2F000320210_Table2
+DOI URL,https://doi.org/10.1159/000320210
+Item full original title,Table 2. Unilateral quantification of hippocampal cell numbers
+"Source format (table, figure, text; legibility notes)","table; text layer drops the ± sign (read as 8) and spaces, so transcribed from the 400-ppi rendered page (p. 119)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Not from the candidate list: PDF added by the owner 3 Dec 2026. Young vs adult dentate gyrus counts: PCNA, BrdU, DCX, PSA-NCAM, pyknotic and granule cells (mean ± SD, % of GC, CE²/CV², age p)."
+Progress stage,"Built 2026-12-03 (Python parity; R run 2026-12-05, outputs byte-identical): manual snapshot, R reader, analysis CSV, checks, public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,R run 2026-12-05: outputs byte-identical to the Python mirror. All 12 mean ± SD cells match the text layer; pooled t-tests from the printed mean/SD/n reproduce the printed p values (PSA-NCAM 0.205 vs 0.196).
+Flags possible,"% of GC uses animal subsets (footnotes 1-2), so it is only approximately mean/GC mean."
+Flags active (skips),
+Topic,adult hippocampal neurogenesis
+Taxon,Epomophorus wahlbergi
+Main Trait(s),"dentate gyrus proliferating, immature and granule cell numbers"
+Other Trait(s),pyknotic cell number; age difference
+"Material type (e.g. histological, MRI)",histological (immunohistochemistry; Nissl GMA)
+Method,stereology (optical fractionator; exhaustive counts in every 12th section)
+Measure type,cell number
+Team,Amrein/Slomianka
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

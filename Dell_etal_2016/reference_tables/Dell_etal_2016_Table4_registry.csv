@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Dell, L. A., Patzke, N., Spocter, M. A., Siegel, J. M., & Manger, P. R. (2016). Organization of the sleep-related neural systems in the brain of the harbour porpoise (Phocoena phocoena). J Comp Neurol, 524(10), 1999-2017. https://doi.org/10.1002/cne.23929"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Dell
+other author(s),etal
+year,2016
+Publication name,Dell_etal_2016
+DOI (or Alt),10.1002%2Fcne.23929
+Item name,Dell_etal_2016_Table4
+Item encoded,10.1002%2Fcne.23929_Table4
+DOI URL,https://doi.org/10.1002/cne.23929
+Item full original title,"TABLE 4. Density of Neurons and Terminal Networks of the Calcium Binding Proteins Calbindin (CB), Calretinin (CR), and Parvalbumin (PV) in Relation to Various Sleep–Wake Nuclei in the Brain of the Harbor Porpoise1"
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Orphan Dell_etal_2016_Table4.tsv sits in the paper folder alongside the correct __Public copy -- owner should delete it by hand (file deletion unavailable to the assistant).
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

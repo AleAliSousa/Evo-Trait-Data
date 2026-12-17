@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hevner, R. F., & Wong-Riley, M. T. (1990). Regulation of cytochrome oxidase protein levels by functional activity in the macaque monkey visual system. J Neurosci, 10(4), 1331-1340. https://doi.org/10.1523/JNEUROSCI.10-04-01331.1990"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Hevner
+other author(s),WongRiley
+year,1990
+Publication name,Hevner_WongRiley_1990
+DOI (or Alt),10.1523%2FJNEUROSCI.10-04-01331.1990
+Item name,Hevner_WongRiley_1990_Table1
+Item encoded,10.1523%2FJNEUROSCI.10-04-01331.1990_Table1
+DOI URL,https://doi.org/10.1523/JNEUROSCI.10-04-01331.1990
+Item full original title,"Table 1. Optical densitometry of CO histochemical and immunohistochemical staining in normal and experimental striate cortex, p. 1337."
+"Source format (table, figure, text; legibility notes)","Printed table in a scanned journal page. Hand transcription (HOWTO method 5) by an AI assistant (Claude) on 2026-11-18 from a 200-dpi render of PDF page 7, checked cell by cell against a zoomed crop of the table, typed as a verbatim printed-layout block into Hevner_etal_1990_Table1_snapshot.R (freezes, refuses to overwrite a differing copy). The OCR text layer garbles ± (as *, f, k, +) and interleaves the value columns; not used for values."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Table 1, p. 1337. Expected Item name per folder Hevner_etal_1990_Table1; expected Item encoded 10.1523%2FJNEUROSCI.10-04-01331.1990_Table1. 2 x 2 x 2 design: condition (control normal layers 2-3: Interpuff = 1.00 reference, Puff) x (TTX-treated 4 week, layer 4C: Dark column = 1.00 reference, Light column) x stain method (CO histochemistry = activity; CO immunohistochemistry = protein). Mean ± SD, 25 readings per region per section. CONTROL values: puff 1.32 ± 0.04 (histo), 1.19 ± 0.04 (immuno). NOT a between-layer laminar profile (each block normalised within its own layer). NAME MISMATCH: the registry formula yields Publication name Hevner_WongRiley_1990 (a citation-only placeholder row Hevner_WongRiley_1990_ already exists), but the folder and all files are Hevner_etal_1990_*; after this paste J will read Hevner_WongRiley_1990_<Item> and the build script (item_name from its filename) will not find it. Owner to rename the folder/files/key rows to Hevner_WongRiley_1990 or reconcile the registry name before the public TSV can be written."
+Progress stage,"Built 2026-11-18: snapshot script, frozen snapshot (10 x 3), build R, analysis CSV (8 rows x 25 cols), definitions, README, registry row (this). validate_dataset_item(): csv / readme / definitions / frozen_source pass; registry_row and public TSV pending this paste and the name-mismatch decision. Awaiting: human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks in the build script: 4 pass, 0 mismatch of 4 (the two normalisation-reference cells print 1.00 in both columns). Cross-item check (internal_checks/, Text percentages vs Table 1 ratios): 4 pass, 0 mismatch."
+Flags possible,Values are relative optical densities normalised within section; not comparable between the two layer blocks and not a laminar CO profile; optical density may not be linear in CO activity/amount (authors). TTX rows pool two Macaca species (3 animals). Number of sections per group not printed; SD basis (per section vs pooled) not stated. Folder/registry name mismatch (see N.B.).
+Flags active (skips),
+Topic,brain energetics; cytochrome oxidase (CO) histochemistry / immunohistochemistry as a layer- and compartment-resolved proxy of oxidative metabolic capacity
+Taxon,Macaca fascicularis (7 normal adults; control rows); pooled TTX-treated group of 3 = 2 Macaca radiata + 1 M. fascicularis (resolved to Macaca sp.)
+Main Trait(s),CO staining relative optical density (CO_relOD) by cortical compartment: striate cortex (area 17) layers 2-3 puff vs interpuff (control) and layer 4C ocular dominance columns (TTX)
+Other Trait(s),CO enzymatic activity (histochemistry) vs CO protein amount (immunohistochemistry) in the same compartments
+"Material type (e.g. histological, MRI)","histological: CO histochemistry (DAB, Wong-Riley 1979) and CO immunohistochemistry (anti-CO IgG, indirect immunoperoxidase) on 20-30 µm tangential frozen sections of striate cortex; optical densitometry (Zeiss PI-2 photometer)"
+Method,"Optical densitometry of adjacent CO-histochemically and CO-immunohistochemically stained tangential sections; 25 regions of each type per section (70-µm apertures, 30-µm sections, normal; 150-µm apertures, 20-µm sections, TTX); readings normalised to interpuff or dark column = 1.00; Student t test 2-tailed. Monocular intravitreal TTX (19 µg in 10 µl, twice weekly, 3-4 weeks)."
+Measure type,"CO_relOD (relative optical density, normalised to 1.00 within section; group mean ± SD per compartment x stain method)"
+Team,Wong-Riley (Medical College of Wisconsin)
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Use the CONTROL rows (condition = control) as the macaque V1 layer-2/3 puff:interpuff CO contrast (activity 1.32, protein 1.19). Do not treat as a laminar profile. If merged into a CO catalogue, use this item rather than the Text item (same quantities)."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-18 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

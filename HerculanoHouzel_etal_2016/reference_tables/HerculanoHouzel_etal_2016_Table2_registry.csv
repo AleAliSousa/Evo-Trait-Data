@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Herculano-Houzel, S., Kaas, J. H., & de Oliveira-Souza, R. (2016). Corticalization of motor control in humans is a consequence of brain scaling in primate evolution. Journal of Comparative Neurology, 524(3), 448-455. https://doi.org/10.1002/cne.23792"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,HerculanoHouzel
+other author(s),etal
+year,2016
+Publication name,HerculanoHouzel_etal_2016
+DOI (or Alt),10.1002%2Fcne.23792
+Item name,HerculanoHouzel_etal_2016_Table2
+Item encoded,10.1002%2Fcne.23792_Table2
+DOI URL,https://doi.org/10.1002/cne.23792
+Item full original title,"Numbers of Neurons in Primate Cerebral Cortex, Motor Cortex, and Spinal Cord"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),spinal cord neuron number
+Other Trait(s),cerebral cortex neurons; M1 neurons; M1/spinal-cord neuron ratio
+"Material type (e.g. histological, MRI)",secondary isotropic-fractionator compilation and predictions
+Method,compiled observed values and allometric predictions
+Measure type,cell count
+Team,
+Collection,
+Data role (primary/secondary/both),secondary and derived
+Source (if secondary),Burish et al. 2010; MacLarnon 1996; Young et al. 2013; other Table 2 sources
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

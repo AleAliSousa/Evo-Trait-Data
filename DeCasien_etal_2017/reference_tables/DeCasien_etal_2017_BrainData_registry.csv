@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"DeCasien, A. R., Williams, S. A., & Higham, J. P. (2017). Primate brain size is predicted by diet but not sociality [Article]. Nat Ecol Evol, 1(5), 112. https://doi.org/10.1038/s41559-017-0112"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Brain Data
+1st Author,DeCasien
+other author(s),etal
+year,2017
+Publication name,DeCasien_etal_2017
+DOI (or Alt),10.1038%2Fs41559-017-0112
+Item name,DeCasien_etal_2017_BrainData
+Item encoded,10.1038%2Fs41559-017-0112_BrainData
+DOI URL,https://doi.org/10.1038/s41559-017-0112
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",xls
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),41559_2017_BFs415590170112_MOESM250_ESM.xls
+"Snapshot filetype (csv, xlsx, tsv…)",xls
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

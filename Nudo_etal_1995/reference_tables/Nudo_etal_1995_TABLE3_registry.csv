@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nudo, R. J., Sutherland, D. P., & Masterton, R. B. (1995). Variation and evolution of mammalian corticospinal somata with special reference to primates. J Comp Neurol, 358(2), 181-205. https://doi.org/10.1002/cne.903580203"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 3
+1st Author,Nudo
+other author(s),etal
+year,1995
+Publication name,Nudo_etal_1995
+DOI (or Alt),10.1002%2Fcne.903580203
+Item name,Nudo_etal_1995_TABLE3
+Item encoded,10.1002%2Fcne.903580203_TABLE3
+DOI URL,https://doi.org/10.1002/cne.903580203
+Item full original title,TABLE 3. Number of Corticospinal Somata by Taxonomic Order
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),corticospinal somata by taxonomic order
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,corticospinal neuron counts (order means)
+Team,Nudo/Masterton
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,9 orders. PROVED derived: all 72 cells reproduce exactly as the unweighted order-wise mean of TABLE 2. DO NOT MERGE - it would double-count TABLE 2.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

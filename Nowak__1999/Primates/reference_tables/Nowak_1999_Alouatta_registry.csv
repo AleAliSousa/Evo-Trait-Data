@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Alouatta
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Alouatta
+Item encoded,10.56021%2F9780801857898_Alouatta
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Alouatta (howler monkeys): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 542-545)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as five section blocks following the account's own paragraph structure: heading -- the order/family line, the genus heading, the common name and the nine-species list, and the systematics sentence ending in the fragment 'Howlers are among the largest of New World monkeys:'; description -- the measurements and form paragraph completing it; ecology, with the photo caption at its printed position between the fragments of the sentence split across the pp. 543-544 page turn; reproduction; status) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 542-545. 38 statements: 34 species-level, 4 genus-level. Genus-level: head-body 559-915 mm, tail 585-915 mm, adult weight generally 4 to 10 kg; litter size normally one. Species-level: pigra males up to 11.6 kg (Peres 1994; upper bound only, the sex in the qualifier, the vocabulary's sex-specific mass forms being gram forms) and caraya sex averages (males 6.7 kg, females 4.4 kg; Thorington, Ruiz, and Eisenberg 1984); densities per sq km as printed (seniculus more than 115 in Venezuela, Sekulic 1982a, lower bound only; seniculus about 12-30 and belzebul about 12-15 in La Macarena, Klein and Klein 1976; caraya 130 in northern Argentina, Thorington, Ruiz, and Eisenberg 1984; palliata 1,040 in southwestern Panama, Baldwin and Baldwin 1976, carried WITH the caveat the account itself prints against it -- Crockett and Eisenberg (1987) pointed out the figure was based on a relatively brief and unnatural situation; palliata 16-90, pigra 8-22, seniculus 15-118, Crockett and Eisenberg 1987); home ranges in hectares as printed (seniculus yearly 3.88-7.44, Sekulic 1982a; palliata 3.2-6.9, Baldwin and Baldwin 1976; palliata 10-60, pigra 11-125, seniculus 4-25, Crockett and Eisenberg 1987; palliata 4.89-76.00, Neville et al. 1976) plus the seniculus nomadic range of 3-4 sq km (Izawa 1976) under HomeRange_km2; group sizes (seniculus 4-17 with average 8.9, Sekulic 1982a; an average of 5.4, Izawa 1976; an overall 2-15 across six cited reports; caraya 3-19; palliata 2 to 45, generally about 10-20 -- the multi-group aggregations of 38-65 animals are NOT group sizes and are not carried); interbirth intervals in months under InterbirthInterval_mo (seniculus females averaging 17 months, Crockett and Rudran 1987a, 1987b; captive caraya 12-15 months for newly matured females and 7-10 for older mothers, Shoemaker 1982a); palliata estrous cycle 13-24 days (Eisenberg 1977); palliata birth weight 275-400 grams (Hayssen, Van Tienhoven, and Van Tienhoven 1993) carried as 0.275-0.4 kg; palliata weaning at around 10 months, female maturity 3-4 years and male 5 years, and maximum longevity over 20 years (Barro Colorado studies, Carpenter 1965; Froehlich, Thorington, and Otis 1981 -- the average adult life span of about 16 years in the same sentence is an average, NOT a maximum, and is not carried); caraya captive longevity about 23 years (Marvin L. Jones, pers. comm., 1995). AS-PRINTED GESTATION: the palliata gestation is printed '180-94 days' (Eisenberg 1977), in descending order, and is kept verbatim in the dataset with NO numeric bounds -- it is not reordered or corrected (the Tragulus precedent). NOT extracted: all daily-movement figures (no day-range variable in the Nowak vocabulary), the resting time budget, range-overlap percentages, group composition counts, survival percentages, and the 'figures for other species fall within the same range' cross-reference. Species key: all nine species as_printed, with the Groves (in Wilson and Reeder 1993) inclusion of arctoidea in seniculus as a note only. The snapshot was transcribed verbatim from the page images (transcriptions/Alouatta_pp542-545.md) and matches it token-for-token; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

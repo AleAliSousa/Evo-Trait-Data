@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pettigrew, J. D., Manger, P. R., & Fine, S. L. B. (1998). The sensory world of the platypus. Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences, 353(1372), 1199–1210. https://doi.org/10.1098/rstb.1998.0276"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,Pettigrew
+other author(s),etal
+year,1998
+Publication name,Pettigrew_etal_1998
+DOI (or Alt),10.1098%2Frstb.1998.0276
+Item name,Pettigrew_etal_1998_Text
+Item encoded,10.1098%2Frstb.1998.0276_Text
+DOI URL,https://doi.org/10.1098/rstb.1998.0276
+Item full original title,"Text. Platypus retina, hearing, and electroreception values"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Peak RGC density 4,000 cells/mm²; centroperipheral gradient 3.5:1; total RGC ~40,000; acuity ~2 cycles/deg; hearing best frequency ~4 kHz, upper limit ~15 kHz (electrophysiological); ~40,000 bill electroreceptors; whole-animal electroreception threshold ~50 µV/cm vs afferent ~1–2 mV/cm."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,units garbled in text layer – verify µV/mV against PDF; hearing values cited from earlier studies
+Flags active (skips),
+Topic,sensory vision; sensory hearing; electroreception
+Taxon,Ornithorhynchus anatinus
+Main Trait(s),RGC density; visual acuity; hearing range; electroreceptor number and threshold
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"review of retinal, auditory and electrosensory data"
+Measure type,cells/mm²; cycles/deg; kHz; µV/cm
+Team,Pettigrew
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Gates et al. (1974); Gregory et al. (1987)
+recommendation,Extract from text.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

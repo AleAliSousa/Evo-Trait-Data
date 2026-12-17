@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, H., & Masterton, B. (1980). Hearing in Glires: Domestic rabbit, cotton rat, feral house mouse, and kangaroo rat. Journal of the Acoustical Society of America, 68(6), 1584–1599. https://doi.org/10.1121/1.385213"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 3
+1st Author,Heffner
+other author(s),Masterton
+year,1980
+Publication name,Heffner_Masterton_1980
+DOI (or Alt),10.1121%2F1.385213
+Item name,Heffner_Masterton_1980_Figure3
+Item encoded,10.1121%2F1.385213_Figure3
+DOI URL,https://doi.org/10.1121/1.385213
+Item full original title,FIG. 3. Audiograms of three feral house mice (Mus musculus). Query indicates incomplete estimation of threshold for mouse C at 2 kHz. Mouse C was also tested at 3.3 kHz.
+"Source format (table, figure, text; legibility notes)","figure; scanned (300 ppi), letter-coded points per animal"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate L01. 20 letters (A, B, C), 2–91 kHz. Text checks 5/5 pass (91 kHz reads 56.2 vs stated 58 dB)."
+Progress stage,"Built 2026-12-03 (Python parity; R run 2026-12-05, outputs byte-identical): constructed snapshot, R reader, replot, analysis CSV, public TSV, definitions, calibration, digitisation check, README."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,R run 2026-12-05: CSV/TSV/replot reproduced byte-identically by the R scripts.
+Flags possible,
+Flags active (skips),
+Topic,hearing (audiogram)
+Taxon,Mus musculus (3 feral animals)
+Main Trait(s),absolute pure-tone thresholds by frequency (individual animals)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioural (conditioned suppression; kangaroo rat: two-choice food-reward procedure)
+Method,behavioural audiometry
+Measure type,threshold (dB SPL)
+Team,Heffner/Masterton
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Digitised from figure; reading precision about ±1 dB.
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

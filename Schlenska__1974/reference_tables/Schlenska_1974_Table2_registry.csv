@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Schlenska, G. (1974). Volumen- und Oberflächenmessungen an Gehirnen verschiedener Säugetiere im Vergleich zu einem errechneten Modell [Volume and surface measurements on brains of various mammals in comparison with a computed model]. Journal für Hirnforschung, 15(5–6), 401–408."
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Schlenska
+other author(s),
+year,1974
+Publication name,Schlenska__1974
+DOI (or Alt),
+Item name,Schlenska__1974_Table2
+Item encoded,
+DOI URL,
+Item full original title,"Tabelle 2. Oberflächen, Volumina, Faltungsindices und Cortexdicken verschiedener Säugetiergehirne (cortical surfaces, cortex and white-matter volumes, folding indices and cortex thicknesses)"
+"Source format (table, figure, text; legibility notes)","table (printed journal table, p. 404, landscape; RapidILL scan)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Table 2 (p. 404): Schlenska's own stereological measurements on the 13 cerebra of his Table 1: total and visible cortical surface, cortex and Album (cerebral white matter) volumes with percentages, Rest %, his Faltungsindex (total/visible surface, a 3-D surface ratio, NOT the Zilles 2-D contour GI and not the Mota folding index) and derived mean cortex thickness. All values primary. Rat and Saimiri print surfaces and the folding index only (no volumes). Printed inconsistency kept as printed: the rhesus monkey's Faltungsindex (1.63) does not match its printed surfaces (250.41/147.13 = 1.70), and the hemisphere rows (1.65 r, 1.74 l) reconcile with neither. Analysis CSV carries the whole-brain (g) rows only, with the printed +- 3 sigma_M errors in companion columns; hemisphere values are in the frozen snapshot. Human visual check of snapshot: pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Sirenia
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Sirenia
+Item encoded,10.56021%2F9780801857898_Sirenia
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Sirenia: order account
+"Source format (table, figure, text; legibility notes)","text (order account, vol. 2, pp. 983-992)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Order item: assembled Dec 14, 2026 under FILING_PLAN.md S2 (per-order filing grain, decided Dec 12, 2026), as amended Dec 14, 2026 (AddON-only filing: this row is added to __ReadMeAddON.xlsx only; no row is removed from __ReadMe.xlsx and no repo file or public TSV is deleted) from the 3 per-genus builds, which remain on disk as the audit layer; no re-extraction from the book. 51 datapoints, all data_role secondary (Nowak 1999 is a secondary compilation). Snapshot: scripted concatenation of the 3 genera's frozen snapshots in printed order, 36 sections, token-identical to the per-genus snapshots (7,438 tokens); the reader regenerates the item CSV byte-identically and its order-level table checks all pass. GroupSize to SocialGroupSize standardisation (DECIDED, S6.3): applied at assembly -- one row is remapped (the Trichechus inunguis dry-season congregation of 500-1,000 manatees at Lago Amana, Best 1983, which the build carries on GroupSize); the build's own qualifier argues the figure is a population-group form, not SocialGroupSize, and that reasoning is carried in the order README for the merge, which may reverse the remap; after the remap 3 rows stand on SocialGroupSize and no GroupSize or GroupSize_max row stands; the per-genus builds keep their as-built forms. Population-form check: all 51 rows carry the standardised population-form qualifier prefix (POPULATION_FORM_SPEC.md), 0 failures, no retrofit needed in this order; population form wild on all 51 rows (Rule W(ii) throughout); captivity unspecified on 38 rows, free-ranging on 10 and captive on 3. ASSEMBLY NOTES: all three builds stand in the standard 11-column item layout and the standard snapshot layout, so no by-name projection or column mapping fired; species keys merged at 15 rows (Dugong 2, Hydrodamalis 3, Trichechus 10), all in the standard four-column format; definitions merged from all three genera in the exemplar 10-column format (40 rows: Dugong 11, Hydrodamalis 11, Trichechus 18; no de-duplication overlap) -- the unquoted-comma recovery parse fired on the Dugong and Hydrodamalis definitions files and was verified lossless (rejoining each parsed row reproduces its raw source line exactly); scope: all 51 rows at species scope, as built. No (species, variable, value, unit) tuple is duplicated across genera, and none repeats within a genus. Counts reconcile exactly with the Dec 12, 2026 tally (3 genera, 51 rows), agreeing with FILING_PLAN.md S1; no tally adjustment arises in this order. Printed order is by first page (Dugong p. 983, Hydrodamalis p. 986, Trichechus p. 987); no same-page sequence arises. OPEN FLAG carried from the Dugong build: the placement of the account's final paragraph (the Red Sea paragraph) at the very foot of p. 986 could not be re-verified on the transcription's final close crop; it stands as the snapshot's final_paragraph block and no extracted row is taken from it; the flag is surfaced, not resolved, and is owed to the human RA. SUPERSEDES: nothing -- this order has no live per-genus items (verified live census, FILING_PLAN.md S0/S1, and a column-J census of the AddON base on Dec 14, 2026, all three candidate genus names checked), so the item is a pure first registration of the current builds and no SUPERSEDED entry is recorded for it in _SOURCE_DISPOSITION_REGISTER.md. Human visual check: Pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

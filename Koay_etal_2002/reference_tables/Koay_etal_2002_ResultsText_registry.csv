@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Koay, G., Bitter, K. S., Heffner, H. E., & Heffner, R. S. (2002). Hearing in American leaf-nosed bats. I: Phyllostomus hastatus. Hear Res, 171, 96-102. https://doi.org/10.1016/s0378-5955(02)00458-6"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Koay
+other author(s),etal
+year,2002
+Publication name,Koay_etal_2002
+DOI (or Alt),10.1016%2Fs0378-5955(02)00458-6
+Item name,Koay_etal_2002_ResultsText
+Item encoded,10.1016%2Fs0378-5955(02)00458-6_ResultsText
+DOI URL,https://doi.org/10.1016/s0378-5955(02)00458-6
+Item full original title,"Results text: P. hastatus 60-dB hearing range, best sensitivity and best frequency"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Built 2026-09-27: transcribed low 1.8 kHz / high 105 kHz / 5.9 octaves / best sensitivity 1 dB at 20 kHz. TSV upload pending (connector timeout on __Public/comparative-data folder, retry later)."
+Progress stage,BUILT (TSV upload pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Phyllostomus hastatus
+Main Trait(s),hearing limits; best sensitivity; best frequency
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,conditioned suppression/avoidance
+Measure type,kHz; dB SPL
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,extract first — direct source of values already used in SensoryData
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Andersen, B. B., Korbo, L., & Pakkenberg, B. (1992). A quantitative study of the human cerebellum with unbiased stereological techniques. Journal of Comparative Neurology, 326(4), 549-560. https://doi.org/10.1002/cne.903260405"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 7
+1st Author,Andersen
+other author(s),etal
+year,1992
+Publication name,Andersen_etal_1992
+DOI (or Alt),10.1002%2Fcne.903260405
+Item name,Andersen_etal_1992_Table7
+Item encoded,10.1002%2Fcne.903260405_Table7
+DOI URL,https://doi.org/10.1002/cne.903260405
+Item full original title,TABLE 7. The Mean and Overall Densities in Four Different Regions in the Human Cerebellum (10^3 mm^-3)
+"Source format (table, figure, text; legibility notes)","table; scanned 1992 page, OCR layer unusable; transcribed from page images"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"New item 2026-11-11 (AI assistant). Rows = region x brain 1-5 + Mean, plus whole-cerebellum Overall; densities per mm3 of granular or molecular layer."
+Progress stage,"Built 2026-11-11: snapshot, R, CSV, definitions, README; public TSV pending registration"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11 (manual transcription into frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Table checks 48/48 pass (regional means and CVs recomputed)
+Flags possible,"Reference space is the layer, not whole cortex"
+Flags active (skips),
+Topic,brain cell numbers and densities (design-based stereology)
+Taxon,Humans
+Main Trait(s),"numerical density of granule, Purkinje, Golgi, glial cells and molecular-layer neurons"
+Other Trait(s),
+"Material type (e.g. histological, MRI)","histological (post-mortem; glycolmethacrylate, modified Weil)"
+Method,stereology (optical disector)
+Measure type,cell density
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use Mean/Overall rows for species-level use
+Human visual check of snapshot,Pending human RA; AI transcribed and checked against page images 2026-11-11
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

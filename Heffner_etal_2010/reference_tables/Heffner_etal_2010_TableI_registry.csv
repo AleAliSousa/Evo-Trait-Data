@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Koay, G., & Heffner, H. E. (2010). Use of binaural cues for sound localization in large and small non-echolocating bats: Eidolon helvum and Cynopterus brachyotis. Journal of the Acoustical Society of America, 127(6), 3837-3845. https://doi.org/10.1121/1.3372717"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table I
+1st Author,Heffner
+other author(s),etal
+year,2010
+Publication name,Heffner_etal_2010
+DOI (or Alt),10.1121%2F1.3372717
+Item name,Heffner_etal_2010_TableI
+Item encoded,10.1121%2F1.3372717_TableI
+DOI URL,https://doi.org/10.1121/1.3372717
+Item full original title,"Table I: physical availability of the binaural interaural-phase-difference cue vs. behavioral use, across 10 mammal species incl. this paper's own 2 new bats"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Folder-identity check: this folder's actual PDF is 'Use of binaural cues...' (3-author, JASA), correctly distinct from Heffner_Heffner_2010 (2-author, whitetail deer, JASA-EL) and Heffner_Heffner_2010_b (separate candidate row, untouched) -- verified via fresh GetDriveChildren before opening either PDF; no cross-contamination. Table I footnote citations matched per-row exactly as printed."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

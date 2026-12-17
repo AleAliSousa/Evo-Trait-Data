@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Herculano-Houzel, S., Collins, C. E., Wong, P., & Kaas, J. H. (2007). Cellular scaling rules for primate brains. Proceedings of the National Academy of Sciences, 104(9), 3562–3567. https://doi.org/10.1073/pnas.0611396104"
+sequence,
+DOI if different from article or doi Alt,
+Item number,SI Table 2
+1st Author,HerculanoHouzel
+other author(s),etal
+year,2007
+Publication name,HerculanoHouzel_etal_2007
+DOI (or Alt),10.1073%2Fpnas.0611396104
+Item name,HerculanoHouzel_etal_2007_SITable2
+Item encoded,10.1073%2Fpnas.0611396104_SITable2
+DOI URL,https://doi.org/10.1073/pnas.0611396104
+Item full original title,Table 2. Cellular composition of primate brains
+"Source format (table, figure, text; legibility notes)",table; publisher HTML supplement; scripted extraction
+"Source filetype (pdf, xlsx, csv…)",html
+N.B.,"Three printed sections (cortex, cerebellum, remaining areas), seven species each; mean and printed SD retained. Two Macaca non-neuron exponent typos flagged and corrected only in analysis."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC1805542/bin/pnas_0611396104_index.html
+Flags pre-addressed,Source HTML has replacement glyph for ±; footnote defines mean ± SD. Published Macaca exponent typos documented.
+Flags possible,Same specimens as Table 1 and later 2015 compilation; avoid double counting.
+Flags active (skips),
+Topic,Comparative cellular composition
+Taxon,Tupaia glis and six primates
+Main Trait(s),"Regional brain mass, neurons and non-neuronal cells"
+Other Trait(s),Regional percentages and cell densities
+"Material type (e.g. histological, MRI)",Brain tissue
+Method,Isotropic fractionator
+Measure type,"Species group means and SD; g, percent, counts, cells/mg"
+Team,Herculano-Houzel et al.
+Collection,HerculanoHouzel
+Data role (primary/secondary/both),primary species-group summary
+Source (if secondary),
+recommendation,Use as regional primary data with specimen overlap and two source exponent notes.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,Cortex; Cerebellum; Remaining areas
+Series role,"three brain structures, seven species each"
+"role other than data (metadata, internal check, cross-check)",

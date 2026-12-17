@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Procolobus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Procolobus
+Item encoded,10.56021%2F9780801857898_Procolobus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Procolobus (olive colobus monkey): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 607-608)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as five section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and the common name; taxonomy -- the opening paragraph (a single species, P. verus, introduced in the prose with no separate species list; the taxonomic discussion; the account's framing sentence, 'Except as noted, the information for the remainder of this account was taken from Napier and Napier (1967, 1985)'; the measurements; and the colour description's first fragment, ending mid-sentence at the page turn, 'The upper parts are'); description -- the colour and morphology paragraph's continuation on p. 608; ecology -- the rainforest paragraph (habitat, diet, the density, the group size, the home range, the inferred gestation and the mouth-carrying of infants); status -- the closing paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 607-608. 7 statements, ALL species-level under Procolobus verus and none genus-level (the Allenopithecus single-species precedent): head-body printed '430-90 mm' EXPANDED to 430-490 (the Galagoides compressed-form precedent, named in the README; the printed form stands in value_as_printed), on the account's framing attribution to Napier and Napier 1967, 1985 (the measurements sentence stands immediately after the framing sentence and carries no citation of its own; the framing basis stands in the qualifier -- the Erythrocebus / Perodicticus framing precedent); tail 570-640 mm, framing attribution; weight 2.9-4.4 kg, framing attribution; population density 21 per sq km as a point row (Davies 1994); group size 5-20 with 'commonly 10-15' in the qualifier only, framing attribution; one group's home range of about 28 ha under HomeRange_ha as a point row (Oates 1994; the single-group basis in the qualifier; the sentence's full stop after 'ha.' stands as printed in the snapshot); gestation about 6 months under GestationLen_mo as a point row (Oates 1994) -- INFERRED, NOT MEASURED: the account prints no measured gestation, and Oates infers the figure from the Sierra Leone mating season (March to August) and the months when very small infants were seen (November to April), the inferential basis stated prominently in the qualifier, the definitions and the README so the row cannot be read as a measured value. NOT extracted: the mating months (March to August) and the infant months (November to April) -- seasons, standing in the gestation row's qualifier as its basis; the infant mouth-carrying duration of several months (a behaviour duration printing no number); the 1967 specimen year (a date in a historical statement); the tooth-cusp counts; and the status classification (near threatened by the IUCN; CITES appendix 2). NO litter, weaning, maturity or longevity figure is printed anywhere in the account -- no such row stands (a table check enforces the absence). One page-turn break: the opening paragraph mid-sentence at pp. 607-608 ('... and weight is 2.9-4.4 kg. The upper parts are' / 'olive gray or olive brown ...'), with no caption between the fragments. Species key: the single species as_printed, with its distribution, the taxonomic discussion and the status classification as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Procolobus_pp607-608.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

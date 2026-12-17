@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nummela, S., Pihlström, H., Puolamäki, K., Fortelius, M., Hemilä, S., & Reuter, T. (2013). Exploring the mammalian sensory space: co-operations and trade-offs among senses. Journal of Comparative Physiology A, 199, 1077–1092. https://doi.org/10.1007/s00359-013-0846-2"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableS2
+1st Author,Nummela
+other author(s),etal
+year,2013
+Publication name,Nummela_etal_2013
+DOI (or Alt),10.1007%2Fs00359-013-0846-2
+Item name,Nummela_etal_2013_TableS2
+Item encoded,10.1007%2Fs00359-013-0846-2_TableS2
+DOI URL,https://doi.org/10.1007/s00359-013-0846-2
+Item full original title,"Table S2. Body mass, sensory organ dimensions, habitats and diets of 119 mammals"
+"Source format (table, figure, text; legibility notes)",table; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"See item README for unit, sample, hemisphere and provenance constraints."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Per-cell primary/secondary provenance; organ anatomy distinct from perception thresholds
+Topic,Sensory anatomy
+Taxon,Mammalia
+Main Trait(s),Sensory anatomy
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Comparative anatomical measurements and literature compilation
+Measure type,
+Team,Nummela
+Collection,Nummela
+Data role (primary/secondary/both),both
+Source (if secondary),Numbered source keys 1–18; Nowak 1999
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared PDF table on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

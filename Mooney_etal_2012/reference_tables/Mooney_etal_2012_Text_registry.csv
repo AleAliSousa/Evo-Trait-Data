@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mooney, T. A., Yamato, M., & Branstetter, B. K. (2012). Hearing in cetaceans: From natural history to experimental biology. Advances in Marine Biology, 63, 197–246. https://doi.org/10.1016/B978-0-12-394282-1.00004-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,Mooney
+other author(s),etal
+year,2012
+Publication name,Mooney_etal_2012
+DOI (or Alt),10.1016%2FB978-0-12-394282-1.00004-1
+Item name,Mooney_etal_2012_Text
+Item encoded,10.1016%2FB978-0-12-394282-1.00004-1_Text
+DOI URL,https://doi.org/10.1016/B978-0-12-394282-1.00004-1
+Item full original title,"Text. Localization, beam patterns, and mysticete hearing estimates"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Tursiops MAA 0.9° horizontal, 0.7° vertical (Renaud & Popper 1975); receiving 3-dB beam widths 59.1°/32.0°/13.7° (horizontal) at 30/60/120 kHz; Risso's dolphin lowest threshold 49.5 dB at 90 kHz; killer whale HF limit 120 kHz; Eubalaena glacialis predicted range ~10 Hz–22 kHz (Parks et al. 2007); blue whale calls to 12 Hz."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"ITD printed as ""7 ms"" – likely 7 µs, verify; mysticete values are predictions"
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Cetacea
+Main Trait(s),minimum audible angle; hearing limits; receiving beam width
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,literature summary
+Measure type,degrees; kHz; dB re 1 µPa
+Team,Mooney
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Renaud & Popper (1975); Au & Moore (1984); Nachtigall et al. (2005); Szymanski et al. (1999); Parks et al. (2007)
+recommendation,Extract selected values.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

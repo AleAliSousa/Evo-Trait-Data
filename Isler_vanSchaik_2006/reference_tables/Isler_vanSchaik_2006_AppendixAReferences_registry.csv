@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Isler, K., & van Schaik, C. P. (2006). Metabolic costs of brain size evolution. Biology Letters, 2, 557–560. https://doi.org/10.1098/rsbl.2006.0538"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Appendix A References
+1st Author,Isler
+other author(s),van Schaik
+year,2006
+Publication name,Isler_vanSchaik_2006
+DOI (or Alt),10.1098%2Frsbl.2006.0538
+Item name,Isler_vanSchaik_2006_AppendixAReferences
+Item encoded,10.1098%2Frsbl.2006.0538_AppendixAReferences
+DOI URL,https://doi.org/10.1098/rsbl.2006.0538
+Item full original title,
+"Source format (table, figure, text; legibility notes)",source paper/supplement; no item extraction
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,Use built Isler 2008/2012 data; register the tree separately only if needed.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

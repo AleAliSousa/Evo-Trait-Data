@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Campi, K. L., & Krubitzer, L. (2010). Comparative studies of diurnal and nocturnal rodents: Differences in lifestyle result in alterations in cortical field size and number. Journal of Comparative Neurology, 518(22), 4491–4512. https://doi.org/10.1002/cne.22466"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Campi
+other author(s),Krubitzer
+year,2010
+Publication name,Campi_Krubitzer_2010
+DOI (or Alt),10.1002%2Fcne.22466
+Item name,Campi_Krubitzer_2010_Table2
+Item encoded,10.1002%2Fcne.22466_Table2
+DOI URL,https://doi.org/10.1002/cne.22466
+Item full original title,TABLE 2. Brain and Body Weight Information
+"Source format (table, figure, text; legibility notes)","table; born-digital text layer (Wiley PDF, printed p. 4495, PDF p. 5); two-row header; ranges with en dashes"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Extra item from candidate I04. Average and range of brain weight (g; perfusion-fixed, blocked caudal to the cerebellum) and body weight (g) per group: 6 laboratory Norway rats, 6 wild-caught Norway rats, 5 California ground squirrels, 4 Eastern gray squirrels; 8 analysis rows. Same PDF as Table 3."
+Progress stage,"Built 2026-12-04 (Python parity; R run 2026-12-05, outputs byte-identical): manual snapshot, R reader, analysis CSV, checks, public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-04
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,R run 2026-12-05: outputs byte-identical to the Python mirror. Every average is possible for n animals spanning the printed range (Methods n); EQ and brain-to-body ratio from the averages agree with the Results means within 2 SEM. Internal check 18/19 (no table checks).
+Flags possible,"Row label 'Easter gray squirrel' (sic; flagged). Table 4 EQ df (3,18) imply 22 animals (Methods 21). Brain weight is a fixed weight. Lab and wild rats are one species: do not pool without a decision."
+Flags active (skips),
+Topic,brain and body size
+Taxon,Rattus norvegicus (laboratory Long Evans; wild-caught); Spermophilus beecheyi; Sciurus carolinensis
+Main Trait(s),brain weight (perfusion-fixed; group average and range)
+Other Trait(s),body weight (group average and range)
+"Material type (e.g. histological, MRI)",whole animals; perfusion-fixed brains (4% paraformaldehyde)
+Method,weighing
+Measure type,mass (g): group average and range
+Team,Krubitzer
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

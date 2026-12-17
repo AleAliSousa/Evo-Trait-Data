@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Genoud, M., Isler, K., & Martin, R. D. (2018). Comparative analyses of basal rate of metabolism in mammals: data selection does matter. Biol Rev Camb Philos Soc, 93(1), 404-438. https://doi.org/10.1111/brv.12350"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S2
+1st Author,Genoud
+other author(s),etal
+year,2018
+Publication name,Genoud_etal_2018
+DOI (or Alt),10.1111%2Fbrv.12350
+Item name,Genoud_etal_2018_TableS2
+Item encoded,10.1111%2Fbrv.12350_TableS2
+DOI URL,https://doi.org/10.1111/brv.12350
+Item full original title,Table S2. Basal metabolic rate (BMR) database.
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),brv12350-sup-0003-tables2.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),BMR
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

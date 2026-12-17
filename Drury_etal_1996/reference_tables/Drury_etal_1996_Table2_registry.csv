@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Drury, H. A., Van Essen, D. C., Anderson, C. H., Lee, C. W., Coogan, T. A., & Lewis, J. W. (1996). Computerized mappings of the cerebral cortex: A multiresolution flattening method and a surface-based coordinate system. Journal of Cognitive Neuroscience, 8(1), 1–28. https://doi.org/10.1162/jocn.1996.8.1.1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Drury
+other author(s),etal
+year,1996
+Publication name,Drury_etal_1996
+DOI (or Alt),10.1162%2Fjocn.1996.8.1.1
+Item name,Drury_etal_1996_Table2
+Item encoded,10.1162%2Fjocn.1996.8.1.1_Table2
+DOI URL,https://doi.org/10.1162/jocn.1996.8.1.1
+Item full original title,Table 2. Surface Area of Cortical Subdivisions in the Macaque
+"Source format (table, figure, text; legibility notes)","table (two printed column blocks on one page); scanned PDF whose text layer garbles the table; hand transcription from a 300-dpi render, typed as a verbatim block in the extract script"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Macaque case 79-0 (right hemisphere; commercially acquired brain, species unknown): 79 cortical subdivisions + 6 subtotals + 2 totals; area (mm2) on the 3-D reconstruction and percent of total cortex (7,205 mm2). Checks Van Essen & Drury 1997: their macaque 'neocortex 72 cm2' equals this table's total cerebral cortex (neocortex = 6,878 mm2); their ~13% V1 and ~9% V2 = 13.1% and 9.6% here."
+Progress stage,"Built 2026-11-10 (AI assistant): extract script, frozen snapshot, R, analysis CSV (87 rows), public TSV, definitions, README. Table checks 95/95 pass. Outputs written by a Python mirror; R NOT RUN. Cross-check with VanEssen_Drury_1997_Text: restricted_checks/_cross_table/Drury_etal_1996_vs_VanEssen_Drury_1997."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-10
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Labels kept as printed ('MST1', 'S11' = MSTl, SII; footnote 'Fellemann'). A fresh OCR of the render agrees on 87/87 areas and 85/87 percents (the 2 others are OCR decimal drops, confirmed on the image)."
+Flags possible,"Somatosensory, auditory and neocortex subtotals differ from their cell sums by 1 mm2 (rounding; within tolerance)."
+Flags active (skips),
+Topic,cortical areal surface area; cortical maps
+Taxon,"Macaca sp. (one hemisphere, case 79-0)"
+Main Trait(s),surface area of 79 cortical subdivisions (Felleman & Van Essen 1991 scheme)
+Other Trait(s),percent of total cortex; neocortex and non-neocortex totals
+"Material type (e.g. histological, MRI)",Nissl-stained sections; computerized 3-D reconstruction
+Method,"layer-4 contours, wire-frame reconstruction, tile-area sums; areal borders painted on a physical model and transferred"
+Measure type,Area.mm2; pct.total_cortex
+Team,Van Essen
+Collection,not applicable (single commercially acquired brain)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,One hemisphere of one animal: not a species mean. Pool only row_type = area. The 72 cm2 in Van Essen & Drury 1997 is this table's total cortex.
+Human visual check of snapshot,Pending human RA; AI transcribed from a 300-dpi render of PDF p. 15 on 2026-11-10
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

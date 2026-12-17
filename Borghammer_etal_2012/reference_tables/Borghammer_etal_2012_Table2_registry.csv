@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Borghammer, P., Hansen, S. B., Eggers, C., Chakravarty, M., Vang, K., Aanerud, J., Hilker, R., Heiss, W. D., Rodell, A., Munk, O. L., Keator, D., & Gjedde, A. (2012). Glucose metabolism in small subcortical structures in Parkinson's disease. Acta Neurol Scand, 125(5), 303-310. https://doi.org/10.1111/j.1600-0404.2011.01556.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Borghammer
+other author(s),etal
+year,2012
+Publication name,Borghammer_etal_2012
+DOI (or Alt),10.1111%2Fj.1600-0404.2011.01556.x
+Item name,Borghammer_etal_2012_Table2
+Item encoded,10.1111%2Fj.1600-0404.2011.01556.x_Table2
+DOI URL,https://doi.org/10.1111/j.1600-0404.2011.01556.x
+Item full original title,Table 2 Normalized CMRglc values in subcortical VOIs
+"Source format (table, figure, text; legibility notes)",table; PDF text layer extracted to printed-layout CSV snapshot; AI checked against rendered PDF page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"18 printed structure/side rows x 3 reference normalizations x 2 clinical groups = 108 analysis rows. Relative CMRglc ratios, not absolute rates; ± dispersion type unspecified in Table 2. Source folder corrected from 2011 to publication year 2012."
+Progress stage,"Built 2026-11-12: frozen snapshot, R reader, analysis CSV, definitions, README; public TSV pending exact registry Item number and human visual review"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-12
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Relative normalization retained as separate WM, reference-cluster, and GM arms; right/left kept separate; printed significance stars retained."
+Flags possible,± quantity is not labelled SD or SEM in Table 2; scans of some patients mirrored to emulate left-sided symptoms; supplement requires separate extraction.
+Flags active (skips),
+Topic,subcortical glucose metabolism in Parkinson disease
+Taxon,Humans
+Main Trait(s),normalized regional cerebral metabolic rate of glucose (relative CMRglc)
+Other Trait(s),"clinical status, reference normalization, significance of PD/control contrast"
+"Material type (e.g. histological, MRI)",in vivo [18F]FDG PET with MRI-defined VOIs
+Method,"FDG PET; atlas-based subcortical VOIs customized to MRI; WM, global mean, and reference-cluster normalization; group comparison by t-tests"
+Measure type,metabolic (relative glucose metabolism ratio)
+Team,Aarhus University Hospital / University of Cologne (Borghammer et al.)
+Collection,not applicable (clinical PET study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use as human clinical group summaries for relative subcortical CMRglc; choose normalization and group explicitly; do not pool with absolute rates or treat 108 cells as independent species observations.
+Human visual check of snapshot,Pending human RA. AI assistant checked the extracted table against PDF page 5 on 2026-11-12.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,45 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Douglas, R. M., Alam, N. M., Silver, B. D., McGill, T. J., Tschetter, W. W., & Prusky, G. T. (2005). Independent visual threshold measurements in the two eyes of freely 
+moving rats and mice using a virtual-reality optokinetic system. Visual Neuroscience, 22, 677–684. https://doi.org/10.1017/s0952523805225166"
+sequence,
+DOI if different from article or doi Alt,
+Item number,OptomotorAcuity
+1st Author,Douglas
+other author(s),etal
+year,2005
+Publication name,Douglas_etal_2005
+DOI (or Alt),10.1017%2Fs0952523805225166
+Item name,Douglas_etal_2005_OptomotorAcuity
+Item encoded,10.1017%2Fs0952523805225166_OptomotorAcuity
+DOI URL,https://doi.org/10.1017/s0952523805225166
+Item full original title,Optomotor spatial-frequency thresholds
+"Source format (table, figure, text; legibility notes)","Text, results passages with printed observations"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,The two textual estimates are optomotor acuities. The visual water task and the separate albino rat strain comparisons are outside this extract. Uncertainty is preserved as printed.
+Progress stage,Built; source-page transcription checked by assistant
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Optomotor spatial-frequency threshold
+Taxon,C57BL/6 mice; Long-Evans rats
+Main Trait(s),Optomotor spatial-frequency threshold
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Virtual optokinetic stimuli; highest spatial frequency eliciting head tracking
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

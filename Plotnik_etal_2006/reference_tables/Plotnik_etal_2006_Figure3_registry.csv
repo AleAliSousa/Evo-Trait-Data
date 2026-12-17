@@ -1,0 +1,45 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Plotnik, J. M., de Waal, F. B. M., & Reiss, D. (2006). Self-recognition in an Asian elephant. Proceedings of the National Academy of Sciences, 103(45), 17053–17057. https://doi.org/10.1073/pnas.0608062103"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure3
+1st Author,Plotnik
+other author(s),etal
+year,2006
+Publication name,Plotnik_etal_2006
+DOI (or Alt),10.1073%2Fpnas.0608062103
+Item name,Plotnik_etal_2006_Figure3
+Item encoded,10.1073%2Fpnas.0608062103_Figure3
+DOI URL,https://doi.org/10.1073/pnas.0608062103
+Item full original title,Figure3
+"Source format (table, figure, text; legibility notes)",Constructed exact endpoint snapshot
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Constructed exact counts; 12 touches during or within 90 seconds after mirror proximity, within 20 cm of visible mark. Study tested three elephants; Happy passed initially, Maxine and Patty did not show increased mark touching. Later repeat tests are not independent subjects. Figure rates not digitized.
+Exact reported endpoints; full response curves not digitized."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),head_touches.N; mirror_associated_mark_touches.N; mirror_associated_sham_touches.N
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Large-mirror exposure and visible versus sham marks
+Measure type,"Behavioural observation (retain endpoint, individual and condition)"
+Team,Plotnik_etal_2006
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Iwaniuk, A. N., Pellis, S. M., & Whishaw, I. Q. (2000). The relative importance of body size, phylogeny, locomotion, and diet in the evolution of forelimb dexterity in fissiped carnivores (Carnivora). Canadian Journal of Zoology, 78(7), 1110–1125. https://doi.org/10.1139/z00-023"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Iwaniuk
+other author(s),etal
+year,2000
+Publication name,Iwaniuk_etal_2000
+DOI (or Alt),10.1139%2Fz00-023
+Item name,Iwaniuk_etal_2000_Table1
+Item encoded,10.1139%2Fz00-023_Table1
+DOI URL,https://doi.org/10.1139/z00-023
+Item full original title,"Table 1. The number of individuals observed (N), scores for proximal, distal, and total forepaw dexterity (maximum possible score in parentheses), average body mass (BW), degree of arboreality and diet"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Candidate J04 (P2; Dexterity & hand; region: Other) from 'Evo-M1 primary-data candidates (Sep 2026).xlsx'. Gap it fills: New primary dexterity scoring for carnivores (the registered Iwaniuk 1999 is a re-analysis of Heffner & Masterton). Holdings: Not held. Already appears: No trace; the Iwaniuk 2000 on your EndNote gap list is a different paper (Iwaniuk & Whishaw, skilled forelimb movements). Sequenced-species overlap: genus only: Canis (domestic dog). EndNote: record 9036, PDF attached (Iwaniuk-2000-The relative importance of body s.pdf). Item number = printed label read from the paper on 2026-09-30."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); not yet built.
+Flags possible,"Keep as its own scale; related marsupial study: Iwaniuk, Nelson & Whishaw 2000 (Aust J Zool 48(1); 10.1071/ZO99043)."
+Flags active (skips),
+Topic,dexterity & hand morphology
+Taxon,45 fissiped carnivores.
+Main Trait(s),"forelimb dexterity scores (proximal, distal, total) from filmed feeding"
+Other Trait(s),individuals; body mass; arboreality; diet
+"Material type (e.g. histological, MRI)",behavioural observation (filmed feeding)
+Method,dexterity scoring from film
+Measure type,ordinal score
+Team,Iwaniuk/Whishaw
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),"body mass, arboreality & diet columns compiled from literature"
+recommendation,Priority 2. Access: Subscription (Canadian Science Publishing). Suggested home: __merging_behaviour (dexterity). Registry/roadmap status at scouting: Not registered.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

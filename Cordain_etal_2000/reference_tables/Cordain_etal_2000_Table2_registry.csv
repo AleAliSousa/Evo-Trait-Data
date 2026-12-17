@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Cordain, L., Miller, J. B., Eaton, S. B., Mann, N., Holt, S. H. A., & Speth, J. D. (2000). Plant-animal subsistence ratios and macronutrient energy estimations in worldwide hunter-gatherer diets. American Journal of Clinical Nutrition, 71, 682–692. https://doi.org/10.1093/ajcn/71.3.682"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Cordain
+other author(s),etal
+year,2000
+Publication name,Cordain_etal_2000
+DOI (or Alt),10.1093%2Fajcn%2F71.3.682
+Item name,Cordain_etal_2000_Table2
+Item encoded,10.1093%2Fajcn%2F71.3.682_Table2
+DOI URL,https://doi.org/10.1093/ajcn/71.3.682
+Item full original title,Mean economic subsistence dependence in worldwide hunter-gatherer societies (n = 63) by primary living environment
+"Source format (table, figure, text; legibility notes)",table; born-digital PDF text and page image; manually transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Secondary category summary; preserve class intervals
+Progress stage,Analysis CSV built; owner registry/public TSV and human visual signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,manual snapshot; do not regenerate silently
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Source row/cell order retained; counts and printed totals checked
+Flags possible,Published categories are aggregated secondary evidence
+Flags active (skips),Do not treat category rows as independent species or individual observations
+Topic,Hunter-gatherer subsistence
+Taxon,Homo sapiens society categories
+Main Trait(s),Plant/animal/fish subsistence interval
+Other Trait(s),Society count
+"Material type (e.g. histological, MRI)",ethnographic compilation
+Method,Secondary aggregation from Ethnographic Atlas
+Measure type,category interval and sample count
+Team,Cordain et al. 2000
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Ethnographic Atlas
+recommendation,"Retain as contextual human-diet evidence, not a species brain-trait baseline"
+Human visual check of snapshot,Pending human RA; Codex PDF page and numeric checks 2026-11-26
+Data series,10 environments
+Series role,category rows
+"role other than data (metadata, internal check, cross-check)",

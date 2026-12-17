@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kverkova, K., Belikova, T., Olkowicz, S., Pavelkova, Z., O'Riain, M. J., Sumbera, R., Burda, H., Bennett, N. C., & Nemec, P. (2018). Sociality does not drive the evolution of large brains in eusocial African mole-rats. Sci Rep, 8(1), 9203. https://doi.org/10.1038/s41598-018-26062-8"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Kverkova
+other author(s),etal
+year,2018
+Publication name,Kverkova_etal_2018
+DOI (or Alt),10.1038%2Fs41598-018-26062-8
+Item name,Kverkova_etal_2018_TableS1
+Item encoded,10.1038%2Fs41598-018-26062-8_TableS1
+DOI URL,https://doi.org/10.1038/s41598-018-26062-8
+Item full original title,Table S1. Brain mass and brain region volumes
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-018-26062-8/MediaObjects/41598_2018_26062_MOESM1_ESM.docx
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,African mole-rats (Bathyergidae)
+Main Trait(s),region size
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,volume (region size)
+Team,Kverkova
+Collection,Kverkova
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

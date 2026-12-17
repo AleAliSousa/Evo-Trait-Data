@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Elston, G. N., & Manger, P. (2014). Pyramidal cells in V1 of African rodents are bigger, more branched and more spiny than those in primates. Front Neuroanat, 8, 4. https://doi.org/10.3389/fnana.2014.00004"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Elston
+other author(s),Manger
+year,2014
+Publication name,Elston_Manger_2014
+DOI (or Alt),10.3389%2Ffnana.2014.00004
+Item name,Elston_Manger_2014_Table1
+Item encoded,10.3389%2Ffnana.2014.00004_Table1
+DOI URL,https://doi.org/10.3389/fnana.2014.00004
+Item full original title,"Table 1 | Data on the size of the brain and V1, and the size, branching complexity, spine density, and total number of spines in the dendritic trees of layer III pyramidal cells in species included in the present investigation."
+"Source format (table, figure, text; legibility notes)","table; born-digital PDF (Frontiers) with clean text layer; footnote letters are separate small words, read from word boxes"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Basal dendritic tree area printed under '(µm²)' but in 10³ µm² (converted). Results text differs for striped mouse tree area (38.55 vs 48.5) and cane-rat spine density (26.4 vs 24.6).
+Progress stage,"Built 2026-12-03: snapshot script, frozen snapshot, R reader, references, context, analysis CSV, public TSV, definitions, README. Item reader run in R by the owner 2026-12-03 (CSV identical). Awaiting: R run of the snapshot script, human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Owner R run 2026-12-03: item reader reproduced the Python-built CSV byte for byte. Snapshot reader tested with exact, truncated and rounded PDF word positions (same snapshot). AI comparison with page renders is not human visual curation."
+Flags possible,Gerbil identity: Methods 'Tatera branstii' / 'bushveld gerbil' vs Table 'Highveld gerbil'. Tree shrew branching and spine density unattributed. Cutia source 2006a vs 2006c. Marmoset V1 341 mm² not in Elston et al. 1999 (204 mm²).
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology
+Taxon,Rhabdomys pumilio; Tatera branstii (as printed); Thryonomys swinderianus; + 8 compiled species (common names as printed)
+Main Trait(s),basal dendritic tree area; peak branching complexity; peak spine density; total spines (V1 layer III)
+Other Trait(s),brain mass; area of V1; n cells
+"Material type (e.g. histological, MRI)",250 µm tangential sections of flattened cortex; intracellular Lucifer yellow injection; DAB immunohistochemistry
+Method,camera lucida drawings; basal dendritic field = polygon joining outermost distal dendritic tips; Sholl circles 25 µm apart; spines per 10 µm along horizontally projecting basal dendrites
+Measure type,cell morphology
+Team,Elston
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),"rows b–j: Elston et al. 2006a; Stephan et al. 1981 (brain mass); Elston et al. 2005c, 2005b, 1999, 2003b; Elston & Rosa 1997, 1998; Elston et al. 2005a, 2005d, 2005e"
+recommendation,Merge only the three primary rodent rows; trace rows b–j to their primary items.
+Human visual check of snapshot,Pending human RA. AI assistant (Copilot) compared the snapshot with page renders on 2026-12-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

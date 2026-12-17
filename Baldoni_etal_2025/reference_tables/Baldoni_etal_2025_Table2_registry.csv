@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Baldoni, C., Reisert, M., Smith, B., Lázaro, J., Zeng, Y., Thomas, W. R., Hertel, M., Dávalos, L. M., Nieland, J., Dechmann, D. K. N., & von Elverfeldt, D. (2025). Programmed seasonal brain shrinkage in the common shrew via water loss without cell death. Current Biology. https://doi.org/10.1016/j.cub.2025.08.015"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Baldoni
+other author(s),etal
+year,2025
+Publication name,Baldoni_etal_2025
+DOI (or Alt),10.1016%2Fj.cub.2025.08.015
+Item name,Baldoni_etal_2025_Table2
+Item encoded,10.1016%2Fj.cub.2025.08.015_Table2
+DOI URL,https://doi.org/10.1016/j.cub.2025.08.015
+Item full original title,Bayesian estimates of seasonal changes in brain diffusion metrics
+"Source format (table, figure, text; legibility notes)",table; exact PDF; manual transcription checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Seven seasonal model effects with estimated errors and credible intervals; not raw diffusion measurements.
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Seasonal brain shrinkage in common shrew
+Taxon,Sorex araneus
+Main Trait(s),Seasonal effects for water fractions and diffusion metrics
+Other Trait(s),
+"Material type (e.g. histological, MRI)",MRI and DTI brain measures
+Method,Bayesian regression
+Measure type,Model effect; estimated error; credible interval
+Team,Baldoni et al.
+Collection,General
+Data role (primary/secondary/both),primary model results
+Source (if secondary),
+recommendation,Retain as seasonal model results; do not merge as raw trait observations.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

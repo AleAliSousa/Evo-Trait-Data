@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Simmen, B., & Hladik, C. M. (1998). Sweet and bitter taste discrimination in primates: Scaling effects across species. Folia Primatologica, 69(3), 129–138. https://doi.org/10.1159/000021575"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Simmen
+other author(s),Hladik
+year,1998
+Publication name,Simmen_Hladik_1998
+DOI (or Alt),10.1159%2F000021575
+Item name,Simmen_Hladik_1998_Table1
+Item encoded,10.1159%2F000021575_Table1
+DOI URL,https://doi.org/10.1159/000021575
+Item full original title,Table1
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Quinine source values are in 0.1 mM. ± describes the published threshold interval; it is not assumed to be SD or SEM. Repeated blank species rows inherit the preceding species only in the reader. Body masses are ancillary secondary data.
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),Body_mass.g; Sucrose_threshold.mM; Fructose_threshold.mM; Quinine_HCl_threshold.mM
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Behavioural taste thresholds; verify protocols in full text
+Measure type,Behavioural gustatory response (retain endpoint and compound)
+Team,Simmen_Hladik_1998
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

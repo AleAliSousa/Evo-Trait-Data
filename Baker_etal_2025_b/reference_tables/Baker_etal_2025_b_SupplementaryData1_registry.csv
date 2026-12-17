@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Baker, J., Barton, R. A., & Venditti, C. (2025). Macroevolutionary brain scaling is a microevolutionary metaphenomenon. Nat Commun, 17(1), 136. https://doi.org/10.1038/s41467-025-66843-0"
+sequence,b
+DOI if different from article or doi Alt,
+Item number,Supplementary Data 1
+1st Author,Baker
+other author(s),etal
+year,2025
+Publication name,Baker_etal_2025_b
+DOI (or Alt),10.1038%2Fs41467-025-66843-0
+Item name,Baker_etal_2025_b_SupplementaryData1
+Item encoded,10.1038%2Fs41467-025-66843-0_SupplementaryData1
+DOI URL,https://doi.org/10.1038/s41467-025-66843-0
+Item full original title,Supplementary Data 1: species-level brain and body mass data
+"Source format (table, figure, text; legibility notes)",table; born-digital journal supplement (publisher XLSX)
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,table
+Progress stage,"Built 2026-11-18 (AI assistant): digital-native build per _skills/build-dataset-item (no snapshot; source file listed in the registry under its original name and read directly by the R script, run and verified against the committed outputs 2026-11-18); analysis CSV, definitions and public TSV in Evo-Trait-Data main; registry fields completed 2026-11-18 via _tools/registry_apply.R"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-16
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),41467_2025_66843_MOESM3_ESM.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Per-row literature sources named in the Source column
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

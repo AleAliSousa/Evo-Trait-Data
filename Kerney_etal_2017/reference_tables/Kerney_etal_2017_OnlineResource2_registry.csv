@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kerney, M., Smaers, J. B., Schoenemann, P. T., & Dunn, J. C. (2017). The coevolution of play and the cortico-cerebellar system in primates. Primates, 58(4), 485–491. https://doi.org/10.1007/s10329-017-0615-x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,OnlineResource2
+1st Author,Kerney
+other author(s),etal
+year,2017
+Publication name,Kerney_etal_2017
+DOI (or Alt),10.1007%2Fs10329-017-0615-x
+Item name,Kerney_etal_2017_OnlineResource2
+Item encoded,10.1007%2Fs10329-017-0615-x_OnlineResource2
+DOI URL,https://doi.org/10.1007/s10329-017-0615-x
+Item full original title,Published play and brain data; original workbook preserved
+"Source format (table, figure, text; legibility notes)",author-supplied
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,Play time is the behavioural measure. Anatomy values retain author workbook units (no conversion asserted here) and repeat Smaers/de Sousa/Frahm sources. Adult-social-play categories repeat Iwaniuk2001; neither anatomy nor ordinal categories enter a second merge.
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,play
+Taxon,Mammalia
+Main Trait(s),Play_time.pct; PFG_volume_as_reported; CortAssG_volume_as_reported; pCereb_volume_as_reported; PFG_plus_pCereb_volume_as_reported; CortAssG_plus_pCereb_volume_as_reported; StriateG_volume_as_reported; mCereb_volume_as_reported; StriateG_plus_mCereb_volume_as_reported; nonStriateG_volume_as_reported; nonCereb_volume_as_reported
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Literature compilation and comparative analysis
+Measure type,Behaviour / morphology (verify item)
+Team,Kerney_etal_2017
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Resolve per-row cited primary studies; see source article
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

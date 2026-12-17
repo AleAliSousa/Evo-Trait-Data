@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hanson, K. L., Lew, C. H., Hrvoj-Mihic, B., Groeniger, K. M., Halgren, E., Bellugi, U., & Semendeferi, K. (2018). Increased glia density in the caudate nucleus in Williams syndrome. Developmental Neurobiology, 78(5), 531-545. https://doi.org/10.1002/dneu.22554"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Hanson
+other author(s),etal
+year,2018
+Publication name,Hanson_etal_2018
+DOI (or Alt),10.1002%2Fdneu.22554
+Item name,Hanson_etal_2018_Table2
+Item encoded,10.1002%2Fdneu.22554_Table2
+DOI URL,https://doi.org/10.1002/dneu.22554
+Item full original title,"Striatal neuron/glia density, glia:neuron ratio, soma area (dC/mC/aP/NA)"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Hanson_etal_2018_Table2_snapshot.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Humans
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",striatal neuron/glia density
+Method,stereology (optical disector)
+Measure type,cell density
+Team,Semendeferi
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Checked snapshot 30102026 MJP
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

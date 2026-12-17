@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Itoh, Y., Esaki, T., Kaneshige, M., Suzuki, H., Cook, M., Sokoloff, L., Cheng, S. Y., & Nunez, J. (2001). Brain glucose utilization in mice with a targeted mutation in the thyroid hormone alpha or beta receptor gene. Proc Natl Acad Sci U S A, 98(17), 9913-9918. https://doi.org/10.1073/pnas.171319498"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 2
+1st Author,Itoh
+other author(s),etal
+year,2001
+Publication name,Itoh_etal_2001
+DOI (or Alt),10.1073%2Fpnas.171319498
+Item name,Itoh_etal_2001_Figure2
+Item encoded,10.1073%2Fpnas.171319498_Figure2
+DOI URL,https://doi.org/10.1073/pnas.171319498
+Item full original title,"Figure 2. Local cerebral glucose utilization (μmol/g per min) in 19 brain regions of young wild-type mice, young TRβPV/PV mice, and young TRαPV/+ mice."
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

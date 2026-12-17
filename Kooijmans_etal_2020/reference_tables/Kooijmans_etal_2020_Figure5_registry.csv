@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kooijmans, R. N., Sierhuis, W., Self, M. W., & Roelfsema, P. R. (2020). A quantitative comparison of inhibitory interneuron size and distribution between mouse and macaque V1, using calcium-binding proteins. Cerebral Cortex Communications, 1(1), tgaa068. https://doi.org/10.1093/texcom/tgaa068"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 5
+1st Author,Kooijmans
+other author(s),etal
+year,2020
+Publication name,Kooijmans_etal_2020
+DOI (or Alt),10.1093%2Ftexcom%2Ftgaa068
+Item name,Kooijmans_etal_2020_Figure5
+Item encoded,10.1093%2Ftexcom%2Ftgaa068_Figure5
+DOI URL,https://doi.org/10.1093/texcom/tgaa068
+Item full original title,"Figure 5. CBP-IR fraction within the cortical layers of mouse (A) and macaque (B) V1. PV:green, CB:red, CR:blue, CB + CR:purple, CB + PV:yellow, CR + PV:cyan, CB + CR + PV:gray. Hatched bars: data for layer 1 was variable across sections."
+"Source format (table, figure, text; legibility notes)",figure; constructed snapshot of 100% stacked bars (6 stack groups x 5 layers) from the native 300-dpi bitmap: segment boundaries at separator-line centres; layer I hatched; thin segments merge with separators
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate C06. Class composition of the CBP-IR cells within each layer (I-VI) for mouse and macaque (2 animals pooled) and per animal; 210 analysis rows (140 segments read, 70 classes without a visible segment)."
+Progress stage,"Built 2026-12-05 (Python mirror; R run 2026-12-05, outputs byte-identical): snapshot script, frozen constructed snapshot, reader, replot script, analysis CSV, public TSV, reference tables (source bitmap, digitisation points, axis calibration, review overlay, provenance), definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-05
+Snashot locked,frozen; digitised
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror. 69/100 table checks pass (0 mismatch, 31 not evaluable): every stack sums to 1 (0.995-1.000); species segments lie between their animals. Text internal check: mouse PV rises with depth, macaque PV highest in IV, mouse CR falls."
+Flags possible,"Macaque, Monkey A and Monkey R have no ticks (scale from panel A / Mouse 1-2 ticks, own baseline); two wide separators may hide a thin segment; text ""CR decreases with depth"" fails for macaque (IV < V < VI); layer I variable (caption)."
+Flags active (skips),
+Topic,interneuron classes (calcium-binding proteins) in V1
+Taxon,Mus musculus (C57BL/6); Macaca mulatta
+Main Trait(s),fraction of the CBP-IR cells of each layer in each of 7 CBP classes
+Other Trait(s),per species and per animal; cumulative bounds
+"Material type (e.g. histological, MRI)","histological (perfusion-fixed brains; 20-um sections; triple immunofluorescence for PV, CB and CR)"
+Method,x10 epifluorescence (pia to white matter); objective threshold-based automatic 2-D cell-body detection (ImageJ); 4 sections per animal; not stereology; values digitised from the published figure (native 300-dpi bitmap)
+Measure type,fraction within layer (stack segment)
+Team,Roelfsema
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Layer I is hatched (variable across sections); the authors draw no proportional conclusions from layer I.
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

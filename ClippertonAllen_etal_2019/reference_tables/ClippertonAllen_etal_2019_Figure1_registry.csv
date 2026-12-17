@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Clipperton-Allen, A. E., Cohen, O. S., Aceti, M., Zucca, A., Levy, J., Ellegood, J., Lerch, J. P., & Page, D. T. (2019). Pten haploinsufficiency disrupts scaling across brain areas during development in mice. Transl Psychiatry, 9(1), 329. https://doi.org/10.1038/s41398-019-0656-6"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 1
+1st Author,ClippertonAllen
+other author(s),etal
+year,2019
+Publication name,ClippertonAllen_etal_2019
+DOI (or Alt),10.1038%2Fs41398-019-0656-6
+Item name,ClippertonAllen_etal_2019_Figure1
+Item encoded,10.1038%2Fs41398-019-0656-6_Figure1
+DOI URL,https://doi.org/10.1038/s41398-019-0656-6
+Item full original title,Absolute brain volume is larger in Pten+/- mice than Pten+/+ controls
+"Source format (table, figure, text; legibility notes)",figure; plotted group means in article
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Panels 1a and 1b plot total brain, total gray matter and total white matter absolute volumes at P7 and P60 for wild-type Pten+/+ controls and Pten+/- mice; panel 1c gives relative GM/WM volume. Mean +/- SEM; P7 n=10 per genotype, P60 n=10 controls and n=9 Pten+/-. Figure 1f shows regional percent differences, while exact regional group means are tabulated in Table S1."
+Progress stage,"Built 2026-11-22: frozen source, R reader, analysis CSV, DOI-coded TSV, definitions and README; builder validation passed; not merged"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (PDF figure/table capture)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Panel a-b group means and SEM are approximate 300 dpi bar/cap digitizations; source uses broken axes; Table S1 gives exact regional means.
+Flags possible,
+Flags active (skips),
+Topic,PTEN haploinsufficiency; developmental brain overgrowth
+Taxon,Mus musculus
+Main Trait(s),total brain; total gray matter; total white matter volume
+Other Trait(s),relative volume; postnatal age; genotype
+"Material type (e.g. histological, MRI)",ex vivo MRI
+Method,MRI atlas segmentation; graphical extraction
+Measure type,absolute volume (verify plotted axis units); mean +/- SEM
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Built; use Table S1 for exact regional group means and Figure 1 only for approximate total brain/GM/WM means.
+Human visual check of snapshot,Pending human RA; AI checked source PDF and replot on 2026-11-22
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

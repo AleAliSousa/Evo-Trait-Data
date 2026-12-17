@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Babushina, Y. S., Zaslavskii, G., & Yurkevich, L. (1991). Air and underwater hearing characteristics of the northern fur seal: audiograms, frequency and differential thresholds. Biophysics, 36(5), 909-913."
+sequence,
+DOI if different from article or doi Alt,Biophysics:36:909-913
+Item number,Figure 3
+1st Author,Babushina
+other author(s),etal
+year,1991
+Publication name,Babushina_etal_1991
+DOI (or Alt),Biophysics%3A36%3A909-913
+Item name,Babushina_etal_1991_Figure3
+Item encoded,Biophysics%3A36%3A909-913_Figure3
+DOI URL,
+Item full original title,Fig. 3. Sensitivity of hearing of the northern fur seal in water (1) and air (2).
+"Source format (table, figure, text; legibility notes)","figure; library scan (300 ppi), legible; filled (water) and open (air) circles distinct"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Registry row added 2026-10-26 (Copilot). Both fur seal curves digitised from the 300-ppi scan of p. 912: water (13 points) and air (11 points), intensity in dB re 1 µW/cm². Replots Figs 1-2: converted with I = p²/ρc, air agrees 11 of 11 within 1 dB and water 11 of 12 within 2 dB; one water point (about 30 kHz) has no Fig. 1 counterpart. Water 17-18 dB more sensitive than air at 5-10 kHz (text: 15-20 dB). See item README and Babushina_etal_1991_Figures1-3_crosscheck.csv."
+Progress stage,"Built 2026-10-30: snapshot, R, CSV, public TSV, definitions, README"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"Values read from a figure (about ±1 dB, ±0.01 decade); intensity scale, not pressure; ρc not stated in the paper"
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Callorhinus ursinus (1 individual)
+Main Trait(s),"audiogram thresholds (water and air, intensity)"
+Other Trait(s),water vs air sensitivity difference
+"Material type (e.g. histological, MRI)",behavioral (instrumental conditioned reflexes)
+Method,instrumental conditioned reflexes; threshold at 75% positive reactions; figure digitised
+Measure type,"threshold (dB re 1 µW/cm²) by frequency (lg f, kHz)"
+Team,Babushina
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Human-check the digitised points; mainly a check on Figs 1-2 (adds the 30-kHz water point)
+Human visual check of snapshot,Pending human RA; AI digitised and checked against the 300-ppi scan on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

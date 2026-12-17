@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., & Heffner, H. E. (1993). Degenerate hearing and sound localization in naked mole rats (Heterocephalus glaber), with an overview of central auditory structures. Journal of Comparative Neurology, 331(3), 418-433. https://doi.org/10.1002/cne.903310311"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 4
+1st Author,Heffner
+other author(s),Heffner
+year,1993
+Publication name,Heffner_Heffner_1993
+DOI (or Alt),10.1002%2Fcne.903310311
+Item name,Heffner_Heffner_1993_Figure4
+Item encoded,10.1002%2Fcne.903310311_Figure4
+DOI URL,https://doi.org/10.1002/cne.903310311
+Item full original title,Figure 4. Sound localization as a function of noise-burst duration at 180 degrees separation; letters indicate individual animals; dashed line is chance
+"Source format (table, figure, text; legibility notes)",figure; publisher PDF scan (printed p. 423); digitised from the page render; letter centres measured by component centroids / grid-crop inspection; axes calibrated on the printed ticks (max residuals 0.004 performance / 3 ms)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate L04 (conditional source request: obtain the article only if the original audiogram or sound-localization measures are needed; the owner's Dec 9, 2026 instruction to carry on building the list treats the condition as met, as for Kojima 1990 and the other Heffner hearing papers). 36 analysis rows: sound-localization performance (Hits - FA*Hits) for a single noise burst at 180 degrees, 9 durations (100-1000 ms) x 4 naked mole rats, ALL primary. All text statements verified against the digitisation: every performance at 700 ms or longer exceeds 0.80; A and C are below the digitised chance line (0.352) at 100/200 ms; B (0.529) and D (0.375, marginal) are above chance at 100 ms. Internal checks 4/4."
+Progress stage,"Built 2026-12-09 (Buddy): frozen manual digitisation snapshot from page images, R reader run on the VM, in-reader checks pass, no warnings; public TSV withheld pending this registration. validate_dataset_item() could not be run for this build (repo clone blocked by a Dec 9, 2026 system security notice; not routed around) - validation to be completed at registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Reading precision 0.02 isolated, 0.03 merged."
+Flags possible,
+Flags active (skips),
+Topic,hearing; sound localization
+Taxon,Heterocephalus glaber
+Main Trait(s),"sound-localization performance by noise-burst duration at 180 degrees, individual animals"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",live animals (behavioural sound-localization test)
+Method,two-choice localization test; performance = Hits - (FA x Hits); digitised from the letter symbols of Fig. 4 with axis calibration
+Measure type,individual-animal performance values digitised from a figure
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"de Magalhães, J. P., Abidi, Z., Dos Santos, G. A., Avelar, R. A., Barardo, D., Chatsirisupachai, K., Clark, P., De-Souza, E. A., Johnson, E. J., Lopes, I., Novoa, G., Senez, L., Talay, A., Thornton, D., & To, P. K. P. (2024). Human Ageing Genomic Resources: updates on key databases in ageing research. Nucleic Acids Res, 52(D1), D900-D908. https://doi.org/10.1093/nar/gkad927"
+sequence,
+DOI if different from article or doi Alt,
+Item number,anage_data.txt
+1st Author,deMagalhães
+other author(s),etal
+year,2024
+Publication name,deMagalhães_etal_2024
+DOI (or Alt),10.1093%2Fnar%2Fgkad927
+Item name,deMagalhães_etal_2024_anagedata.txt
+Item encoded,10.1093%2Fnar%2Fgkad927_anagedata.txt
+DOI URL,https://doi.org/10.1093/nar/gkad927
+Item full original title,AnAge database export (Build 15) -- full species table
+"Source format (table, figure, text; legibility notes)",database export (tab-delimited)
+"Source filetype (pdf, xlsx, csv…)",txt
+N.B.,"Digital-native source; no snapshot needed (untouched download is the frozen copy). Public TSV, README and definitions.csv all built and uploaded 2026-09-24; flag corrected from BUILT (pending validation) to FINISHED 2026-09-25 once the TSV's presence in __Public/comparative-data was confirmed directly (the AUTO_Public_TSV_FileList cache had not yet been refreshed by _tools/file_list.R, so it still showed no match)."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://genomics.senescence.info/species/index.html
+Flags pre-addressed,
+Flags possible,no reference bibliography distributed with export; HAGRID not stable across builds
+Flags active (skips),
+Topic,life history / longevity
+Taxon,"all taxa (1,349 of 4,645 rows are Mammalia)"
+Main Trait(s),maximum longevity; sexual maturity; gestation/incubation; weaning; litter size; growth rate
+Other Trait(s),metabolic rate; body temperature; mortality-rate model parameters (sparse)
+"Material type (e.g. histological, MRI)",
+Method,database compilation from primary literature (per-record reference codes)
+Measure type,time (days/yrs); mass (g); count; rate
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),AnAge's own primary-literature references (per Source_ref / References columns; bibliography not distributed)
+recommendation,General-purpose life-history covariate table; Mammalia subset most relevant to this project
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

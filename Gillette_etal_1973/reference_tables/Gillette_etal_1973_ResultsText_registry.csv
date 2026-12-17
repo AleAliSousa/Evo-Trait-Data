@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gillette, R. G., Brown, R., Herman, P., Vernon, S., & Vernon, J. (1973). The auditory sensitivity of the Lemur. American Journal of Physical Anthropology, 38(2), 365-370. doi:10.1002/ajpa.1330380234 (PMID 4689764)"
+sequence,
+DOI if different from article or doi Alt,10.1002/ajpa.1330380234
+Item number,Results Text
+1st Author,Gillette
+other author(s),etal
+year,1973
+Publication name,Gillette_etal_1973
+DOI (or Alt),10.1002%2Fajpa.1330380234
+Item name,Gillette_etal_1973_ResultsText
+Item encoded,10.1002%2Fajpa.1330380234_ResultsText
+DOI URL,https://doi.org/10.1002/ajpa.1330380234
+Item full original title,Ring-tailed lemur (Lemur catta) 60-dB hearing range (1-32 kHz)
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Registry row added 2026-09-27. MAJOR FLAG: the source PDF's own filename says 'Gillette-2005' but the PDF's title page/running head/citations confirm this is the 1973 paper (confirmed via Sci-Hub/Europe PMC/Wikidata); folder name Gillette_etal_1973 and this row both use the correct 1973 date. User has since renamed the PDF file itself to reflect 1973. TSV upload pending (connector timeout on __Public/comparative-data folder, retry later)."
+Progress stage,BUILT (TSV upload pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

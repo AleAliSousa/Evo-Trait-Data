@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Dunbar, R.I.M., & Bever, J. (1998). Neocortex size predicts group size in carnivores and some insectivores. Ethology 104(8):695-708. https://doi.org/10.1111/j.1439-0310.1998.tb00103.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Dunbar
+other author(s),Bever
+year,1998
+Publication name,Dunbar_Bever_1998
+DOI (or Alt),10.1111%2Fj.1439-0310.1998.tb00103.x
+Item name,Dunbar_Bever_1998_Table1
+Item encoded,10.1111%2Fj.1439-0310.1998.tb00103.x_Table1
+DOI URL,https://doi.org/10.1111/j.1439-0310.1998.tb00103.x
+Item full original title,Neocortex size and group size for carnivores for species with known neocortex volume
+"Source format (table, figure, text; legibility notes)","printed table, text layer scrambled"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Actual neocortex volumes (Rohrs; Kamiya & Pirlot). 15 species. Group size = paper's definition. Cited by Lewitus 2014 ref 72.
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Carnivora
+Main Trait(s),Neocortex volume; group size
+Other Trait(s),Brain volume; neocortex ratio
+"Material type (e.g. histological, MRI)","Brain (neocortex, whole)"
+Method,Literature compilation (Rohrs/Kamiya & Pirlot/Frahm/Stephan; Gittleman group size)
+Measure type,Species mean
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Rohrs 1986a,b; Rohrs et al. 1989; Kamiya & Pirlot 1988a,b; Gittleman 1989a,b"
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

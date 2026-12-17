@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jackson, L. L., Heffner, H. E., & Heffner, R. S. (1997). Audiogram of the fox squirrel (Sciurus niger). Journal of Comparative Psychology, 111(1), 100-104. https://doi.org/10.1037/0735-7036.111.1.100"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Jackson
+other author(s),etal
+year,1997
+Publication name,Jackson_etal_1997
+DOI (or Alt),10.1037%2F0735-7036.111.1.100
+Item name,Jackson_etal_1997_ResultsText
+Item encoded,10.1037%2F0735-7036.111.1.100_ResultsText
+DOI URL,https://doi.org/10.1037/0735-7036.111.1.100
+Item full original title,"Fox squirrel (Sciurus niger) audiogram: low-freq detection point, best sensitivity/frequency, per-animal high-freq limits, 60-dB range"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Registry row added 2026-09-27. Built same day; TSV upload pending (connector timeout, retry later)."
+Progress stage,BUILT (TSV upload pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Humans
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,MRI volumetry (FreeSurfer)
+Measure type,volume
+Team,ERA/Sonuga-Barke
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

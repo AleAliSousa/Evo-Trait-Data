@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Paucituberculata
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Paucituberculata
+Item encoded,10.56021%2F9780801857898_Paucituberculata
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Paucituberculata: order account
+"Source format (table, figure, text; legibility notes)","text (order account, vol. 1, pp. 36-38)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Order item: assembled Dec 14, 2026 under FILING_PLAN.md S2 (per-order filing grain, decided Dec 12, 2026), as amended Dec 14, 2026 (AddON-only filing: this row is added to __ReadMeAddON.xlsx only; no row is removed from __ReadMe.xlsx and no repo file or public TSV is deleted) from the 2 per-genus builds, which remain on disk as the audit layer; no re-extraction from the book. 9 datapoints, all data_role secondary (Nowak 1999 is a secondary compilation). Snapshot: scripted concatenation of the 2 genera's frozen snapshots in printed order, 14 sections, token-identical to the per-genus snapshots (1,080 tokens); the reader regenerates the item CSV byte-identically and its order-level table checks all pass. GroupSize to SocialGroupSize standardisation (DECIDED, S6.3): applied at assembly -- no row is remapped in this order: no build carries a GroupSize or GroupSize_max row, and neither account prints a group-size figure of any form, so no SocialGroupSize row stands after assembly either; the per-genus builds keep their as-built forms in any case. Population-form check: all 9 rows carry the standardised population-form qualifier prefix (POPULATION_FORM_SPEC.md), 0 failures, no retrofit needed in this order; population form wild on all 9 rows (Rule W(ii) throughout -- no species in either account has a domestic or feral form); captivity free-ranging on 3 rows (the two Caenolestes sexed-weight rows under Rule R5, a recorded weight series from a field study of wild populations, Kirsch and Waller 1979; and the Rhyncholestes specimen-weight row, the specimen 'taken' i.e. collected in the wild) and unspecified on 6 rows. ASSEMBLY NOTES: both builds stand in the standard 11-column item layout and the standard (section, locator, section_text) snapshot layout, so no by-name projection or column mapping fired; species keys merged at 14 rows (Caenolestes 10, Rhyncholestes 4), all in the standard four-column format; definitions merged from both genera in the exemplar 10-column format (22 rows, 11 per genus, the rows genus-specific in their Source Notes so no de-duplication overlap arose); no unquoted-comma recovery fired; scope: all 9 rows at genus scope and none at species scope, as built -- every figured statement in both accounts is genus-phrased. No (species, variable, value, unit) tuple is duplicated across genera, and none repeats within a genus. Counts reconcile exactly with the Dec 12, 2026 tally (2 genera, 9 rows), agreeing with FILING_PLAN.md S1; no tally adjustment arises in this order. Printed order is by first page (Caenolestes p. 36, Rhyncholestes p. 37; the accounts stand on pp. 36-38, vol. 1); no same-page sequence arises. OPEN FLAGS carried from the builds: the Rhyncholestes compressed head and body range printed '110-28 mm' standing at NA/NA on both bounds with the obvious expansion (110-128 mm) named in the qualifier but NOT carried (the build's headline call, on the Cerdocyon precedent for a printed range that closes no bound; the deliberate divergence from the Vulpes pallida / Macropus handling, where compressed ranges were carried with expanded bounds, is recorded in the build README for merge alignment -- striking the call changes exactly that one row's bounds); the Rhyncholestes specimen-weight row's captivity token standing free-ranging (a collected wild specimen), with the stricter unspecified reading recorded in the build README for merge; both genera's Tier 4 screening-only checklist provenance (PanTHERIA / MSW3 scaffold rows, 'NOT verified against Nowak 1999'), the items built as printed on the Dusicyon precedent against those rows, the checklist families (Caenolestidae) agreeing with the printed headings so no family discrepancy arises; Lestoros treated inside the Caenolestes account (no separate Lestoros account is printed and no separate Lestoros item is built; the master checklist's Tier 4 Lestoros row, account p. 37, is answered by the Caenolestes item and the annotation is owed at filing); the Caenolestes deliberate absences (no LitterSize row derived from the lactating females' mammae inference, and the Barnett 1991 two-fetus count not extracted -- embryo/fetus counts are not litter size and are not among the target variables); the Caenolestes sexed weights standing at genus scope on the sexed gram forms (AdultBodyMass_male_g 25.0-40.8, AdultBodyMass_female_g 16.5-25.4, Kirsch and Waller 1979), not carried down to any species and not pooled; and the TeatNumber rows in both genera standing on the printed counts of individual mammae (Caenolestes four, Rhyncholestes seven) with no pairs-to-teats conversion (the Vulpes genus handling). SUPERSEDES: nothing -- this order has no live per-genus items (verified live census, FILING_PLAN.md S0/S1, and a column-J census of the AddON base on Dec 14, 2026, both candidate genus names checked), so the item is a pure first registration of the current builds and no SUPERSEDED entry is recorded for it in _SOURCE_DISPOSITION_REGISTER.md. Human visual check: Pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

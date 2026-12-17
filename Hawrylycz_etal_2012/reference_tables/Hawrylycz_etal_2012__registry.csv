@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hawrylycz, M. J., Lein, E. S., Guillozet-Bongaarts, A. L., Shen, E. H., Ng, L., Miller, J. A., van de Lagemaat, L. N., Smith, K. A., Ebbert, A., Riley, Z. L., Abajian, C., Beckmann, C. F., Bernard, A., Bertagnolli, D., Boe, A. F., Cartagena, P. M., Chakravarty, M. M., Chapin, M., Chong, J., … Jones, A. R. (2012). An anatomically comprehensive atlas of the adult human brain transcriptome. Nature, 489, 391–399. https://doi.org/10.1038/nature11405"
+sequence,
+DOI if different from article or doi Alt,
+Item number,
+1st Author,Hawrylycz
+other author(s),etal
+year,2012
+Publication name,Hawrylycz_etal_2012
+DOI (or Alt),10.1038%2Fnature11405
+Item name,Hawrylycz_etal_2012_
+Item encoded,10.1038%2Fnature11405_
+DOI URL,https://doi.org/10.1038/nature11405
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"2026-11-26: Castrillon 2023 Methods dataset 4 cites Hawrylycz 2012 and uses ENIGMA/abagen Glasser AHBA expression; its exact matrix is already held under Castrillon source disposition. Castillo-Morales 2018 uses BioGPS, GEO, BrainSpan and Brawand, not this AHBA atlas. Separate Julich expression matrix exists in the analysis folder; no Evo-M1 derived trait item specified."
+Progress stage,HOLD — upstream AHBA source for Castrillon; separate derived trait item unspecified
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,"Review source and define a data item, or file this paper in source disposition if no build is warranted."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",source provenance

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Chugani, H. T., Phelps, M. E., & Mazziotta, J. C. (1987). Positron emission tomography study of human brain functional development. Annals of Neurology, 22(4), 487–497. https://doi.org/10.1002/ana.410220408"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 2A
+1st Author,Chugani
+other author(s),etal
+year,1987
+Publication name,Chugani_etal_1987
+DOI (or Alt),10.1002%2Fana.410220408
+Item name,Chugani_etal_1987_Figure2A
+Item encoded,10.1002%2Fana.410220408_Figure2A
+DOI URL,https://doi.org/10.1002/ana.410220408
+Item full original title,Figure 2A. Absolute lCMRGlc for cerebral cortical regions by age
+"Source format (table, figure, text; legibility notes)",figure; multi-series scatterplot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Individual observations for all 29 infants and children. Series: frontal, parietal, temporal, and occipital cortex. Adult symbols are means from 7 subjects, with symbol size representing SEM."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Exact subject ages available from Table 1; frontal series identified as Feinberg source
+Flags possible,Symbols overlap; match exact ages carefully and distinguish child points from adult summary symbols
+Flags active (skips),
+Topic,human brain development; cerebral glucose metabolism
+Taxon,Homo sapiens
+Main Trait(s),local cerebral metabolic rate for glucose
+Other Trait(s),"age; frontal, parietal, temporal, occipital cortex"
+"Material type (e.g. histological, MRI)",18F-FDG PET
+Method,individual PET measurements; figure digitisation
+Measure type,µmol/min/100 g by age and cortical region
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use Table 1 ages for X coordinates and digitize only Y values. The frontal-cortex series is the direct primary source for the Feinberg CMR model.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

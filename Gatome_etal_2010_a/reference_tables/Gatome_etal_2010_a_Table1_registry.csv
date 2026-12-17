@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gatome, C. W., Slomianka, L., Mwangi, D. K., Lipp, H.-P., & Amrein, I. (2010). The entorhinal cortex of the Megachiroptera: A comparative study of Wahlberg's epauletted fruit bat and the straw-coloured fruit bat. Brain Structure and Function, 214(4), 375–393. https://doi.org/10.1007/s00429-010-0239-z"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Gatome
+other author(s),etal
+year,2010
+Publication name,Gatome_etal_2010_a
+DOI (or Alt),10.1007%2Fs00429-010-0239-z
+Item name,Gatome_etal_2010_a_Table1
+Item encoded,10.1007%2Fs00429-010-0239-z_Table1
+DOI URL,https://doi.org/10.1007/s00429-010-0239-z
+Item full original title,"Table 1 MEA layer II neuronal phenotypes, profile areas and proportions"
+"Source format (table, figure, text; legibility notes)","table; born-digital text layer (Springer PDF, printed p. 387; µ shows as ""l"" in the text layer); values identical in the ZORA open postprint"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate H03 (proposed item name MEClayerIIproportions replaced by the printed table number). 2 species x 5 phenotypes + printed totals: N measured, mean and SD profile area, proportion. Springer PDF added by the owner 3 Dec 2026."
+Progress stage,"Built 2026-12-03 (Python parity; R run 2026-12-05, outputs byte-identical): manual snapshot, R reader, analysis CSV, checks, public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror. N sums, proportions (N/total) and the N-weighted mean area all match the printed totals."
+Flags possible,Abstract approximations (~38/8/18/6/29%) match the mean of the two species for 4 of 5 types (polygonal stellate 8.9 vs ~8).
+Flags active (skips),
+Topic,entorhinal cortex (MEA layer II)
+Taxon,Eidolon helvum; Epomophorus wahlbergi
+Main Trait(s),MEA layer II neuron-type proportions
+Other Trait(s),neuron profile area by type
+"Material type (e.g. histological, MRI)","histological (Nissl, GMA sections)"
+Method,stereology (optical fractionator disectors) + nucleator; morphological classification
+Measure type,cell proportion; cell profile area
+Team,Amrein/Slomianka
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kooijmans, R. N., Sierhuis, W., Self, M. W., & Roelfsema, P. R. (2020). A quantitative comparison of inhibitory interneuron size and distribution between mouse and macaque V1, using calcium-binding proteins. Cerebral Cortex Communications, 1(1), tgaa068. https://doi.org/10.1093/texcom/tgaa068"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 7
+1st Author,Kooijmans
+other author(s),etal
+year,2020
+Publication name,Kooijmans_etal_2020
+DOI (or Alt),10.1093%2Ftexcom%2Ftgaa068
+Item name,Kooijmans_etal_2020_Figure7
+Item encoded,10.1093%2Ftexcom%2Ftgaa068_Figure7
+DOI URL,https://doi.org/10.1093/texcom/tgaa068
+Item full original title,"Figure 7. Cell size distribution for CBP-IR populations. A. Violin plots of size distributions for cells expressing PV:green, CB:red, CR:blue. B. Violin plots of PV-IR, CB-IR and CR-IR cell size distributions for mouse (unsaturated colors) and macaque (saturated colors). C. Violin plots of size distributions of PV, CB, and CR-IR cells, per layer. Violin surfaces scale with population fraction corresponding to layer, and are normalized per species and CBP: violin surfaces per CBP add to the same area in each species. The horizontal lines indicate averages."
+"Source format (table, figure, text; legibility notes)",figure; constructed snapshot of violin plots (39 violins) from the native 300-dpi bitmap: mean bars and outline tips; one tip not clean (detached piece)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate C06. Mean soma diameter (um) per CBP (A, species pooled), per CBP and species (B) and per CBP, species and layer (C), with the drawn violin extents (plot extents, not data min/max); 39 analysis rows."
+Progress stage,"Built 2026-12-05 (Python mirror; R run 2026-12-05, outputs byte-identical): snapshot script, frozen constructed snapshot, reader, replot script, analysis CSV, public TSV, reference tables (source bitmap, digitisation points, axis calibration, review overlay, provenance), definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-05
+Snashot locked,frozen; digitised
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror. 47/48 table checks pass (0 mismatch, 1 not evaluable): pooled means lie between species means; species means within their layer means. Text soma averages (15.2/13.5/12.8; PV 15.3/14.5; CB 15.3/13.1 um) match."
+Flags possible,"Extents are plot extents of smoothed violins, not data minima/maxima; C CB mouse layer VI upper tip not read (detached piece); violin widths not read; size classes presumably single-labelled (text item)."
+Flags active (skips),
+Topic,interneuron classes (calcium-binding proteins) in V1
+Taxon,Mus musculus (C57BL/6); Macaca mulatta
+Main Trait(s),"soma diameter (um) of PV-, CB- and CR-IR cells (mean)"
+Other Trait(s),violin extents per species and layer
+"Material type (e.g. histological, MRI)","histological (perfusion-fixed brains; 20-um sections; triple immunofluorescence for PV, CB and CR)"
+Method,x10 epifluorescence (pia to white matter); objective threshold-based automatic 2-D cell-body detection (ImageJ); 4 sections per animal; not stereology; values digitised from the published figure (native 300-dpi bitmap)
+Measure type,diameter (um): mean and plot extents
+Team,Roelfsema
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use the means; treat extents only as plot extents.
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

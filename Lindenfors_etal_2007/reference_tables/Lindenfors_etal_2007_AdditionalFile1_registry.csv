@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Lindenfors, P., Nunn, C. L., & Barton, R. A. (2007). Primate brain architecture and selection in relation to sex. BMC Biology, 5, 20. https://doi.org/10.1186/1741-7007-5-20"
+sequence,
+DOI if different from article or doi Alt,
+Item number,AdditionalFile1
+1st Author,Lindenfors
+other author(s),etal
+year,2007
+Publication name,Lindenfors_etal_2007
+DOI (or Alt),10.1186%2F1741-7007-5-20
+Item name,Lindenfors_etal_2007_AdditionalFile1
+Item encoded,10.1186%2F1741-7007-5-20_AdditionalFile1
+DOI URL,https://doi.org/10.1186/1741-7007-5-20
+Item full original title,Species
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Later comparative source; not a recovery of the unpublished group-composition database cataloged on SOURCE_DISPOSITION, which remains unavailable. Shared group-composition values are reconciled in social_mirror_play, not averaged as independent samples."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,social
+Taxon,Mammalia
+Main Trait(s),Body_mass_male.g; Body_mass_female.g; Adult_males.N; Adult_females.N; Brain_Vol.mm3; Pons_Vol.mm3; Medulla_oblongata_Vol.mm3; Cerebellum_Vol.mm3; Mesencephalon_Vol.mm3; Diencephalon_Vol.mm3; Telencephalon_Vol.mm3
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,Lindenfors_etal_2007
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

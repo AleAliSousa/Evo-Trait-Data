@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kazu, R. S., Maldonado, J., Mota, B., Manger, P. R., & Herculano-Houzel, S. (2014). Cellular scaling rules for the brain of Artiodactyla include a highly folded cortex with few neurons. Front Neuroanat, 8, 128. https://doi.org/10.3389/fnana.2014.00128"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Kazu
+other author(s),etal
+year,2014
+Publication name,Kazu_etal_2014
+DOI (or Alt),10.3389%2Ffnana.2014.00128
+Item name,Kazu_etal_2014_Table2
+Item encoded,10.3389%2Ffnana.2014.00128_Table2
+DOI URL,https://doi.org/10.3389/fnana.2014.00128
+Item full original title,"Cortical areas, volumes and folding index for artiodactyls"
+"Source format (table, figure, text; legibility notes)",table; printed in article
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Five artiodactyl species. Prints cortical gray-matter pial area (mm2), gray-matter volume (mm3), subcortical white-matter volume (mm3), and folding index. All values are for one hemisphere only. This is separate from Kazu 2014 Table 1, whose cellular/mass values were superseded by the 2015 corrigendum; corrected Table 1 is already registered as Kazu_etal_2015_TABLE1. No normal/condition groups."
+Progress stage,"Built 2026-11-22: frozen PDF-table snapshot, R script, analysis CSV, DOI-coded TSV, definitions and README; builder validation passed; not merged"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (PDF text capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,2014 Table 1 is superseded by the built 2015 corrigendum; Table 2 retained separately.
+Flags possible,Original 2014 Table 1 is superseded; do not use it for mass/cell data.
+Flags active (skips),
+Topic,comparative cortical structure size; folding
+Taxon,Artiodactyla
+Main Trait(s),cortical gray- and white-matter volume
+Other Trait(s),cortical pial surface area; folding index
+"Material type (e.g. histological, MRI)",postmortem brain tissue
+Method,cortical morphometry
+Measure type,volume (mm3); area (mm2); folding index
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Built separately from the corrected 2015 Table 1; keep the one-hemisphere basis explicit before merging.
+Human visual check of snapshot,Pending human RA; AI checked snapshot against PDF p. 10 on 2026-11-22
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

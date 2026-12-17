@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Barbas, H., & Mesulam, M. M. (1981). Organization of afferent input to subdivisions of area 8 in the rhesus monkey. J Comp Neurol 200:407–431. https://doi.org/10.1002/cne.902000309"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Connectivity
+1st Author,Barbas
+other author(s),Mesulam
+year,1981
+Publication name,Barbas_Mesulam_1981
+DOI (or Alt),10.1002%2Fcne.902000309
+Item name,Barbas_Mesulam_1981_Connectivity
+Item encoded,10.1002%2Fcne.902000309_Connectivity
+DOI URL,https://doi.org/10.1002/cne.902000309
+Item full original title,Cortical connectivity observations
+"Source format (table, figure, text; legibility notes)","Text. Qualitative anatomy in source passages, with supporting tables or section maps where identified"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Ipsilateral afferents to three subdivisions of Walker area 8. Source text on pp. 410, 415, 422–423 gives the injection targets, pooled cell-layer fractions and native anatomical regions. Coarse source classes and pooled layers preclude a separate estimate for each later visual subdivision."
+Progress stage,Source comparison completed at documented scope; see primary records and citation audit
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://sites.northwestern.edu/mesulam/files/2018/08/10-Mesulam-16oiduh.pdf
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Primate cerebral cortex
+Taxon,Macaca mulatta
+Main Trait(s),Interareal anatomical connectivity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Methods, cases and anatomical labels in the source records"
+Measure type,"Directed projection, laminar distribution or evidence of presence"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

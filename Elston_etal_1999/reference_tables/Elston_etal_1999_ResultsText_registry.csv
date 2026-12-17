@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Elston, G. N., Tweedale, R., & Rosa, M. G. (1999). Cellular heterogeneity in cerebral cortex: a study of the morphology of pyramidal neurones in visual areas of the marmoset monkey. J Comp Neurol, 415(1), 33-51. https://doi.org/10.1002/(sici)1096-9861(19991206)415:1<33::aid-cne3>3.0.co;2-m."
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Elston
+other author(s),etal
+year,1999
+Publication name,Elston_etal_1999
+DOI (or Alt),10.1002%2F(sici)1096-9861(19991206)415%3A1%3C33%3A%3Aaid-cne3%3E3.0.co;2-m.
+Item name,Elston_etal_1999_ResultsText
+Item encoded,10.1002%2F(sici)1096-9861(19991206)415%3A1%3C33%3A%3Aaid-cne3%3E3.0.co;2-m._ResultsText
+DOI URL,https://doi.org/10.1002/(sici)1096-9861(19991206)415:1<33::aid-cne3>3.0.co;2-m.
+Item full original title,Values stated in the Methods and Results text
+"Source format (table, figure, text; legibility notes)","text; constructed snapshot of Methods p.34 and Results pp.38–41 (one row per printed value, sentence kept); hand transcription by AI assistant, each value located in the text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Peak Sholl intersections, peak spine densities (with distance from soma) and total spines per 'average' neurone for 9 areas; none of these is in a table."
+Progress stage,"Built 2026-12-03 (Python parity; R NOT RUN): constructed snapshot, R reader, analysis CSV, public TSV, definitions, README. Awaiting: R run, human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,R NOT RUN: snapshot and CSV/TSV written by a Python parity of the R scripts (2026-12-03). AI comparison with page renders is not human visual curation.
+Flags possible,"The printed '2.5-fold' V1–PP difference is 1,806/699 = 2.58 (table check mismatch); ± type not stated."
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology
+Taxon,marmoset monkey (as printed; Callithrix jacchus proposed)
+Main Trait(s),peak spine density (spines per 10 µm); total spines per basal tree; peak branching
+Other Trait(s),"animals (4 adult males, 20–28 months, 320–345 g); cells injected/included"
+"Material type (e.g. histological, MRI)",250 µm tangential sections of flattened cortex; intracellular Lucifer yellow injection; DAB immunohistochemistry
+Method,camera lucida drawings; basal dendritic field = polygon joining outermost distal dendritic tips; Sholl circles 25 µm apart; spines per 10 µm along horizontally projecting basal dendrites
+Measure type,cell morphology
+Team,Elston
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA. AI assistant (Copilot) compared the snapshot with page renders on 2026-12-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

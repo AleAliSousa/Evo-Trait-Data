@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Catania, K. C., Lyon, D. C., Mock, O. B., & Kaas, J. H. (1999). Cortical organization in shrews: Evidence from five species. Journal of Comparative Neurology, 410(1), 55-72. https://doi.org/10.1002/(SICI)1096-9861(19990719)410:1<55::AID-CNE6>3.0.CO;2-2"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Catania
+other author(s),etal
+year,1999
+Publication name,Catania_etal_1999
+DOI (or Alt),10.1002%2F(SICI)1096-9861(19990719)410%3A1%3C55%3A%3AAID-CNE6%3E3.0.CO;2-2
+Item name,Catania_etal_1999_Table1
+Item encoded,10.1002%2F(SICI)1096-9861(19990719)410%3A1%3C55%3A%3AAID-CNE6%3E3.0.CO;2-2_Table1
+DOI URL,https://doi.org/10.1002/(SICI)1096-9861(19990719)410:1<55::AID-CNE6>3.0.CO;2-2
+Item full original title,
+"Source format (table, figure, text; legibility notes)",manually transcribed printed table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Seven hemispheres from three shrew species; absolute areas and percent of total neocortex.
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://doi.org/10.1002/(SICI)1096-9861(19990719)410:1%3C55::AID-CNE6%3E3.0.CO;2-2
+Flags pre-addressed,Species and case IDs verified against table; printed dashes preserved in snapshot.
+Flags possible,Small source-rounding differences in component sums.
+Flags active (skips),
+Topic,cortical surface area; sensory cortex
+Taxon,Sorex cinereus; Blarina brevicauda; Cryptotis parva
+Main Trait(s),total neocortex; S1+S2; A1; V1; body-part representation area (mm² and % neocortex)
+Other Trait(s),case/hemisphere identifiers
+"Material type (e.g. histological, MRI)",histological; flattened cortex
+Method,chemoarchitecture with electrophysiological mapping where available
+Measure type,surface area mm2; percent
+Team,Kaas
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

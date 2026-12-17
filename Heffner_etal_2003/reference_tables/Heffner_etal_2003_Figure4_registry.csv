@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Koay, G., & Heffner, H. E. (2003). Hearing in American leaf-nosed bats. III: Artibeus jamaicensis. Hear Res, 184, 113-22. https://doi.org/10.1016/s0378-5955(03)00233-8"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 4
+1st Author,Heffner
+other author(s),etal
+year,2003
+Publication name,Heffner_etal_2003
+DOI (or Alt),10.1016%2Fs0378-5955(03)00233-8
+Item name,Heffner_etal_2003_Figure4
+Item encoded,10.1016%2Fs0378-5955(03)00233-8_Figure4
+DOI URL,https://doi.org/10.1016/s0378-5955(03)00233-8
+Item full original title,Audiograms for three phyllostomid bats
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Not built -- see Resultstext item (priority 1) for this folder's built data.
+Progress stage,"Built 2026-10-31: snapshot, R, CSV, public TSV, definitions, README (figure digitisation)"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Vertex frequencies as extracted (not snapped to nominal test frequencies); a vertex is not guaranteed to be a tested frequency
+Flags active (skips),
+Topic,sensory hearing
+Taxon,"Phyllostomidae (Artibeus jamaicensis, Phyllostomus hastatus, Carollia perspicillata)"
+Main Trait(s),audiogram thresholds; 60-dB hearing limits
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,conditioned suppression/avoidance
+Measure type,threshold (dB SPL) by frequency (kHz)
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),P. hastatus from Koay 2002; C. perspicillata from Koay 2003
+recommendation,extract if full curve/individuals wanted
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

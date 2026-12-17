@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mayer, A., Baldwin, M. K. L., Cooke, D. F., Lima, B. R., Padberg, J., Lewenfus, G., França, J. G., & Krubitzer, L. (2019). The multiple representations of complex digit movements in primary motor cortex form the building blocks for complex grip types in capuchin monkeys. Journal of Neuroscience, 39(34), 6684–6695. https://doi.org/10.1523/JNEUROSCI.0556-19.2019"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Fig6
+1st Author,Mayer
+other author(s),etal
+year,2019
+Publication name,Mayer_etal_2019
+DOI (or Alt),10.1523%2FJNEUROSCI.0556-19.2019
+Item name,Mayer_etal_2019_Fig6
+Item encoded,10.1523%2FJNEUROSCI.0556-19.2019_Fig6
+DOI URL,https://doi.org/10.1523/JNEUROSCI.0556-19.2019
+Item full original title,Results text: hand/digit representation area within M1; three capuchin cases with printed numbers.
+"Source format (table, figure, text; legibility notes)",Results text
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Three values independently transcribed from article PDF page 8; one left hemisphere per case; hand representation only.
+Progress stage,"Built from PDF Results text (transcription file, R, CSV, README). 2026-11-09: R made self-locating and given the public-TSV step; public TSV written by a Python mirror (R NOT RUN) - rerun Mayer_etal_2019_Fig6.R to confirm."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Mayer_etal_2019_Fig6_pdf_transcription.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Results text confirms cases 15-01, 15-03 and 15-04; paper identifies Sapajus spp. and left hemisphere."
+Flags possible,Case 15-02 excluded: no exact area printed in Results text or a labeled table.
+Flags active (skips),
+Topic,cortical surface area; primary motor cortex
+Taxon,Sapajus spp.
+Main Trait(s),M1 hand/digit representation surface area (mm2)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",ICMS motor maps
+Method,Voronoi tessellation of ICMS sites; Illustrator area measurement
+Measure type,surface area
+Team,Krubitzer / França
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

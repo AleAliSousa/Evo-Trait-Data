@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Walton, E., Bernardoni, F., Batury, V.-L., Bahnsen, K., Larivière, S., Abbate-Daga, G., Andres-Perpiña, S., Bang, L., Bischoff-Grethe, A., Brooks, S. J., Campbell, I. C., Cascino, G., Castro-Fornieles, J., Collantoni, E., D'Agata, F., Dahmen, B., Danner, U. N., Favaro, A., Feusner, J. D., … Ehrlich, S. (2022). Brain Structure in Acutely Underweight and Partially Weight-Restored Individuals With Anorexia Nervosa: A Coordinated Analysis by the ENIGMA Eating Disorders Working Group. Biological Psychiatry, 92, 730–738. https://doi.org/10.1016/j.biopsych.2022.04.022"
+sequence,
+DOI if different from article or doi Alt,
+Item number,ENIGMA_CaseControls_CortThick_wGlo
+1st Author,Walton
+other author(s),etal
+year,2022
+Publication name,Walton_etal_2022
+DOI (or Alt),10.1016%2Fj.biopsych.2022.04.022
+Item name,Walton_etal_2022_ENIGMA_CaseControls_CortThick_wGlo
+Item encoded,10.1016%2Fj.biopsych.2022.04.022_ENIGMA_CaseControls_CortThick_wGlo
+DOI URL,https://doi.org/10.1016/j.biopsych.2022.04.022
+Item full original title,ENIGMA Toolbox anorexia_case-controls_CortThick_wGlo.csv
+"Source format (table, figure, text; legibility notes)",table; born-digital; downloaded without transformation
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,Published adjusted group contrast; no new test or spatial null. Generic d_icv header does not define covariates; metric comes from file name and loader.
+Progress stage,Built and checked; master registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://raw.githubusercontent.com/MICA-MNI/ENIGMA/b08974b55243060cbc1fad12c87048037446e8f7/enigmatoolbox/datasets/summary_statistics/anorexia_case-controls_CortThick_wGlo.csv
+Flags pre-addressed,Size covariates and effect metric explicit; source hashes recorded.
+Flags possible,Not a species-level anatomical measurement; do not pool across contrasts.
+Flags active (skips),
+Topic,Human regional cortical size variation in clinical/genetic conditions
+Taxon,Homo sapiens
+Main Trait(s),Regional cortical surface area; cortical thickness; standardized group contrasts
+Other Trait(s),
+"Material type (e.g. histological, MRI)",T1-weighted MRI
+Method,FreeSurfer; ENIGMA QC; Desikan-Killiany atlas
+Measure type,Standardized effect sizes; group comparisons
+Team,ENIGMA
+Collection,Human cortical size conditions
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Walton, E., et al. (2022). Brain Structure in Acutely Underweight and Partially Weight-Restored Individuals With Anorexia Nervosa: A Coordinated Analysis by the ENIGMA Eating Disorders Working Group. Biological Psychiatry. https://doi.org/10.1016/j.biopsych.2022.04.022"
+recommendation,Use summary contrasts only; exclude from comparative species-volume/cell-count merges.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,Walton_etal_2022
+Series role,regional group contrast
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pellis, S. M., & Iwaniuk, A. N. (2000). Adult–Adult Play in Primates: Comparative Analyses of its Origin, Distribution and Evolution. Ethology, 106(12), 1083-1104. https://doi.org/10.1046/j.1439-0310.2000.00627.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Pellis
+other author(s),Iwaniuk
+year,2000
+Publication name,Pellis_Iwaniuk_2000
+DOI (or Alt),10.1046%2Fj.1439-0310.2000.00627.x
+Item name,Pellis_Iwaniuk_2000_Table1
+Item encoded,10.1046%2Fj.1439-0310.2000.00627.x_Table1
+DOI URL,https://doi.org/10.1046/j.1439-0310.2000.00627.x
+Item full original title,Table 1: Comparative Analysis of Adult Play Fighting
+"Source format (table, figure, text; legibility notes)",table; extracted from the PDF text layer into a frozen snapshot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary publication of the primate adult-adult play scores. Iwaniuk, Nelson & Pellis (2001) Table 4 (Iwaniuk_etal_2001_Table4, already registered) republishes the same scores for 64 of these 71 species - identical on every comparable shared cell (62/62 sexual, 63/63 non-sexual)."
+Progress stage,"BUILT; WIRED LOCALLY (extract script, snapshot, R, CSV, TSV, definitions, README; 5 labels in __merging_supplementary); validation 8/8 2026-10-28; hosted app not published in this batch"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Pellis_Iwaniuk_2000_Table1_snapshot.csv (built by Pellis_Iwaniuk_2000_extract_snapshot.R from the PDF text layer)
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Printed en dash = not scored, kept as NA not 0; the six '2/3' dual cells are split into byproduct and social-assessment readings; Varecia variegata's blank presence cell kept blank; three printed misspellings corrected only in the species key."
+Flags possible,"Ordinal literature ratings of play PREVALENCE only, not complexity or content (the authors say so, p.1088); ratings compiled from the sources in the table footnote, verified by the authors' own observations on ten species."
+Flags active (skips),
+Topic,adult-adult play fighting and social organization
+Taxon,Primates
+Main Trait(s),adult-adult play score in sexual and non-sexual contexts; play presence/absence; strepsirrhine social organization score
+Other Trait(s),
+"Material type (e.g. histological, MRI)",published compilation / behavioural observation
+Method,"literature compilation of play ratings (0-2, ceiling 3 for six strepsirrhines), verified against the authors' 20-50 h observations on ten species"
+Measure type,ordinal score; binary presence
+Team,Pellis/Iwaniuk
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Use as the primary source for the primate play scores; do not count Iwaniuk_etal_2001_Table4 as a second, independent source of the same values."
+Human visual check of snapshot,"Pending human RA; AI compared the two table pages against 200-dpi renders on 2026-10-28 (glyph map, row counts, irregular cells)"
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

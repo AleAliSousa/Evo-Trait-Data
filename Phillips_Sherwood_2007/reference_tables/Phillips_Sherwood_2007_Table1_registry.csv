@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Phillips, K. A., & Sherwood, C. C. (2007). Cerebral petalias and their relationship to handedness in capuchin monkeys (Cebus apella). Neuropsychologia, 45(10), 2398-2401. https://doi.org/10.1016/j.neuropsychologia.2007.02.021"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Phillips
+other author(s),Sherwood
+year,2007
+Publication name,Phillips_Sherwood_2007
+DOI (or Alt),10.1016%2Fj.neuropsychologia.2007.02.021
+Item name,Phillips_Sherwood_2007_Table1
+Item encoded,10.1016%2Fj.neuropsychologia.2007.02.021_Table1
+DOI URL,https://doi.org/10.1016/j.neuropsychologia.2007.02.021
+Item full original title,Table 1. Subject information and asymmetry quotients for all regional petalias (positive values indicate a right-side bias)
+"Source format (table, figure, text; legibility notes)","table (NIH-PA author manuscript PDF held in the repo, not the publisher version; table printed rotated 90 degrees)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Per-individual data for 13 named Hiram College capuchins (7 M, 6 F): sex, age, tube-task MHI and z, dextral group (R/L/A), and cerebral petalia asymmetry quotients (anterior frontal, posterior frontal, parietal, occipital; positive = right-side bias, as printed). Petalia AQs are cerebral-width quotients, not volumes. Values are as in the NIH-PA author manuscript held in the repo (Phillips_Sherwood_2007_a folder); the Phillips_Sherwood_2007_b folder holds a second copy of the SAME manuscript and is not a separate paper -- the other Phillips 2007 paper is the PLoS ONE corpus callosum paper (Phillips_etal_2007). Seven of the 13 animals also appear, coded, in Phillips_Sherwood_2005_Table1 (mapping by exact MHI/z match, probable-grade; see that item). Group means by region appear only in the text and Figure 1 and are not registered."
+Progress stage,"Built 2026-11-23 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot captured programmatically from the NIH-PA author manuscript PDF held in the repo (pdftotext -bbox geometry; the table is printed rotated 90 degrees) and cross-checked against an independent extraction. Not yet wired into any merge."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23 (author manuscript PDF capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"Brain asymmetry (cerebral petalias), handedness"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",MRI
+Method,MRI morphometry (cerebral petalias); coordinated bimanual (tube) task
+Measure type,asymmetry quotient; handedness index
+Team,Phillips
+Collection,"Hiram College capuchin laboratory, Hiram, Ohio"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

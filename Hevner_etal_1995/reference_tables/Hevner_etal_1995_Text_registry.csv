@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hevner, R. F., Liu, S., & Wong-Riley, M. T. (1995). A metabolic map of cytochrome oxidase in the rat brain: histochemical, densitometric and biochemical studies. Neuroscience, 65(2), 313-342. https://doi.org/10.1016/0306-4522(94)00514-6"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,Hevner
+other author(s),etal
+year,1995
+Publication name,Hevner_etal_1995
+DOI (or Alt),10.1016%2F0306-4522(94)00514-6
+Item name,Hevner_etal_1995_Text
+Item encoded,10.1016%2F0306-4522(94)00514-6_Text
+DOI URL,https://doi.org/10.1016/0306-4522(94)00514-6
+Item full original title,"Numeric values printed in the running text: Abstract (p. 313), EXPERIMENTAL PROCEDURES (p. 314), RESULTS (pp. 335-338) and DISCUSSION (pp. 339-341)."
+"Source format (table, figure, text; legibility notes)","Constructed snapshot from printed text (one row per printed value, sentence quoted, page and section cited). Hand transcription (HOWTO method 5) by an AI assistant (Claude) on 2026-11-18; the scanned OCR layer garbles ± and digits, so every number was verified on 300-dpi page renders. 48 rows: whole-brain assays, regional maxima, gray/white ratio statements, r² values, cellular comparisons, sample sizes and cited values (ref numbers kept)."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Expected Item name Hevner_etal_1995_Text; expected Item encoded 10.1016%2F0306-4522(94)00514-6_Text (public TSV to be written by the build once registered). Method parameters (apertures, doses, concentrations, scale bars, P thresholds) deliberately not rows (definitions Method:excluded_numbers). DOI: CrossRef resolves this article to 10.1016/0306-4522(94)00514-6; the PII printed on p. 313 (0306-4522(94)00514-1) returns 404 at CrossRef (checked 2026-11-18); owner to confirm the DOI in the citation before pasting. No laminar quantitative values exist in the paper (cortical layers described ordinally only; see README)."
+Progress stage,"Built 2026-11-18: snapshot script, frozen snapshot, build R, analysis CSV, definitions, README, internal_checks (cross-item vs Figure31/32), registry row (this). validate_dataset_item(): csv / readme / definitions / frozen_source pass; registry_row and public TSV pending this paste. Awaiting: human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks run in the build script: 12 pass, 0 mismatch, 0 not evaluable of 12 (protein %, specific activity = content/protein, turnover number, n sums, restatements). Cross-item check in internal_checks/: 13 pass, 3 mismatch of 16 (text vs digitised bars; mismatches are the figure-side discrepancies noted on the figure rows)."
+Flags possible,"Whole-brain dispersions on p. 335 are S.D. (not S.E.M.). Rows 3, 22, 41, 42, 44, 45, 47 are cited from other papers (refs 30, 3, 10, 7) and flagged secondary. Brain weight 1.69 ± 0.14 g is from biochemistry animals of mixed sex/strain that had received intrarenal diltiazem."
+Flags active (skips),
+Topic,brain energetics; cytochrome oxidase (oxidative metabolic capacity) distribution
+Taxon,"Rattus norvegicus (printed: adult albino rats; male Sprague-Dawley 300-400 g for histochemistry, n = 7; male and female Sprague-Dawley and Munich-Wistar 220-440 g for biochemistry, n = 14)"
+Main Trait(s),"whole-brain cytochrome oxidase activity content (158 mU/mg tissue) and specific activity (1760 mU/mg protein); brain weight (1.69 g, n = 6); regional maxima; gray/white ratio statements; r² of CO vs OD and CO vs 2-DG regressions; perikaryal OD of CA3 and CA1"
+Other Trait(s),protein content of brain (89.9 mg/g); CO turnover number (479 s-1); cited 2-DG gray/white ratio and ranges (Sokoloff 1977); cited cytochrome aa3 content (Brown 1991); cited ATP share for ion pumping
+"Material type (e.g. histological, MRI)",biochemical (spectrophotometric CO assay; BCA protein) and histochemical (CO histochemistry with optical densitometry); values as printed in prose
+Method,see quantity / value_status per row; whole brain n = 6 (mean ± S.D.); regional maxima mean ± S.E.M.; cellular mean ± S.E.M. (n = 5)
+Measure type,"mixed: CO_activity_content.mU_per_mg_tissue, CO_specific_activity.mU_per_mg_protein, OD.au, Mass.mg (brain weight), ratios (fold), r2, counts (see definitions)"
+Team,"Wong-Riley (Medical College of Wisconsin, Cellular Biology and Anatomy)"
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),both
+Source (if secondary),"Rows 3 and 45 cite Sokoloff et al. 1977 (ref 30; see Sokoloff_etal_1977_Table3); rows 41, 47 characterise ref 30 data; row 22 cites Brown, Crompton & Wray 1991 (ref 3); row 42 cites Erecinska & Silver 1989 (ref 10); row 44 cites Darriet, Der & Collins 1986 (ref 7); flagged data_role = secondary per row."
+recommendation,"Register, then run the build to write the public TSV. Use the whole-brain values (rows 16, 19, 20) as the rat whole-brain CO reference; use rows 26, 27, 35, 36 in preference to the digitised bars of the Figure items."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-18 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

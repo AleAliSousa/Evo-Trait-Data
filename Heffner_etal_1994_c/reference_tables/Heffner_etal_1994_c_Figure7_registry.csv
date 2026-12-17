@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Heffner, H. E., Kearns, D., Vogel, J., & Koay, G. (1994). Sound localization in chinchillas. I: Left/right discriminations. Hear Res, 80, 247-57. https://doi.org/10.1016/0378-5955(94)90116-3"
+sequence,c
+DOI if different from article or doi Alt,
+Item number,Figure 7
+1st Author,Heffner
+other author(s),etal
+year,1994
+Publication name,Heffner_etal_1994_c
+DOI (or Alt),10.1016%2F0378-5955(94)90116-3
+Item name,Heffner_etal_1994_c_Figure7
+Item encoded,10.1016%2F0378-5955(94)90116-3_Figure7
+DOI URL,https://doi.org/10.1016/0378-5955(94)90116-3
+Item full original title,Relationship between interaural distance and sound-localization acuity among 29 mammals
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,H corrected to match actual folder Heffner_etal_1994_c (was Heffner_etal_1994). Not built -- see Table1 item (priority 1) for this folder's built data.
+Progress stage,"Built 2026-10-31: snapshot, R, CSV, public TSV, definitions, README (figure digitisation)"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,a/b/c label swap between SensoryData_compiled.csv and reference sheet
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Mammalia (29 spp)
+Main Trait(s),functional interaural distance; sound localization threshold
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral audiometry (compiled review)
+Method,literature compilation
+Measure type,µs; degrees
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Heffner-lab compilation
+recommendation,optional comparative compilation; check overlap with registered Heffner items
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

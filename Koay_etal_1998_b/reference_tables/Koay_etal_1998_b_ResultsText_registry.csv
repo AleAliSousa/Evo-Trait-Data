@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Koay, G., Kearns, D., Heffner, H. E., & Heffner, R. S. (1998). Passive sound-localization ability of the big brown bat (Eptesicus fuscus). Hear Res, 119, 37-48. https://doi.org/10.1016/s0378-5955(98)00037-9"
+sequence,b
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Koay
+other author(s),etal
+year,1998
+Publication name,Koay_etal_1998_b
+DOI (or Alt),10.1016%2Fs0378-5955(98)00037-9
+Item name,Koay_etal_1998_b_ResultsText
+Item encoded,10.1016%2Fs0378-5955(98)00037-9_ResultsText
+DOI URL,https://doi.org/10.1016/s0378-5955(98)00037-9
+Item full original title,"Results text: big brown bat sound-localization threshold, binaural cue use, and width of field of best vision (139 deg)"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"H corrected to match actual folder Koay_etal_1998_b (was Koay_etal_1998, a different already-built paper, DOI 10.1037%2F0735-7036.112.4.371). Built 2026-09-27."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"folder identity: Eptesicus paper, not Rousettus (see paper_citations.csv)"
+Flags active (skips),
+Topic,sensory hearing; sensory vision
+Taxon,Eptesicus fuscus
+Main Trait(s),MAA; binaural cue use; field of best vision width
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,conditioned suppression/avoidance; retinal ganglion-cell isodensity
+Measure type,degrees; categorical
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,extract first — direct source of values already used in SensoryData
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

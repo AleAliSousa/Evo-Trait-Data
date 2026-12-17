@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wei, Y., de Lange, S. C., Scholtens, L. H., Watanabe, K., Ardesch, D. J., Jansen, P. R., Savage, J. E., Li, L., Preuss, T. M., Rilling, J. K., Posthuma, D., & van den Heuvel, M. P. (2019). Genetic mapping and evolutionary analysis of human-expanded cognitive networks. Nature Communications, 10, 4839. https://doi.org/10.1038/s41467-019-12764-8"
+sequence,
+DOI if different from article or doi Alt,
+Item number,DK114
+1st Author,Wei
+other author(s),etal
+year,2019
+Publication name,Wei_etal_2019
+DOI (or Alt),10.1038%2Fs41467-019-12764-8
+Item name,Wei_etal_2019_DK114
+Item encoded,10.1038%2Fs41467-019-12764-8_DK114
+DOI URL,https://doi.org/10.1038/s41467-019-12764-8
+Item full original title,"chimp2humanDK114.csv: Regions, RSN, Expansion"
+"Source format (table, figure, text; legibility notes)",table; deposited digital CSV; 114 cortical parcels
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"Human/chimpanzee ratio, not a single-species trait; 7 resting-state networks; 29 adult chimpanzees and 50 adult humans per Methods"
+Progress stage,Analysis CSV built; owner registry row/public TSV pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,yes; byte-copy comparison with deposited CSV
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.dutchconnectomelab.nl/wordpress/wp-content/uploads/Wei_et_al_2019_NatureComms.zip
+Flags pre-addressed,114 rows and exact decimal strings preserved; source checksum matches manifest after CRLF restoration
+Flags possible,Git converted source CSV CRLF to LF; source archive license is unspecified
+Flags active (skips),Do not treat ratio as human-only or chimpanzee-only observation
+Topic,Cortical expansion
+Taxon,Homo sapiens / Pan troglodytes comparison
+Main Trait(s),Cortical surface-area expansion ratio
+Other Trait(s),DK114 resting-state network assignment
+"Material type (e.g. histological, MRI)",in vivo T1 MRI
+Method,Cross-species cortical surface mapping; DK114 regional summary
+Measure type,region-level expansion value
+Team,Wei et al. 2019
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Retain as between-species regional expansion; verify use in derived Julich mapping separately
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,114 DK cortical parcels
+Series role,region rows
+"role other than data (metadata, internal check, cross-check)",

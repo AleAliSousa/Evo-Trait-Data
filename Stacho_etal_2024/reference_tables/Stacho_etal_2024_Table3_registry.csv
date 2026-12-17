@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Stacho, M., Häusler, A. N., Brandstetter, A., Iannilli, F., Mohlberg, H., Schiffer, C., Smaers, J. B., & Amunts, K. (2024). Phylogenetic reduction of the magnocellular red nucleus in primates and inter-subject variability in humans. Frontiers in Neuroanatomy, 18, 1331305. https://doi.org/10.3389/fnana.2024.1331305"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Stacho
+other author(s),etal
+year,2024
+Publication name,Stacho_etal_2024
+DOI (or Alt),10.3389%2Ffnana.2024.1331305
+Item name,Stacho_etal_2024_Table3
+Item encoded,10.3389%2Ffnana.2024.1331305_Table3
+DOI URL,https://doi.org/10.3389/fnana.2024.1331305
+Item full original title,"Table 3. Mean values of brain and RN volume in the five different groups (Homo, Hominidae, Cercopithecidae, Platyrrhini, and Prosimiae)"
+"Source format (table, figure, text; legibility notes)","table (born-digital full text, PMC; cross-checked against the Frontiers JATS XML)"
+"Source filetype (pdf, xlsx, csv…)",html
+N.B.,"Species means of fresh brain volume (BV, cm3) and of the parvocellular (RNp) and magnocellular (RNm) red nucleus volumes per hemisphere (mm3), shrinkage-corrected, for the specimens of Tables 1 and 2. GUARDED CORRECTION APPLIED (2026-11-23, approved by Michael): the printed Gorilla gorilla and Hylobates lar rows have their five measurement values (BV, RNp R/L, RNm R/L) transposed -- as printed Gorilla carries BV 98.8 cm3 and Hylobates BV 396.8 cm3, both impossible. The transposition is demonstrated cross-paper: Table 2's specimens are YN82-140 (gorilla; BV 362.9 cm3 in MacLeod et al. 2003 Table 2, de Sousa et al. 2010 Table 1 and Bauernfeind et al. 2013 Table 1) and YN81-146 + Disco (gibbons; BV 88.8 and 115.8 cm3, mean 102.3), so as printed both rows are off by a factor of ~3.7-3.9 and exchanged both land within cross-method distance (gibbon 98.8 vs 102.3; gorilla 396.8 vs 362.9). The demonstration is committed in the restricted repo as __stacho2024_cross_paper_check; the within-paper checks (which fixed the correction's exact form: names and n -- Gorilla 1, Hylobates 2 -- are correct as printed and do not move) are in the item folder's internal_checks/. The snapshot stays verbatim and the build script exchanges the five measurement values under a guard that asserts the printed values first. Both publisher renderings (Frontiers XML, PMC) print the same alignment and no erratum is known. Two species names are misprinted ('Saimiri scuireus', 'Daubentonia madagescariensis'); the build uses the correct binomials and records the printed forms."
+Progress stage,"Built 2026-11-23 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot captured from the PMC full text and cross-checked cell-by-cell against the Frontiers JATS XML. Not yet wired into any merge."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23 (PMC full-text capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC10976583/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"Brain volume, red nucleus volume"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry on histological sections (shrinkage-corrected)
+Measure type,volume
+Team,Amunts
+Collection,"Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf (Vogt Collection)"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

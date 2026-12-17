@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Frahm, H. D., Stephan, H., & Stephan, M. (1982). Comparison of brain structure volumes in Insectivora and Primates. I. Neocortex. J Hirnforsch, 23(4), 375-389. https://www.ncbi.nlm.nih.gov/pubmed/7161477"
+sequence,
+DOI if different from article or doi Alt,PMID:7161477
+Item number,Table 2
+1st Author,Frahm
+other author(s),etal
+year,1982
+Publication name,Frahm_etal_1982
+DOI (or Alt),PMID%3A7161477
+Item name,Frahm_etal_1982_Table2
+Item encoded,PMID%3A7161477_Table2
+DOI URL,
+Item full original title,"Table 2. Volumes and percentages of total neocortex, white and grey matters, and laminae 1 and 2-6 in Insectivora, Scandentia, and Primates."
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"Insectivora, Scandentia & Primates"
+Main Trait(s),neocortex volume
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

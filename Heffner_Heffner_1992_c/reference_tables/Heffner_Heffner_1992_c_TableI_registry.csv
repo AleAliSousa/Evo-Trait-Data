@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., & Heffner, H. E. (1992). Hearing and sound localization in blind mole rats (Spalax ehrenbergi). Hearing Research, 62(2), 206–216. https://doi.org/10.1016/0378-5955(92)90188-S"
+sequence,c
+DOI if different from article or doi Alt,
+Item number,TABLE I
+1st Author,Heffner
+other author(s),Heffner
+year,1992
+Publication name,Heffner_Heffner_1992_c
+DOI (or Alt),10.1016%2F0378-5955(92)90188-S
+Item name,Heffner_Heffner_1992_c_TABLEI
+Item encoded,10.1016%2F0378-5955(92)90188-S_TABLEI
+DOI URL,https://doi.org/10.1016/0378-5955(92)90188-S
+Item full original title,TABLE I. Auditory parameters for rodents
+"Source format (table, figure, text; legibility notes)",table (scanned)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"17 rodents grouped as low-frequency, subterranean, high-frequency: low- & high-frequency limit (kHz, 60 dB SPL), best frequency (kHz), lowest threshold (dB). Blind mole rat = present report; others with numbered sources."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,scanned PDF – OCR errors; enter from page image
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Rodentia (17 spp)
+Main Trait(s),low- and high-frequency hearing limit (60 dB SPL); best frequency; lowest threshold
+Other Trait(s),habitat group (subterranean vs surface)
+"Material type (e.g. histological, MRI)",
+Method,behavioural audiograms (compilation)
+Measure type,kHz; dB SPL
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Heffner & Contos (1989); Ryan (1976); Conesa et al. (1991); Heffner & Masterton (1980); and others in footnotes
+recommendation,Extract; priority rodent table.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

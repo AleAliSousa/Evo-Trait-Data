@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"de Sousa, A. A., Sherwood, C. C., Mohlberg, H., Amunts, K., Schleicher, A., MacLeod, C. E., Hof, P. R., Frahm, H., & Zilles, K. (2010). Hominoid visual brain structure volumes and the position of the lunate sulcus. J Hum Evol, 58(4), 281-292. https://doi.org/10.1016/j.jhevol.2009.11.011"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Sup Table 2
+1st Author,deSousa
+other author(s),etal
+year,2010
+Publication name,deSousa_etal_2010
+DOI (or Alt),10.1016%2Fj.jhevol.2009.11.011
+Item name,deSousa_etal_2010_SupTable2
+Item encoded,10.1016%2Fj.jhevol.2009.11.011_SupTable2
+DOI URL,https://doi.org/10.1016/j.jhevol.2009.11.011
+Item full original title,Supplementary Table 2. Primate species mean volumes
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"value-error: Neocortex (Neo. vol.) for 17 strepsirrhine/tarsier spp. mis-copied from Stephan 1981/1988 in published Supp. Table 2 (13/17 exceed brain vol., impossible) — kept in snapshot, corrected to Stephan values in dataset.  ||  species-name-error: 7 binomials misspelt in published table — kept in snapshot, corrected in dataset (see correction column)."
+Flags possible,units labelled 'g' in source but values are cm3
+Flags active (skips),value error (transcription) + species-name errors
+Topic,
+Taxon,Primates (+ Insectivora)
+Main Trait(s),"brain, neocortex, V1 (area striata), LGN mean volumes"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,"Stephan, Zilles"
+Collection,"Stephan, Zilles, AFIP, Sherwood, Hof — the Stephan and Zilles material is held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Online supplementary Table 2 (file 1-s2.0-S0047248410000023-mmc2.doc). Snapshot reproduces the published table verbatim incl. the error; cleaned CSV corrects it. See deSousa_etal_2010.ReadMe.md.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

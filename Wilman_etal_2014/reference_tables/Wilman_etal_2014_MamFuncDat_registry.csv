@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wilman, H., Belmaker, J., Simpson, J., de la Rosa, C., Rivadeneira, M. M., & Jetz, W. (2014). EltonTraits 1.0: Species‐level foraging attributes of the world's birds and mammals. Ecology, 95(7), 2027-2027. https://doi.org/10.1890/13-1917.1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,MamFuncDat
+1st Author,Wilman
+other author(s),etal
+year,2014
+Publication name,Wilman_etal_2014
+DOI (or Alt),10.1890%2F13-1917.1
+Item name,Wilman_etal_2014_MamFuncDat
+Item encoded,10.1890%2F13-1917.1_MamFuncDat
+DOI URL,https://doi.org/10.1890/13-1917.1
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),diet & body mass (functional traits)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,"ecological traits (diet, body mass)"
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

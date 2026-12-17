@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Patzke, N., Spocter, M. A., Karlsson, K. Æ., Bertelsen, M. F., Haagensen, M., Chawana, R., Streicher, S., Kaswera, C., Gilissen, E., Alagaili, A. N., Mohammed, O. B., Reep, R. L., Bennett, N. C., Siegel, J. M., Ihunwo, A. O., & Manger, P. R. (2015). In contrast to many other mammals, cetaceans have relatively small hippocampi that appear to lack adult neurogenesis. Brain Structure and Function, 220, 361–383. https://doi.org/10.1007/s00429-013-0660-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table2
+1st Author,Patzke
+other author(s),etal
+year,2015
+Publication name,Patzke_etal_2015
+DOI (or Alt),10.1007%2Fs00429-013-0660-1
+Item name,Patzke_etal_2015_Table2
+Item encoded,10.1007%2Fs00429-013-0660-1_Table2
+DOI URL,https://doi.org/10.1007/s00429-013-0660-1
+Item full original title,Table 2. Adult hippocampal neurogenesis evidence and techniques
+"Source format (table, figure, text; legibility notes)",table; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"See item README for sample overlap, provenance, units and interpretation."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Assay-specific qualitative outcomes; not neuron counts
+Topic,Adult hippocampal neurogenesis
+Taxon,Mammalia
+Main Trait(s),Adult hippocampal neurogenesis
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Immunohistochemistry and literature evidence
+Measure type,
+Team,Manger
+Collection,Manger
+Data role (primary/secondary/both),both
+Source (if secondary),"24 numbered source keys, excluding current-study key 2"
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared PDF table on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

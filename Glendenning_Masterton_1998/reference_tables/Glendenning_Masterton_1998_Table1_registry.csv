@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Glendenning, K. K., & Masterton, R. B. (1998). Comparative morphometry of mammalian central auditory systems: Variation in nuclei and form of the ascending system. Brain, Behavior and Evolution, 51(2), 59–89. https://doi.org/10.1159/000006530"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Glendenning
+other author(s),Masterton
+year,1998
+Publication name,Glendenning_Masterton_1998
+DOI (or Alt),10.1159%2F000006530
+Item name,Glendenning_Masterton_1998_Table1
+Item encoded,10.1159%2F000006530_Table1
+DOI URL,https://doi.org/10.1159/000006530
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table (born-digital); text-layer extraction by coordinates (rotated table)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"53 spp, one specimen each; 10 nuclear volumes (mm3, mean of L and R sides), body g, brain g; Total. 4 rows fail sum-vs-Total check (Chinchilla row duplicates Guinea pig; errata proposed). 2 body weights are Nowak 1991 estimates. Registry row new 2026-10-28; Item encoded derived = 10.1159%2F000006530_Table1. Suggested col M title: ""Table 1. In vitro volumes (in mm3) of 10 largest nuclei (between vertical lines) in ascending auditory system of 53 mammals, with body and brain weights (in gms.) and total of the 10 nuclear volumes (‘total’)""."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-28; registry paste pending"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"printed volumes unilateral (L/R mean); Rattus rattus printed for ""Rat, albino""; Chinchilla/Mink brain blank"
+Flags active (skips),
+Topic,neuroanatomy; auditory system
+Taxon,Mammalia (53 spp; 20 marsupials)
+Main Trait(s),"volume of 10 auditory nuclei (AVCN, PVCN, DCN, MTB, LSO, MSO, VLL, DLL, IC, MG)"
+Other Trait(s),body mass; brain mass
+"Material type (e.g. histological, MRI)","histological (Nissl; celloidin, paraffin, frozen)"
+Method,"planimetry of serial sections (V = d·ΣA), L/R averaged"
+Measure type,mm3; g
+Team,Glendenning/Masterton
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),Body weights in parentheses: Nowak [1991]; bat body/brain: D. Wong
+recommendation,"Use volumes (exclude Chinchilla nuclei; check Mouse, spiny and Opossum, didelphis)"
+Human visual check of snapshot,Pending human RA; AI compared extracted snapshot with page renders on 2026-10-28
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

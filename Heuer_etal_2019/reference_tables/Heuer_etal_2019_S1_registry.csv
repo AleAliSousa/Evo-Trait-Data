@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heuer, K., Gulban, O. F., Bazin, P. L., Osoianu, A., Valabregue, R., Santin, M., Herbin, M., & Toro, R. (2019). Evolution of neocortical folding: A phylogenetic comparative analysis of MRI from 34 primate species. Cortex, 118, 275-291. https://doi.org/10.1016/j.cortex.2019.04.011"
+sequence,
+DOI if different from article or doi Alt,
+Item number,S1
+1st Author,Heuer
+other author(s),etal
+year,2019
+Publication name,Heuer_etal_2019
+DOI (or Alt),10.1016%2Fj.cortex.2019.04.011
+Item name,Heuer_etal_2019_S1
+Item encoded,10.1016%2Fj.cortex.2019.04.011_S1
+DOI URL,https://doi.org/10.1016/j.cortex.2019.04.011
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),"none - digital-native (S1_QCtable_mmc1.tsv, unpacked from mmc1.zip)"
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),MRI scan quality and provenance (66 specimens) - no folding value
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,metadata (MRI scan QC)
+Team,Heuer/Toro
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,"Supplementary QC table. Carries 66 scanned specimens against the 65 analysed - the extra one is a red howler monkey absent from Table 1. The two 'Gorilla' rows are two species (BC = G. beringei, NCBR = G. gorilla) and stay unresolved. Folding metrics are on Zenodo doi:10.5281/zenodo.2538751, not in this repo."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)","metadata, internal check"

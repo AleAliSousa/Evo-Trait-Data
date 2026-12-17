@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Dos Santos, S. E., Medeiros, M., Porfirio, J., Tavares, W., Pessoa, L., Grinberg, L., Leite, R. E. P., Ferretti-Rebustini, R. E. L., Suemoto, C. K., Filho, W. J., Noctor, S. C., Sherwood, C. C., Kaas, J. H., Manger, P. R., & Herculano-Houzel, S. (2020). Similar Microglial Cell Densities across Brain Structures and Mammalian Species: Implications for Brain Tissue Function. J Neurosci, 40(24), 4622-4643. https://doi.org/10.1523/JNEUROSCI.2339-19.2020"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,DosSantos
+other author(s),etal
+year,2020
+Publication name,DosSantos_etal_2020
+DOI (or Alt),10.1523%2FJNEUROSCI.2339-19.2020
+Item name,DosSantos_etal_2020_Table1
+Item encoded,10.1523%2FJNEUROSCI.2339-19.2020_Table1
+DOI URL,https://doi.org/10.1523/JNEUROSCI.2339-19.2020
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,value-error: published Table 1 (main PDF) has transcription typos in several cell counts (some impossible — neurons or microglia > total cells; e.g. Tragelaphus strepsiceros whole-brain cells ~1000x too small). Superseded by the authors' unpublished data. Verify: DosSantos_etal_2020_Table1_check.R + DosSantos_etal_2020_comparison_summary.md.
+Flags possible,
+Flags active (skips),EXCLUDED from merged cellcounts (cell-count typos); DosSantos_etal_2020_unpublished used instead (commented out in cellcounts_compiled.R).
+Topic,microglia
+Taxon,Mammals
+Main Trait(s),"Cell numbers, region size"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count (microglia)
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

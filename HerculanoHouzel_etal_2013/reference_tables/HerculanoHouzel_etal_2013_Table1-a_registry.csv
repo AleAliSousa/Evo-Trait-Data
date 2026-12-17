@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Herculano-Houzel, S., Watson, C., & Paxinos, G. (2013). Distribution of neurons in functional areas of the mouse cerebral cortex reveals quantitatively different cortical zones. Front Neuroanat, 7, 35. https://doi.org/10.3389/fnana.2013.00035"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1-a
+1st Author,HerculanoHouzel
+other author(s),etal
+year,2013
+Publication name,HerculanoHouzel_etal_2013
+DOI (or Alt),10.3389%2Ffnana.2013.00035
+Item name,HerculanoHouzel_etal_2013_Table1-a
+Item encoded,10.3389%2Ffnana.2013.00035_Table1-a
+DOI URL,https://doi.org/10.3389/fnana.2013.00035
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),cell numbers
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

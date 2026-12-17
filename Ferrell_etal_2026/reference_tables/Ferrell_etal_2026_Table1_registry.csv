@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ferrell, A., Busch, S. E., Hillegas, M., Sherwood, C. C., & Hansel, C. (2026). Cerebellar Purkinje cells change dendritic architecture during primate evolution. bioRxiv (preprint, not peer reviewed; posted 8 June 2026). https://doi.org/10.64898/2026.06.07.728033"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Ferrell
+other author(s),etal
+year,2026
+Publication name,Ferrell_etal_2026
+DOI (or Alt),10.64898%2F2026.06.07.728033
+Item name,Ferrell_etal_2026_Table1
+Item encoded,10.64898%2F2026.06.07.728033_Table1
+DOI URL,https://doi.org/10.64898/2026.06.07.728033
+Item full original title,Table 1: Attributes of the specimens used in this study
+"Source format (table, figure, text; legibility notes)","Table on PDF p. 15 of a born-digital preprint; hand-transcribed, checked cell by cell against a 130-dpi page render."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"25 rows, one per primate specimen. The main text (p. 4) and Methods (p. 20) call the same table ""Table S1""; the printed caption on p. 15 says ""Table 1"", which is what Item number records."
+Progress stage,"Built (assistant); snapshot, R, CSV and definitions on disk. Public TSV pending this registry row. No human visual sign-off."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Printed-count discrepancies reported, not corrected: text p. 4 says 26 individuals across 11 species, the table prints 25 rows and 13 binomials; Results give platyrrhine n=3, the table gives 4. ""Nomascus leurogenys"" is printed for N. leucogenys and kept as printed (keyed as a spelling variant). Blanks kept as printed: Rearing blank in 16 rows."
+Flags possible,"Preprint, not peer reviewed. Values may change at publication."
+Flags active (skips),
+Topic,specimen metadata; cerebellum
+Taxon,"Primates, 13 binomials / 25 specimens (12 non-human + Homo sapiens; Pongo pygmaeus and P. abelii kept separate)"
+Main Trait(s),specimen age (years); sex; rearing history
+Other Trait(s),species; common name
+"Material type (e.g. histological, MRI)",histological (fixed brain tissue)
+Method,specimen table accompanying Purkinje-cell morphology measurements
+Measure type,years; categorical
+Team,Sherwood/Hansel
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Specimen metadata only - the Purkinje-cell morphology results are plotted at cell or clade level and were not built (no numeric table or deposited dataset in the preprint). Species brain and body masses used for the allometry were compiled from refs 104-110 and are not tabulated.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

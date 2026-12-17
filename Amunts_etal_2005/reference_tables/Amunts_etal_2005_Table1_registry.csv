@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Amunts, K., Kedo, O., Kindler, M., Pieperhoff, P., Mohlberg, H., Shah, N. J., Habel, U., Schneider, F., & Zilles, K. (2005). Cytoarchitectonic mapping of the human amygdala, hippocampal region and entorhinal cortex: intersubject variability and probability maps. Anatomy and Embryology, 210(5–6), 343–352. https://doi.org/10.1007/s00429-005-0025-5"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Amunts
+other author(s),etal
+year,2005
+Publication name,Amunts_etal_2005
+DOI (or Alt),10.1007%2Fs00429-005-0025-5
+Item name,Amunts_etal_2005_Table1
+Item encoded,10.1007%2Fs00429-005-0025-5_Table1
+DOI URL,https://doi.org/10.1007/s00429-005-0025-5
+Item full original title,"Table 1. Volumes (in mm3, means with standard deviation, N=10)"
+"Source format (table, figure, text; legibility notes)",Table 1; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"10 adults (5 female, 5 male); retain Table 1 over inconsistent prose. Bilateral SD cannot be recovered without covariance."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-25"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Regional brain volumes
+Taxon,Homo sapiens
+Main Trait(s),"Amygdala, hippocampus and subregions, entorhinal cortex"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Human postmortem histology
+Method,Cytoarchitectonic planimetry with individual shrinkage correction
+Measure type,Volume mm3; mean and SD; left/right and derived bilateral means
+Team,Zilles
+Collection,"Zilles Collection and Amunts Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI checked against PDF page 346 on 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -24,7 +24,7 @@ Consequences of the rule, and why it is worth keeping:
 | Script | Reports on |
 |---|---|
 | `check_item_name_resolution.R` | every item name a merge asks for resolves to a TSV that exists; orphaned TSVs; rows added without running `_tools/file_list.R` |
-| `registry_snapshot.R` | writes a plain-text copy of `__ReadMe.xlsx` Sheet1 and names any row that has vanished since the last run. Cell line breaks are normalised to LF; the few cells listed in `registry_snapshot_overrides.csv` are replaced while the workbook still holds the stale text they name (step 50) |
+| `registry_snapshot.R` | writes a plain-text copy of `__ReadMe.xlsx` Sheet1 and names any row that has vanished since the last run. Cell line breaks are normalised to LF; the few cells listed in `registry_snapshot_overrides.csv` are replaced while the workbook still holds the stale text they name (step 50). Since step 52 the committed `registry_snapshot.csv` is written by `_tools/registry/assemble_registry.py` from the registry records; this script is left in place |
 | `find_csv_tsv_creators.R` | which script creates each CSV/TSV, and which data files have no creator. **Run by hand, output not committed** (about 18 minutes on one core; the sweep skips it) |
 | `find_orphan_R_scripts.R` | scripts with no data input or output, and the script-to-data-file map. **Run by hand, output not committed** (it had not finished after 65 minutes on one core; the sweep skips it) |
 | `check_compiled_current.R` | `__compiled/compiled_long.csv.gz`, the one table both apps read, is what the merges and keys produce today: rebuilds it into a temporary folder and fails if the committed file differs |
@@ -43,7 +43,9 @@ Committed outputs worth knowing about:
 
 - `registry_snapshot.csv` — Sheet1 as text, sorted by Item name. This is the
   point of the whole exercise: `__ReadMe.xlsx` is binary, so a lost row shows up
-  in git as "file changed". Here it shows up as a deleted line. Commit it.
+  in git as "file changed". Here it shows up as a deleted line. Since step 52 it is a generated view written
+  by `_tools/registry/assemble_registry.py`: never edit it by hand, and never commit it from a session that adds
+  an item (the owner's build on `main` commits it; `_tools/registry/README.md`).
 - `registry_snapshot_changes.csv` — what moved on the last run. Every run
   overwrites it, so a second run in a row shows nothing: read it before running
   the script again.

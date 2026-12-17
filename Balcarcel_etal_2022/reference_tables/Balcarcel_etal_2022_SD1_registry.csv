@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Balcarcel, A. M., Geiger, M., Clauss, M., & Sánchez-Villagra, M. R. (2022). The mammalian brain under domestication: Discovering patterns after a century of old and new analyses. J Exp Zool B, 338, 460-483. https://doi.org/10.1002/jez.b.23105"
+sequence,
+DOI if different from article or doi Alt,
+Item number,SD1
+1st Author,Balcarcel
+other author(s),etal
+year,2022
+Publication name,Balcarcel_etal_2022
+DOI (or Alt),10.1002%2Fjez.b.23105
+Item name,Balcarcel_etal_2022_SD1
+Item encoded,10.1002%2Fjez.b.23105_SD1
+DOI URL,https://doi.org/10.1002/jez.b.23105
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table; born-digital journal supplement (publisher XLSX)
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,
+Progress stage,"Built 2026-11-18 (AI assistant): digital-native build per _skills/build-dataset-item (no snapshot; source file listed in the registry under its original name and read directly by the R script, run and verified 2026-11-18); analysis CSV, definitions and public TSV in Evo-Trait-Data main; registry row added 2026-11-18 via _tools/registry_apply.R"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),jezb23105-sup-0001-sd1_data_for_cams_pigs_goats.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"Artiodactyla: Camelidae (Lama, Vicugna), Suidae (Sus), Capridae (Capra)"
+Main Trait(s),Endocranial volume estimate (log10); braincase and skull measurements
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,individual measurement (specimen-level)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

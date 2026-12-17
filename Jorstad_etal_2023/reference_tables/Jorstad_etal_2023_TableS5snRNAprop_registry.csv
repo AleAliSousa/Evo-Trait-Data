@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jorstad, N. L., Close, J., Johansen, N., Yanny, A. M., Barkan, E. R., Travaglini, K. J., Bertagnolli, D., Campos, J., Casper, T., Crichton, K., Dee, N., Ding, S.-L., Gelfand, E., Goldy, J., Hirschstein, D., Kiick, K., Kroll, M., Kunst, M., Lathia, K.,…Lein, E. S. (2023). Transcriptomic cytoarchitecture reveals principles of human neocortex organization. Science, 382(6667), eadf6812. https://doi.org/10.1126/science.adf6812"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table_S5 snRNA_prop
+1st Author,Jorstad
+other author(s),etal
+year,2023
+Publication name,Jorstad_etal_2023
+DOI (or Alt),10.1126%2Fscience.adf6812
+Item name,Jorstad_etal_2023_TableS5snRNAprop
+Item encoded,10.1126%2Fscience.adf6812_TableS5snRNAprop
+DOI URL,https://doi.org/10.1126/science.adf6812
+Item full original title,Table S5 sheet 2: snRNA-seq subclass counts and proportions
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),digital-native unchanged source
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,No estimation; precision preserved; snapshot frozen
+Flags possible,Review metric denominators and layer label semantics
+Flags active (skips),Not cross-species species-level trait data
+Topic,
+Taxon,Primates
+Main Trait(s),cellular composition
+Other Trait(s),cell subclass definitions; subclass counts/proportions; E:I ratio
+"Material type (e.g. histological, MRI)",
+Method,snRNA-seq or MERFISH
+Measure type,metadata/count/proportion/ratio
+Team,Allen Institute
+Collection,
+Data role (primary/secondary/both),primary counts plus derived within-area subclass proportions
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

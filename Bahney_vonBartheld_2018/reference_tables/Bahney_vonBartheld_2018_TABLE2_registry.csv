@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bahney, J., & von Bartheld, C. S. (2018). The cellular composition and glia–neuron ratio in the spinal cord of a human and a nonhuman primate: Comparison with other species and brain regions. Anatomical Record, 301(4), 697–710. https://doi.org/10.1002/ar.23728"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 2
+1st Author,Bahney
+other author(s),von Bartheld
+year,2018
+Publication name,Bahney_vonBartheld_2018
+DOI (or Alt),10.1002%2Far.23728
+Item name,Bahney_vonBartheld_2018_TABLE2
+Item encoded,10.1002%2Far.23728_TABLE2
+DOI URL,https://doi.org/10.1002/ar.23728
+Item full original title,TABLE 2. Estimates of cell numbers and ratios in the human spinal cord
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"CORRECTED col A: live row prints DOI …/ar.23729 (autofill increment); article DOI is 10.1002/ar.23728. 8 rows: method x segment; n = 3 humans. Table checks: IF segment sum 1663.7 vs printed Total 1,660; stereology % sums 100.8 (cervical) and 100.4 (total) - kept as printed. Results text GNRs 7.25/5.33/6.94 match the IF nNNR column, not the stereology GNR column."
+Progress stage,"Built 2026-10-28 (snapshot, R build run clean in evom1-r, CSV, public TSV, definitions, README); owner registry update + visual check pending"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); built 2026-10-28; printed species names kept + harmonised via _keys/General/species_key.csv
+Flags possible,
+Flags active (skips),
+Topic,spinal cord
+Taxon,Human
+Main Trait(s),"spinal cord: neurons, glia, endothelial cells by segment; glia–neuron ratio"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator & stereology
+Measure type,cell count; glia–neuron ratio
+Team,von Bartheld
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending owner/RA visual check; AI-assistant transcription verified against page renders 2026-10-28
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

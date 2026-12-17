@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Andersen, K. B., Hansen, A. K., Knudsen, K., Schacht, A. C., Damholdt, M. F., Brooks, D. J., & Borghammer, P. (2022). Healthy brain aging assessed with [18F]FDG and [11C]UCB-J PET. Nuclear Medicine and Biology, 112-113, 52-58. https://doi.org/10.1016/j.nucmedbio.2022.06.007"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S2
+1st Author,Andersen
+other author(s),etal
+year,2022
+Publication name,Andersen_etal_2022
+DOI (or Alt),10.1016%2Fj.nucmedbio.2022.06.007
+Item name,Andersen_etal_2022_TableS2
+Item encoded,10.1016%2Fj.nucmedbio.2022.06.007_TableS2
+DOI URL,https://doi.org/10.1016/j.nucmedbio.2022.06.007
+Item full original title,Table (S)2. Region of interest analysis of [11C]UCB-J SUVR-1 and [18F]FDG SUVR values for young versus old HC
+"Source format (table, figure, text; legibility notes)","table (journal-supplied supplement; born-digital Word docx, parts A and B); read by script from word/document.xml"
+"Source filetype (pdf, xlsx, csv…)",docx
+N.B.,"P-values only (old vs young HC, two-sample t test; A uncorrected, B Bonferroni). Item number 'Table S2' (supplement prints 'Table (S)2'; article cites 'Table S2'). Frozen source = copy-rename of 1-s2.0-S0969805122020662-mmc1.docx. Built 2026-11-11 (AI assistant Claude). Table checks B = min(1, 14 x A): 56/56 pass."
+Progress stage,"Built 2026-11-11 (snapshot, build R, CSV, definitions, README); public TSV pending registration"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11 (copy-rename of download)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",docx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Healthy aging comparison; group values shown only as box plots (Fig. 1B/D), not tabulated"
+Flags possible,P-values only; Bonferroni factor 14 inferred (reproduces every printed B); HIP/Amg/SN labels undefined in paper
+Flags active (skips),
+Topic,age effects on regional glucose uptake and synaptic density in healthy humans
+Taxon,Humans
+Main Trait(s),"the synaptic marker Synaptic Vesicle glycoprotein 2A (SV2A); regional [18F]FDG uptake (glucose metabolism, relative)"
+Other Trait(s),"old vs young P, with/without PVC"
+"Material type (e.g. histological, MRI)",in vivo PET ([11C]UCB-J HRRT; [18F]FDG PET/CT)
+Method,"[11C]UCB-J SUVR-1 and [18F]FDG SUVR, centrum semiovale reference; GTM PVC; two-sample t tests"
+Measure type,statistical test results (P) for synaptic density (SV2A) and glucose uptake
+Team,Aarhus University Hospital (Borghammer)
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use to flag which regions show age effects; not a source of regional values
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

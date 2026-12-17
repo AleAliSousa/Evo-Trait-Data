@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Beecher, M. D. (1974). Hearing in the owl monkey (Aotus trivirgatus): I. Auditory sensitivity. Journal of Comparative and Physiological Psychology, 86(5), 898-901. https://doi.org/10.1037/h0036416"
+sequence,
+DOI if different from article or doi Alt,
+Item number,audiogram
+1st Author,Beecher
+other author(s),
+year,1974
+Publication name,Beecher__1974
+DOI (or Alt),10.1037%2Fh0036416
+Item name,Beecher__1974_audiogram
+Item encoded,10.1037%2Fh0036416_audiogram
+DOI URL,https://doi.org/10.1037/h0036416
+Item full original title,Figure 1. Audibility functions for each S.
+"Source format (table, figure, text; legibility notes)","Figure; APA scanned PDF, 4 pp.; Fig. 1, printed p. 899 (PDF p. 2). The paper's only table (Table 1, printed p. 900) is a summary-characteristics table, built as the separate item Beecher__1974_Table1. Digitised from the rendered page image at 300 dpi (marker centres confirmed at 600 dpi); axis calibrations in reference_tables/Beecher__1974_audiogram_calibration.csv; digitised points circled in reference_tables/Beecher__1974_audiogram_digitisation_check.png."
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Sheet condition L05 met under the owner's Dec 9, 2026 build-then-register instruction (Kojima L06 precedent): the full curve is held nowhere - the only Aotus hearing value in the compiled dataset is Koay et al. 1998 Fig. 6's high-frequency limit at 60 dB SPL (50.5 kHz, digitised there and sourced to 'Beecher, 1974a'), which does NOT match this paper's own curve (60 dB crossing at about 44.5 kHz; Table 1 gives the 70 dB cutoff as 46 kHz); flagged, not resolved here. All 28 rows primary (2 subjects x 14 frequencies). The figure prints no legend: the series are identified only by symbol (filled / open circles) and the subjects are unnamed males. At 0.5 kHz a single shared marker is plotted for both subjects. The 44 and 45 kHz pairs are plotted about 17-20 px right of their axis positions (drafting displacement); frequencies assigned from the caption's tested-frequency list. Figure 2 (average curves, incl. the companion squirrel-monkey paper's curve) not built; used as a cross-check (agreement within 2.2 dB)."
+Progress stage,"done, final"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,hearing
+Taxon,Aotus trivirgatus
+Main Trait(s),absolute pure-tone threshold (dB SPL) by frequency (audiogram)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,"threshold (dB SPL) by frequency (kHz), per individual subject"
+Team,Beecher
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

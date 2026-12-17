@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Koay, G., Kearns, D., Heffner, H. E., & Heffner, R. S. (1998). Passive sound-localization ability of the big brown bat (Eptesicus fuscus). Hear Res, 119, 37-48. https://doi.org/10.1016/s0378-5955(98)00037-9"
+sequence,b
+DOI if different from article or doi Alt,
+Item number,Figure 8
+1st Author,Koay
+other author(s),etal
+year,1998
+Publication name,Koay_etal_1998_b
+DOI (or Alt),10.1016%2Fs0378-5955(98)00037-9
+Item name,Koay_etal_1998_b_Figure8
+Item encoded,10.1016%2Fs0378-5955(98)00037-9_Figure8
+DOI URL,https://doi.org/10.1016/s0378-5955(98)00037-9
+Item full original title,Azimuthal sound-localization acuity for 29 species of mammals
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,H corrected to match actual folder Koay_etal_1998_b (was Koay_etal_1998). Not built -- see Resultstext item (priority 1).
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),"Koay_etal_1998_b_Figure8_snapshot.csv (constructed: own digitisation, see extract_snapshot.py)"
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"folder identity: Eptesicus paper, not Rousettus (see paper_citations.csv)"
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Mammalia (29 spp)
+Main Trait(s),sound localization threshold (MAA)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral audiometry (compiled review)
+Method,literature compilation
+Measure type,degrees
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Heffner-lab compilation
+recommendation,optional comparative compilation; check overlap with registered Heffner items
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

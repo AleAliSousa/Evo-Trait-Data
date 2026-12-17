@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Upham, N. S., Esselstyn, J. A., & Jetz, W. (2019). Inferring the mammal tree: Species-level sets of phylogenies for questions in ecology, evolution, and conservation. PLoS Biology, 17(12), e3000494. https://doi.org/10.1371/journal.pbio.3000494"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Completed 100
+1st Author,Upham
+other author(s),etal
+year,2019
+Publication name,Upham_etal_2019
+DOI (or Alt),10.1371%2Fjournal.pbio.3000494
+Item name,Upham_etal_2019_Completed100
+Item encoded,10.1371%2Fjournal.pbio.3000494_Completed100
+DOI URL,https://doi.org/10.1371/journal.pbio.3000494
+Item full original title,"MamPhy v1 completed-species trees (5,911 sp, topoCons, NDexp): random sample of 100 from the 10k pseudoposterior, via VertLife phylosubsets tree-pruner"
+"Source format (table, figure, text; legibility notes)",tree
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Second tree Item from the same publication. 100 complete trees (all mammals) of set MamPhy_BDvr_Completed_5911sp_topoCons_NDexp, downloaded 2026-08-24 from vertlife.org/phylosubsets (job tree-pruner-c6bf9145; config.yaml in folder records tree IDs + full request). Completed set = no-DNA species included via Upham's taxonomic imputation; topology-constrained, unlike the topoFree DNA-only MCC. Consumed by __merging_trees/ as a multiPhylo sample for PGLS sensitivity analyses, not as a species x trait table. Item name/encoded pending _tools/file_list.R run."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Completed100_topoCons_NDexp/output.nex
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

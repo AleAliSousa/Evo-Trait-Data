@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Cacajao
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Cacajao
+Item encoded,10.56021%2F9780801857898_Cacajao
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,"Cacajao (uakaris, or uacaris): genus account"
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 547-548)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as eight section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy -- the two-species paragraph and list (C. melanocephalus and C. calvus, with their distributions and the joint citation string); plate_547 -- the p. 547 photo caption at its printed position; description -- the measurements and head paragraph; coloration -- the subspecies colour paragraph; ecology, reproduction and status -- the account's one long closing paragraph, split at sentence boundaries into its habitat/activity/diet/group-size matter, its breeding matter and its conservation matter, so no token is gained or lost) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 547-548 (it begins mid-page on p. 547, after the end of the CHIROPOTES account; the following genus is XENOTHRIX). 11 statements: 6 genus-level and 5 species-level. Genus-level: head-body 300-570 mm, tail 125-210 mm and weight about 2.7-3.5 kg (Hershkovitz 1987c); group size on the OBSERVED range only, 10-30 with 'more than 30' standing in value_as_printed and the qualifier (Mittermeier and Coimbra-Filho 1977) -- the sentence's second-hand reports (groups of 30-50 not rare; troops up to 100) stand in the qualifier only, not as rows or bounds (the Ateles aggregation precedent); estrous cycle 14-48 days and lactation about 21 months under WeaningAge_mo, the printed word 'lactation' standing in the qualifier (Hayssen, Van Tienhoven, and Van Tienhoven 1993; the Macaca / Callithrix lactation precedents). Species-level, all under Cacajao calvus and all printed for the subspecies C. calvus rubicundus, the subspecies attribution standing in each qualifier: females able to breed at 3 years and males proven breeders at 6 years, two AgeAtFirstBreeding_yr rows (first-breeding statements, not maturity ages -- the Dicerorhinus precedent), birth intervals of about 2 years under InterbirthInterval_yr and one young at a time under LitterSize, all four from the Florida captive colony (Fontaine and DuMond 1977) with the captive-colony context in their qualifiers; and the captive longevity of at least 31 years under MaxLongevity_yr one-sided (low 31, high NA; Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995; the Aotus trivirgatus precedent). NOT extracted: any gestation figure -- NONE is printed anywhere in the account, and a table check enforces that no GestationLen row stands; the two individual colony histories (the female who produced viable young until 11 years; the female who appeared to be about 12 years old when brought into the colony and then lived for 11 more years -- histories, not maxima, and the second's implied total of about 23 years is never stated as a record); the breeding season (May to October in Northern Hemisphere captive groups); the tail proportion (less than half the head and body length -- the printed tail range is extracted); the subspecies colour descriptions; and the status classifications (both species endangered by the USDI, CITES appendix 1; IUCN: ucayali vulnerable, calvus, rubicundus and novaesi endangered, melanocephalus not classified). Species key: the two species as_printed, with their distributions; melanocephalus carries no figure and no row; calvus carries the five species rows, each printed for rubicundus. The snapshot was transcribed verbatim from the page images (transcriptions/Cacajao_pp547-548.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

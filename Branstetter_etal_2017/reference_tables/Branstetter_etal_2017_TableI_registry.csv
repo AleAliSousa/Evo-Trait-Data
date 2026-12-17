@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Branstetter, B. K., St Leger, J., Acton, D., Stewart, J., Houser, D., Finneran, J. J., & Jenkins, K. (2017). Killer whale (Orcinus orca) behavioral audiograms. J Acoust Soc Am, 141, 2387. https://doi.org/10.1121/1.4979116"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table I
+1st Author,Branstetter
+other author(s),etal
+year,2017
+Publication name,Branstetter_etal_2017
+DOI (or Alt),10.1121%2F1.4979116
+Item name,Branstetter_etal_2017_TableI
+Item encoded,10.1121%2F1.4979116_TableI
+DOI URL,https://doi.org/10.1121/1.4979116
+Item full original title,Average threshold levels for each killer whale (individual behavioral audiograms)
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Not built -- see TableIV item for this folder's built data (both were priority 1; TableIV alone cleanly supplied the 4 traits used).
+Progress stage,built; human visual check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Orcinus orca (8 individuals)
+Main Trait(s),audiogram thresholds by frequency
+Other Trait(s),per-frequency behavioral threshold; printed row mean/median/N/SD
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,"psychoacoustic testing (behavioral, underwater)"
+Measure type,threshold (dB re 1 µPa) by frequency (kHz)
+Team,Branstetter/Finneran
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),Szymanski et al. (1999) J Acoust Soc Am 106:1134-1141 supplies the Vigga and Yakka columns only
+recommendation,extract first — direct source of values already used in SensoryData
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kamilar, J. M., & Cooper, N. (2013). Phylogenetic signal in primate behaviour, ecology and life history. Philosophical Transactions of the Royal Society B: Biological Sciences, 368(1618), 20120341. https://doi.org/10.1098/rstb.2012.0341"
+sequence,
+DOI if different from article or doi Alt,
+Item number,S2
+1st Author,Kamilar
+other author(s),Cooper
+year,2013
+Publication name,Kamilar_Cooper_2013
+DOI (or Alt),10.1098%2Frstb.2012.0341
+Item name,Kamilar_Cooper_2013_S2
+Item encoded,10.1098%2Frstb.2012.0341_S2
+DOI URL,https://doi.org/10.1098/rstb.2012.0341
+Item full original title,
+"Source format (table, figure, text; legibility notes)",publisher-supplied
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,Built 2026-10-21. Live registry insertion pending. Secondary compilation kept separate from primary pooled measurements.
+Progress stage,Built; wired; registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,Original file copied byte-for-byte; printed names and missing values retained.
+Flags possible,Historic taxonomy and reused observations; see item README.
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),"Ecology, sociality, life history, activity budgets"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published supplementary table
+Method,Scripted extraction from frozen digital source
+Measure type,Mixed traits
+Team,Kamilar_Cooper_2013
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),See item-scoped reference lookup and Methods
+recommendation,Source-specific compilation view; avoid counting duplicate primaries
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Elston, G. N., Tweedale, R., & Rosa, M. G. (1999). Cellular heterogeneity in cerebral cortex: a study of the morphology of pyramidal neurones in visual areas of the marmoset monkey. J Comp Neurol, 415(1), 33-51. https://doi.org/10.1002/(sici)1096-9861(19991206)415:1<33::aid-cne3>3.0.co;2-m."
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Elston
+other author(s),etal
+year,1999
+Publication name,Elston_etal_1999
+DOI (or Alt),10.1002%2F(sici)1096-9861(19991206)415%3A1%3C33%3A%3Aaid-cne3%3E3.0.co;2-m.
+Item name,Elston_etal_1999_TABLE1
+Item encoded,10.1002%2F(sici)1096-9861(19991206)415%3A1%3C33%3A%3Aaid-cne3%3E3.0.co;2-m._TABLE1
+DOI URL,https://doi.org/10.1002/(sici)1096-9861(19991206)415:1<33::aid-cne3>3.0.co;2-m.
+Item full original title,TABLE 1. Dendritic Field Areas of Layer III DAPI-Labelled Pyramidal Neurones
+"Source format (table, figure, text; legibility notes)","table; publisher PDF (Wiley) with text layer, clear; values read from word boxes and checked against page renders"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Printed ×10⁴ (µm²) → µm². By case (animal) × visual area.
+Progress stage,"Built 2026-12-03 (Python parity; R NOT RUN): snapshot script, frozen snapshot, R reader, analysis CSV, public TSV, definitions, README. Awaiting: R run, human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,R NOT RUN: snapshot and CSV/TSV written by a Python parity of the R scripts (2026-12-03). AI comparison with page renders is not human visual curation.
+Flags possible,DM CJ715 n = 22 here vs 23 in TABLE 5; TABLE 1 n sum 440 vs 441 in text. Table checks 34/34 pass.
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology
+Taxon,marmoset monkey (as printed; Callithrix jacchus proposed)
+Main Trait(s),basal dendritic field area mean/SD/SEM/min/max (µm²)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",250 µm tangential sections of flattened cortex; intracellular Lucifer yellow injection; DAB immunohistochemistry
+Method,camera lucida drawings; basal dendritic field = polygon joining outermost distal dendritic tips; Sholl circles 25 µm apart; spines per 10 µm along horizontally projecting basal dendrites
+Measure type,cell morphology
+Team,Elston
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA. AI assistant (Copilot) compared the snapshot with page renders on 2026-12-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

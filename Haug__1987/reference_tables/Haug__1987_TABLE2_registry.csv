@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Haug, H. (1987). Brain sizes, surfaces, and neuronal sizes of the cortex cerebri: A stereological investigation of man and his variability and a comparison with some mammals (primates, whale, marsupials, insectivores, and one elephant). American Journal of Anatomy, 180(2), 126–142. https://doi.org/10.1002/aja.1001800203"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 2
+1st Author,Haug
+other author(s),
+year,1987
+Publication name,Haug__1987
+DOI (or Alt),10.1002%2Faja.1001800203
+Item name,Haug__1987_TABLE2
+Item encoded,10.1002%2Faja.1001800203_TABLE2
+DOI URL,https://doi.org/10.1002/aja.1001800203
+Item full original title,TABLE 2. The various species of this investigation including the brain volume (Br-vo) in cm3 and our register number
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"42 rows (15 species means, 27 single brains); brain volume in cm3, no brain mass printed. Printed spellings kept (macrorryncha, aetiops, duguera, sciurius). The vervet row is the Haug value that Boddy 2012 / DeCasien 2017 carry as a 0 g mass."
+Progress stage,Built; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"OCR text layer repaired in 9 cells; all 42 rows compared with the page render, 0 mismatches"
+Flags possible,Vervet row is C. aethiops sensu lato; fixation/shrinkage state of Br-vo unstated for single specimens; 5 species names unresolved in the key
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),brain volume
+Other Trait(s),
+"Material type (e.g. histological, MRI)",brain volume of fixed specimens; histology elsewhere in paper
+Method,volume per species (means or single brains); basis not stated per row
+Measure type,brain volume
+Team,Haug
+Collection,Haug / Elias
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Do not convert to mass inside the item; treat "", mean"" rows as means; resolve the 5 pending species before merging"
+Human visual check of snapshot,Pending owner/RA visual check; machine comparison of snapshot with page render 0 mismatches (2026-10-26)
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

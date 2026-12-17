@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Terborgh, J. (1983). Five New World primates. Princeton University Press."
+sequence,
+DOI if different from article or doi Alt,Terborgh__1983
+Item number,Chapter7Tables
+1st Author,Terborgh
+other author(s),
+year,1983
+Publication name,Terborgh__1983
+DOI (or Alt),Terborgh__1983
+Item name,Terborgh__1983_Chapter7Tables
+Item encoded,Terborgh__1983_Chapter7Tables
+DOI URL,
+Item full original title,
+"Source format (table, figure, text; legibility notes)","Chapter 7, printed Tables 7.1–7.5; 150 primary New World study measurements"
+"Source filetype (pdf, xlsx, csv…)",institutional ebook reader
+N.B.,"2026-11-26: full book inspected in authenticated VLeBooks reader. Tables 7.1–7.5 transcribed from printed pp. 131, 137, 142, 146, 151. Table 7.5 Old World comparison rows excluded; repeated group/range figures and published means flagged. Printed qualifiers and unresolved footnotes preserved."
+Progress stage,BUILT — Chapter 7 primary study tables; book-view visual signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,150 long-form measurements; source book accessible through institutional VLeBooks reader
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,"Review source and define a data item, or file this paper in source disposition if no build is warranted."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

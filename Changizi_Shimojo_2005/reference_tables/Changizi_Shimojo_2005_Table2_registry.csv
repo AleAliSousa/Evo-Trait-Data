@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Changizi, M. A., & Shimojo, S. (2005). Parcellation and area-area connectivity as a function of neocortex size. Brain Behavior and Evolution, 66(2), 88-98. https://doi.org/10.1159/000085942"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Changizi
+other author(s),Shimojo
+year,2005
+Publication name,Changizi_Shimojo_2005
+DOI (or Alt),10.1159%2F000085942
+Item name,Changizi_Shimojo_2005_Table2
+Item encoded,10.1159%2F000085942_Table2
+DOI URL,https://doi.org/10.1159/000085942
+Item full original title,Table 2. Data for relative size (as a percentage of neocortex) of selected areas in a number of animals
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),"relative size of V1, V2, A1, S1 and M1 (% of neocortex)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,cortical area relative size (pct neocortex)
+Team,Changizi
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"16 animals; blanks are 'not measured', NEVER zero, and are the main hazard in this table - a shifted row misassigns M1. Mouse's row is entirely blank and is kept as printed. V2, A1, S1 and M1 are not yet in _keys/anatomy_reference.csv."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

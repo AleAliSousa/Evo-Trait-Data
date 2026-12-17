@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"de Rooij, S. R., Caan, M. W., Swaab, D. F., Nederveen, A. J., Majoie, C. B., Schwab, M., Painter, R. C., & Roseboom, T. J. (2016). Prenatal famine exposure has sex-specific effects on brain size. Brain, 139(Pt 8), 2136-2142. https://doi.org/10.1093/brain/aww132"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,deRooij
+other author(s),etal
+year,2016
+Publication name,deRooij_etal_2016
+DOI (or Alt),10.1093%2Fbrain%2Faww132
+Item name,deRooij_etal_2016_Table2
+Item encoded,10.1093%2Fbrain%2Faww132_Table2
+DOI URL,https://doi.org/10.1093/brain/aww132
+Item full original title,Volumetric head and brain characteristics in males and females according to famine exposure status
+"Source format (table, figure, text; legibility notes)",table; printed in article
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Sex-stratified group means for born-before-famine controls, early-gestation famine exposure, and conceived-after-famine controls (male n=14/19/19; female n=21/22/23). Gives intracranial volume, total brain volume excluding ventricles, ventricular volume, total gray and white matter in ml, TBV/ICV, cortical thickness and head circumference. Total (SD) column is across groups; group-specific SDs are not printed. Keep the two unexposed groups separate; the reported p values compare exposure with combined unexposed controls."
+Progress stage,"Built 2026-11-22: frozen source, R reader, analysis CSV, DOI-coded TSV, definitions and README; builder validation passed; not merged"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (PDF figure/table capture)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Total (SD) combines all exposure groups; no group-specific SDs. ml converted to mm3 in analysis file.
+Flags possible,"Regional VBM findings in prose provide significance, not regional group volumes."
+Flags active (skips),
+Topic,prenatal famine exposure; adult brain size
+Taxon,Homo sapiens
+Main Trait(s),intracranial and total brain volume; gray/white matter; ventricles
+Other Trait(s),cortical thickness; head circumference; sex
+"Material type (e.g. histological, MRI)",in vivo MRI; birth cohort
+Method,FreeSurfer structural segmentation; sex-stratified group comparison
+Measure type,volume (ml); thickness (mm); circumference (cm); ratio
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Built; retain sex and three exposure groups; seek primary regional group volumes for prose VBM findings.
+Human visual check of snapshot,Pending human RA; AI checked PDF Table 2 on 2026-11-22
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

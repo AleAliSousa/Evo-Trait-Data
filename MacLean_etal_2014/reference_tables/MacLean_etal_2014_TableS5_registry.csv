@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"MacLean, E. L., Hare, B., Nunn, C. L., Addessi, E., Amici, F., Anderson, R. C., … Zhao, Y. (2014). The evolution of self-control. Proceedings of the National Academy of Sciences, 111(20), E2140-E2148. https://doi.org/10.1073/pnas.1323533111"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S5
+1st Author,MacLean
+other author(s),etal
+year,2014
+Publication name,MacLean_etal_2014
+DOI (or Alt),10.1073%2Fpnas.1323533111
+Item name,MacLean_etal_2014_TableS5
+Item encoded,10.1073%2Fpnas.1323533111_TableS5
+DOI URL,https://doi.org/10.1073/pnas.1323533111
+Item full original title,
+"Source format (table, figure, text; legibility notes)","Publisher supplementary table (pnas.1323533111.st05.docx), byte-preserved; displayed cells read into the snapshot by extract_supplement_snapshots.py with a one-based source_row locator."
+"Source filetype (pdf, xlsx, csv…)",docx
+N.B.,Species-average task and composite scores. 36 analysis rows. Authors' own task results.
+Progress stage,Built (assistant)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Printed dash becomes blank in numeric outputs; composite scores are not recalculated. ""Scurius niger"" and ""white carnea pigeon"" spellings kept as printed."
+Flags possible,"Common-name and binomial spellings differ between tables (white carneau/carnea pigeon in S4 vs S5; Scurius niger in S1/S5 vs Sciurus niger in S3), so cross-table joins need a reviewed name crosswalk, not exact string match. S4 subjects are not asserted to be the animals behind S1 brain volumes."
+Flags active (skips),
+Topic,cognition; self-control
+Taxon,"36 species (primates, birds, carnivores, rodents, elephant)"
+Main Trait(s),A-not-B score; cylinder-task score; composite self-control score
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,cognitive testing (A-not-B and cylinder tasks) with literature-compiled covariates
+Measure type,cc; g; score; statistic
+Team,MacLean/Hare
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

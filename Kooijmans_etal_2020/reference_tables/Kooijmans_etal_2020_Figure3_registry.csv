@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kooijmans, R. N., Sierhuis, W., Self, M. W., & Roelfsema, P. R. (2020). A quantitative comparison of inhibitory interneuron size and distribution between mouse and macaque V1, using calcium-binding proteins. Cerebral Cortex Communications, 1(1), tgaa068. https://doi.org/10.1093/texcom/tgaa068"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 3
+1st Author,Kooijmans
+other author(s),etal
+year,2020
+Publication name,Kooijmans_etal_2020
+DOI (or Alt),10.1093%2Ftexcom%2Ftgaa068
+Item name,Kooijmans_etal_2020_Figure3
+Item encoded,10.1093%2Ftexcom%2Ftgaa068_Figure3
+DOI URL,https://doi.org/10.1093/texcom/tgaa068
+Item full original title,"Figure 3. Overall CBP prevalence in mouse (A) and monkey (B). Percentage of somata in each species (upper panels) and specimen (lower panels). PV:green, CB:red, CR:blue, CB + CR:purple, CB + PV:yellow, CR + PV:cyan, CB + CR + PV:gray."
+"Source format (table, figure, text; legibility notes)","figure; constructed snapshot of 6 donut charts (2 species, 4 animals) from the native 300-dpi bitmap: slice angles between separator centres; white % labels transcribed; crisp, all slices legible except sub-pixel ones"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate C06. Class composition (PV, CB, CR, PV+CB, CB+CR, CR+PV, CB+CR+PV) of all counted CBP-IR cells in V1 for mouse and macaque (cells of 2 animals pooled) and for Mouse 1, Mouse 2, Monkey A, Monkey R; 42 analysis rows (38 slices read, 4 CB+CR+PV slices not visible). Printed labels kept beside the readings."
+Progress stage,"Built 2026-12-05 (Python mirror; R run 2026-12-05, outputs byte-identical): snapshot script, frozen constructed snapshot, reader, replot script, analysis CSV, public TSV, reference tables (source bitmap, digitisation points, axis calibration, review overlay, provenance), definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-05
+Snashot locked,frozen; digitised
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror. 35/38 table checks pass (1 mismatch, 2 not evaluable): slices sum to 100; 17/18 printed labels match the read slices; species slices lie between their animals. Text internal check: single-labelled and coexpressing percentages match the slices."
+Flags possible,"Monkey A PV label 47% vs 46.3% read (re-measured); CB+CR+PV not visible in Mouse 1, Macaque, Monkey A, Monkey R (empty, detection limit 0.09-0.18%); text PV+ and CB+ (mouse) and PV+ (macaque) are 0.8-1.4 points below the slices; slice reading +/-0.04-0.18 percent."
+Flags active (skips),
+Topic,interneuron classes (calcium-binding proteins) in V1
+Taxon,Mus musculus (C57BL/6); Macaca mulatta
+Main Trait(s),percentage of all counted CBP-IR cells in each of 7 CBP classes (single-labelled and coexpressing)
+Other Trait(s),per species (2 animals pooled) and per animal; printed % labels
+"Material type (e.g. histological, MRI)","histological (perfusion-fixed brains; 20-um sections; triple immunofluorescence for PV, CB and CR)"
+Method,x10 epifluorescence (pia to white matter); objective threshold-based automatic 2-D cell-body detection (ImageJ); 4 sections per animal; not stereology; values digitised from the published figure (native 300-dpi bitmap)
+Measure type,percentage of counted cells (slice angle)
+Team,Roelfsema
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use the read slices for coexpressing classes; the printed labels are whole percents. Single-labelled and any-positive percentages are different measures.
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

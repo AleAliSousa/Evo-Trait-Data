@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bjugn, R. (1993). The use of the optical disector to estimate the number of neurons, glial and endothelial cells in the spinal cord of the mouse — with a comparative note on the rat spinal cord. Brain Research, 627(1), 25–33. https://doi.org/10.1016/0006-8993(93)90744-8"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE III
+1st Author,Bjugn
+other author(s),
+year,1993
+Publication name,Bjugn__1993
+DOI (or Alt),10.1016%2F0006-8993(93)90744-8
+Item name,Bjugn__1993_TABLEIII
+Item encoded,10.1016%2F0006-8993(93)90744-8_TABLEIII
+DOI URL,https://doi.org/10.1016/0006-8993(93)90744-8
+Item full original title,TABLE III Data from animal 1 showing how the coefficient of error (CE) for the estimate of cell number in gray matter was calculated
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

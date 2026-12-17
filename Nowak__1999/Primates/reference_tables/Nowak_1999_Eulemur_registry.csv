@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Eulemur
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Eulemur
+Item encoded,10.56021%2F9780801857898_Eulemur
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Eulemur (true lemurs): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 517-521)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as five section blocks following the account's own paragraph structure: heading -- the order/family line, the genus heading, the common name and the five-species list with the photo caption at its printed position inside the list, and the systematics paragraph; description; ecology, with the photo captions at their printed positions; reproduction; status) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 517-521. 45 statements: 37 species-level, 8 genus-level. Five species as printed, formerly placed in Lemur: the genus was erected by Simons and Rumpler (1988), with Petterus Groves and Eaglen 1988 the simultaneous alternative name (used by Corbet and Hill 1991; Tattersall 1993 and Tattersall and Schwartz 1991 recommended restoring the species to Lemur); the account's old Lemur combinations (L. coronatus, L. rubriventer, L. macaco flavifrons, L. mongoz) are recorded in the species key, and rows stand under the Eulemur names. MEASUREMENTS: fulvus stands alone (head-body 380-500 mm, tail 465-600 mm, weight 2.1-4.2 kg; Tattersall 1982); the other four species' measurements are printed only as a pooled set (300-450 mm; 400-640 mm; about 2-3 kg) and are carried at GENUS scope with the fulvus exclusion named, never fanned out to the four species (the Sus pooled-set precedent). DENSITIES are printed per sq km from two source sets, kept as separate rows: the Mittermeier et al. 1994 home-range-based estimates (fulvus 30; macaco 200; mongoz 100; rubriventer 50) and the field reports (fulvus 50-500 in Madagascar and 900-1,000 on Mayotte, Tattersall 1977a, 1982; macaco 58-200, Colquhoun 1993 and Tattersall 1982; mongoz 350, Wolfheim 1983; coronatus 50-500, Harcourt and Thornback 1990 and Mittermeier et al. 1994); the same Mittermeier sentence's figure for Lemur catta is NOT carried (not a species of this account). HOME RANGES in hectares as printed (fulvus about 25, Sussman 1975, 1977; fulvus 7 for a group of 12, Harrington 1975; fulvus as large as 14, upper bound only, Mittermeier et al. 1994; macaco 3.5-7.0, Colquhoun 1993). GROUP SIZES: fulvus averaging 13.4 (a printed average, carried as a point row), 4-17 with average 9.4, and 2-29 on Mayotte with average 9.1 (the averages ride in the qualifiers where a range is printed); macaco 5-14 and 4-15; mongoz family groups of a pair and not more than 2 young, carried as an upper bound of 4; rubriventer 5 or fewer, upper bound only; and the joint sentence for L. coronatus and L. rubriventer (2-10 animals, Harcourt and Thornback 1990) split under each species (the Muntiacus joint-sentence precedent). REPRODUCTION: genus gestation about 4.5 months (Petter 1965; Pollock 1979) under GestationLen_mo; species gestations in days (Doyle 1979: fulvus 117, macaco 127, mongoz 128, rubriventer 127; coronatus 125, Harcourt and Thornback 1990, printed as L. coronatus); birth weights 60-70 grams (Hayssen, Van Tienhoven, and Van Tienhoven 1993) carried as 0.06-0.07 kg; estrous cycles of about 1 month (Hayssen et al. 1993) carried as 30 days under EstrousCycle_d, a documented conversion (the vocabulary has no month form of EstrousCycle); litter size usually a single young at genus scope, and coronatus 1-2 (twins as common as singletons); Doyle's (1979) weaning at 135 days and maturity at 548 days, stated jointly for fulvus and macaco, split under each -- the maturity converted to 18 months under the pooled SexualMaturityAge_mo with the printed 548 days preserved (the vocabulary's day forms are sex-specific and the account does not separate the sexes); coronatus maturity at 20 months in both sexes under the same pooled form. MAMMAE: one or two pairs, only the anterior pair functional, carried as TeatNumber 2-4 (the sentence is uncited, as is the litter size). LONGEVITY: fulvus more than 36 years (Marvin L. Jones, pers. comm., 1992), a hedged lower bound only. THE 39-YEAR CAPTIVE LONGEVITY IS A MACACO X FULVUS HYBRID AND IS NOT EXTRACTED: a hybrid is not a datapoint for either parent species; it stands in the snapshot and is documented in the item README, and a table check verifies no bound of 39 stands in the table. NOT extracted, also: the fulvus daily foraging distance, printed 'about 125-50 meters' (a probable misprint for 125-150, kept as printed in the snapshot, never corrected; no day-range variable in the Nowak vocabulary); the estrus length of 1-2 days; all subspecies population estimates in the IUCN paragraph (census figures); and the coronatus habitat area of less than 1,300 sq km. The snapshot was transcribed verbatim from the page images (transcriptions/Eulemur_pp517-521.md); human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

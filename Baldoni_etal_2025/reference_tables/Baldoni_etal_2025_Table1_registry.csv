@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Baldoni, C., Reisert, M., Smith, B., Lázaro, J., Zeng, Y., Thomas, W. R., Hertel, M., Dávalos, L. M., Nieland, J., Dechmann, D. K. N., & Von Elverfeldt, D. (2025). Programmed seasonal brain shrinkage in the common shrew via water loss without cell death. Current Biology. https://doi.org/10.1016/j.cub.2025.08.015"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Baldoni
+other author(s),etal
+year,2025
+Publication name,Baldoni_etal_2025
+DOI (or Alt),10.1016%2Fj.cub.2025.08.015
+Item name,Baldoni_etal_2025_Table1
+Item encoded,10.1016%2Fj.cub.2025.08.015_Table1
+DOI URL,https://doi.org/10.1016/j.cub.2025.08.015
+Item full original title,Bayesian estimates of seasonal differences in regional brain volumes
+"Source format (table, figure, text; legibility notes)",table; printed in article
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Thirteen regional winter minus summer volume estimates for common shrew, in mm3, each with estimated error and 95% credible interval. This is a season contrast, not separate summer and winter absolute region volumes. The Results text additionally gives total-brain winter minus summer estimate (-21.08 mm3; approximately 9% lower), but not both group means. mmc2.xlsx is Table S1 of diffusion/water metrics, not regional volume measurements."
+Progress stage,"Built 2026-11-22: frozen source, R reader, analysis CSV, DOI-coded TSV, definitions and README; builder validation passed; not merged"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (PDF figure/table capture)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Winter-minus-summer differences only; absolute group means unavailable in Table 1.
+Flags possible,Absolute summer and winter group means are not supplied in Table 1.
+Flags active (skips),
+Topic,seasonal brain shrinkage; Dehnel phenomenon
+Taxon,Sorex araneus
+Main Trait(s),regional brain volume difference
+Other Trait(s),whole-brain volume difference; diffusion/water metrics
+"Material type (e.g. histological, MRI)",MRI; repeated seasonal observations
+Method,regional MRI segmentation; Bayesian Gaussian models with individual random intercept
+Measure type,winter minus summer volume (mm3); estimate error; 95% credible interval
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Built; obtain separate group means before combining with absolute-volume datasets.
+Human visual check of snapshot,Pending human RA; AI checked PDF Table 1 on 2026-11-22
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

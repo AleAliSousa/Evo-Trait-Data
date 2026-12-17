@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, H. E., Ravizza, R. J., & Masterton, B. (1969). Hearing in primitive mammals, III: Tree shrew (Tupaia glis). Journal of Auditory Research, 9(1), 12-18."
+sequence,
+DOI if different from article or doi Alt,AN:1970-12222-001
+Item number,Results Text
+1st Author,Heffner
+other author(s),etal
+year,1969
+Publication name,Heffner_etal_1969
+DOI (or Alt),AN%3A1970-12222-001
+Item name,Heffner_etal_1969_ResultsText
+Item encoded,AN%3A1970-12222-001_ResultsText
+DOI URL,
+Item full original title,"Tree shrew (Tupaia glis) best frequency, lowest threshold, audible frequency range"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Registry row added 2026-09-27. No DOI exists (pre-1970s Journal of Auditory Research, no PMID) -- Alt identifier JAudRes:9:12-18 used per house convention for DOI-less sources. Built same day; TSV upload pending (connector timeout on __Public/comparative-data folder, retry later)."
+Progress stage,BUILT (TSV upload pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

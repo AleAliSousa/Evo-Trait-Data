@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., & Heffner, H. E. (1992). Evolution of sound localization in mammals. In D. B. Webster, R. R. Fay, & A. N. Popper (Eds.), The evolutionary biology of hearing (pp. 691–715). Springer. https://doi.org/10.1007/978-1-4612-2784-7_43"
+sequence,b
+DOI if different from article or doi Alt,
+Item number,TABLE 34.2
+1st Author,Heffner
+other author(s),Heffner
+year,1992
+Publication name,Heffner_Heffner_1992_b
+DOI (or Alt),10.1007%2F978-1-4612-2784-7_43
+Item name,Heffner_Heffner_1992_b_TABLE34.2
+Item encoded,10.1007%2F978-1-4612-2784-7_43_TABLE34.2
+DOI URL,https://doi.org/10.1007/978-1-4612-2784-7_43
+Item full original title,TABLE 34.2. Species of mammals grouped by ability to use the main binaural locus cues
+"Source format (table, figure, text; legibility notes)",table (scanned book chapter); transcribed from page image
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"~20 spp in 4 categorical groups: use both time (Δt/phase) and intensity (ΔI) cues; time cue reduced/absent (hedgehog, spiny mouse); intensity cue reduced/absent (elephant, horse, pig, cattle, goat); unable to use either (gopher). Source per species. | Built 2026-10-28: 20 spp in 4 printed cue-use groups (12 both; 2 time cue reduced/absent; 5 intensity cue reduced/absent; 1 neither). Source keys verbatim + references.csv (17 keys). ""Mooney unpublished Master’s thesis"" cited but absent from bibliography."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions, references; 2026-10-28"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Greek cue symbols garbled in text layer -> group labels transcribed from page image
+Flags possible,hedgehog binomial is a hypothesis (Hemiechinus auritus via Masterton et al. 1975)
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Mammals (~20 spp)
+Main Trait(s),binaural cue use (categorical)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,tone-localization tests (compilation)
+Measure type,categorical
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),see Source column; reference_tables/Heffner_Heffner_1992_b_TABLE34.2_references.csv
+recommendation,Extract as categorical variable.
+Human visual check of snapshot,Pending human RA; AI compared snapshot with 250-dpi page render on 2026-10-28
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

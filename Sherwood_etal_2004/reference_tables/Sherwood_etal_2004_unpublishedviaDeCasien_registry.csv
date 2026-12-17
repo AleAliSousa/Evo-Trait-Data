@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sherwood, C. C., Cranfield, M. R., Mehlman, P. T., Lilly, A. A., Garbe, J. A., Whittier, C. A., Nutter, F. B., Rein, T. R., Bruner, H. J., Holloway, R. L., Tang, C. Y., Naidich, T. P., Delman, B. N., Steklis, H. D., Erwin, J. M., & Hof, P. R. (2004). Brain structure variation in great apes, with attention to the mountain gorilla (Gorilla beringei beringei). Am J Primatol, 63(3), 149-164. https://doi.org/10.1002/ajp.20048"
+sequence,
+DOI if different from article or doi Alt,
+Item number,unpublishedviaDeCasien
+1st Author,Sherwood
+other author(s),etal
+year,2004
+Publication name,Sherwood_etal_2004
+DOI (or Alt),10.1002%2Fajp.20048
+Item name,Sherwood_etal_2004_unpublishedviaDeCasien
+Item encoded,10.1002%2Fajp.20048_unpublishedviaDeCasien
+DOI URL,https://doi.org/10.1002/ajp.20048
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"""Sherwood et al.64 and Barks et al.65 provided neocortex, hippocampus, striatum, thalamus, cerebellum, amygdala and insula measures for multiple gorilla species (Gorilla gorilla gorilla, G. g. graueri and G. beringei) from post-mortem MRI scans"" (DeCasien and Higham 2019)"
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",MRI
+Method,volumetry
+Measure type,volume
+Team,Sherwood
+Collection,Hof
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

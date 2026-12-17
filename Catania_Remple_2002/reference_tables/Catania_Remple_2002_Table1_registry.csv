@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Catania, K. C., & Remple, M. S. (2002). Somatosensory cortex dominated by the representation of teeth in the naked mole-rat brain. Proceedings of the National Academy of Sciences, 99(8), 5692-5697. https://doi.org/10.1073/pnas.072097999"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Catania
+other author(s),Remple
+year,2002
+Publication name,Catania_Remple_2002
+DOI (or Alt),10.1073%2Fpnas.072097999
+Item name,Catania_Remple_2002_Table1
+Item encoded,10.1073%2Fpnas.072097999_Table1
+DOI URL,https://doi.org/10.1073/pnas.072097999
+Item full original title,
+"Source format (table, figure, text; legibility notes)",manually transcribed printed table and associated text
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Four naked mole-rats with per-case mm² and % S1, plus source-reported means/SD and same-study Long-Evans rat percentage comparison."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Catania_Remple_2002_Table1_snapshot.csv; Catania_Remple_2002_Table1_text_snapshot.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Percent denominators kept explicit (S1 vs total neocortex); no rat absolute area inferred.
+Flags possible,Rat comparator is approximate and reported only as percent neocortex.
+Flags active (skips),
+Topic,somatosensory cortical surface area
+Taxon,Heterocephalus glaber; Rattus norvegicus
+Main Trait(s),S1 body-part representations; total S1; total neocortex (mm² and percentages)
+Other Trait(s),mean; SD; same-study rat comparator
+"Material type (e.g. histological, MRI)",histological; flattened cortex
+Method,microelectrode mapping aligned to cytochrome-oxidase histology
+Measure type,surface area mm2; percent
+Team,Kaas
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

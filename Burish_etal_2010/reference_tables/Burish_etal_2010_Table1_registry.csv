@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Burish, M. J., Peebles, J. K., Baldwin, M. K., Tavares, L., Kaas, J. H., & Herculano-Houzel, S. (2010). Cellular scaling rules for primate spinal cords. Brain Behav Evol, 76(1), 45-59. https://doi.org/10.1159/000319019"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Burish
+other author(s),etal
+year,2010
+Publication name,Burish_etal_2010
+DOI (or Alt),10.1159%2F000319019
+Item name,Burish_etal_2010_Table1
+Item encoded,10.1159%2F000319019_Table1
+DOI URL,https://doi.org/10.1159/000319019
+Item full original title,Table 1. Cellular composition of the spinal cord
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,species-name-error: species-name typo corrected from paper text (in .R script).
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,primates and tree shrew
+Main Trait(s),number spinal cord neurons
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

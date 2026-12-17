@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Myhrvold, N. P., Baldridge, E., Chan, B., Sivam, D., Freeman, D. L., & Ernest, S. K. M. (2015). An amniote life‐history database to perform comparative analyses with birds, mammals, and reptiles. Ecology, 96(11), 3109-3109. https://doi.org/10.1890/15-0846r.1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,AmnioteDatabaseAug2015
+1st Author,Myhrvold
+other author(s),etal
+year,2015
+Publication name,Myhrvold_etal_2015
+DOI (or Alt),10.1890%2F15-0846r.1
+Item name,Myhrvold_etal_2015_AmnioteDatabaseAug2015
+Item encoded,10.1890%2F15-0846r.1_AmnioteDatabaseAug2015
+DOI URL,https://doi.org/10.1890/15-0846r.1
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

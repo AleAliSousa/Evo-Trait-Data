@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Schlenska, G. (1974). Volumen- und Oberflächenmessungen an Gehirnen verschiedener Säugetiere im Vergleich zu einem errechneten Modell [Volume and surface measurements on brains of various mammals in comparison with a computed model]. Journal für Hirnforschung, 15(5–6), 401–408."
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Schlenska
+other author(s),
+year,1974
+Publication name,Schlenska__1974
+DOI (or Alt),
+Item name,Schlenska__1974_Table1
+Item encoded,
+DOI URL,
+Item full original title,Tabelle 1. Daten der untersuchten Säugetiergehirne (specimen list with fixed prosencephalon weights)
+"Source format (table, figure, text; legibility notes)","table (printed journal table, p. 402; RapidILL scan)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Table 1 (p. 402): the 13 adult cerebra Schlenska measured, one specimen per species, with the weight of the formalin-fixed prosencephalon per hemisphere and in total (g). All values primary (his own weighings). Fixed-tissue weights: do not pool with fresh brain mass. Rat and rabbit weights are starred in print: paraffin-embedded material, recomputed from the known fresh weight after Bauchot (1967) and Leibnitz (1967). Two specimens are identified only to genus in print (Callithrix spez. ?, Dolichotis spez. ?) and stay genus-level in the proposed species key. Analysis CSV carries the whole-brain (g) rows only; hemisphere weights and sectioning metadata are in the frozen snapshot. Human visual check of snapshot: pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

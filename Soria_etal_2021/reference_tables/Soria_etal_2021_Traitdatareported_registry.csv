@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Soria, C. D., Pacifici, M., Di Marco, M., Stephen, S. M., & Rondinini, C. (2021). COMBINE: a coalesced mammal database of intrinsic and extrinsic traits. Ecology, 102(6), e03344. https://doi.org/10.1002/ecy.3344"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Trait data reported
+1st Author,Soria
+other author(s),etal
+year,2021
+Publication name,Soria_etal_2021
+DOI (or Alt),10.1002%2Fecy.3344
+Item name,Soria_etal_2021_Traitdatareported
+Item encoded,10.1002%2Fecy.3344_Traitdatareported
+DOI URL,https://doi.org/10.1002/ecy.3344
+Item full original title,"COMBINE trait_data_reported.csv: observed (non-imputed) morphology, life history, diet, habitat and behaviour traits for mammals"
+"Source format (table, figure, text; legibility notes)","table (digital CSV, figshare 13028255 file 27703263); snapshot = byte-identical copy of the download"
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"Expected Item name Soria_etal_2021_Traitdatareported; expected Item encoded 10.1002%2Fecy.3344_Traitdatareported. 6,263 rows keyed by IUCN x PHYLACINE binomial pair: de-duplicate on species before pooling. Habitat flags NA for 333 species; imputed file not built."
+Progress stage,"Built 2026-11-13 (AI assistant Claude): snapshot copy, build R, CSV (6,263 rows), definitions (partial), README. Public TSV pending registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-13
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://figshare.com/articles/dataset/COMBINE_a_Coalesced_Mammal_Database_of_Intrinsic_and_extrinsic_traits/13028255
+Flags pre-addressed,
+Flags possible,Most trait definitions not transcribed; habitat flags non-exclusive; rows repeat IUCN binomials.
+Flags active (skips),
+Topic,"mammal traits: ecology, life history, diet, habitat"
+Taxon,Mammals
+Main Trait(s),"habitat flags (freshwater, marine, terrestrial non-volant, volant); foraging stratum; diet; life history; mass"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,literature compilation (IUCN-derived habitat flags)
+Measure type,binary flags and categorical; see definitions
+Team,mammal macroecology databases
+Collection,not applicable (literature compilation)
+Data role (primary/secondary/both),secondary
+Source (if secondary),many primary sources (see COMBINE trait_data_sources.csv)
+recommendation,Use habitat flags for ecology resolution; de-duplicate on species; NA is not 0.
+Human visual check of snapshot,Pending human RA.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

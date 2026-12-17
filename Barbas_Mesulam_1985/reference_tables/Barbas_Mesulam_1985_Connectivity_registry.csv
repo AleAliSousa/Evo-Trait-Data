@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Barbas, H., & Mesulam, M.-M. (1985). Cortical afferent input to the principalis region of the rhesus monkey. Neuroscience 15:619–637. https://doi.org/10.1016/0306-4522(85)90064-8"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Connectivity
+1st Author,Barbas
+other author(s),Mesulam
+year,1985
+Publication name,Barbas_Mesulam_1985
+DOI (or Alt),10.1016%2F0306-4522(85)90064-8
+Item name,Barbas_Mesulam_1985_Connectivity
+Item encoded,10.1016%2F0306-4522(85)90064-8_Connectivity
+DOI URL,https://doi.org/10.1016/0306-4522(85)90064-8
+Item full original title,Cortical connectivity observations
+"Source format (table, figure, text; legibility notes)","Text. Qualitative anatomy in source passages, with supporting tables or section maps where identified"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Depths of the dorsal STS input to principalis in the text. Laminar proportions were pooled by functional class, not split by each FV STP half."
+Progress stage,Source comparison completed at documented scope; see primary records and citation audit
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.bu.edu/neural/Final/Publications/1985/Neuroscience.%201985%20Jul.%2015%283%29619-37.pdf
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Primate cerebral cortex
+Taxon,Macaca mulatta
+Main Trait(s),Interareal anatomical connectivity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Methods, cases and anatomical labels in the source records"
+Measure type,"Directed projection, laminar distribution or evidence of presence"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

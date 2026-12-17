@@ -63,7 +63,9 @@ from the root. [Audit scope](../../_checks/open_build_or_source_decisions_2026-1
    read the frozen source, clean, convert to project units, keep the printed
    species name, write the analysis CSV, look up `Item encoded` in
    `__ReadMe.xlsx` by `Item name` and write the public TSV to
-   `__Public/comparative-data/`.
+   `__Public/comparative-data/`. For a new item, write its registry record and run
+   the assembler first (step 6): `__ReadMe.xlsx` is a generated view of the records,
+   and a record whose names fail the naming rule stops there, before a TSV is written.
    **Table check, where the table allows it** (rare): if the table prints its
    own totals (a sum row, a 100.00 percentage total) or another relation that
    can be recomputed from its cells, the same reader checks it and leaves the
@@ -75,7 +77,7 @@ from the root. [Audit scope](../../_checks/open_build_or_source_decisions_2026-1
 For a table, check cells, headings and notes. For a figure, check the extracted
 values and replot against the identified panels. For text, check wording,
 qualifiers and locations for each claim. Record who checked it, and when, in
-`__ReadMe.xlsx` (`Human visual check of snapshot`, e.g. `14102026_AAdS`). A
+the item's registry record (field `Human visual check of snapshot`, e.g. `14102026_AAdS`). A
 born-digital source that the authors already tabulated (journal or repository
 CSV/XLSX) has no PDF-to-snapshot transcription to inspect: record
 `Not applicable: tabulated and digital already` there instead — never a date and
@@ -91,9 +93,12 @@ snapshot.
    If the reader reported `table_checks`, the builder attaches them as
    `attr(report, "table_checks")` and prints any that did not pass; they do
    not change the invariant statuses. No `table_checks` means not assessed.
-6. **Register** — prepare `<Item>_registry_row.xlsx` against the live Sheet1
-   headers in `__ReadMe.xlsx`. Match fields by name as their positions can
-   change. Record the citation, item number, original title, data role, source
+6. **Register** — write the item's registry record,
+   `<item directory>/reference_tables/<stem>_registry.csv` (one line per registry
+   field; record format, tools and the procedure for one new item are in
+   `_tools/registry/README.md`). `_tools/registry/new_record.py` writes it and
+   computes `Item name` and `Item encoded` by the naming rule. Fields are named by
+   the registry header texts. Record the citation, item number, original title, data role, source
    location, progress and applicable analytical metadata.
    - `Source format (table, figure, text; legibility notes)` describes the
      published form and any legibility or extraction notes.
@@ -103,11 +108,19 @@ snapshot.
      the exact filename of a digital-native download read under its own name.
    - `Snapshot filetype (csv, xlsx, tsv…)` is the extension of the frozen input.
 
-   Include a HOW_TO_PASTE sheet. For an existing row, match by `Item name`,
-   retain the owner's sequence, DOI override, item number and original title,
-   and identify the manual fields being updated. Leave formula cells to the
-   workbook. The owner applies routine registrations, runs `_tools/file_list.R`
-   and verifies that `Item encoded` equals the public TSV stem.
+   `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are
+   generated views: `python3 _tools/registry/assemble_registry.py` writes them whole
+   and they are never edited by hand. Run the assembler locally after writing the
+   record; it validates every record first and writes nothing if one fails (the
+   naming rule, a duplicate name, a misplaced record). Commit the record and never
+   the three generated files: the owner's build on `main` commits those. For an
+   existing item, change the fields concerned in its record, or hand the owner a
+   list of edits (`_tools/registry/apply_edits.py`); retain the owner's sequence, DOI
+   override, item number and original title. Names are enforced by the rule; the
+   legacy names listed in `_tools/registry/legacy_name_rule_exceptions.csv` wait for
+   the new naming rule. Do not prepare a new `<Item>_registry_row.xlsx`; the existing
+   ones are kept as records of earlier registrations. Verify that `Item encoded`
+   equals the public TSV stem.
 
 ## House rules (live only here)
 
@@ -139,12 +152,14 @@ snapshot.
   file. Add your paper's variant-name rows to the key for **the collection
   your paper belongs to** — don't create a new key file, and don't assume a
   single repo-wide key.
-- **Column C can override the DOI the Item-name formula resolves to.** When
-  col C (a DOI/figshare/ISBN override cell) is empty, the formula falls back
+- **The DOI override field can override the DOI the naming rule resolves to.** When
+  the field `DOI if different from article or doi Alt` (a DOI/figshare/ISBN override;
+  column C of the generated sheet) is empty, the rule falls back
   to the citation's own DOI — which is not always the code the built TSV and
   its downstream consumers actually use. Book chapters especially can have
-  both a chapter DOI and a wanted ISBN/alternate code: check col C before
-  trusting the resolved `Item encoded`, and if you clear or set it, verify the
+  both a chapter DOI and a wanted ISBN/alternate code: check the field before
+  trusting the resolved `Item encoded`, and if you clear or set it, change
+  `Item encoded` in the record with it (the assembler stops otherwise) and verify the
   TSV filename and every consumer that cites it still match.
 - **Never look up a registry row by position — always by `Item name`.** Row
   numbers shift every time a row is inserted; a cached row index silently
@@ -196,17 +211,18 @@ snapshot.
   re-encoding). Either (a) copy-rename it to
   `<Paper>_<locus>_snapshot.<original ext>`, bytes untouched, or (b) keep
   the frozen download under its original filename, list that filename
-  in `__ReadMe.xlsx` (`Snapshot filename (only if not <Item name>_snapshot)`),
+  in the item's registry record (`Snapshot filename (only if not <Item name>_snapshot)`),
   and ensure the item's `.R` reads that file. Form (b) is allowed only when
   the data used to make the CSV/TSV are publicly available at a URL without a
   paywall; a paywalled or otherwise non-public download takes form (a).
   The item builder resolves the registry-listed input. Check its source identity
   and that the reader uses it. The [snapshot guide](references/__HOWTO_make_a_snapshot.md)
   describes the appropriate capture for each source.
-- **Check disk state before building — `__ReadMe.xlsx` is edited concurrently.**
-  Excel and an assistant session can both have the workbook open; whoever
-  saves last wins silently, and columns can shift between edits (a flag set
-  in one pass has been lost this way before). Before running a build or
-  editing the registry: close Excel if you're about to ask for a workbook
-  edit, and re-read the current file (don't reuse a value read earlier in the
+- **Check disk state before building — `__ReadMe.xlsx` is generated, never edited.**
+  Since step 52 nobody edits `__ReadMe.xlsx` or `__ReadMeAddON.xlsx`, in Excel or
+  from a session: a hand edit is overwritten by the next assembly and
+  `assemble_registry.py --check` reports it. Two sessions that add different items
+  write different record files. Before running a build, run the assembler so that
+  the generated workbook matches the records on disk, and re-read the current file
+  (don't reuse a value read earlier in the
   session) before trusting `Item encoded`, `Item number`, or any flag column.

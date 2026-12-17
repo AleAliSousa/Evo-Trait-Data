@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sarko, D. K., Catania, K. C., Leitch, D. B., Kaas, J. H., & Herculano-Houzel, S. (2009). Cellular scaling rules of insectivore brains. Front Neuroanat, 3, 8. https://doi.org/10.3389/neuro.05.008.2009"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Sarko
+other author(s),etal
+year,2009
+Publication name,Sarko_etal_2009
+DOI (or Alt),10.3389%2Fneuro.05.008.2009
+Item name,Sarko_etal_2009_Table2
+Item encoded,10.3389%2Fneuro.05.008.2009_Table2
+DOI URL,https://doi.org/10.3389/neuro.05.008.2009
+Item full original title,Cellular composition of insectivore brains
+"Source format (table, figure, text; legibility notes)",table; printed in article
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Five eulipotyphlan species; regional mass (g) and percentage of brain mass for separately dissected cortex, hippocampus, olfactory bulbs, cerebellum and remaining areas, plus sample n, cell/neuron counts and densities. Printed +/- values accompany regional measurements; the paper does not name their uncertainty type. Table 1 supplies whole-brain mass. No normal/condition groups."
+Progress stage,"Built 2026-11-22: frozen PDF-table snapshot, R script, analysis CSV, DOI-coded TSV, definitions and README; builder validation passed; not merged"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (PDF text capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Printed +/- type not specified; cortex and hippocampus dissected separately. Eastern mole regional percentages sum to 94.2%.
+Flags possible,Source PDF is nested under HerculanoHouzel_etal_2014/Sarko_etal_2009; no condition comparison.
+Flags active (skips),
+Topic,comparative brain structure size; cellular composition
+Taxon,Eulipotyphla
+Main Trait(s),regional brain mass
+Other Trait(s),regional cell and neuron composition
+"Material type (e.g. histological, MRI)",postmortem brain tissue
+Method,dissection; brain weighing; isotropic fractionator
+Measure type,mass (g); percent of brain mass; cell count
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Built regional masses linked to Table 1 whole-brain mass; audit later compilation overlap before merging.
+Human visual check of snapshot,Pending human RA; AI checked snapshot against PDF pp. 6-7 on 2026-11-22
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Lethmate, J., & Dücker, G. (1973). Untersuchungen zum Selbsterkennen im Spiegel bei Orang-Utans und einigen anderen Affenarten. Zeitschrift für Tierpsychologie, 33, 248–269. https://doi.org/10.1111/j.1439-0310.1973.tb02094.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table4
+1st Author,Lethmate
+other author(s),Dücker
+year,1973
+Publication name,Lethmate_Dücker_1973
+DOI (or Alt),10.1111%2Fj.1439-0310.1973.tb02094.x
+Item name,Lethmate_Dücker_1973_Table4
+Item encoded,10.1111%2Fj.1439-0310.1973.tb02094.x_Table4
+DOI URL,https://doi.org/10.1111/j.1439-0310.1973.tb02094.x
+Item full original title,Table4
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Plus/minus are reported reactions. Nicht getestet means not tested. Current observations and literature are separated by Autor; compiled Gallup rows are not new independent experiments. Ateles is genus-level.
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Comparative mirror and mark procedures; verify species-specific protocols
+Measure type,"Behavioural observation (retain endpoint, individual and condition)"
+Team,Lethmate_Ducker_1973
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mangold-Wirz, K. (1966). Cerebralisation und Ontogenesemodus bei Eutherien. Acta Anatomica, 63(4), 449–508. https://doi.org/10.1159/000142809"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table I
+1st Author,MangoldWirz
+other author(s),
+year,1966
+Publication name,MangoldWirz__1966
+DOI (or Alt),10.1159%2F000142809
+Item name,MangoldWirz__1966_TableI
+Item encoded,10.1159%2F000142809_TableI
+DOI URL,https://doi.org/10.1159/000142809
+Item full original title,Cerebralisation und Ontogenesemodus bei Eutherien
+"Source format (table, figure, text; legibility notes)",scanned; transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",tsv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Comparative cerebralisation / allometry
+Taxon,Eutherian mammals
+Main Trait(s),Brain weight; body weight; total-brain cerebralisation index
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Comparative published measurements and own anatomical analyses
+Measure type,Compiled comparative table with source footnotes
+Team,Mass (g) and dimensionless index
+Collection,Wirz / Mangold-Wirz
+Data role (primary/secondary/both),
+Source (if secondary),both
+recommendation,Stephan and other published sources; see source flags
+Human visual check of snapshot,Source-only pending specimen and measurement comparability review
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

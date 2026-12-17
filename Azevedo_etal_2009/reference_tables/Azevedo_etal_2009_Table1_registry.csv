@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Azevedo, F. A. C., Carvalho, L. R. B., Grinberg, L. T., Farfel, J. M., Ferretti, R. E. L., Leite, R. E. P., Jacob Filho, W., Lent, R., & Herculano-Houzel, S. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. Journal of Comparative Neurology, 513(5), 532–541. https://doi.org/10.1002/cne.21974"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Azevedo
+other author(s),etal
+year,2009
+Publication name,Azevedo_etal_2009
+DOI (or Alt),10.1002%2Fcne.21974
+Item name,Azevedo_etal_2009_Table1
+Item encoded,10.1002%2Fcne.21974_Table1
+DOI URL,https://doi.org/10.1002/cne.21974
+Item full original title,Table 1. Observed and Expected Cellular Composition of the Human Brain According to the Cellular Scaling Rules for Primate Brains
+"Source format (table, figure, text; legibility notes)",table (publisher PDF supplied by curator)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary source for the Homo sapiens rows of HerculanoHouzel_etal_2015, whose Source columns cite Azevedo et al. (2009) for cerebral cortex (Table 1), cerebellum (Table 2), rest of brain (Table 3) and whole brain (Table 5). The table prints observed values alongside the values expected under the primate cellular scaling rules; only the observed values are this paper's data, and the build takes the observed columns. The paper's only table."
+Progress stage,"Built 2026-11-22 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot cross-checked against the publisher PDF (HH2015 primaries programme). Wired into __merging_cell_counts_isotropic_fractionator 2026-11 as a primary source over HerculanoHouzel_etal_2015 for shared cells (sec 8.2.H precedence pin). Observed columns only. HH 2015 Table 2's human cerebellar other-cells SD is corrected in the merge (sec 3.4l, decision D4)."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (PDF text capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pubmed.ncbi.nlm.nih.gov/19226510/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"Cell numbers, region size"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

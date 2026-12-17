@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Frost, S. B., & Masterton, R. B. (1994). Hearing in primitive mammals: Monodelphis domestica and Marmosa elegans. Hear Res, 76, 67-72. https://doi.org/10.1016/0378-5955(94)90088-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Frost
+other author(s),Masterton
+year,1994
+Publication name,Frost_Masterton_1994
+DOI (or Alt),10.1016%2F0378-5955(94)90088-4
+Item name,Frost_Masterton_1994_ResultsText
+Item encoded,10.1016%2F0378-5955(94)90088-4_ResultsText
+DOI URL,https://doi.org/10.1016/0378-5955(94)90088-4
+Item full original title,"Results text: hearing range at 60 dB SPL, best sensitivity and best frequency for M. domestica and M. elegans"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Built 2026-09-27: transcribed both species' values from Results text.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Monodelphis domestica; Marmosa elegans
+Main Trait(s),hearing limits; best sensitivity; best frequency
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,conditioned avoidance
+Measure type,kHz; dB SPL
+Team,Masterton
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,extract first — direct source of values already used in SensoryData
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

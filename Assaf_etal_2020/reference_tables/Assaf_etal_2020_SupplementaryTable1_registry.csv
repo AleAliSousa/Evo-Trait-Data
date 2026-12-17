@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Assaf, Y., Bouznach, A., Zomet, O., Marom, A., & Yovel, Y. (2020). Conservation of brain connectivity and wiring across the mammalian class. Nature Neuroscience, 23, 805–808. https://doi.org/10.1038/s41593-020-0641-7"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table 1
+1st Author,Assaf
+other author(s),etal
+year,2020
+Publication name,Ashwell__2020
+DOI (or Alt),10.1038%2Fs41593-020-0641-7
+Item name,Ashwell__2020_SupplementaryTable1
+Item encoded,10.1038%2Fs41593-020-0641-7_SupplementaryTable1
+DOI URL,https://doi.org/10.1038/s41593-020-0641-7
+Item full original title,"Supplementary Table 1 — per-specimen brain volume, fibre and network measures from the MAMI data deposit (extra_info.csv)"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-10
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammalia
+Main Trait(s),brain volume; grey matter; white matter; fibre counts; commissures; network density; wiring cost
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

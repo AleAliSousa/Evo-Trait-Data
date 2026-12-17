@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Callithrix
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Callithrix
+Item encoded,10.56021%2F9780801857898_Callithrix
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Callithrix (marmosets): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 564-566)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as five section blocks following the account's own paragraph structure: heading -- the order/family line, the genus heading, the common name, the 17-species list and the systematics paragraph; description; the p. 565 plate caption at its printed position; reproduction; status) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 564-566. 14 statements: 8 species-level, 6 genus-level. Genus-level: head-body 180-300 mm, tail 172-405 mm, weight usually 230-453 grams carried in kg (0.230-0.453), all uncited; group size about 4-15 and overlapping home ranges of 0.5-28.0 ha. (Sussman and Kinzey 1984); life span as ONE MaxLongevity_yr row, upper bound only at 16 -- the printed sentence ('Life span in the genus seems to be about 10 years in the wild and up to 16 years in captivity') stands in full in the qualifier, its about-10-years wild figure being a typical span, not a maximum, and not carried as a value. Species-level, all C. jacchus (p. 566): the reproduction set cited to Hayssen, Van Tienhoven, and Van Tienhoven 1993 (interbirth interval about 6 months; estrous cycle about 30 days; gestation around 130-50 days, carried as 130-150 with the compressed printed form preserved; birth weight 20-35 grams carried in kg; lactation up to 100 days carried as WeaningAge_d, upper bound only, the printed word 'lactation' preserved; sexual maturity 11-15 months in males and 14-24 months in females under the sex-specific month forms) and litter size 1-4 (Hershkovitz 1977; the more-than-half twins frequency rides in the qualifier). The Hayssen-cited sentence splits across the pp. 564-566 page turn mid-word ('Van Tien-' / 'hoven (1993)') with the plate page between the fragments. Weights are printed in grams and carried in kg throughout. NOT extracted: the estrus length of 2-3 days (a duration, not the cycle), the more-than-70-percent exudate foraging-time figure, the jacchus birth seasons, and the status paragraph's census figures (aurita and flaviceps each fewer than 2,500 individuals). Species key: all 17 named species as_printed, with Hershkovitz's (1975a, 1977) three-species lumping and Groves's inclusions (including Cebuella in Callithrix) as notes only; the unnamed Rondonia species the account reports is not a key row. The snapshot was transcribed verbatim from the page images (transcriptions/Callithrix_pp564-566.md); human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

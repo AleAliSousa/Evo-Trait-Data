@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sherwood, C. C., Holloway, R. L., Erwin, J. M., Schleicher, A., Zilles, K., & Hof, P. R. (2004). Cortical orofacial motor representation in Old World Monkeys, great apes, and humans. I. Quantitative Analysis of Cytoarchitecture. Brain Behav Evol, 63(2), 61-81. https://doi.org/10.1159/000075672"
+sequence,I
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Sherwood
+other author(s),etal
+year,2004
+Publication name,Sherwood_etal_2004_I
+DOI (or Alt),10.1159%2F000075672
+Item name,Sherwood_etal_2004_I_Table4
+Item encoded,10.1159%2F000075672_Table4
+DOI URL,https://doi.org/10.1159/000075672
+Item full original title,Table 4. GLI values for each cortical layer
+"Source format (table, figure, text; legibility notes)",tables
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),GLI: laminar and profiles
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,
+Measure type,cytoarchitecture (GLI laminar profiles)
+Team,Zilles
+Collection,"Zilles Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

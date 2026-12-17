@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sherwood, C. C., Duka, T., Stimpson, C. D., Schenker, N. M., Garrison, A. R., Schapiro, S. J., Baze, W. B., McArthur, M. J., Erwin, J. M., Hof, P. R., & Hopkins, W. D. (2010). Neocortical synaptophysin asymmetry and behavioral lateralization in chimpanzees (Pan troglodytes). European Journal of Neuroscience, 31(8), 1456-1464. https://doi.org/10.1111/j.1460-9568.2010.07168.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table S1
+1st Author,Sherwood
+other author(s),etal
+year,2010
+Publication name,Sherwood_etal_2010
+DOI (or Alt),10.1111%2Fj.1460-9568.2010.07168.x
+Item name,Sherwood_etal_2010_SupplementaryTableS1
+Item encoded,10.1111%2Fj.1460-9568.2010.07168.x_SupplementaryTableS1
+DOI URL,https://doi.org/10.1111/j.1460-9568.2010.07168.x
+Item full original title,Table S1. SY-ir puncta density data used to calculate the asymmetry quotient (AQ)
+"Source format (table, figure, text; legibility notes)","table (supplementary Word document attached to the PMC author manuscript, NIHMS741073-supplement-Supp_Materials.doc)"
+"Source filetype (pdf, xlsx, csv…)",doc
+N.B.,"The only per-hemisphere raw data in either Sherwood chimpanzee paper: SY-immunoreactive puncta densities (number of puncta per 10^8/mm3) for the left and right primary motor cortex hand representation of the same 33 chimpanzees as Sherwood_etal_2010_Table1, with the AQ calculated from them. The build recomputes every AQ from the printed left/right densities and checks it against both this table's AQ column and Table 1's density AQ: the two printed AQ columns agree exactly for all 33 animals, and recomputation from the printed (rounded) densities agrees within 0.016 for 32 of 33 -- the exception is C0594 (printed AQ 0.02 in both tables; 0.035 from the printed densities), evidently computed from unrounded values and carried as printed. Obtained from the supplement attached to the PMC author manuscript; no publisher version was needed."
+Progress stage,"Built 2026-11-23 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot captured programmatically from the supplementary Word document attached to the PMC author manuscript and verified by recomputing every printed AQ from the per-hemisphere densities. Not yet wired into any merge."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23 (PMC supplementary document capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC4676573/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),Synaptophysin puncta density (per hemisphere)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,"immunohistochemistry (synaptophysin stereology), primary motor cortex (hand representation)"
+Measure type,density; asymmetry quotient
+Team,Sherwood
+Collection,"Yerkes National Primate Research Center, Atlanta, Georgia; UT MD Anderson Cancer Center, Bastrop, Texas"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

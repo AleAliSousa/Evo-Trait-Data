@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"McLaughlin, K. A., Sheridan, M. A., Winter, W., Fox, N. A., Zeanah, C. H., & Nelson, C. A. (2014). Widespread reductions in cortical thickness following severe early-life deprivation: A neurodevelopmental pathway to attention-deficit/hyperactivity disorder. Biological Psychiatry, 76(8), 629-638. https://doi.org/10.1016/j.biopsych.2013.08.016"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,McLaughlin
+other author(s),etal
+year,2014
+Publication name,McLaughlin_etal_2014
+DOI (or Alt),10.1016%2Fj.biopsych.2013.08.016
+Item name,McLaughlin_etal_2014_Table4
+Item encoded,10.1016%2Fj.biopsych.2013.08.016_Table4
+DOI URL,https://doi.org/10.1016/j.biopsych.2013.08.016
+Item full original title,Table 4. Group Differences in the Volume of Subcortical Structures and the Cerebellum Among Children Reared in Institutions and Community Control Subjects in the Bucharest Early Intervention Project (n = 80)
+"Source format (table, figure, text; legibility notes)","table; born-digital journal PDF (p. 634); transcribed (HOWTO method 5) by an AI assistant (Claude) 2026-11-11 as a verbatim printed-layout block in McLaughlin_etal_2014_Table4_extract_snapshot.R, numeric lexemes cross-checked against the PDF text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Expected Item name McLaughlin_etal_2014_Table4; expected Item encoded 10.1016%2Fj.biopsych.2013.08.016_Table4. No unit or laterality printed; values carried as printed. Healthy control group = Never Institutionalized Group (n = 22).
+Progress stage,"Built 2026-11-11: extract script, frozen snapshot, build R, analysis CSV (16 rows), definitions, README, errata E001. Public TSV pending this registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,Nucleus accumbens F printed '3.68S' parsed as 3.68 (BH-FDR reproduces printed p); errata McLaughlin_etal_2014-E001.
+Flags possible,"Volume units and hemisphere not printed (magnitudes consistent with FreeSurfer mm3, bilateral L+R; inference only). Same BEIP children as Sheridan 2012 / 2022."
+Flags active (skips),
+Topic,early-life deprivation (institutional rearing) and brain structure; regional brain volume
+Taxon,"Homo sapiens (BEIP children 8-10 y; EIG n = 58, NIG n = 22)"
+Main Trait(s),"subcortical and cerebellar volume: caudate, putamen, globus pallidus, nucleus accumbens, amygdala, hippocampus, thalamus, cerebellum (group M, SD)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",in vivo structural MRI (human)
+Method,"MRI volumetry (FreeSurfer 5.0; Siemens Avanto 1.5 T); F adjusted for age, gender, TBV, TR; FDR p"
+Measure type,volume (unit not printed); group mean and SD per group
+Team,"BEIP (Nelson / Fox / Zeanah; McLaughlin, Sheridan)"
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use NIG rows as control. Do not treat as independent of Sheridan_etal_2022_TableS3.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-11 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

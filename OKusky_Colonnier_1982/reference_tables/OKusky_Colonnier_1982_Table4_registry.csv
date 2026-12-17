@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"O'Kusky, J., & Colonnier, M. (1982). A laminar analysis of the number of neurons, glia, and synapses in the adult cortex (area 17) of adult macaque monkeys. J Comp Neurol, 210(3), 278-290. https://doi.org/10.1002/cne.902100307"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,O'Kusky
+other author(s),Colonnier
+year,1982
+Publication name,OKusky_Colonnier_1982
+DOI (or Alt),10.1002%2Fcne.902100307
+Item name,OKusky_Colonnier_1982_Table4
+Item encoded,10.1002%2Fcne.902100307_Table4
+DOI URL,https://doi.org/10.1002/cne.902100307
+Item full original title,Number of Neurons
+"Source format (table, figure, text; legibility notes)",table; scanned PDF; transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,mixed species; Figure 7 uses Table 4D total
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,primary visual cortex; Charvet 2013 Figure 7
+Taxon,Macaca mulatta; Macaca fascicularis
+Main Trait(s),area 17 neuron number
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,historical section-based estimation; lacks modern stereological correction
+Measure type,primary measurement
+Team,OKusky
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

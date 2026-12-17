@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Walhovd, K. B., Westlye, L. T., Amlien, I., Espeseth, T., Reinvang, I., Raz, N., Agartz, I., Salat, D. H., Greve, D. N., Fischl, B., Dale, A. M., & Fjell, A. M. (2011). Consistent neuroanatomical age-related volume differences across multiple samples. Neurobiology of Aging, 32(5), 916-932. https://doi.org/10.1016/j.neurobiolaging.2009.05.013"
+sequence,
+DOI if different from article or doi Alt,
+Item number,normative volumes
+1st Author,Walhovd
+other author(s),etal
+year,2011
+Publication name,Walhovd_etal_2011
+DOI (or Alt),10.1016%2Fj.neurobiolaging.2009.05.013
+Item name,Walhovd_etal_2011_normativevolumes
+Item encoded,10.1016%2Fj.neurobiolaging.2009.05.013_normativevolumes
+DOI URL,https://doi.org/10.1016/j.neurobiolaging.2009.05.013
+Item full original title,"Normative regional brain volumes (n=262, 18-29 yr)"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Walhovd_etal_2011_normative_snapshot.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Humans
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",regional brain volumes
+Method,MRI volumetry (FreeSurfer)
+Measure type,volume
+Team,Fjell/Walhovd
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Checked snapshot 30102026 MJP
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

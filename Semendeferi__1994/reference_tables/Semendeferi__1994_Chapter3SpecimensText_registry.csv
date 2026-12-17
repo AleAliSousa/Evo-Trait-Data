@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Semendeferi, K. (1994). Evolution of the hominoid prefrontal cortex: A quantitative and image analysis of areas 13 and 10 [Doctoral dissertation, University of Iowa]. UMI 9525195."
+sequence,
+DOI if different from article or doi Alt,UMI9525195
+Item number,Chapter3SpecimensText
+1st Author,Semendeferi
+other author(s),
+year,1994
+Publication name,Semendeferi__1994
+DOI (or Alt),UMI9525195
+Item name,Semendeferi__1994_Chapter3SpecimensText
+Item encoded,UMI9525195_Chapter3SpecimensText
+DOI URL,
+Item full original title,Chapter 3 Materials and Methods: quantified specimen descriptions
+"Source format (table, figure, text; legibility notes)",text; constructed specimen table from prose
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Ten named/coded specimens; printed YN85-38=Kanting and YN86-137=Mulika are public identity evidence. Gibbon ID differs within text.
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-11-24"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,Yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Specimen metadata and cross-paper provenance
+Taxon,7 primate taxa
+Main Trait(s),"specimen code, name, age, sex, body and brain mass"
+Other Trait(s),processing and method role
+"Material type (e.g. histological, MRI)",postmortem histology
+Method,Published dissertation specimen roster / methods transcription
+Measure type,Individual case metadata; source units preserved or converted in R
+Team,Semendeferi / Zilles
+Collection,Van Hoesen; AFIP; Yerkes / Zilles
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use for specimen matching; do not count duplicate cases as independent specimens.
+Human visual check of snapshot,AI checked against PDF on 2026-11-24; human signoff pending
+Data series,Semendeferi__1994 specimen roster
+Series role,specimen identifiers
+"role other than data (metadata, internal check, cross-check)",metadata

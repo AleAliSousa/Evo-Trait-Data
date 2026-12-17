@@ -10,7 +10,8 @@ genomics cohort. Named species cohorts (Evo M1, Evo V1, Evo EC, HMBA and the 298
 the species a project works on.
 
 * **Start here:** [`_README.md`](_README.md) (how a paper folder is organised: source, frozen representation, analysis CSV/TSV),
-  [`AGENTS.md`](AGENTS.md) (conventions), `__ReadMe.xlsx` (the dataset registry), [`_REPO_BOUNDARY.md`](_REPO_BOUNDARY.md)
+  [`AGENTS.md`](AGENTS.md) (conventions), `__ReadMe.xlsx` (the dataset registry, as a generated view: an item is registered by its
+  record file, see [`_tools/registry/README.md`](_tools/registry/README.md)), [`_REPO_BOUNDARY.md`](_REPO_BOUNDARY.md)
   (what belongs in which repository).
 * **The served table:** `__compiled/compiled_long.csv.gz` (one row per served value) with its data points, vocabulary and species registers,
   built by `__compiled/build_compiled.R` from `__compiled/item_columns.csv`.

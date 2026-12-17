@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Otolemur
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Otolemur
+Item encoded,10.56021%2F9780801857898_Otolemur
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Otolemur (greater bushbabies): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 502-503)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as eight section blocks following the account's own paragraph structure: heading -- the order/family line, the genus heading, the common name, the two-species list and the systematics paragraph; description; ecology, breaking off mid-word at the foot of the ranging paragraph; the p. 502 plate caption at its printed position; ecology continued; the p. 503 plate caption at its printed position, heading the page; reproduction; status) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 502-503. 18 statements (6 genus-level, 12 species-level): genus measurements (head-body 230-465 mm; tail 300-550 mm; weight about 600-2,000 grams in kg; Charles-Dominique 1977; Kingdon 1974a; Nash, Bearder, and Olson 1989; Nash and Harcourt 1986); crassicaudatus density 72-125/sq km in favorable habitat and one maternal group's home range of 7 ha (a single-group figure, so qualified) and family group size about 2-6 (Doyle and Bearder 1977); garnettii density 31-38/sq km and home ranges AVERAGED 17 ha (males) and 12 ha (females) as point values under the sex-specific _ha forms (Nash and Harcourt 1986); reproduction (paragraph string: Doyle and Bearder 1977; Izard 1987; Kingdon 1974a; Nash and Harcourt 1986; Smithers 1983; Van Horn and Eaton 1979): crassicaudatus estrous cycle averaging about 44 days, gestation about 133 days, litter commonly two (occasionally three in the qualifier); garnettii litter usually one and breeds once a year under LittersPerYear. SCOPE CALLS: the birth weight (about 40 grams, in kg) stands at GENUS scope because its sentence ('The young weigh...') attributes it to no species, between two sentences that do attribute theirs; the lactation figure stands as an upper-bound-only WeaningAge_mo row (nearly 5 months; the printed word lactation preserved; Callithrix precedent); the garnettii 'able to breed by 20 months' stands under the pooled SexualMaturityAge_mo as an upper bound only (NA-20) because no AgeAtFirstBreeding_mo form exists in the Nowak vocabulary and AgeAtFirstBreeding_yr would force an inexact 1.6667 years; the captive longevity ('about 18 years or more', Jones pers. comm. 1995) stands as ONE genus MaxLongevity_yr row, one-sided, not one row per species. NOT extracted: the nightly movements (about 1 km; average 1.6 km -- no night-range variable); the leaps of up to 2 meters; the nest heights (5-12 m) and activity hours (9.5 to about 12); the 62 percent gum share of the diet; the young's milestones (crawling at about 30 minutes; self-feeding at around 1 month, a milestone, not weaning); the birth and mating seasons. Species key: both species as_printed, with the Galago-synonymy treatments as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Otolemur_pp502-503.md); human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wegiel, J., Flory, M., Kuchna, I., Nowicki, K., Ma, S. Y., Imaki, H., Wegiel, J., Cohen, I. L., London, E., Wisniewski, T., & Brown, W. T. (2014). Stereological study of the neuronal number and volume of 38 brain subdivisions of subjects diagnosed with autism reveals significant alterations restricted to the striatum, amygdala and cerebellum. Acta Neuropathol Commun, 2, 141. https://doi.org/10.1186/s40478-014-0141-7"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Wegiel
+other author(s),etal
+year,2014
+Publication name,Wegiel_etal_2014
+DOI (or Alt),10.1186%2Fs40478-014-0141-7
+Item name,Wegiel_etal_2014_Table2
+Item encoded,10.1186%2Fs40478-014-0141-7_Table2
+DOI URL,https://doi.org/10.1186/s40478-014-0141-7
+Item full original title,Table 2 Mean volume (±SE) of 14 brain structures and 24 cytoarchitectonic subdivisions in one brain hemisphere of autistic and control subjects*
+"Source format (table, figure, text; legibility notes)",table; born-digital journal PDF (BMC typesetting) with a clean layout-preserving text layer; no machine-readable table or supplement offered (PMC XML has none). Extracted at run time by the item's _extract_snapshot.R (pdftools; printed header literals anchored; refuses to overwrite a differing frozen copy) and read row-by-row against 300-dpi page renders.
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"NEW row (item not yet in Sheet1). Disease study: groups 'Autism' and 'Control'; HEALTHY CONTROL = 'Control' (is_healthy_control = 1). ONE hemisphere (side not stated), not doubled. Two volume bases printed: absolute (processed tissue, mounted section thickness) and shrinkage-corrected (/(1-0.47) autism, /(1-0.45) control)."
+Progress stage,"Built 2026-11-11: extract script, frozen snapshot (.xlsx, 43 x 6), R, analysis CSV (76 rows = 38 regions x 2 groups, 20 cols), definitions, errata (E001-E002), README. Public TSV pending registration (script writes it once Item encoded resolves)."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks re-run in the reader: corrected = absolute/(1 - s) for 76 cells and structure = sum of subdivisions in 4 columns: 102 pass, 2 mismatch of 104. Printed values kept."
+Flags possible,"Errata E001 (- Dentate nucleus, Autism, corrected prints 511; 244/0.53 = 460) and E002 (Cornu Ammonis, Control, corrected prints 1,096; 602/0.55 = 1,094.5; subdivisions sum to 1,094). Autism cerebellar rows use fewer brains (2 excluded + 1 excluded from statistics; n not printed)."
+Flags active (skips),
+Topic,neuroanatomy; regional brain volume; autism neuropathology
+Taxon,"Homo sapiens (single-species; postmortem series of 14 autism + 14 age-matched control subjects; autism 4-60 y, control 4-64 y)"
+Main Trait(s),"regional brain volume (mm3, one hemisphere): 38 subcortical, medial temporal, cerebellar and brainstem structures/subdivisions"
+Other Trait(s),SE of volume; shrinkage-corrected volume; between-group p
+"Material type (e.g. histological, MRI)","histological: postmortem human brain hemispheres, formalin-fixed, ethanol-dehydrated, celloidin-embedded, serial 200-um sections, cresyl violet"
+Method,"Volumetry on serial 200-um celloidin sections (Stereo Investigator), absolute volume calculated from mounted section thickness; shrinkage correction by group-mean hemisphere weight loss during dehydration (47% autism, 45% control)."
+Measure type,Vol.mm3
+Team,"Wegiel lab (NYS Institute for Basic Research in Developmental Disabilities, Staten Island) with Flory, Cohen, London, Wisniewski, Brown"
+Collection,"Autism Tissue Program (Autism Speaks); tissue from Harvard Brain Tissue Resource Center, NICHD Brain and Tissue Bank for Developmental Disorders (Univ. Maryland), and the NYS IBR Brain and Tissue Bank for Developmental Disabilities and Aging (Acknowledgments p. 15)"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,For healthy-human regional volumes use Control rows only; state the hemisphere (x1) and the volume basis (absolute processed vs shrinkage-corrected) explicitly; do not use the Autism group as a healthy reference.
+Human visual check of snapshot,"Pending human RA. AI assistant (Claude) 2026-11-11: extracted from the PDF text layer, read each snapshot row across against 300-dpi page renders (incl. mid-table rows and subdivision-block edges); caption row counts reproduced; 0 mismatches against an independent staged extraction of the control values (Tables 2-3)."
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

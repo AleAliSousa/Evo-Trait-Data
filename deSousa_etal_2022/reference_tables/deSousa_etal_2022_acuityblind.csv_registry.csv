@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"de Sousa, A. A., Todorov, O. S., & Proulx, M. J. (2022). A natural history of vertebrate vision loss: Insight from mammalian vision for human visual function. Neurosci Biobehav Rev, 134, 104550. https://doi.org/10.1016/j.neubiorev.2022.104550"
+sequence,
+DOI if different from article or doi Alt,
+Item number,acuityblind.csv
+1st Author,deSousa
+other author(s),etal
+year,2022
+Publication name,deSousa_etal_2022
+DOI (or Alt),10.1016%2Fj.neubiorev.2022.104550
+Item name,deSousa_etal_2022_acuityblind.csv
+Item encoded,10.1016%2Fj.neubiorev.2022.104550_acuityblind.csv
+DOI URL,https://doi.org/10.1016/j.neubiorev.2022.104550
+Item full original title,acuityblind.csv
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

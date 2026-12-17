@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Grande, F. (1950). El consumo de oxígeno del cerebro. Revista Clínica Española, 39(1), 1-17."
+sequence,
+DOI if different from article or doi Alt,RevClinEsp:39:1-17
+Item number,Tabla VIII
+1st Author,Grande
+other author(s),
+year,1950
+Publication name,Grande__1950
+DOI (or Alt),RevClinEsp%3A39%3A1-17
+Item name,Grande__1950_TablaVIII
+Item encoded,RevClinEsp%3A39%3A1-17_TablaVIII
+DOI URL,
+Item full original title,"TABLA VIII. Consumo de oxígeno y riego sanguíneo del cerebro humano, según Kety y Schmidt (1948)."
+"Source format (table, figure, text; legibility notes)","Printed table in a 1950 scanned journal (OCR text layer unusable). Hand transcription (method 5) by an AI assistant (Claude) on 2026-11-03, verbatim block in Grande__1950_extract_snapshot.R (freezes; refuses to overwrite)."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-03: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, references, README. validate_dataset_item(): see README/report; registry_row pending this paste. Awaiting: human visual check; adoption of Grande__1950_species_key_proposed.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-03
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),none (print only; PDF kept in the item folder)
+Flags pre-addressed,"Table checks: 3 pass, 0 mismatch of 3 (brain weight 1400 g taken from the running text)."
+Flags possible,
+Flags active (skips),
+Topic,brain energetics; brain share of whole-body oxygen consumption
+Taxon,"Homo sapiens (young healthy adults; 14 subjects, 34 observations)"
+Main Trait(s),cerebral metabolic rate for O2 (CMRO2); cerebral blood flow; arterio-venous O2 difference
+Other Trait(s),total brain O2 and flow (per min)
+"Material type (e.g. histological, MRI)",literature compilation (no new material)
+Method,"literature compilation (Kety & Schmidt 1948 nitrous oxide method, as reported)"
+Measure type,MR.umol_O2_100g_min; Flow.mL_100g_min; MR.umol_O2_min
+Team,Grande (Madrid) reporting Kety / Schmidt
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),Kety & Schmidt (1948): bibliography prints two 1948 entries (J Clin Invest 27:476 and 27:484); the table does not say which.
+recommendation,"Do not merge as new data; go to Kety & Schmidt 1948 (primary) for CMRO2. 3,3 c.c./100 g/min = 147.312 umol/100 g/min."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) transcribed and re-read every cell against zoomed page images on 2026-11-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

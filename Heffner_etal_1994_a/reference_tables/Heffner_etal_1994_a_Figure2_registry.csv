@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Heffner, H. E., Contos, C., & Kearns, D. (1994). Hearing in prairie dogs: transition between surface and subterranean rodents. Hear Res, 73, 185-9. https://doi.org/10.1016/0378-5955(94)90233-x"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,Figure 2
+1st Author,Heffner
+other author(s),etal
+year,1994
+Publication name,Heffner_etal_1994_a
+DOI (or Alt),10.1016%2F0378-5955(94)90233-x
+Item name,Heffner_etal_1994_a_Figure2
+Item encoded,10.1016%2F0378-5955(94)90233-x_Figure2
+DOI URL,https://doi.org/10.1016/0378-5955(94)90233-x
+Item full original title,Audiogram of a white-tailed prairie dog (Cynomys leucurus)
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,H corrected to match actual folder Heffner_etal_1994_a (was Heffner_etal_1994). Built 2026-09-27: transcribed prairie-dog audiogram (best sensitivity 24 dB / best frequency 8 kHz) from the source PDF.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Cynomys leucurus
+Main Trait(s),audiogram thresholds
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,conditioned suppression/avoidance
+Measure type,threshold (dB SPL) by frequency (kHz)
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,extract first — direct source of values already used in SensoryData
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

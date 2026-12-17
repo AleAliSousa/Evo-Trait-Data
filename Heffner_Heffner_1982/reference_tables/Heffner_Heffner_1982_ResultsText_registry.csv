@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., & Heffner, H. E. (1982). Hearing in the elephant (Elephas maximus): Absolute sensitivity, frequency discrimination, and sound localization. Journal of Comparative and Physiological Psychology, 96(6), 926-944. https://doi.org/10.1037/0735-7036.96.6.926"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Heffner
+other author(s),Heffner
+year,1982
+Publication name,Heffner_Heffner_1982
+DOI (or Alt),10.1037%2F0735-7036.96.6.926
+Item name,Heffner_Heffner_1982_ResultsText
+Item encoded,10.1037%2F0735-7036.96.6.926_ResultsText
+DOI URL,https://doi.org/10.1037/0735-7036.96.6.926
+Item full original title,"60-dB-SPL audiogram summary (best freq 1 kHz/8 dB; low limit 17 Hz; high limit 10.5 kHz) for Asian elephant, Experiment 1 of 3 in this paper"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Absolute-sensitivity (audiogram) result only; paper's own Table 1 is a sound-field calibration table (not the audiogram) and its Table 2 covers a separate localization experiment -- out of scope for this item, which is the priority-1 hearing-sensitivity result for this cluster. Single animal, n=1."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

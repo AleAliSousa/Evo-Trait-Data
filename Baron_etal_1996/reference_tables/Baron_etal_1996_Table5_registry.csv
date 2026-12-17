@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Baron, G., Stephan, H., & Frahm, H. D. (1996). Comparative Neurobiology in Chiroptera: Macromorphology, Brain Structures, Tables, and Atlases. Birkhäuser."
+sequence,
+DOI if different from article or doi Alt,ISBN:9783764353704
+Item number,Table 5
+1st Author,Baron
+other author(s),etal
+year,1996
+Publication name,Baron_etal_1996
+DOI (or Alt),ISBN%3A9783764353704
+Item name,Baron_etal_1996_Table5
+Item encoded,ISBN%3A9783764353704_Table5
+DOI URL,
+Item full original title,Average body weights (BoW) and brain weights (BrW) of 342 species and/or subspecies of bats
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"Structure list, species count and the table's size/index role confirmed against the book's own Table 1 key (PDF pp. 264-265) and the printed column header, 2026-08-31."
+Flags possible,"Inherits the whole-source merge gate already recorded for Tables 10/32: seven historical taxon concepts in MANUAL_REVIEW, and source rows that collapse to the same species must be averaged within the item before Tier-1 recency resolution. Resolving that gate once unblocks every Baron item, so build order need not wait on it."
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),body mass (g); brain mass (mg)
+Other Trait(s),body mass (g); brain mass (mg)
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,body mass; brain mass
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Build, highest priority of the untranscribed set: 342 species/subspecies is the largest block in the book and larger than the 272 in Tables 10/32. Feeds __merging_brain_mass. Keep the source-of-data column — it separates Stephan-collection values from compiled literature values, so the item is part primary, part secondary at row level. Check the multi-line sex rows are not double-counted, and check overlap with Ashwell 2020 and the other held bat body/brain sources before wiring."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

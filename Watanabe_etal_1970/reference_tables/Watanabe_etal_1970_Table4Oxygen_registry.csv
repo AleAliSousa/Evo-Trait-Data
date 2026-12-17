@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Watanabe, S., Otsuki, S., Mitsunobu, K., Sannomiya, T., & Okumura, N. (1970). [U-¹⁴C]glucose metabolism of the perfused cat brain with blood flow disturbances. Journal of Neurochemistry, 17, 1571–1577. https://doi.org/10.1111/j.1471-4159.1970.tb03727.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table4Oxygen
+1st Author,Watanabe
+other author(s),etal
+year,1970
+Publication name,Watanabe_etal_1970
+DOI (or Alt),10.1111%2Fj.1471-4159.1970.tb03727.x
+Item name,Watanabe_etal_1970_Table4Oxygen
+Item encoded,10.1111%2Fj.1471-4159.1970.tb03727.x_Table4Oxygen
+DOI URL,https://doi.org/10.1111/j.1471-4159.1970.tb03727.x
+Item full original title,"Cerebral metabolic rate of perfused cat brain, oxygen consumption"
+"Source format (table, figure, text; legibility notes)","Published table, manually transcribed source cells"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Extract covers n and the O₂ row for every column. Mean ± SD in µmol/g brain/min. The four before/after perfusions are paired; standard perfusions are separate experiments. Dagger marks the source’s P < 0.1 comparison. No gas-volume conversion.
+Progress stage,Built; source-page transcription checked by assistant
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Cerebral oxygen consumption
+Taxon,cat
+Main Trait(s),Cerebral oxygen consumption
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Isolated perfused cat brain; before/after blood-flow reduction and separate standard perfusions by EEG functional group
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

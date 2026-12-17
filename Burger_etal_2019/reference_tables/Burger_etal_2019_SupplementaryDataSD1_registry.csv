@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Burger, J. R., George, M. A., Leadbetter, C., & Shaikh, F. (2019). The allometry of brain size in mammals. J Mammal, 100(2), 276-283. https://doi.org/10.1093/jmammal/gyz043"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Data SD1
+1st Author,Burger
+other author(s),etal
+year,2019
+Publication name,Burger_etal_2019
+DOI (or Alt),10.1093%2Fjmammal%2Fgyz043
+Item name,Burger_etal_2019_SupplementaryDataSD1
+Item encoded,10.1093%2Fjmammal%2Fgyz043_SupplementaryDataSD1
+DOI URL,https://doi.org/10.1093/jmammal/gyz043
+Item full original title,Supplementary Data SD2
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),gyz043_suppl_Supplement_Data.csv
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),brain and body size
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,brain & body mass
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,derived relative brain size data are problematic
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

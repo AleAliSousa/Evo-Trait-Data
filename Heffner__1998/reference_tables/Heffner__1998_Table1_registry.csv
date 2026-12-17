@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, H. E. (1998). Auditory awareness. Applied Animal Behaviour Science, 57(3-4), 259–268. https://doi.org/10.1016/S0168-1591(98)00101-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Heffner
+other author(s),
+year,1998
+Publication name,Heffner__1998
+DOI (or Alt),10.1016%2FS0168-1591(98)00101-4
+Item name,Heffner__1998_Table1
+Item encoded,10.1016%2FS0168-1591(98)00101-4_Table1
+DOI URL,https://doi.org/10.1016/S0168-1591(98)00101-4
+Item full original title,Table 1. The hearing range and sensitivity of domestic birds and mammals compared with that of humans
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Public TSV upload to __Public/comparative-data pending (same infra timeout; retry together). Four bird rows have an unresolved OCR sign ambiguity on low-frequency limit -- left blank rather than guessed; see item README.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,flag approximate bird values
+Flags possible,bird low-frequency limits approximate (~); compilation – check against original audiograms
+Flags active (skips),
+Topic,sensory hearing
+Taxon,"Domestic mammals and birds (19 species, incl. humans)"
+Main Trait(s),"audiogram (low/high-frequency limits, best frequency, best sensitivity)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral audiometry (compiled review)
+Method,psychoacoustic testing
+Measure type,frequency (Hz); threshold (dB)
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Fay 1988; Heffner and Heffner 1992a
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

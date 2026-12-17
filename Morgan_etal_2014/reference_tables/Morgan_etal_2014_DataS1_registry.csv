@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Morgan, J. T., Barger, N., Amaral, D. G., & Schumann, C. M. (2014). Stereological study of amygdala glial populations in adolescents and adults with autism spectrum disorder. PLoS ONE, 9(10), e110356. https://doi.org/10.1371/journal.pone.0110356"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Data S1
+1st Author,Morgan
+other author(s),etal
+year,2014
+Publication name,Morgan_etal_2014
+DOI (or Alt),10.1371%2Fjournal.pone.0110356
+Item name,Morgan_etal_2014_DataS1
+Item encoded,10.1371%2Fjournal.pone.0110356_DataS1
+DOI URL,https://doi.org/10.1371/journal.pone.0110356
+Item full original title,Amygdala per-individual stereological cell counts (ASD + Control)
+"Source format (table, figure, text; legibility notes)",supplementary dataset
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Morgan_etal_2014_DataS1_snapshot.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Humans
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",amygdala neuron & glia number/density
+Method,stereology (optical fractionator)
+Measure type,cell count & density
+Team,Schumann
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Checked snapshot 30102026 MJP
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

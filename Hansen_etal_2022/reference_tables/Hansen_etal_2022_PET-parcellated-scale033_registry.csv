@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hansen, J. Y., Shafiei, G., Markello, R. D., Smart, K., Cox, S. M. L., Nørgaard, M., Beliveau, V., Wu, Y., Gallezot, J.-D., Aumont, É., Servaes, S., Scala, S. G., DuBois, J. M., Wainstein, G., Bezgin, G., Funck, T., Schmitz, T. W., Spreng, R. N., Galovic, M., … Misic, B. (2022). Mapping neurotransmitter systems to the structural and functional organization of the human neocortex. Nature Neuroscience, 25(11), 1569–1581. https://doi.org/10.1038/s41593-022-01186-3"
+sequence,
+DOI if different from article or doi Alt,
+Item number,PET-parcellated-scale033
+1st Author,Hansen
+other author(s),etal
+year,2022
+Publication name,Hansen_etal_2022
+DOI (or Alt),10.1038%2Fs41593-022-01186-3
+Item name,Hansen_etal_2022_PET-parcellated-scale033
+Item encoded,10.1038%2Fs41593-022-01186-3_PET-parcellated-scale033
+DOI URL,https://doi.org/10.1038/s41593-022-01186-3
+Item full original title,"data/PET_parcellated/scale033/*.csv — group-average PET receptor/transporter maps parcellated to the Lausanne scale033 atlas (68 Desikan-Killiany cortical + 15 subcortical regions), netneurolab/hansen_receptors repository (no printed table; constructed from 41 parcellated CSVs + region_info_scale033.xlsx)"
+"Source format (table, figure, text; legibility notes)","digital-native parcellated CSV vectors (41 files, 1 x 83 each) + region xlsx from the authors' GitHub repository, commit f8b41da92a733f99368c1f39d4959731aa1316c1; snapshot = scripted assembly, values verbatim"
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"Expected Item name Hansen_etal_2022_PET-parcellated-scale033; expected Item encoded 10.1038%2Fs41593-022-01186-3_PET-parcellated-scale033 (hyphens: the Item-name formula strips underscores). Long format: 3,403 rows = 83 regions x 41 maps, hemisphere-specific; value_unit differs by map (BPND / VT / Bmax pmol/mL / SUVR; 14 maps see_source) — z-score within map before pooling. Repository licence CC BY-NC-SA 4.0; cite original PET studies (reference_tables/..._references.csv). Scale033 is the preprint atlas; the published analyses use Schaefer parcellations."
+Progress stage,"Built 2026-11-15 (AI assistant Claude): _snapshot.R + snapshot CSV, build R, CSV (3,403 rows), definitions, README, tracer_units / references / dk_region_key reference tables. Public TSV pending registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-15
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://github.com/netneurolab/hansen_receptors/tree/f8b41da92a733f99368c1f39d4959731aa1316c1/data/PET_parcellated/scale033
+Flags pre-addressed,
+Flags possible,"measure differs by map (unit heterogeneity); 14 maps with unit not stated in paper; filename n differs from Table 1 for two Savli maps (36 vs 35, 22 vs 23); 3 uncited JuSpace-named maps; brainstem unmapped to Johansen Table 2; xlsx sha256 differs from manifest (OneDrive re-save, cells identical)"
+Flags active (skips),
+Topic,"neurotransmitter receptor and transporter densities (PET), human regional atlas"
+Taxon,Humans
+Main Trait(s),"regional PET tracer binding (BPND / VT / Bmax / SUVR) for 19 receptors and transporters (5HT1a, 5HT1b, 5HT2a, 5HT4, 5HT6, 5HTT, A4B2, CB1, D1, D2, DAT, GABAa, H3, M1, mGluR5, MOR, NET, NMDA, VAChT), 41 maps"
+Other Trait(s),"region metadata: Yeo 7-network, von Economo class; Desikan-Killiany spelling for join with Johansen_etal_2024_Table2"
+"Material type (e.g. histological, MRI)","in vivo PET (one SPECT) group-average images, MNI152"
+Method,voxelwise group-average tracer maps parcellated by the authors (code/parcellate.py) to Lausanne scale033; per-map binding measure from Table 1
+Measure type,receptor/transporter binding density (map-specific measure)
+Team,
+Collection,human regional reference atlases (with Johansen_etal_2024_Table2)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use in_hansen_main_matrix = 1 maps for the 19-receptor set; z-score each map across regions before combining; keep hemispheres separate or average L/R explicitly; join to Johansen Table 2 on dk_region_johansen + hemisphere.
+Human visual check of snapshot,Not applicable: tabulated and digital already (scripted assembly verified token-for-token 2026-11-15). Table 1 transcription in reference_tables pending human RA.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)","data, metadata"

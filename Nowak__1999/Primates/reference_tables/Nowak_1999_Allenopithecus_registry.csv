@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Allenopithecus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Allenopithecus
+Item encoded,10.56021%2F9780801857898_Allenopithecus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Allenopithecus (Allen's monkey): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 576-577)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as five section blocks following the account's own structure and printed positions: heading -- the order/family/genus line, the common name, the single-species line and the taxonomy paragraph; description -- the measurements and colour paragraph and the Groves (1989) differences paragraph; ecology -- the baboon-resemblance and Gautier troops paragraph; plate_577 -- the p. 577 photo caption followed as printed by the two National Zoo sentences; reproduction -- the closing p. 577 paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 576-577. 9 statements, all species-level: the genus is monotypic as printed ('The single species, A. nigroviridis'), so there are no genus-scope rows. Head-body 400-510 mm and tail 350-520 mm (Van Hoof in Grzimek 1990; the ranges stand with the plain hyphens of the page). Average weights about 6 kg for males and 3.5 kg for females (Gautier 1985), carried as two average-flagged rows under the pooled AdultBodyMass_kg with the sex in each qualifier -- the Nowak vocabulary's sex-specific mass forms are gram forms and the account prints kilograms (the Alouatta / Mandrillus precedent). Troops of more than 40 individuals (Gautier 1985) as a one-sided SocialGroupSize row (low 40, high NA; the only one-sided row in the item; 'several adult males' rides in the qualifier as a composition note). Litter size 1 carried on the account's own wording: the account prints no separate litter-size sentence, and its birth-weight sentence speaks of 'the single young' (the wording stands in value_as_printed and the argument in the qualifier). Birth weight about 200 grams carried as 0.2 kg (Van Hoof in Grzimek 1990; printed in grams, carried in kg). Weaning at 2.5 months (Hayssen, Van Tienhoven, and Van Tienhoven 1993). Record longevity 23 years under MaxLongevity_yr (Jones 1982; the plain year form, the figure being printed in years only). NOT printed, and therefore not carried (absence enforced by table checks): any gestation, estrous-cycle, estrus, population-density or home-range figure -- the account contains none. Printed but not extracted: the duplicated phrase 'there is some facial elongation' in the Groves (1989) paragraph (printed twice, as a feature of the text; anatomical description, not a figure) and the status classifications (near threatened; CITES appendix 2). Species key: the single species as_printed, with the Cercopithecus-subgenus and Groves subfamily views as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Allenopithecus_pp576-577.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Qi, H.-X., Reed, J. L., Liao, C.-C., & Kaas, J. H. (2023). Regressive changes in sizes of somatosensory cuneate nucleus after sensory loss in primates. Proceedings of the National Academy of Sciences, 120(11), e2222076120. https://doi.org/10.1073/pnas.2222076120"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableS2
+1st Author,Qi
+other author(s),etal
+year,2023
+Publication name,Qi_etal_2023
+DOI (or Alt),10.1073%2Fpnas.2222076120
+Item name,Qi_etal_2023_TableS2
+Item encoded,10.1073%2Fpnas.2222076120_TableS2
+DOI URL,https://doi.org/10.1073/pnas.2222076120
+Item full original title,"Table S2. Case information for owl monkeys, squirrel monkeys, and prosimian galagos."
+"Source format (table, figure, text; legibility notes)",table; PDF text transcription and visual check
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"85 case rows; published signed cuneate mean-area differences, lesion/loss and recovery metadata, and paired t-test p values."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-11-25"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-25
+Snashot locked,Yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC10242712/
+Flags pre-addressed,"Source row, side and specimen identity retained; signed percentages preserved."
+Flags possible,Qi cases may repeat Miller 2017 specimen roster; do not count as new animals.
+Flags active (skips),
+Topic,Cuneate atrophy after sensory loss
+Taxon,Aotus; Saimiri; galagos (as printed)
+Main Trait(s),signed cuneate mean area difference (%)
+Other Trait(s),case; sex; lesion; loss; recovery; paired t-test p
+"Material type (e.g. histological, MRI)",postmortem histology
+Method,CO-stained serial brainstem sections; Fiji/ImageJ area tracing; paired t-test
+Measure type,Individual case; signed injured/intact or control left/right mean-area difference
+Team,Qi / Kaas
+Collection,Vanderbilt / Kaas laboratory
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Use case-level measures; do not treat hemispheres, areas, or shared Miller cases as independent animals."
+Human visual check of snapshot,AI compared snapshot with source PDF on 2026-11-25; human signoff pending
+Data series,Qi 2023 cuneate cases
+Series role,published case-level area difference
+"role other than data (metadata, internal check, cross-check)",

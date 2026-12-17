@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Hypogeomys
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Hypogeomys
+Item encoded,10.56021%2F9780801857898_Hypogeomys
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Hypogeomys (Malagasy giant rat): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, p. 1437)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (a SINGLE printed page, held as five section blocks following the account's own paragraph structure: heading -- the photo caption, which precedes the genus heading on the printed page, then the heading and common name; description; ecology; social and reproduction; status) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 2, p. 1437. A SINGLE-SPECIES account: H. antimena only; the printed account gives NO author/year for the species (genus HYPOGEOMYS Grandidier, 1869) and prints the family as MURIDAE, as in 1999. 8 statements, all species-level: head-body 300-350 mm; tail 210-50 mm AS PRINTED (a descending range, evidently a misprint) with NO numeric bounds; weight about 1,000-1,500 grams (Veal 1992), converted to AdultBodyMass_kg with the gram wording preserved; ears 50-60 mm under EarLen_mm (a new Nowak variable name; no canonical ear-length label in variable_domain); exclusive territory averaging about 3.5 ha (Cook et al. 1991) in hectares as printed; minimum population density 48/ha (Cook et al. 1991) carried per hectare as printed (PopulationDensity_n_per_ha), not converted; gestation around 102-38 days AS PRINTED (Veal 1992, captivity), a descending range with NO numeric bounds; litter usually one. The social-unit composition (a mated pair plus their most recent offspring) is not extracted (no printed numeral; the Sus barbatus precedent), nor are the burrow-complex diameter and hole count or the total range of not more than 1,000 sq km. The snapshot was transcribed verbatim from the page image (transcriptions/Hypogeomys_p1437.md); human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

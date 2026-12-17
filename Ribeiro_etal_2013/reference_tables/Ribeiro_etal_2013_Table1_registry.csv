@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ribeiro, P. F., Ventura-Antunes, L., Gabi, M., Mota, B., Grinberg, L. T., Farfel, J. M., Ferretti-Rebustini, R. E., Leite, R. E., Filho, W. J., & Herculano-Houzel, S. (2013). The human cerebral cortex is neither one nor many: neuronal distribution reveals two quantitatively different zones in the gray matter, three in the white matter, and explains local variations in cortical folding. Front Neuroanat, 7, 28. https://doi.org/10.3389/fnana.2013.00028"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Ribeiro
+other author(s),etal
+year,2013
+Publication name,Ribeiro_etal_2013
+DOI (or Alt),10.3389%2Ffnana.2013.00028
+Item name,Ribeiro_etal_2013_Table1
+Item encoded,10.3389%2Ffnana.2013.00028_Table1
+DOI URL,https://doi.org/10.3389/fnana.2013.00028
+Item full original title,"Table 1 | Mean neuronal density, other cell density and other cell/neuron ratio across cortical regions."
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Humans
+Main Trait(s),regional neuronal and other-cell density in human cerebral cortex
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,cell density (regional cortex)
+Team,HH
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"7 cortical regions, n = 1 (right hemisphere, 65-y-o female). REGIONAL - never pool with the whole-cortex Homo sapiens values from HH 2015, and the unweighted region means cannot be recombined into a cortex-wide mean; V1 is already inside 'Posterior'. Printed O/N ratios are means of per-section ratios, so they exceed density_O/density_N by 0.9-2.8% (Jensen) - NOT an identity. Header says +/- SE, the legend says SD for two of the three columns. Units are not printed; taken from the Results text. SAME HUMAN HEMISPHERE as Gabi et al. 2016."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

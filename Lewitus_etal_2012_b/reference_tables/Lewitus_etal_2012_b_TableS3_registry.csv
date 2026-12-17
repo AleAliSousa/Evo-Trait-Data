@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Lewitus, E., Hof, P. R., & Sherwood, C. C. (2012). Phylogenetic comparison of neuron and glia densities in the primary visual cortex and hippocampus of carnivores and primates. Evolution, 66(8), 2551–2563. https://doi.org/10.1111/j.1558-5646.2012.01601.x"
+sequence,b
+DOI if different from article or doi Alt,
+Item number,TableS3
+1st Author,Lewitus
+other author(s),etal
+year,2012
+Publication name,Lewitus_etal_2012_b
+DOI (or Alt),10.1111%2Fj.1558-5646.2012.01601.x
+Item name,Lewitus_etal_2012_b_TableS3
+Item encoded,10.1111%2Fj.1558-5646.2012.01601.x_TableS3
+DOI URL,https://doi.org/10.1111/j.1558-5646.2012.01601.x
+Item full original title,Supplemental Table 3: Cellular densities in other non-primate mammals (sheet S3)
+"Source format (table, figure, text; legibility notes)",journal-supplied
+"Source filetype (pdf, xlsx, csv…)",xls
+N.B.,Separate Evolution paper from existing Lewitus_etal_2012. V1 overlaps earlier paper; CA1–3 is not whole hippocampus.
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-25"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xls
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Keep stereological density separate from isotropic-fractionator counts; exclude repeated V1 from duplicate pooling
+Topic,comparative neuroanatomy
+Taxon,Mammalia
+Main Trait(s),V1 and CA1–3 neuron/glia density and ratios
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Nissl-stained histological sections; left hemisphere
+Method,Design-based stereology
+Measure type,cells/mm3; ratio
+Team,Hof/Sherwood
+Collection,Hof
+Data role (primary/secondary/both),both
+Source (if secondary),Lewitus_etal_2012 (V1)
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

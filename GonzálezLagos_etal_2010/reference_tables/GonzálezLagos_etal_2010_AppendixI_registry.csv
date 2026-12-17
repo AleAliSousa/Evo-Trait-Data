@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"González-Lagos, C., Sol, D., & Reader, S. M. (2010). Large-brained mammals live longer. Journal of Evolutionary Biology, 23, 1064–1074. https://doi.org/10.1111/j.1420-9101.2010.01976.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,AppendixI
+1st Author,GonzálezLagos
+other author(s),etal
+year,2010
+Publication name,GonzálezLagos_etal_2010
+DOI (or Alt),10.1111%2Fj.1420-9101.2010.01976.x
+Item name,GonzálezLagos_etal_2010_AppendixI
+Item encoded,10.1111%2Fj.1420-9101.2010.01976.x_AppendixI
+DOI URL,https://doi.org/10.1111/j.1420-9101.2010.01976.x
+Item full original title,
+"Source format (table, figure, text; legibility notes)","Appendix I bibliography; 43 source references, not species measurements"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"2026-11-26: 43 printed references transcribed to source snapshot. Coverage audit distinguishes exact cited items, false author-year candidates, and unverified sources. The separate 493-species dataset is unavailable; references do not identify its per-species source values."
+Progress stage,BUILT — Appendix I bibliography/reference audit; 493-species trait table unavailable
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Bibliographic item only; no duplicate brain measurements claimed
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,"Review source and define a data item, or file this paper in source disposition if no build is warranted."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",references

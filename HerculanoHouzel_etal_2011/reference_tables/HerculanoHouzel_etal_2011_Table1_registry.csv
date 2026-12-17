@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Herculano-Houzel, S., Ribeiro, P. F. M., Campos, L., da Silva, A. V., Torres, L. B., Catania, K. C., & Kaas, J. H. (2011). Updated neuronal scaling rules for the brains of Glires (rodents/lagomorphs). Brain, Behavior and Evolution, 78(4), 302–314. https://doi.org/10.1159/000330825"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,HerculanoHouzel
+other author(s),etal
+year,2011
+Publication name,HerculanoHouzel_etal_2011
+DOI (or Alt),10.1159%2F000330825
+Item name,HerculanoHouzel_etal_2011_Table1
+Item encoded,10.1159%2F000330825_Table1
+DOI URL,https://doi.org/10.1159/000330825
+Item full original title,Table 1. Average data for the 11 species of Glires
+"Source format (table, figure, text; legibility notes)","table (born-digital full text, PMC; publisher PDF)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary source for the Glires rows re-reported in HerculanoHouzel_etal_2015 Tables 1-5, whose per-structure Source columns cite this paper for Heterocephalus glaber, Proechimys cayennensis, Cynomys sp., Sciurus carolinensis and Oryctolagus cuniculus, and Herculano-Houzel et al. (2006) for the other six species (averages recalculated in this paper; no 2006 dataset in Evo-M1). Wired into __merging_cell_counts_isotropic_fractionator with precedence over the 2015 tables for shared cells. Corrects the 2015 Table 2 misprint of rabbit Cerebellum O/N (printed 1.222, duplicating that paper's olfactory-bulb ratio; the counts printed in both papers give 0.314; this table prints no ratios, so the merge derives 0.314 from these counts)."
+Progress stage,"Built 2026-11-20 (AI assistant): Europe PMC full-text XML frozen in the source folder as fulltext.xml and cross-checked against the publisher PDF supplied by the curator; snapshot script captures Table 1 verbatim; build script, analysis CSV, definitions and DOI-coded public TSV prepared; wired into the isotropic-fractionator merge as the primary source for its 11 Glires species, superseding the HerculanoHouzel_etal_2015 re-carriage for shared cells; registry row added 2026-11-20 via _tools/registry_apply.R; pending commit to Evo-Trait-Data main"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-20
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC3237106/
+Flags pre-addressed,"misprint in source: Cynomys sp. 'Brain neurons' printed 473.94 x 10^6 is a digit transposition of 437.94 x 10^6 (its own cortical + cerebellar + RoB parts sum; Herculano-Houzel et al. 2015 Table 5 prints 437,943,767 with the same SD). Built table and TSV stay verbatim; the value is corrected in __merging_cell_counts_isotropic_fractionator/compiled.R sec 3.4d (guarded)."
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Glires
+Main Trait(s),"Cell numbers, region size"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Finlay, B. L., Cheung, D. T.-M., & Darlington, R. B. (2006). Developmental constraints on or developmental structure in brain evolution? In Y. Munakata & M. H. Johnson (Eds.), Processes of Change in Brain and Cognitive Development (Vol. 8208, pp. 131-162). Oxford University Press. https://doi.org/10.1093/oso/9780198568742.003.0006"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 6.1
+1st Author,Finlay
+other author(s),etal
+year,2006
+Publication name,Finlay_etal_2006
+DOI (or Alt),10.1093%2Foso%2F9780198568742.003.0006
+Item name,Finlay_etal_2006_Table6.1
+Item encoded,10.1093%2Foso%2F9780198568742.003.0006_Table6.1
+DOI URL,https://doi.org/10.1093/oso/9780198568742.003.0006
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://www.researchgate.net/publication/299027052_Developmental_constraints_on_or_developmental_structure_in_brain_evolution
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),"WHOLE-PAPER FLAG 2026-08-29: traced cortical surfaces systematically low vs independent flattening/planimetry (galago 383 vs Collins 1849-2261 mm2; possum 208 vs Brodmann 1547); several rows lack a citable primary; owl monkey high. All rows held out of __merging_cortical_areas _wide (status flagged_pending_ProjectKaskan_check). Verify against the Project Kaskan remeasuring dataset (restricted repo) once built, then unflag per column. See Finlay_etal_2006/Finlay_etal_2006_Table6.1_source_attribution.csv. (Re-applied 2026-08-29 after an earlier application was lost to a concurrent workbook save.)"
+Topic,
+Taxon,Mammals
+Main Trait(s),cerebral cortex surface area and number of areas (broadly defined)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,cortical surface area / volume
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,summary to check more precise areas from ProjectKaskan
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

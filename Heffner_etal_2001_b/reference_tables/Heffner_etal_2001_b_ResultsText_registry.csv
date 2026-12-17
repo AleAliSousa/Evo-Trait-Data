@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Koay, G., & Heffner, H. E. (2001). Audiograms of five species of rodents: implications for the evolution of hearing and the perception of pitch. Hear Res, 157(1-2), 138-152. https://doi.org/10.1016/S0378-5955(01)00298-2"
+sequence,b
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Heffner
+other author(s),etal
+year,2001
+Publication name,Heffner_etal_2001_b
+DOI (or Alt),10.1016%2FS0378-5955(01)00298-2
+Item name,Heffner_etal_2001_b_ResultsText
+Item encoded,10.1016%2FS0378-5955(01)00298-2_ResultsText
+DOI URL,https://doi.org/10.1016/S0378-5955(01)00298-2
+Item full original title,"Audiograms of 5 rodent species: groundhog, chipmunk, Darwin's leaf-eared mouse, golden hamster, Egyptian spiny mouse"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Registry row added 2026-09-27. Built same day: snapshot/CSV/R/README/definitions uploaded; public TSV upload pending (connector timeout, retry later)."
+Progress stage,BUILT (TSV upload pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

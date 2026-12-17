@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Changizi, M. A., & Shimojo, S. (2005). Parcellation and area-area connectivity as a function of neocortex size. Brain Behavior and Evolution, 66(2), 88-98. https://doi.org/10.1159/000085942"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Changizi
+other author(s),Shimojo
+year,2005
+Publication name,Changizi_Shimojo_2005
+DOI (or Alt),10.1159%2F000085942
+Item name,Changizi_Shimojo_2005_Table1
+Item encoded,10.1159%2F000085942_Table1
+DOI URL,https://doi.org/10.1159/000085942
+Item full original title,"Table 1. Data for the average relative size of cortical areas for a number of animals, measured from flattened cortical maps"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),average relative size of cortical areas; brain mass; EQ
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,cortical parcellation (mean relative area size)
+Team,Changizi
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,"19 animals. The 4 rows with no SD (mouse, rat, ferret, cat) were COUNTED from unflattened maps, not measured - avg = 100/(2 x areas shown) reproduces all four exactly; recorded in rel_size_basis. brain_mass_g is kept in grams as printed (project unit is mg - convert x1000 at merge time)."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

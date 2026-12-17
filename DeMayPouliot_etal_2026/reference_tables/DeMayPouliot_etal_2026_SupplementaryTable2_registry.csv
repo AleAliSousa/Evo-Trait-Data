@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"DeMay-Pouliot, L., Rothman, R. S., Mathew, V., McNamara, M., Berrios, A., Parks, A. N., Vanier, D. R., Amunts, K., & Smaers, J. B. (2026). Parallel evolutionary expansion of prefrontal projecting cerebellar lobules in primates. Brain, Behavior and Evolution. Advance online publication. https://doi.org/10.1159/bbe/abqag001"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table 2
+1st Author,DeMayPouliot
+other author(s),etal
+year,2026
+Publication name,DeMayPouliot_etal_2026
+DOI (or Alt),10.1159%2Fbbe%2Fabqag001
+Item name,DeMayPouliot_etal_2026_SupplementaryTable2
+Item encoded,10.1159%2Fbbe%2Fabqag001_SupplementaryTable2
+DOI URL,https://doi.org/10.1159/bbe/abqag001
+Item full original title,Supplementary Table2: Volumetric estimations of all individuals for all brain regions considered
+"Source format (table, figure, text; legibility notes)","table (electronic workbook: caption in A1, header in row 2, one specimen per row, 103 rows x 9 columns); units and side not printed (mm3 of whole structures, inferred)"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"Journal supplement (Karger figshare, doi:10.6084/m9.figshare.33143711, CC BY 4.0). Volumes of the whole cerebellum and six lobule groups (anterior lobe; vermal lobules VI-IX; HVI; Crus I printed 'CI'; Crus II with HVIIb; HVIII-IX) for 103 specimens of 51 primate species, one row per specimen. Specimen codes are Düsseldorf catalogue numbers (99 of 103 in Zilles et al. 2011 Tables S1-S3). Companion files in the folder: Supplementary Table 1 (species, group, N) and Supplementary Figures 1-2 (used for the internal check). The article (online 30 Jul 2026) is not in the folder."
+Progress stage,"Built 2026-12-04 (R run by the owner 2026-12-04; outputs byte-identical to the Python mirror): untouched journal workbook read under its own name, R reader, analysis CSV (103 specimen rows), table checks, public TSV, definitions, proposed species-key rows; internal check vs Supplementary Table 1 and Figure 1; restricted cross-check vs the Düsseldorf catalogues, MacLeod 2003, Smaers 2011b and Stephan 1981"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-04
+Snashot locked,untouched journal download (Karger figshare); frozen
+Snapshot filename (only if not <Item name>_snapshot),Supplementary material-SI_Table_2.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://doi.org/10.6084/m9.figshare.33143711
+Flags pre-addressed,"R run 2026-12-04 (owner's Mac): outputs byte-identical to the Python mirror. 103/106 table checks pass: 103 specimens and 51 species (Abstract); the six lobule groups stay below the whole cerebellum for every specimen (63.6-89.0%). Units (mm3) and side (whole structures) not printed: identified from the magnitudes, three values equal to Stephan et al. 1981 and the fresh brain weights of the same specimens. Internal check 79/80: Supplementary Table 1 N for all 51 species and the Supplementary Figure 1 counts per grade (22/22) reproduced; 6 taxa named differently in Tables 1 and 2."
+Flags possible,"Specimen code 1532 printed for Aotus trivirgatus (row 9) and Saguinus oedipus (row 78; the catalogue's 1532 is S. oedipus); Microcebus murinus M87 HVI = CII-HVIIb (13.41782657); Cebus apella 1347 and 196062 identical Vermal VI-IX (1207.413). Restricted cross-check: 1180 and 1194 are Pithecia monachus in the Stephan catalogue and Smaers et al. 2011b; whole cerebellum 1.3-2.2 times earlier estimates of the same brains for Cebus apella 5, Pan paniscus 1/97 and YN86-137 and Nasalis larvatus 1365."
+Flags active (skips),
+Topic,cerebellar lobule volumes; brain evolution
+Taxon,"Primates: 51 species, 103 specimens (strepsirrhines and tarsiers 21, platyrrhines 45, cercopithecoids 23, hominoids 14 incl. 5 humans)"
+Main Trait(s),"volume of the whole cerebellum, anterior lobe, vermal lobules VI-IX, HVI, Crus I, Crus II with HVIIb, HVIII-IX"
+Other Trait(s),specimen code
+"Material type (e.g. histological, MRI)","histological sections (Düsseldorf collection series, by specimen code)"
+Method,"volumetry (lobule segmentation; details in the article Methods, not read)"
+Measure type,volume (mm3; unit not printed)
+Team,"Smaers, Amunts"
+Collection,"Stephan Collection, Zilles Collection and Zilles-Amunts human collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf (99 of 103 specimen codes in Zilles et al. 2011 Tables S1-S3)"
+Data role (primary/secondary/both),both
+Source (if secondary),"whole cerebellum of Galago senegalensis 1186, Galagoides demidoff 3826 and Perodicticus potto P9 = Stephan, Frahm & Baron (1981) Table II species values (Stephan_etal_1981_TableII); lobule volumes new"
+recommendation,"Use per specimen and pool to species means downstream; keep the six lobule groups with their whole cerebellum. Do not pool the whole cerebellum with MacLeod 2003, Smaers 2011b or Stephan 1981 values of the same brains as independent observations. The lobule structure names need anatomy-key rows before a volumes merge."
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

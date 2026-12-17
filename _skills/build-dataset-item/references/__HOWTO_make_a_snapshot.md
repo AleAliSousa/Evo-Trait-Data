@@ -77,7 +77,7 @@ mistake came from the paper or from our cleaning.
 
 The snapshot only earns its keep when someone actually puts it next to the
 source and reads across. Do this before the item is signed off, and record the
-outcome in the `Human visual check of snapshot` column of `__ReadMe.xlsx`. For a
+outcome in the `Human visual check of snapshot` field of the item's registry record. For a
 text item, read the supporting passages in context. For a figure, compare the
 replot and its extracted records with the published panels. For a structured
 list, check continuation lines against their species or group and topic,
@@ -159,7 +159,7 @@ source type:
    - copy-rename it to `<Paper>_<locus>_snapshot.<original ext>`, bytes
      untouched; or
    - keep the frozen download under its original filename, list
-     that filename in `__ReadMe.xlsx`
+     that filename in the item's registry record
      (`Snapshot filename (only if not <Item name>_snapshot)`), and make sure
      the item's `.R` script reads that file. This is allowed only when the
      data used to make the CSV/TSV are publicly available at a URL without a
@@ -169,7 +169,7 @@ source type:
    In both cases never open-and-resave, never convert. Record the original
    filename, URL and download date in the ReadMe. There is no PDF-to-snapshot
    visual check for such a file: record `Not applicable: tabulated and digital
-   already` in the `Human visual check of snapshot` column of `__ReadMe.xlsx`.
+   already` in the `Human visual check of snapshot` field of the item's registry record.
    (A check inside the table — build HOWTO §7a — still applies if it has one.)
 2. **Printed table or structured list** (PDF or scan) — transcribe it:
    - flat layout → **`_snapshot.csv`** (the default: plain text, diffable);
@@ -242,7 +242,7 @@ without changing the faithful snapshot.
    or `.csv`, download it and use that file as the frozen copy. Easiest and most
    faithful. Either copy-rename it to `..._snapshot.<original ext>`, or — only
    when the data are publicly available at a URL without a paywall — keep its
-   original filename, list that filename in `__ReadMe.xlsx` and have the `.R`
+   original filename, list that filename in the item's registry record and have the `.R`
    read it. In both cases the bytes stay untouched — never open-and-resave or
    convert (see *Choosing the format*).
 
@@ -391,7 +391,9 @@ Inside the paper's folder (e.g. `JardimMesseder_etal_2017/`):
 `<Table>` is the **locus**: `Table1`, `TableS2`, `Figure2`, `text`, or the
 original dataset name for a born-digital download. A born-digital download
 used directly as the frozen representation keeps its original filename; that filename is listed
-in `__ReadMe.xlsx` and is the file the `.R` reads (see *Choosing the format*).
+in the item's registry record and is the file the `.R` reads (see *Choosing the format*). Since step 52 the
+registry is kept as one record file per item, and `__ReadMe.xlsx` is a generated view of the records that is
+never edited by hand (`_tools/registry/README.md`).
 
 The ReadMe follows the team pipeline:
 `Source → Snapshot → Data readable → (Transpose / Variables / Species notes) →

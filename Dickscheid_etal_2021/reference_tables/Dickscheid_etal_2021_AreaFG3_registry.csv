@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Dickscheid, T., Bludau, S., Paquola, C., Schiffer, C., Upschulte, E., & Amunts, K. (2021). Layer-specific distributions of segmented cells in different cytoarchitectonic regions of BigBrain iso cortex [EBRAINS dataset series; Knowledge Graph project f06a2fd1-a9ca-42a3-b754-adaa025adb10; individual dataset DOIs in column C]. EBRAINS. https://search.kg.ebrains.eu/instances/f06a2fd1-a9ca-42a3-b754-adaa025adb10"
+sequence,
+DOI if different from article or doi Alt,10.25493/DA0M-GM
+Item number,Area FG3
+1st Author,Dickscheid
+other author(s),etal
+year,2021
+Publication name,Dickscheid_etal_2021
+DOI (or Alt),10.25493%2FDA0M-GM
+Item name,Dickscheid_etal_2021_AreaFG3
+Item encoded,10.25493%2FDA0M-GM_AreaFG3
+DOI URL,https://doi.org/10.25493/DA0M-GM
+Item full original title,Layer-specific distributions of segmented cells in Area FG3 (FusG) of BigBrain
+"Source format (table, figure, text; legibility notes)",EBRAINS dataset version; born-digital per-patch and averaged tables of layer-wise cell density and layer thickness (CSV/JSON); image patches and segmentations not registered
+"Source filetype (pdf, xlsx, csv…)",csv/json
+N.B.,"Dataset DOI 10.25493/DA0M-GM (DataCite creators: Dickscheid, T.; Bludau, S.; Paquola, C.; Schiffer, C.; Upschulte, E.; Amunts, K.; year 2021); KG dataset-version dae2408a-95d0-4f63-ab37-f0756dff4720; Julich-Brain area Area FG3 (FusG). All segmented cell bodies (neurons + glia); exposed in siibra as LayerwiseCellDensity. 12 areas released in the KG project as of 2026-11-16; the ~78 further areas described in Bludau et al. (juser.fz-juelich.de/record/1048761) had no KG dataset versions on that date."
+Progress stage,Registry row proposed; download pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://search.kg.ebrains.eu/instances/dae2408a-95d0-4f63-ab37-f0756dff4720
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,cytoarchitecture; layer-wise cell body density (BigBrain)
+Taxon,"Homo sapiens (BigBrain, one 65-y male donor)"
+Main Trait(s),cell body density per cortical layer I-VI; cortical thickness; layer thickness
+Other Trait(s),cell counts per patch; layer boundaries
+"Material type (e.g. histological, MRI)",histological; BigBrain silver-stained sections scanned at 1 um
+Method,automatic cell body segmentation (Contour Proposal Networks) in manually layer-annotated patches
+Measure type,density (cells per layer area/volume as reported); cortical and layer thickness
+Team,Dickscheid/Bludau/Amunts
+Collection,"Zilles Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Series scheme: one folder per series (column A identical within the series), per-dataset DOI in column C, Item number = structure (+version). Snapshot = untouched download copy-renamed to <Item name>_snapshot.<ext>."
+Human visual check of snapshot,
+Data series,EBRAINS_BigBrain_layer_cell_density
+Series role,member
+"role other than data (metadata, internal check, cross-check)",

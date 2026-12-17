@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Phaner
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Phaner
+Item encoded,10.56021%2F9780801857898_Phaner
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Phaner (fork-marked dwarf lemur): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 510-511)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as eight section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and the common name; taxonomy -- the single-species paragraph (a single species, P. furcifer, with four distinctive subspecies now recognised, Groves and Tattersall 1991; Mittermeier et al. 1994); description -- the measurements and colour paragraph; ecology -- the forest paragraph (habitat, resting, activity, leaping, foraging heights and diet); reproduction -- the final data paragraph (the densities, the territories and vocalizations, the territory size, the birth timing, the single young and the longevity); status_510 -- the closing paragraph's first fragment, ending mid-sentence at the page turn ('Of the'); plate_511 -- the p. 511 photo caption, printed between the fragments; status_511 -- the closing paragraph's continuation) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 510-511. 7 statements, ALL species-level under Phaner furcifer and none genus-level (the Allenopithecus single-species precedent): head-body printed 'about 227-85 mm' EXPANDED to 227-285 (the Galagoides compressed-form precedent, named in the README; the printed form stands in value_as_printed, the printed 'about' in value_as_printed and the qualifier), uncited; tail 285-370 mm, uncited; weight 300-500 grams carried as 0.3-0.5 kg (printed in grams, carried in kg), uncited; population densities 40-870 per sq km on the joint citation string (Hladik, Charles-Dominique, and Petter 1980; Pollock 1979); territory size averaging 4 ha under HomeRange_ha as a point row (Charles-Dominique and Petter 1980; the printed word 'territory' in the qualifier; the sentence's full stop after 'ha.' stands as printed in the snapshot); litter size 1 on the account's own wording ('The single young is initially sheltered in a tree hole', the Allenopithecus precedent), uncited narrative following the local-informants birth-timing sentence, the context in the qualifier; longevity about 12 years in captivity under MaxLongevity_yr as a point row (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995; 'reportedly' and 'about' in the qualifier). NOT extracted: the leaps (horizontal leaps of 4-5 meters; 10 meters covered with some loss of height -- distances, not traits); the foraging heights of 8-10 meters (a vertical position); the birth date of about 15 November (a season, standing in the litter row's qualifier as context); the per-subspecies population estimates of 1,000-10,000 individuals (Mittermeier et al. 1992 -- census estimates); the breeding and nectar-feeding seasons; and the status classifications (endangered by the USDI; CITES appendix 1; the four subspecies' IUCN classes). NO gestation, estrous-cycle, estrus, weaning or maturity figure is printed anywhere in the account -- no such row stands (a table check enforces the absence). One page-turn break: the closing paragraph mid-sentence at pp. 510-511 ('... individuals. Of the' / 'four, the IUCN classifies ...'), the p. 511 caption between the fragments. Species key: the single species as_printed, with its distribution, the four recognised subspecies and their IUCN classifications, and the status classifications as notes only; no subspecies carries any figure. The snapshot was transcribed verbatim from the page images (transcriptions/Phaner_pp510-511.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

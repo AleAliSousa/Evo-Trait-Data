@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Stephan, H., Baron, G., & Frahm, H. D. (1982). Comparison of brain structure volumes in Insectivora and Primates. II. Accessory olfactory bulb (AOB). J Hirnforsch, 23(5), 575-591. https://www.ncbi.nlm.nih.gov/pubmed/7161483"
+sequence,
+DOI if different from article or doi Alt,PMID:7161483
+Item number,Table 1
+1st Author,Stephan
+other author(s),etal
+year,1982
+Publication name,Stephan_etal_1982
+DOI (or Alt),PMID%3A7161483
+Item name,Stephan_etal_1982_Table1
+Item encoded,PMID%3A7161483_Table1
+DOI URL,
+Item full original title,Table 1. Data on AOB and its three measured components in the 61 species. All volumes (columns 2 and 7-9) are in mm3.
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"Insectivora, Scandentia & Primates"
+Main Trait(s),accessory olfactory bulb volume
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

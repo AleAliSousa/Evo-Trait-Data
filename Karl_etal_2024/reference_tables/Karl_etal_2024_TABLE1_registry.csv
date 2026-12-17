@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Karl, M. T., Kim, Y. D., Rajendran, K., Manger, P. R., & Sherwood, C. C. (2024). Invariance of Mitochondria and Synapses in the Primary Visual Cortex of Mammals Provides Insight Into Energetics and Function. J Comp Neurol, 532(9), e25669. https://doi.org/10.1002/cne.25669"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Karl
+other author(s),etal
+year,2024
+Publication name,Karl_etal_2024
+DOI (or Alt),10.1002%2Fcne.25669
+Item name,Karl_etal_2024_TABLE1
+Item encoded,10.1002%2Fcne.25669_TABLE1
+DOI URL,https://doi.org/10.1002/cne.25669
+Item full original title,TABLE 1 Dataset used in this study.
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),synapse density
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,synapse density
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

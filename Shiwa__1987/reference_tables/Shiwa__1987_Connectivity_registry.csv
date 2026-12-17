@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Shiwa, T. (1987). Corticocortical projections to the monkey temporal lobe with particular reference to the visual processing pathways. Archives italiennes de biologie, 125, 139-154."
+sequence,
+DOI if different from article or doi Alt,PMID:2821945
+Item number,Connectivity
+1st Author,Shiwa
+other author(s),
+year,1987
+Publication name,Shiwa__1987
+DOI (or Alt),PMID%3A2821945
+Item name,Shiwa__1987_Connectivity
+Item encoded,PMID%3A2821945_Connectivity
+DOI URL,
+Item full original title,Selected corticocortical projections to macaque inferotemporal cortex
+"Source format (table, figure, text; legibility notes)","Text: Results and Discussion (pp. 141, 150), with case diagrams in Figs. 2–5"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Selected four projection observations; full article reports ten Japanese macaques (Macaca fuscata). Com 77 supports TEO→caudal TE; Com 72 supports TEO and caudal TE→rostral TE; pooled TH/TF→TE statement is case-qualified. Further paper findings are outside this extraction.
+Progress stage,Source comparison completed at selected scope; full PDF checked against Results and Discussion; see item README
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-10
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pubmed.ncbi.nlm.nih.gov/2821945/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Primate cerebral cortex
+Taxon,Macaca fuscata
+Main Trait(s),Interareal anatomical connectivity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Retrograde tracer histology
+Method,HRP/WGA-HRP injections and labeled-cell mapping in named cases
+Measure type,Directed projection presence; qualitative source-cell distribution
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

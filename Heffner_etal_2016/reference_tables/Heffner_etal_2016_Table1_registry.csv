@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, H. E., Koay, G., & Heffner, R. S. (2016). Budgerigars (Melopsittacus undulatus) do not hear infrasound: the audiogram from 8 Hz to 10 kHz. Journal of Comparative Physiology A, 202(12), 853-857. https://doi.org/10.1007/s00359-016-1125-9"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Heffner
+other author(s),etal
+year,2016
+Publication name,Heffner_etal_2016
+DOI (or Alt),10.1007%2Fs00359-016-1125-9
+Item name,Heffner_etal_2016_Table1
+Item encoded,10.1007%2Fs00359-016-1125-9_Table1
+DOI URL,https://doi.org/10.1007/s00359-016-1125-9
+Item full original title,"Table 1: individual (P1,P2,P3) and mean pure-tone thresholds of three budgerigars, 8 Hz-10 kHz"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"TAXON FLAG: Melopsittacus undulatus is a bird, not a mammal -- deliberately included in this hearing-cluster registry as a comparative low-frequency-hearing reference point (contrasts with pigeon/chicken infrasound hearing). Each printed mean independently recomputed from P1/P2/P3 in Python; all 14 frequencies reproduce exactly."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

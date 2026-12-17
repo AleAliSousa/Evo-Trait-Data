@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Rodentia
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Rodentia
+Item encoded,10.56021%2F9780801857898_Rodentia
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Rodentia: order account
+"Source format (table, figure, text; legibility notes)","text (order account, vol. 2, pp. 1245-1712)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Order item: assembled Dec 14, 2026 under FILING_PLAN.md S2 (per-order filing grain, decided Dec 12, 2026), as amended Dec 14, 2026 (AddON-only filing: this row is added to __ReadMeAddON.xlsx only; no row is removed from __ReadMe.xlsx and no repo file or public TSV is deleted) from the 385 per-genus builds, which remain on disk as the audit layer; no re-extraction from the book. 3,410 datapoints, all data_role secondary (Nowak 1999 is a secondary compilation). Snapshot: scripted concatenation of the 385 genera's frozen snapshots in printed order, 2,334 sections, token-identical to the per-genus snapshots (233,250 tokens); the reader regenerates the item CSV byte-identically and its order-level table checks all pass. GroupSize to SocialGroupSize standardisation (DECIDED, S6.3): 3 rows carried the GroupSize form and were remapped at assembly (Glaucomys 1, Lagidium 1, Dolichotis 1), bringing the item's SocialGroupSize rows to 47; the per-genus builds keep their as-built forms. Population-form check: all 3,410 rows carry the standardised population-form qualifier prefix (POPULATION_FORM_SPEC.md), 0 failures at assembly; one build (Hystrix, 23 rows) predated the labelling and was retrofitted before assembly through its own reader with a keyed table (hystrix/population_form_retrofit.csv; all 23 rows wild under Rule W(ii); captivity captive on 8, free-ranging on 1, unspecified on 14; the genus LittersPerYear row takes captivity unspecified as a recorded judgement call); population form wild on 3,304 rows, domestic on 9, feral on 1 and unspecified on 96 (the domestic rows stand in Cavia, Chinchilla, Mesocricetus and Rattus; the feral row in Myocastor); captivity free-ranging on 817 rows, captive on 311 and unspecified on 2,282. ASSEMBLY NOTES: two builds use variant item layouts and were projected onto the standard 11 columns by name (Akodon, whose 14-column layout carries per-item constant source columns, and Tachyoryctes, whose source_citation stands as nowak_source and whose constant genus column is dropped); three builds carry variant snapshot layouts, mapped by name (Akodon, Lagostomus, Neofiber); Sundasciurus enters at the tally's counted build, the older single-underscore tree being the superseded duplicate build of FILING_PLAN.md S5.4; eight species keys use variant formats and were mapped onto the standard four columns by name (Tamias, Jaculus, Phodopus, Rhizomys, Arvicanthis, Aconaemys, Clyomys, Myocastor; merged key 2,721 rows); definitions merged from the 362 genera in the exemplar 10-column format (3,906 rows), with 44 Source Notes rejoined exactly where an unquoted comma had split them (Ichthyomys, Brachyuromys, Parotomys, Arvicola), 75 malformed rows in 31 genera omitted rather than projected by guesswork, and the other 23 genera's definitions files using other schemas and remaining in the audit layer; scope: 2,319 species-scope rows, 1,081 genus-scope rows and 10 subgenus-scope rows; 13 genera are nil returns (Boromys, Brotomys, Canariomys, Coryphomys, Dendroprionomys, Elasmodontomys, Heteropsomys, Hexolobodon, Isolobodon, Juscelinomys, Rhagamys, Rhizoplagiodontia, Spelaeomys) and contribute snapshot documentation only. Counts reconcile exactly with tally-reconciliation-2026-12-12.csv (385 genera, 3,410 rows); FILING_PLAN.md S1's Rodentia line (384 genera, 3,387 rows) differs only because it was compiled by folder path and swept Hystrix, whose build stands in the single-underscore tree, into the Primates line. Printed order is by first page; all 74 same-page account openings (157 genera) are resolved from the builds' own layout records (311 neighbour relations, none violated), four of them on column or family-heading evidence quoted in the item README. SUPERSEDES: the four live per-genus Rodentia items, whose registrations the owner moved into this workbook on Dec 14, 2026 (commit 80ac6e8) -- Hypogeomys (row 54), Hystrix (row 55) and Pogonomys (row 76), all built from the correct edition, and Xenuromys (row 89), built from a different edition's text; SUPERSEDED entries are recorded for each in _SOURCE_DISPOSITION_REGISTER.md; their repo files and public TSVs remain in place, untouched. Human visual check: Pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Fritsches, K. A., Brill, R. W., & Warrant, E. J. (2005). Warm eyes provide superior vision in swordfishes. Curr Biol, 15(1), 55-58. https://doi.org/10.1016/j.cub.2004.12.064"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Fig 2
+1st Author,Fritsches
+other author(s),etal
+year,2005
+Publication name,Fritsches_etal_2005
+DOI (or Alt),10.1016%2Fj.cub.2004.12.064
+Item name,Fritsches_etal_2005_Fig2
+Item encoded,10.1016%2Fj.cub.2004.12.064_Fig2
+DOI URL,https://doi.org/10.1016/j.cub.2004.12.064
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Progress stage was stale 'BROKEN CODE' from before the 2026-09-16 script fix (documented in the .R header). Re-verified 2026-09-25: CSV matches the current snapshot, all script assertions pass, public TSV already exists, definitions/README/references all complete."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

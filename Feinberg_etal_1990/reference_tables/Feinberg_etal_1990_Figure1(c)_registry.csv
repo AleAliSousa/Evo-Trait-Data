@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Feinberg, I., Thode, H. C., Jr., Chugani, H. T., & March, J. D. (1990). Gamma distribution model describes maturational curves for delta wave amplitude, cortical metabolic rate and synaptic density. Journal of Theoretical Biology, 142(2), 149–161. https://doi.org/10.1016/S0022-5193(05)80218-8"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 1(c)
+1st Author,Feinberg
+other author(s),etal
+year,1990
+Publication name,Feinberg_etal_1990
+DOI (or Alt),10.1016%2FS0022-5193(05)80218-8
+Item name,Feinberg_etal_1990_Figure1(c)
+Item encoded,10.1016%2FS0022-5193(05)80218-8_Figure1(c)
+DOI URL,https://doi.org/10.1016/S0022-5193(05)80218-8
+Item full original title,Figure 1(c). Raw cerebral metabolic-rate observations with fitted gamma model
+"Source format (table, figure, text; legibility notes)",figure; scatterplot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Secondary replot/model of frontal-cortex data from Chugani et al. 1987. Feinberg reports N=29; the later citation's 28 points likely represents a downstream selection.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Correct panel, frontal-cortex scope, and N=29 identified"
+Flags possible,Map each marker to Chugani Table 1 ages and Figure 2A values
+Flags active (skips),
+Topic,human brain development; cerebral metabolism
+Taxon,Homo sapiens
+Main Trait(s),frontal-cortex local cerebral metabolic rate for glucose
+Other Trait(s),age trajectory
+"Material type (e.g. histological, MRI)",18F-FDG PET
+Method,secondary figure digitisation
+Measure type,µmol/min/100 g by age (years)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Chugani et al. 1987 Table 1 and Figure 2A
+recommendation,Use to validate the Feinberg series; build exact ages from Chugani Table 1 and Y values from Chugani Figure 2A.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

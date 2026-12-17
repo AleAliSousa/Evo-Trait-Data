@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sherwood, C. C., Duka, T., Stimpson, C. D., Schenker, N. M., Garrison, A. R., Schapiro, S. J., Baze, W. B., McArthur, M. J., Erwin, J. M., Hof, P. R., & Hopkins, W. D. (2010). Neocortical synaptophysin asymmetry and behavioral lateralization in chimpanzees (Pan troglodytes). European Journal of Neuroscience, 31(8), 1456-1464. https://doi.org/10.1111/j.1460-9568.2010.07168.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Sherwood
+other author(s),etal
+year,2010
+Publication name,Sherwood_etal_2010
+DOI (or Alt),10.1111%2Fj.1460-9568.2010.07168.x
+Item name,Sherwood_etal_2010_Table1
+Item encoded,10.1111%2Fj.1460-9568.2010.07168.x_Table1
+DOI URL,https://doi.org/10.1111/j.1460-9568.2010.07168.x
+Item full original title,Table 1. Data used in this study
+"Source format (table, figure, text; legibility notes)",table (PMC author-manuscript HTML; Europe PMC full-text XML unavailable for this article)
+"Source filetype (pdf, xlsx, csv…)",html
+N.B.,"Per-individual data for 33 chimpanzees (15 F, 18 M; Yerkes and UT MD Anderson Bastrop; code-only, never named): sex, age at death, postmortem interval (PMI, h; N/A as printed for 4 animals), rearing history (C = captive-born, W = wild-born), synaptophysin (SY)-immunoreactive puncta density AQ, SY protein expression level AQ, handedness index and handedness category (R/L/NP; NP = no preference, this paper's term for the ambidextrous construct of Sherwood_etal_2007). AQ = (R - L)/((R + L) x 0.5), positive = right-hemisphere dominance. The protein-expression AQ is blank (printed dash) for 12 of the 33 animals in the PMC author manuscript (Western blot subset n = 21); blanks are carried as missing, never zero. All 18 animals of Sherwood_etal_2007_Table1 are contained in this table with identical HIs; the three demographic conflicts between the papers (C0576 sex/age, C0573 age, C0406 age) are carried as printed in both and flagged in both items. The per-hemisphere puncta densities behind the density AQs are in Sherwood_etal_2010_SupplementaryTableS1. None of the 33 codes appears in the specimen crosswalk."
+Progress stage,"Built 2026-11-23 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot captured programmatically from the PMC author-manuscript HTML and cross-checked against an independent extraction. Not yet wired into any merge."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23 (PMC full-text HTML capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC4676573/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"Synaptophysin asymmetry, handedness"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,"immunohistochemistry (synaptophysin stereology) and Western blot, primary motor cortex (hand representation); coordinated bimanual (tube) task"
+Measure type,asymmetry quotient; handedness index
+Team,Sherwood
+Collection,"Yerkes National Primate Research Center, Atlanta, Georgia; UT MD Anderson Cancer Center, Bastrop, Texas"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

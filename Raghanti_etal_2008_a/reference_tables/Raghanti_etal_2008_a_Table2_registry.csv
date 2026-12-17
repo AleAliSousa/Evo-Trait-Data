@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Raghanti, M. A., Stimpson, C. D., Marcinkiewicz, J. L., Erwin, J. M., Hof, P. R., & Sherwood, C. C. (2008). Cholinergic innervation of the frontal cortex: Differences among humans, chimpanzees, and macaque monkeys. Journal of Comparative Neurology, 506(3), 409–424. https://doi.org/10.1002/cne.21546"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Raghanti
+other author(s),etal
+year,2008
+Publication name,Raghanti_etal_2008_a
+DOI (or Alt),10.1002%2Fcne.21546
+Item name,Raghanti_etal_2008_a_Table2
+Item encoded,10.1002%2Fcne.21546_Table2
+DOI URL,https://doi.org/10.1002/cne.21546
+Item full original title,"Table 2. Mean ChAT-ir axon length density for each species/area/layer (areas 9, 32, 4)"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Candidate C03 (P1; Neuromodulation & interneurons; region: M1) from 'Evo-M1 primary-data candidates (Sep 2026).xlsx'. Gap it fills: Cholinergic input to M1, with specimen-level metadata. Holdings: Not held. Already appears: No trace in either folder. Sequenced-species overlap: Homo sapiens, Pan troglodytes; genus only: Macaca (species not stated). EndNote: record 127, PDF attached (raghanti_etal_2008.pdf). Item number = printed label read from the paper on 2026-09-30. Other tables: Table 1 = samples used (sex, age, brain weight, PMI, fixation); Table 5 = ChAT ALv/Nv."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); not yet built.
+Flags possible,Same specimen lineage as C01 and C02.
+Flags active (skips),
+Topic,neuromodulatory innervation
+Taxon,"Human, chimpanzee, macaque."
+Main Trait(s),"areas 9, 32, 4 (M1): cholinergic (ChAT-ir) axon length density by layer"
+Other Trait(s),"specimen sex, age, brain weight, post-mortem interval, fixation (Table 1)"
+"Material type (e.g. histological, MRI)",histological sections (immunohistochemistry)
+Method,immunohistochemistry; stereology (axon length density)
+Measure type,axon length density
+Team,Raghanti/Sherwood
+Collection,"Sherwood, Hof"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Priority 1. Access: Subscription (Wiley). Suggested home: Neuromodulatory innervation (M1 regional); specimen registry. Registry/roadmap status at scouting: Not registered.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

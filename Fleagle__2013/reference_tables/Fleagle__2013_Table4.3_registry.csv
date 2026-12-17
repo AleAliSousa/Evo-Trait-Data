@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Fleagle, J. G. (2013). Primate adaptation and evolution (3rd ed.). Academic Press."
+sequence,
+DOI if different from article or doi Alt,ISBN:9780123786326
+Item number,Table4.3
+1st Author,Fleagle
+other author(s),
+year,2013
+Publication name,Fleagle__2013
+DOI (or Alt),ISBN%3A9780123786326
+Item name,Fleagle__2013_Table4.3
+Item encoded,ISBN%3A9780123786326_Table4.3
+DOI URL,
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Whole-table capture from the publisher's chapter PDF (ScienceDirect copy held in the sources repo), 2026-12-12."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Primate biology (textbook)
+Taxon,Primates
+Main Trait(s),Intermembral index
+Other Trait(s),Body mass
+"Material type (e.g. histological, MRI)",Literature compilation (textbook)
+Method,
+Measure type,index
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

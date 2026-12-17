@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Aschoff, J. (1971). Temperaturregulation [section of: Aschoff, J., Günther, B., & Kramer, K., Energiehaushalt und Temperaturregulation]. In O. H. Gauer, K. Kramer, & R. Jung (Eds.), Physiologie des Menschen, Band 2. Urban & Schwarzenberg. (No DOI; scanned 12-page excerpt, Tabelle 1 on p. 44, Abb. 1 on p. 45.)"
+sequence,
+DOI if different from article or doi Alt,Aschoff:1971:Energiehaushalt
+Item number,Tabelle 1
+1st Author,Aschoff
+other author(s),
+year,1971
+Publication name,Aschoff__1971
+DOI (or Alt),Aschoff%3A1971%3AEnergiehaushalt
+Item name,Aschoff__1971_Tabelle1
+Item encoded,Aschoff%3A1971%3AEnergiehaushalt_Tabelle1
+DOI URL,
+Item full original title,Tabelle 1. Sauerstoffaufnahme bzw. Wärmebildung der Organe im ruhenden Körper.
+"Source format (table, figure, text; legibility notes)","Printed table in a scanned book chapter (excerpt, poor OCR). Hand transcription (method 5) by an AI assistant (Claude) on 2026-11-03 from 170/300-dpi renders of PDF page 2, typed as a verbatim printed-layout block into `Aschoff__1971_extract_snapshot.R` (freezes; refuses to overwrite). The OCR text layer was read afterwards as a second reading: all 42 value cells agree."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-03: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README, references, errata. validate_dataset_item(): see README. Awaiting: owner registry paste; human visual check; owner sign-off on the appended _keys/General rows."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-03
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),(book chapter; no DOI)
+Flags pre-addressed,"Table checks: 13 pass, 1 mismatch, 2 not evaluable of 16. Snapshot frozen BEFORE comparison with the working transcriptions / compilations."
+Flags possible,"Erratum Aschoff__1971-E001 (proposed): Gehirn O2 per organ prints 43,0, weight x rate = 43,2. Caption totals (270 mL/min, 65 kg) are not reproduced by the 7 rows (242.3 mL/min; 37.03 kg): coverage, not an error."
+Flags active (skips),
+Topic,brain energetics; whole-body and organ energy partition (classic compilation)
+Taxon,"Homo sapiens (reference resting body, 65 kg; no species printed)"
+Main Trait(s),"O2 uptake and heat production per organ (mL O2/100 g/min; cal/100 g/min; µmol O2/100 g/min); brain row 3,20 mL/100 g/min = 142.8 µmol"
+Other Trait(s),organ weights (g); implied cal per mL O2
+"Material type (e.g. histological, MRI)",textbook reference-body estimates (secondary)
+Method,Compiled from literature; printed German numerals; derived µmol (x 44.64) and implied cal/mL
+Measure type,organ/tissue value of a reference body (7 rows)
+Team,"Aschoff (Physiologie des Menschen, 1971)"
+Collection,not applicable (secondary compilation)
+Data role (primary/secondary/both),secondary
+Source (if secondary),No per-row source printed; Abb. 1 credited to Aschoff & Wever 1958; text cites [1] (bibliography not in the excerpt).
+recommendation,"Secondary compilation: do NOT merge into __merging_cerebral_metabolic_rate as a primary. Use only to compare compilation shares (brain % of body O2/energy) and as a roadmap to the cited primaries. Brain share of caption total 43,0/270 mL/min = 15.9% (Abb. 1 prints 16%)."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

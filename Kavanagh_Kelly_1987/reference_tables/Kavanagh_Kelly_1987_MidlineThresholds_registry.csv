@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kavanagh, G. L., & Kelly, J. B. (1987). Contribution of auditory cortex to sound localization by the ferret (Mustela putorius). Journal of Neurophysiology, 57, 1746–1766. https://doi.org/10.1152/jn.1987.57.6.1746"
+sequence,
+DOI if different from article or doi Alt,
+Item number,MidlineThresholds
+1st Author,Kavanagh
+other author(s),Kelly
+year,1987
+Publication name,Kavanagh_Kelly_1987
+DOI (or Alt),10.1152%2Fjn.1987.57.6.1746
+Item name,Kavanagh_Kelly_1987_MidlineThresholds
+Item encoded,10.1152%2Fjn.1987.57.6.1746_MidlineThresholds
+DOI URL,https://doi.org/10.1152/jn.1987.57.6.1746
+Item full original title,Normal midline localization thresholds with single clicks
+"Source format (table, figure, text; legibility notes)","Text, results passages with printed observations"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Only printed thresholds and the printed group comparison are included. Test and retest refer to the same animal. IDs for the five normal thresholds follow the order on p. 1755. No threshold is estimated from figure coordinates.
+Progress stage,Built; source-page transcription checked by assistant
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Midline minimum audible angle
+Taxon,ferrets
+Main Trait(s),Midline minimum audible angle
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Single-click localization around the midline at 75% correct
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pettigrew, J. D., Manger, P. R., & Fine, S. L. B. (1998). The sensory world of the platypus. Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences, 353(1372), 1199–1210. https://doi.org/10.1098/rstb.1998.0276"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Pettigrew
+other author(s),etal
+year,1998
+Publication name,Pettigrew_etal_1998
+DOI (or Alt),10.1098%2Frstb.1998.0276
+Item name,Pettigrew_etal_1998_Table2
+Item encoded,10.1098%2Frstb.1998.0276_Table2
+DOI URL,https://doi.org/10.1098/rstb.1998.0276
+Item full original title,Table 2. Visual cortical magnification and retinal acuity in some mammals
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Public TSV upload to __Public/comparative-data pending (same infra timeout affecting the other new Heffner-batch items uploaded 2026-09-25; retry together).
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory vision
+Taxon,Monotremata (platypus) + 12 comparison mammals
+Main Trait(s),retinal ganglion-cell acuity (cycles/deg); visual cortical magnification (mm/deg)
+Other Trait(s),visual pathway type
+"Material type (e.g. histological, MRI)",
+Method,literature compilation + platypus retina/cortex mapping
+Measure type,cycles/deg; mm/deg
+Team,Pettigrew
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

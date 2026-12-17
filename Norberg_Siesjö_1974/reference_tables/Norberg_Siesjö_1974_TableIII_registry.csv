@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Norberg, K., & Siesjö, B. K. (1974). Quantitative Measurement of Blood Flow and Oxygen Consumption in the Rat Brain. Acta Physiologica Scandinavica, 91, 154–164. https://doi.org/10.1111/j.1748-1716.1974.tb05671.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableIII
+1st Author,Norberg
+other author(s),Siesjö
+year,1974
+Publication name,Norberg_Siesjö_1974
+DOI (or Alt),10.1111%2Fj.1748-1716.1974.tb05671.x
+Item name,Norberg_Siesjö_1974_TableIII
+Item encoded,10.1111%2Fj.1748-1716.1974.tb05671.x_TableIII
+DOI URL,https://doi.org/10.1111/j.1748-1716.1974.tb05671.x
+Item full original title,"Arteriovenous oxygen differences, CBF and calculated CMRO₂"
+"Source format (table, figure, text; legibility notes)","Published table, manually transcribed source cells"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"All three normocapnic groups and measurement columns are included. Values are mean ± SEM. Groups II and III were compared to I (* P < 0.05, ** P < 0.01). Drainage represents predominantly cortical tissue."
+Progress stage,Built; source-page transcription checked by assistant
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Cerebral blood flow and oxygen consumption
+Taxon,rats
+Main Trait(s),Cerebral blood flow and oxygen consumption
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Xenon-133 desaturation and arterial/superior sagittal sinus oxygen differences under light nitrous oxide anesthesia
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),"Eklöf et al. (1973), Group I Wistar series. Groups II and III were measured by Norberg and Siesjö."
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

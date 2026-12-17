@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Preuss, T. M., Qi, H., & Kaas, J. H. (1999). Distinctive compartmental organization of human primary visual cortex. Proceedings of the National Academy of Sciences of the United States of America, 96(20), 11601-11606. https://doi.org/10.1073/pnas.96.20.11601"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Fig 4
+1st Author,Preuss
+other author(s),etal
+year,1999
+Publication name,Preuss_etal_1999
+DOI (or Alt),10.1073%2Fpnas.96.20.11601
+Item name,Preuss_etal_1999_Fig4
+Item encoded,10.1073%2Fpnas.96.20.11601_Fig4
+DOI URL,https://doi.org/10.1073/pnas.96.20.11601
+Item full original title,FIG. 4. NPNF immunostaining in layer 4A as seen with differential-interference contrast optics.
+"Source format (table, figure, text; legibility notes)","figure legend(s) + citing Results text; constructed snapshot; born-digital, clean text layer (a few symbol glyphs garbled: µ, α, β)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Registry row added by the owner; filled 5 Nov 2026 (Copilot). 5 analysis rows from 5 snapshot rows (one row = taxon x trait at one locus). Citation now APA 7 with DOI (was a PubMed link). Differences from Evo_M1_Trait_Data_Preuss_etal_1999.xlsx: see the item README.
+Progress stage,"Built 2026-11-05 (AI assistant): constructed snapshot, R, analysis CSV, public TSV, definitions, README. Outputs written by a Python mirror of the R script; R NOT RUN - rerun Preuss_etal_1999_Fig4.R to confirm. App 2026-11-05: source-table browser only (its states reach the app through the Main Text / Fig. 2 / Fig. 11 labels)."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Group statements expanded to the taxa examined (Methods); own material keyed by the Methods binomials ('Macaca' pooled -> Macaca sp.); quoted wording checked against the PDF text layer (all found).
+Flags possible,
+Flags active (skips),
+Topic,visual cortex (V1) layer 4A compartmental organization; human and hominoid specializations
+Taxon,Homo sapiens; Macaca sp.; Pongo pygmaeus
+Main Trait(s),NPNF vertical dendrites vs pale zone encapsulation
+Other Trait(s),"L4A_NPNF_encapsulating_bands, L4A_NPNF_vertical_elements"
+"Material type (e.g. histological, MRI)",histological; postmortem brain sections (immersion- or perfusion-fixed)
+Method,cytochrome oxidase histochemistry; NPNF (SMI-32) and MAP 2 (HM-2) immunohistochemistry; Nissl counterstain
+Measure type,categorical (qualitative state)
+Team,Preuss/Kaas
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Qualitative V1 states per taxon with n from Methods; group-expanded rows share one printed statement.
+Human visual check of snapshot,Pending human RA; AI-constructed snapshot from the PDF (text layer and page images) on 2026-11-05; quoted wording found in the text layer
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

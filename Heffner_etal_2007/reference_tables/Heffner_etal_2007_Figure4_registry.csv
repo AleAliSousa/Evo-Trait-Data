@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Koay, G., & Heffner, H. E. (2007). Sound-localization acuity and its relation to vision in large and small fruit-eating bats: I. Echolocating species, Phyllostomus hastatus and Carollia perspicillata. Hear Res, 234, 1-9. https://doi.org/10.1016/j.heares.2007.06.001"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 4
+1st Author,Heffner
+other author(s),etal
+year,2007
+Publication name,Heffner_etal_2007
+DOI (or Alt),10.1016%2Fj.heares.2007.06.001
+Item name,Heffner_etal_2007_Figure4
+Item encoded,10.1016%2Fj.heares.2007.06.001_Figure4
+DOI URL,https://doi.org/10.1016/j.heares.2007.06.001
+Item full original title,Retinal ganglion-cell isodensity contours for P. hastatus and C. perspicillata
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Not built -- see Figure6 item (priority 1) for this folder's built data.
+Progress stage,"Built 2026-10-31: snapshot, R, CSV, public TSV, definitions, README (figure digitisation)"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Areal measures are digitised approximations (~3%); the two panels are at different magnifications
+Flags active (skips),
+Topic,sensory hearing; sensory vision
+Taxon,Phyllostomus hastatus; Carollia perspicillata
+Main Trait(s),field of best vision (retinal specialisation)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",retinal ganglion-cell topography
+Method,retinal ganglion-cell counts
+Measure type,degrees (from contours)
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,optional comparative compilation; check overlap with registered Heffner items
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

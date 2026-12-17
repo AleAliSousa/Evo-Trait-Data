@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, H. E., & Heffner, R. S. (2008). High-frequency hearing. In P. Dallos, D. Oertel, & R. Hoy (Eds.), Handbook of the Senses: Audition (pp. 55-60). Elsevier. https://doi.org/10.1016/B978-012370880-9.00004-9"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Heffner
+other author(s),Heffner
+year,2008
+Publication name,Heffner_Heffner_2008
+DOI (or Alt),10.1016%2FB978-012370880-9.00004-9
+Item name,Heffner_Heffner_2008_ResultsText
+Item encoded,10.1016%2FB978-012370880-9.00004-9_ResultsText
+DOI URL,https://doi.org/10.1016/B978-012370880-9.00004-9
+Item full original title,"Sole quantitative synthesis statistic in this review chapter: r=-0.79, p<0.0001, functional head size vs. 60-dB high-frequency hearing limit across >60 mammal species (Fig. 1, not digitized)"
+"Source format (table, figure, text; legibility notes)","text (review/synthesis, not primary data)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"MAJOR FLAG: folder name/filename imply the 2003 'Audition' chapter (Handbook of Research Methods in Experimental Psychology), but the PDF's own title page identifies it as a DIFFERENT, later chapter: Heffner & Heffner (2008) 'High-Frequency Hearing' in Handbook of the Senses: AUDITION -- likely mis-filed due to the shared word 'Audition' in the book title. Citation/DOI/year here (G=2008) reflect the ACTUAL PDF content, not the folder-implied 2003 work; H is kept as the folder name per house rule. This is a review chapter with NO printed data table; only correlation statistic captured, figure not digitized (no reliable data labels). See README for full detail."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

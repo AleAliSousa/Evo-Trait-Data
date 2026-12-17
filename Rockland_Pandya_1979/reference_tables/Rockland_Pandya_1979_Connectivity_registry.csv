@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Rockland, K. S., & Pandya, D. N. (1979). Laminar origins and terminations of cortical connections of the occipital lobe in the rhesus monkey. Brain Res 179, 3–20. https://doi.org/10.1016/0006-8993(79)90485-2"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Connectivity
+1st Author,Rockland
+other author(s),Pandya
+year,1979
+Publication name,Rockland_Pandya_1979
+DOI (or Alt),10.1016%2F0006-8993(79)90485-2
+Item name,Rockland_Pandya_1979_Connectivity
+Item encoded,10.1016%2F0006-8993(79)90485-2_Connectivity
+DOI URL,https://doi.org/10.1016/0006-8993(79)90485-2
+Item full original title,Cortical connectivity observations
+"Source format (table, figure, text; legibility notes)","Text. Qualitative anatomy in source passages, with supporting tables or section maps where identified"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Observations in original areas 17, 18, 19, TE, TF and the superior temporal sulcus."
+Progress stage,Source comparison completed at documented scope; see primary records and citation audit
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://brainmaps.org/pdf/rockland1979.pdf
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Primate cerebral cortex
+Taxon,Macaca mulatta
+Main Trait(s),Interareal anatomical connectivity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Methods, cases and anatomical labels in the source records"
+Measure type,"Directed projection, laminar distribution or evidence of presence"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

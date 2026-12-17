@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Lewitus, E., Sherwood, C. C., & Hof, P. R. (2012). Cellular signatures in the primary visual cortex of phylogeny and placentation. Brain Structure and Function, 217(2), 531-547. https://doi.org/10.1007/s00429-011-0338-5"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Lewitus
+other author(s),etal
+year,2012
+Publication name,Lewitus_etal_2012_a
+DOI (or Alt),10.1007%2Fs00429-011-0338-5
+Item name,Lewitus_etal_2012_a_Table1
+Item encoded,10.1007%2Fs00429-011-0338-5_Table1
+DOI URL,https://doi.org/10.1007/s00429-011-0338-5
+Item full original title,Table 1 List of species by taxonomic classification
+"Source format (table, figure, text; legibility notes)",table (born-digital; transcribed)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Species list with n individuals sampled for V1 stereology; Eutheria-group footnote
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals (71 species)
+Main Trait(s),Species list; sample size
+Other Trait(s),Taxonomic group; subgroup; Eutheria-group flag
+"Material type (e.g. histological, MRI)",histological
+Method,design-based stereology (sample sizes)
+Measure type,sample size / classification
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Frahm, H. D., Stephan, H., & Baron, G. (1984). Comparison of brain structure volumes in insectivora and primates. V. Area striata (AS). J Hirnforsch, 25(5), 537-557. https://www.ncbi.nlm.nih.gov/pubmed/6501869"
+sequence,
+DOI if different from article or doi Alt,PMID:6501869
+Item number,Table 2
+1st Author,Frahm
+other author(s),etal
+year,1984
+Publication name,Frahm_etal_1984
+DOI (or Alt),PMID%3A6501869
+Item name,Frahm_etal_1984_Table2
+Item encoded,PMID%3A6501869_Table2
+DOI URL,
+Item full original title,"Table 2. Percentages of total area striata (ASV) and its laminar components relative to brain weight (BrW), telencephalon volume (TV), neocortex (NV) and its components (NW, NG, NG1, NG2–6), and ratios between ASG and the dorsal nucleus of the corpus geniculatum laterale (CGL)."
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

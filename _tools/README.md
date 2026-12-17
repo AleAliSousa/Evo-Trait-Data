@@ -45,9 +45,9 @@ usage: `_skills/build-dataset-item/SKILL.md`.
 
 | Script | Does | In the sweep? |
 |---|---|---|
-| `file_list.R` | fills Sheet1's generated `E:M` columns and their cached values; rebuilds the `AUTO_Public_TSV_FileList` sheet from the TSV directory; reports orphan TSVs | yes — idempotent |
+| `file_list.R` | **stopped by a guard since step 52**: it would write into `__ReadMe.xlsx`, which is now a generated file, so it stops with a message that names the tools in `registry/`. Before step 52 it filled Sheet1's generated `E:M` columns and their cached values, rebuilt the `AUTO_Public_TSV_FileList` sheet from the TSV directory and reported orphan TSVs; `registry/assemble_registry.py` now writes the whole workbook | was: yes — idempotent. Since step 52 it stops at its guard |
 | `restore_registry_rows.R` | puts back registry rows that have gone missing, and clears a stranded value in column C | yes — idempotent, skips rows already present |
-| `registry_apply.R` | applies a CSV of registry edits (`edit` one cell, located by Item name; `new` row) to Sheet1 of `__ReadMe.xlsx`; a dry run unless `--apply`. Before it writes it copies the workbook to `<Evo-Trait-Data-restricted>/_checks/registry_backups/` (found through `EVOM1_RESTRICTED`, else the sibling folder; `--backup-dir=DIR` overrides, a folder inside this repository is refused) and it stops without writing if it finds no such folder | **no** — skipped; it needs an explicit changes CSV |
+| `registry_apply.R` | **stopped by a guard since step 52** (it would write into the generated `__ReadMe.xlsx`); use `registry/apply_edits.py`, which applies a list of edits to the registry records. Before step 52 it applied a CSV of registry edits (`edit` one cell, located by Item name; `new` row) to Sheet1 of `__ReadMe.xlsx`; a dry run unless `--apply`. Before it wrote it copied the workbook to `<Evo-Trait-Data-restricted>/_checks/registry_backups/` (found through `EVOM1_RESTRICTED`, else the sibling folder; `--backup-dir=DIR` overrode, a folder inside this repository was refused) and it stopped without writing if it found no such folder | **no** — skipped; it needed an explicit changes CSV |
 | `audit_folders.py` | paper folders without a paper PDF, without frozen source data, or without a registry row; writes `_checks/folder_audit.csv` (names in NFC) | via `_run_all_scripts_v3.py` |
 | `snapshot_freeze.R` | freezes the `*_snapshot.*` files of items with a dated check in `__ReadMe.xlsx` → "Human visual check of snapshot"; CLI `status / lock / verify / restore`; used by `run_all_scripts_v2.R` | `lock` writes `_checks/snapshot_freeze/` only; never edits a snapshot (`restore` puts frozen bytes back) |
 | `build_cortical_layer_definitions.R` | regenerates the cortical-layer definition tables | yes |
@@ -60,6 +60,24 @@ usage: `_skills/build-dataset-item/SKILL.md`.
 A tool that stays in the sweep must be **idempotent**: running it twice must do
 nothing the second time. Two here are not, and are in `run_all_scripts_v2.R`'s
 `SKIP_PATTERNS` with the reason recorded next to the pattern.
+
+## `registry/` — the item registry (step 52)
+
+Since step 52 (17 December 2026) an item is registered by its record file,
+`<item directory>/reference_tables/<stem>_registry.csv`. `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and
+`_checks/registry_snapshot.csv` are generated views of the records and are never edited by hand. Record format,
+tools and the procedure for one new item: [`registry/README.md`](registry/README.md).
+
+| Script | Does |
+|---|---|
+| `registry/assemble_registry.py` | validates every record, then writes the two workbooks and the snapshot whole; `--check` writes nothing and exits non-zero if a generated view differs from the records or a record is invalid |
+| `registry/new_record.py` | writes the record of a new item from its citation, DOI, item number and descriptive fields; computes `Item name` and `Item encoded` by the naming rule |
+| `registry/apply_edits.py` | applies a list of edits (item, field, new value) to the records, all or nothing |
+
+`file_list.R` and `registry_apply.R` (table above) stop at a guard. Three scripts that this file names are not in
+the tree at the step 52 base commit: `restore_registry_rows.R`, `__update_remaining_builds_20260815.R` and
+`__register_cortical_layer_builds_20260815.R`. Their rows above and the sections below that name them are kept as
+the record of how the workbook was maintained before step 52.
 
 ## Figure and snapshot audit tools (step 51c)
 
@@ -77,7 +95,8 @@ The verifiers that check this work are in [`_checks/`](../_checks/README.md).
 
 ## Never address a Sheet1 row by number
 
-`__ReadMe.xlsx` Sheet1 **re-sorts itself**. A hard-coded row number is therefore a
+`__ReadMe.xlsx` Sheet1 **re-sorts itself** (since step 52 it is generated, sorted by Item name, so every new
+item shifts the rows below it). A hard-coded row number is therefore a
 time bomb, and one went off:
 
 `__register_cortical_layer_builds_20260815.R` writes Jacobs, Johnson and Peruffo
@@ -92,24 +111,31 @@ Method still read `Stephan`, `Stephan, Zilles`, `Zilles`, `review` — leftovers
 the rows they replaced.
 
 Find rows with `match()` on Item name, as `__update_remaining_builds_20260815.R`
-does. Append with the last populated row computed at run time, as
-`restore_registry_rows.R` does.
+did. Since step 52 nothing appends a row to a sheet: a new item is a new record file
+([`registry/README.md`](registry/README.md)).
 
 ## Division of labour on `__ReadMe.xlsx`
 
-Only `file_list.R` writes columns `E:M`. It validates every formula against the
-canonical family and **stops** rather than overwrite a non-canonical one, so
-anything else that adds a row writes only `A:D` plus the descriptive columns and
-then defers to it:
+Since step 52 (17 December 2026) nothing writes the workbook except the assembler. `__ReadMe.xlsx`,
+`__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are generated views of the per-item registry records
+(`<item directory>/reference_tables/<stem>_registry.csv`). They are written whole by
+`registry/assemble_registry.py` and are never edited by hand: not in Excel, not by a script, not by a patch.
+`Item name` and `Item encoded` are stored in each record and enforced by the naming rule (the former `E:M`
+formulas): a record whose names differ from the rule stops the assembler before anything is written, unless the
+item is listed in `registry/legacy_name_rule_exceptions.csv` (the legacy names, which wait for the new naming rule).
 
 ```
-Rscript _tools/restore_registry_rows.R         # or any script that adds a row
-Rscript _tools/file_list.R                     # fills E:M, refreshes caches
-Rscript _checks/check_item_name_resolution.R   # confirm, expect exit 0
+python3 _tools/registry/assemble_registry.py           # validates every record, then writes the three views
+python3 _tools/registry/assemble_registry.py --check   # writes nothing; non-zero if a view differs from the records
+Rscript _checks/check_item_name_resolution.R           # item names against the TSVs on disk
 ```
 
-Until `file_list.R` runs, a newly added row has no Item name and no merge can see
-it. `check_item_name_resolution.R` reports exactly that.
+A session that adds an item commits the item's record and never the three generated views; the owner's build on
+`main` commits those. The owner changes a field in the record itself or through a list of edits
+(`registry/apply_edits.py`). Before step 52 only `file_list.R` wrote columns `E:M`, and a script that added a
+row wrote `A:D` plus the descriptive columns and then deferred to it; both ways of writing are closed.
+`check_item_name_resolution.R` exits 1 at the step 52 base commit because 50 public TSVs are claimed by no
+registry row; that is not caused by step 52.
 
 ## One thing to decide
 
@@ -118,3 +144,6 @@ row is put back automatically. It also means a **deliberately** deleted row will
 be resurrected on the next sweep. If that is not wanted, add it to
 `SKIP_PATTERNS`; by the letter of the rule above ("run deliberately") it arguably
 belongs there already.
+
+Step 52 (17 December 2026) settles this: `restore_registry_rows.R` is not in the tree, and a row cannot be lost
+from a generated sheet. An item leaves the registry only when its record file is deleted.

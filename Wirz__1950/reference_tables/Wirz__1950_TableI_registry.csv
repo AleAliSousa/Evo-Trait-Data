@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wirz, K. (1950). Studien über die Cerebralisation: Zur quantitativen Bestimmung der Rangordnung bei Säugetieren. Acta Anatomica, 9(1–2), 134–196. https://doi.org/10.1159/000140431"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table I
+1st Author,Wirz
+other author(s),
+year,1950
+Publication name,Wirz__1950
+DOI (or Alt),10.1159%2F000140431
+Item name,Wirz__1950_TableI
+Item encoded,10.1159%2F000140431_TableI
+DOI URL,https://doi.org/10.1159/000140431
+Item full original title,Studien über die Cerebralisation: Zur quantitativen Bestimmung der Rangordnung bei Säugetieren
+"Source format (table, figure, text; legibility notes)",scanned; transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",tsv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Comparative cerebralisation / allometry
+Taxon,Mammals (systematic groups)
+Main Trait(s),Group relation exponent r
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Comparative published measurements
+Measure type,Group allometric analysis
+Team,Dimensionless exponent
+Collection,Wirz / Mangold-Wirz
+Data role (primary/secondary/both),
+Source (if secondary),info
+recommendation,
+Human visual check of snapshot,Keep separate from species-level merges
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

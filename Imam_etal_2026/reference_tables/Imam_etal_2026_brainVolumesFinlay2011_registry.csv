@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Imam, N., Kielo, M., Trude, B. M., & Finlay, B. L. (2026). Dual computational systems in the development and evolution of mammalian brains. Sci Adv, 12(17), eaec6112. https://doi.org/10.1126/sciadv.aec6112"
+sequence,
+DOI if different from article or doi Alt,
+Item number,brainVolumes Finlay2011
+1st Author,Imam
+other author(s),etal
+year,2026
+Publication name,Imam_etal_2026
+DOI (or Alt),10.1126%2Fsciadv.aec6112
+Item name,Imam_etal_2026_brainVolumesFinlay2011
+Item encoded,10.1126%2Fsciadv.aec6112_brainVolumesFinlay2011
+DOI URL,https://doi.org/10.1126/sciadv.aec6112
+Item full original title,"brainVolumes.xlsx, sheet 'finlay2011'"
+"Source format (table, figure, text; legibility notes)","table (author workbook sheet: abbreviated header in row 1, one row per mouse strain, source note below); digital, fully legible"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"Sheet 4 of 5 of brainVolumes.xlsx: 4 mouse strains (CAST/Ei, CASA/RK, Molf/Ei, SWR/J; Mus musculus per the Methods) copied from Finlay, Hinz & Darlington (2011) Phil Trans R Soc B 366:2111-2123; abbreviated headers. Scouted 2026-12-08 (AI assistant)."
+Progress stage,"Built 2026-12-08 (Python parity; R NOT RUN): untouched deposit workbook read under its own name (sheet finlay2011), R reader, analysis CSV (4 rows), table checks, public TSV, definitions; internal check vs the article"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-08
+Snashot locked,untouched Zenodo download; frozen
+Snapshot filename (only if not <Item name>_snapshot),brainVolumes.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://zenodo.org/records/18158106 (dual_systems_code.zip > brainVolumes.xlsx)
+Flags pre-addressed,"R NOT RUN (Python parity, 2026-12-08). 4/4 table checks pass: tel = sept + schiz + striatum + obulb + hippo + neo + paleo in every strain."
+Flags possible,"The original (Finlay, Hinz & Darlington 2011) is not built in this repository, so these rows could not be cross-checked; the article counts the 4 strains as 4 of its 182 species."
+Flags active (skips),
+Topic,brain structure volumes; limbic system vs neocortex (compiled for Imam et al. 2026 Figs. 1-2)
+Taxon,Mus musculus: 4 strains
+Main Trait(s),"volume of mesencephalon, diencephalon, cerebellum, medulla, telencephalon, septum, schizocortex, striatum, olfactory bulb, hippocampus, neocortex, paleocortex"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological serial sections (original studies)
+Method,volumetry of serial sections (original studies); compiled by the authors in one workbook
+Measure type,volume (mm3; unit not printed)
+Team,Imam/Finlay
+Collection,not applicable (literature compilation; laboratory mouse strains of Finlay et al. 2011)
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Finlay, Hinz & Darlington (2011) Phil Trans R Soc B 366:2111-2123 (not built)"
+recommendation,Do not merge: use the original item. Keep as the record of what Imam et al. (2026) analysed; see the restricted cross-check for transcription slips.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

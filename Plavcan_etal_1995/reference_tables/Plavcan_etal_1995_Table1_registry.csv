@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Plavcan, J. M., van Schaik, C. P., & Kappeler, P. M. (1995). Competition, coalitions and canine size in primates. Journal of Human Evolution, 28(3), 245–276. https://doi.org/10.1006/jhev.1995.1019"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Plavcan
+other author(s),etal
+year,1995
+Publication name,Plavcan_etal_1995
+DOI (or Alt),10.1006%2Fjhev.1995.1019
+Item name,Plavcan_etal_1995_Table1
+Item encoded,10.1006%2Fjhev.1995.1019_Table1
+DOI URL,https://doi.org/10.1006/jhev.1995.1019
+Item full original title,Table 1 Behavioral classifications and residual maxillary canine crown height
+"Source format (table, figure, text; legibility notes)","table (4 printed pages: Table 1 + 3 'Continued', pp. 252–255, printed sideways); scanned PDF, no text layer; hand transcription from 300-dpi renders"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"188 rows = 94 species x 2 sexes (49 catarrhines, 17 platyrrhines, 28 prosimians). Per sex: coalitions (Yes/No), intensity and frequency of intrasexual contest competition (High/Low; dashes = not classified: females of 18 species, Simias concolor males) and residual maxillary canine crown height from an isometric line through both sexes. References column: 116 author-year keys (122 works). No 1–4 competition level is printed: Püschel et al. 2026 cl is derived from these classes (README). Registry row drafted 2026-11-10 (Copilot)."
+Progress stage,"Built 2026-11-10 (AI assistant): extract script, frozen snapshot, R, analysis CSV, public TSV, definitions, references, README. Outputs written by a Python mirror; R NOT RUN. Snapshot 116 printed lines x 10 columns; CSV/TSV 188 rows x 20 columns; definitions 26 rows (20 columns + 6 Method); references 124 rows (116 keys, 122 works); 94 species-key rows; OCR second reading 950 cells: 797 agree, 153 disagreements re-read on the image, 0 changes; table checks 31 of 36 pass."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-10
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Scanned PDF with no text layer: hand-transcribed snapshot keeps the printed layout, spellings and typos ('·' decimal, '−' minus, '—' dashes); the owner's OCR xlsx used only as a second reading. Printed names kept in species_as_published; 22 mapped through the species key (14 NCBI synonyms, 3 literature synonyms, 5 misspellings, e.g. Cercocebus albigena -> Lophocebus albigena). Sexes kept apart (species x sex rows). Reference keys kept as printed; 7 key vs reference-list spelling differences noted in the references table."
+Flags possible,"Table checks 31 of 36 pass. Mismatches: Table 2 males intensity n 88 vs printed 87; 75 species with both sexes classified vs '68 species' (p. 259); Figure 3 cells E 11 vs 4 (the printed mean fits N = 11), M 2 vs 3 (exact if Propithecus verreauxi males are LI HF), Y 6 vs 5 (exact without Papio hamadryas). Simias concolor needs a species-hub row; nine taxa sensu lato in 1995 (e.g. Hylobates concolor, Macaca nemestrina, Pongo pygmaeus, Cebus apella). Macaca nigra row printed in italics."
+Flags active (skips),
+Topic,"Sexual selection; canine size and dimorphism; intrasexual competition (coalitions, intensity, frequency)"
+Taxon,"Primates: 94 non-human species (49 catarrhines, 17 platyrrhines, 28 prosimians)"
+Main Trait(s),"Intrasexual competition per sex: coalitions, intensity, frequency (categorical); residual maxillary canine crown height per sex"
+Other Trait(s),"Competition class as grouped in Table 2 / Figure 3 (C HI HF, LI LF, LI HF, HI LF, HI HF; derived); classification sources (author-year keys)"
+"Material type (e.g. histological, MRI)",Literature compilation (field reports on wild populations) for behaviour; museum skeletal specimens for canines (Plavcan 1990; Kappeler 1992)
+Method,"Each sex classified from published field reports (anthropoids J.M.P. and C.P.vS., prosimians P.M.K.; conservative). Maxillary canine crown height (cementum-enamel junction to apex); residual from an isometric line (slope 0·333) of ln canine height on ln body weight through male and female values as separate points."
+Measure type,"categorical; size.index (residual, ln units)"
+Team,Plavcan/van Schaik/Kappeler
+Collection,Museum collections in Europe and North America (canines; not itemised); behaviour from the literature
+Data role (primary/secondary/both),both
+Source (if secondary),"Behavioural classifications: 122 works cited per species in the References column (e.g. Charles-Dominique 1977, Stammbach 1987, Cords 1988). Body weights behind the residuals: Plavcan & van Schaik 1992 (anthropoids), Kappeler 1992 (prosimians)."
+recommendation,"Use per sex (species x sex rows); never average the sexes. Residuals are a relative size index from the authors' own measurements (primary), not raw canine heights: do not pool with raw measurements. C/I/F are secondary classifications. Püschel et al. 2026 cl (1–4) is not printed here: the 16 of its 40 species found in Table 1 follow the male class; compare in Evo-Trait-Data-restricted. Resolve the Table 2 / Figure 3 count mismatches before reusing those groupings."
+Human visual check of snapshot,Pending human RA; AI transcribed from 300-dpi page renders on 2026-11-10
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

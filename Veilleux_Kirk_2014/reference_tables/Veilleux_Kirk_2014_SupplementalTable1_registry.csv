@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Veilleux, C. C., & Kirk, E. C. (2014). Visual acuity in mammals: Effects of eye size and ecology. Brain Behav Evol, 83(1), 43-53. https://doi.org/10.1159/000357830"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplemental Table 1
+1st Author,Veilleux
+other author(s),Kirk
+year,2014
+Publication name,Veilleux_Kirk_2014
+DOI (or Alt),10.1159%2F000357830
+Item name,Veilleux_Kirk_2014_SupplementalTable1
+Item encoded,10.1159%2F000357830_SupplementalTable1
+DOI URL,https://doi.org/10.1159/000357830
+Item full original title,Supplemental Table 1. Visual and Ecological Comparative Mammalian Dataset.
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"91 mammal species from 14 orders. Columns: eye length / axial diameter AD (mm), maximum visual acuity VA (cycles per degree), body mass BM (kg), measurement type MT (A = anatomical, B = behavioral), maximum running speed MRS (kph), activity pattern AP (D diurnal / C cathemeral / N nocturnal), and diet. Every value carries its own numbered source; a 122-item reference list is printed with the table. Acuity for 14 species is calculated by the authors ('this study') from published eye lengths and peak ganglion-cell or cone densities, so the item is part primary, part compilation."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"Column abbreviations, units and category codes read from the supplement's own legend; species and order blocks read from the supplement PDF (2026-08-31). Main-paper Tables 1-2 checked and confirmed to be regression output only."
+Flags possible,"Mixed measurement provenance: behavioral and anatomical acuity must be carried through as a field (MT), never averaged. Body mass and maximum running speed are third-hand (Silva & Downing 1995, Garland 1983, Heard-Booth & Kirk 2012) and should not be registered as primary. Anatomical acuity is computed from eye length, so acuity and AD are not independent for those rows."
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),maximum visual acuity; eye axial diameter; body mass; maximum running speed; activity pattern; diet
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Behavioral acuity where available; otherwise anatomical acuity computed from eye length and peak retinal ganglion-cell or cone density following Pettigrew et al. (1988), with activity-pattern k values revised by the authors"
+Measure type,visual acuity (cycles/degree); eye length (mm)
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,"Directly relevant to the ____Sensory_audiovisual intake: the identical supplement PDF is already inside the copied Bath archive (Part 1 Visual Acuity/References visual acuity/), and the Bath Sensory Data.xlsx acuity column carries a documented off-by-one defect for 24 species. This published table is the independent check for that column. No Team / Collection assigned — the sensory programme has no registry vocabulary yet (cf. deSousa_etal_2022_acuityblind.csv)."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bowmaker, J. K., Astell, S., Hunt, D. M., & Mollon, J. D. (1991). Photosensitive and photostable pigments in the retinae of Old World monkeys. Journal of experimental Biology, 156(1), 1-19. https://doi.org/10.1242/jeb.156.1.1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Bowmaker
+other author(s),etal
+year,1991
+Publication name,Bowmaker_etal_1991
+DOI (or Alt),10.1242%2Fjeb.156.1.1
+Item name,Bowmaker_etal_1991_Table1
+Item encoded,10.1242%2Fjeb.156.1.1_Table1
+DOI URL,https://doi.org/10.1242/jeb.156.1.1
+Item full original title,Table 1. Estimates of λmax for each class of receptor in individual animals from the present study.
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,48 analysis rows; individual × receptor class. Retain individual/sex identity. Non-primate tree-shrew data are in mammal scope. Cell sample sizes are not animal sample sizes.
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Mammalia
+Main Trait(s),cone/rod spectral peaks; SD; cell counts
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Source transcription / structured extraction; see README
+Measure type,individual × receptor class
+Team,Bowmaker_etal_1991
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Pending owner/RA visual check; machine source inspection 2026-10-21
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

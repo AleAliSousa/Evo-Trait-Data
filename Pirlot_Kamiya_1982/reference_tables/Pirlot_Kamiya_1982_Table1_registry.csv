@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pirlot, P., & Kamiya, T. (1982). Relative Size of Brain and Brain Components in 3 Gliding Placentals (Dermoptera, Rodentia). Can J Zool, 60(4), 565-572. https://doi.org/10.1139/Z82-084"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Pirlot
+other author(s),Kamiya
+year,1982
+Publication name,Pirlot_Kamiya_1982
+DOI (or Alt),10.1139%2FZ82-084
+Item name,Pirlot_Kamiya_1982_Table1
+Item encoded,10.1139%2FZ82-084_Table1
+DOI URL,https://doi.org/10.1139/Z82-084
+Item full original title,TABLE 1. Brain components in percentage of total brain and volumes (absolute volumes in parentheses)
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Source paper and target table identified
+Flags possible,"Verify taxonomy, specimen metadata, units, and structure ontology before merge"
+Flags active (skips),
+Topic,comparative brain volumes
+Taxon,Dermoptera and Rodentia
+Main Trait(s),Whole brain; olfactory bulb; neocortex; rhinencephalon; septum; diencephalon; striatum; hippocampus; mesencephalon; cerebellum; medulla; schizocortex
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Paraffin serial sections, photographs, and volumetric estimation following Stephan procedures"
+Measure type,volume (mm³); percentage of total brain
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,Directly compatible for the three focal specimens; pteropodid averages are secondary from Stephan et al. (1974).
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

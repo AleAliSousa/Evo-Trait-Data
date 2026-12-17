@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Pongo
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Pongo
+Item encoded,10.56021%2F9780801857898_Pongo
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Pongo (orangutan): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 615-618)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as sixteen section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy -- the single-species paragraph; description -- the measurements, weights and morphology paragraph; ecology -- the field-studies, habitat and nesting paragraph; tool_use -- the tool-use paragraph; locomotion -- the movement paragraph; feeding -- the diet paragraph; plate_616 -- the p. 616 full-page plate caption; social_borneo -- the Borneo social-organization paragraph, which opens mid-sentence ('that the number of orangutans seen together averaged about 1.8. ...'; its beginning does not stand on p. 615 in the copy as viewed, the plate page intervening); social_sumatra -- the Sumatra social paragraph; vocalizations -- the vocalization paragraph; reproduction -- the reproductive-information and longevity paragraph; status -- the range-decline paragraph's p. 617 fragment, ending mid-word at the page turn ('envi-'); plate_617 -- the p. 617 foot caption; plate_618 -- the p. 618 photo caption; status_618 -- the status paragraph's continuation ('ronmental disruption by people. ...') and the three closing paragraphs) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 615-618. 25 statements, ALL species-level under Pongo pygmaeus and none genus-level (the account recognises the single species; the Allenopithecus / Erythrocebus single-species precedent; the two subspecies, P. p. abelii of Sumatra and P. p. pygmaeus of Borneo, are context in the species key and, for the island passages, in the qualifiers, never separate rows): head-body length printed in METRES ('about 1.25-1.50 meters') and carried as HeadBodyLen_mm 1250-1500, the printed form in value_as_printed and the conversion documented on the row, with D. P. Erdbrink's unusually large male of 1.80 meters in the qualifier as an individual observation; NO tail row (the account prints no tail figure and no tail statement; contrast Gorilla's printed 'There is no tail', carried as zero there); the weights as four pooled AdultBodyMass_kg rows with the sex leading each qualifier (the vocabulary's sex-specific mass forms are gram forms and this account prints kilograms; the Gorilla precedent) -- Rijksen 1978's wild estimates, females 30-50 kg and males 50-90 kg, and Fooden and Izor 1983's captive full-adult averages as point rows, females 65 kg and males 144 kg, the several captive males at about 200 kg standing in the male row's qualifier, not as a bound; the Borneo social rows, all with nowak_source EMPTY (the paragraph opens mid-sentence and cites nothing) -- the number seen together averaging about 1.8; adult female home ranges of 0.65 sq km or less, one-sided, under HomeRange_female_sqkm; adult male home ranges of about 2-6 sq km under HomeRange_male_sqkm (the vocabulary's sex-specific sq-km forms are the _sqkm forms, the Dicerorhinus precedent; there are no _km2 sex-specific forms); the Sumatra rows -- MacKinnon 1973, 1974's dispersed groups of up to 17 as a one-sided SocialGroupSize row, his 'average fewer than 2' standing in its qualifier only (it duplicates the Borneo average's sense and is not a second average row); Rijksen 1978's group average of 1.47 as a point row and his both-sexes home ranges of 2-10 sq km under the pooled HomeRange_km2; the reproduction set on the passage's JOINT FRAMING CITATION (Graham 1988; MacKinnon 1971, 1974; Nadler 1988; Rijksen 1978; Rodman 1988 -- the account states the information 'was taken largely from' those five authorities, and the joint string is carried rather than assigning any figure to one of them), except the two sentences with their own citations: estrous cycle averaging about 28 days; receptivity 5-6 days under EstrusDuration_d; gestation as two rows -- the printed average of 245 days as a point row and the printed parenthetical range '227-75' EXPANDED to 227-275 as a range row (the compressed form, the Galagoides / Saguinus precedent; the printed form stands in value_as_printed; the Mandrillus average-plus-range precedent; the average falls inside the expanded range, table-checked); litter size 1 ('a single young is normal, but twins occur rarely' verbatim in the qualifier); birth weights on Fooden and Izor 1983 as two pooled NeonateBodyMass_kg point rows, females mean 1.56 kg and males mean 1.93 kg when born singly; weaning completed at about 3.5 years under WeaningAge_yr (the year form coined in the Pan item); interbirth interval as two rows never merged -- generally about 3-4 years, and the reported 8 years in an area subject to considerable human disturbance as a separate point row with its context; physiological sexual maturity in females at around 7 years under SexualMaturityAge_female_yr (the sex-specific year form coined in the Gorilla item) -- NO male maturity row stands, the males' maturity being 'shortly thereafter' with no numeral printed; first breeding under the pooled AgeAtFirstBreeding_yr as two rows with the sex leading each qualifier (the Cacajao precedent) -- females not giving birth in the wild until at least 12 years, one-sided (low 12, high NA, 'females; wild' leading), and males attaining reproductive capability at 13-15 years or more, the printed 'or more' in the qualifier and the upper bound not extended; longevity on Marvin L. Jones (Zoological Society of San Diego, pers. comm., 1995) as a MaxLongevity_yr point row at 59, the higher of a pair ESTIMATED at 58 and 59 years old at death (after 48 and 49 years in captivity), the 58-year partner and the estimated ages in the qualifier. NOT extracted: the sitting height (about 0.70-0.90 meters) and arm spread (about 2.25 meters) -- body measures with no variables in the Nowak vocabulary (the Gorilla height/span precedent); the feeding time of about 6 hours per day and the daily food intake (an estimated minimum of 200 grams to more than 3 kg per day); the habitat elevation of around 1,500 meters; the vocalization counts (13 described by Rijksen 1978; 15 listed by MacKinnon 1971) and the long call's audibility of up to 1 km; adolescence at about four or five years of age; the clinging and riding ages (nearly 1 year; 2.5 years) and protection-seeking until about 7-8 years; the 20-30 percent Sumatra decline since 1935-38; the 1,000 young smuggled to Taiwan; and every population and habitat figure in the closing paragraphs (fewer than 5,000 reported; 179,000; about 6,000 on Sumatra and 37,000 on Borneo; 11,700 and 22,400 sq km of habitat with 9,200 and 10,282-15,546 animals; 901 in captivity). One page-turn break inside the account's prose: the status sentence at the pp. 617-618 turn, split mid-word ('envi-' / 'ronmental') with the p. 617 foot caption and the p. 618 caption between the fragments; the p. 616 plate page stands between the p. 615 feeding paragraph and the p. 617 social passage. The nest caption at the top of p. 615 belongs to the preceding Hominidae discussion and stands in no block. Species key: the single species as_printed, with its distribution, the two subspecies and the possible southwestern Borneo subspecies, and the status classifications as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Pongo_pp615-618.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

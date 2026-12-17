@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Hyracoidea
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Hyracoidea
+Item encoded,10.56021%2F9780801857898_Hyracoidea
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Hyracoidea: order account
+"Source format (table, figure, text; legibility notes)","text (order account, vol. 2, pp. 1043-1047)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Order item: assembled Dec 14, 2026 under FILING_PLAN.md S2 (per-order filing grain, decided Dec 12, 2026), as amended Dec 14, 2026 (AddON-only filing: this row is added to __ReadMeAddON.xlsx only; no row is removed from __ReadMe.xlsx and no repo file or public TSV is deleted) from the 3 per-genus builds, which remain on disk as the audit layer; no re-extraction from the book. 46 datapoints, all data_role secondary (Nowak 1999 is a secondary compilation). Snapshot: scripted concatenation of the 3 genera's frozen snapshots in printed order, 30 sections, token-identical to the per-genus snapshots (3,377 tokens); the reader regenerates the item CSV byte-identically and its order-level table checks all pass. GroupSize to SocialGroupSize standardisation (DECIDED, S6.3): applied at assembly -- no row is remapped in this order: no build carries a GroupSize or GroupSize_max row, every group-size row already standing on SocialGroupSize as built (4 rows stand on SocialGroupSize after assembly); the per-genus builds keep their as-built forms in any case. Population-form check: all 46 rows carry the standardised population-form qualifier prefix (POPULATION_FORM_SPEC.md), 0 failures, no retrofit needed in this order; population form wild on all 46 rows (Rule W(ii) throughout); captivity unspecified on 28 rows, free-ranging on 16 and captive on 2. ASSEMBLY NOTES: all three builds stand in the standard 11-column item layout and the standard snapshot layout, so no by-name projection or column mapping fired; species keys merged at 21 rows (Procavia 12, Heterohyrax 1, Dendrohyrax 8) -- the Heterohyrax key stands in a variant four-column format (species_as_printed, scope, note, source) holding a single genus row and was mapped onto the standard format by name (species_harmonised = species_as_printed, match_level = the key's scope value, the key's source string appended to the note), with no content lost; definitions merged from all three genera in the exemplar 10-column format (33 rows, 11 per genus; no de-duplication overlap) -- the unquoted-comma recovery parse fired on 3 Heterohyrax definitions rows and was verified lossless (the merged rows are field-identical to the recovery parse of the source files, for all 33 rows); scope: 24 rows at genus scope and 22 at species scope, as built. No (species, variable, value, unit) tuple is duplicated across genera, and none repeats within a genus. Counts reconcile exactly with the Dec 12, 2026 tally (3 genera, 46 rows), agreeing with FILING_PLAN.md S1; no tally adjustment arises in this order. Printed order is by first page (Procavia p. 1043, Heterohyrax p. 1044, Dendrohyrax p. 1046); no same-page sequence arises. OPEN FLAGS carried from the builds: the Dendrohyrax genus gestation/litter scope call (the two rows stand at genus scope; the dorsalis-continuation merge alternative is recorded in the build and order READMEs); the Dendrohyrax transcription caution (a few short topic sentences read compressed against Nowak's usual density; the build stands on the filed text); the Procavia compressed gestation '202-45 days' standing at NA/NA with the 202-245 reading recorded for merge only; the Heterohyrax p. 1045/1046 page pin (the Serengeti and reproduction rows stamped at p. 1045 as filed) and the Hoeck account-basis merge alternative (all 16 Heterohyrax rows uncited under sentence-level discipline). SUPERSEDES: nothing -- this order has no live per-genus items (verified live census, FILING_PLAN.md S0/S1, and a column-J census of the AddON base on Dec 14, 2026, all three candidate genus names checked), so the item is a pure first registration of the current builds and no SUPERSEDED entry is recorded for it in _SOURCE_DISPOSITION_REGISTER.md. Human visual check: Pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

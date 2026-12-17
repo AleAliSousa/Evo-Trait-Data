@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Stevens, J. R. (2014). Evolutionary pressures on primate intertemporal choice. Proceedings of the Royal Society B: Biological Sciences, 281, 20140499. https://doi.org/10.1098/rspb.2014.0499"
+sequence,
+DOI if different from article or doi Alt,
+Item number,DataS1
+1st Author,Stevens
+other author(s),
+year,2014
+Publication name,Stevens__2014
+DOI (or Alt),10.1098%2Frspb.2014.0499
+Item name,Stevens__2014_DataS1
+Item encoded,10.1098%2Frspb.2014.0499_DataS1
+DOI URL,https://doi.org/10.1098/rspb.2014.0499
+Item full original title,Data S1. All data used in the analysis
+"Source format (table, figure, text; legibility notes)",author-supplied
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"See item README for unit, sample, hemisphere and provenance constraints."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),All secondary; mixed observation types; preserve unresolved bibliography keys; no duplicate ECV pooling
+Topic,Intertemporal choice and comparative covariates
+Taxon,Primates
+Main Trait(s),Intertemporal choice and comparative covariates
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Literature compilation; delay-choice experiments from cited studies
+Measure type,
+Team,Stevens
+Collection,Stevens
+Data role (primary/secondary/both),secondary
+Source (if secondary),148 exact author CSV reference keys; item reference lookup
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

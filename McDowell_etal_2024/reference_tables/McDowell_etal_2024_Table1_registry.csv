@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"McDowell, R. J., Didikoglu, A., Woelders, T., Gatt, M. J., Moffatt, F., Notash, S., Hut, R. A., Brown, T. M., & Lucas, R. J. (2024). Beyond Lux: methods for species and photoreceptor-specific quantification of ambient light for mammals. BMC Biol, 22(1), 257. https://doi.org/10.1186/s12915-024-02038-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,McDowell
+other author(s),etal
+year,2024
+Publication name,McDowell_etal_2024
+DOI (or Alt),10.1186%2Fs12915-024-02038-1
+Item name,McDowell_etal_2024_Table1
+Item encoded,10.1186%2Fs12915-024-02038-1_Table1
+DOI URL,https://doi.org/10.1186/s12915-024-02038-1
+Item full original title,Table 1.
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

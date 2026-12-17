@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Herculano-Houzel, S. (2015). Decreasing sleep requirement with increasing numbers of neurons as a driver for bigger brains and bodies in mammalian evolution. Proc Biol Sci, 282(1816), 20151853. https://doi.org/10.1098/rspb.2015.1853"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,HerculanoHouzel
+other author(s),
+year,2015
+Publication name,HerculanoHouzel__2015
+DOI (or Alt),10.1098%2Frspb.2015.1853
+Item name,HerculanoHouzel__2015_Table1
+Item encoded,10.1098%2Frspb.2015.1853_Table1
+DOI URL,https://doi.org/10.1098/rspb.2015.1853
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),sleep time & neuron density
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,sleep + neuron density
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Koay, G., & Heffner, H. E. (2007). Sound-localization acuity and its relation to vision in large and small fruit-eating bats: I. Echolocating species, Phyllostomus hastatus and Carollia perspicillata. Hear Res, 234, 1-9. https://doi.org/10.1016/j.heares.2007.06.001"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 6
+1st Author,Heffner
+other author(s),etal
+year,2007
+Publication name,Heffner_etal_2007
+DOI (or Alt),10.1016%2Fj.heares.2007.06.001
+Item name,Heffner_etal_2007_Figure6
+Item encoded,10.1016%2Fj.heares.2007.06.001_Figure6
+DOI URL,https://doi.org/10.1016/j.heares.2007.06.001
+Item full original title,Relation between the width of the field of best vision and sound-localization threshold
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Built 2026-09-27: 6 field_of_best_vision_width values transcribed (Artibeus 34, Carollia 110, Chinchilla 144, Marmota 90.2, Phyllostomus 51, Rousettus 27 deg)."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing; sensory vision
+Taxon,Mammalia (species key in legend; ≥6 spp used)
+Main Trait(s),width of field of best vision; sound localization threshold
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,retinal ganglion-cell isodensity + conditioned-avoidance MAA (compiled)
+Measure type,degrees
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Heffner-lab compilation; P. hastatus and C. perspicillata primary here
+recommendation,extract first — direct source of values already used in SensoryData
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Christensen, J. R., Larsen, K. B., Lisanby, S. H., Scalia, J., Arango, V., Dwork, A. J., & Pakkenberg, B. (2007). Neocortical and hippocampal neuron and glial cell numbers in the rhesus monkey. The Anatomical Record, 290, 330–340. https://doi.org/10.1002/ar.20504"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Christensen
+other author(s),etal
+year,2007
+Publication name,Christensen_etal_2007
+DOI (or Alt),10.1002%2Far.20504
+Item name,Christensen_etal_2007_Table4
+Item encoded,10.1002%2Far.20504_Table4
+DOI URL,https://doi.org/10.1002/ar.20504
+Item full original title,"Neocortical estimates of cell numbers, volume, and neuron/glia ratio in relation to gender"
+"Source format (table, figure, text; legibility notes)",table; exact PDF; manual transcription checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Eight individual monkey records plus two sex averages; first female processed volume missing in source. Same cohort as Table 2 total neocortex; average rows are not additional animals.
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,One female volume printed as dash; retained missing. Male mean total cells differs by 1 million from sum of displayed component means due rounding.
+Flags possible,
+Flags active (skips),
+Topic,Rhesus macaque neocortical and hippocampal cell counts
+Taxon,Macaca mulatta
+Main Trait(s),"Individual right-neocortex neuron and glial cell number, total cells, processed volume, neuron/glia ratio"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Perfusion-fixed and processed cerebral tissue
+Method,Optical fractionator for cell numbers; Cavalieri principle for volume
+Measure type,Individual estimates; sex means
+Team,Christensen et al.
+Collection,General
+Data role (primary/secondary/both),primary individual data with printed summaries
+Source (if secondary),
+recommendation,Use eight individual rows if individual-level data are needed. Do not pool with Table 2 group mean as independent observations or count sex means as animals.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

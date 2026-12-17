@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gatome, C. W., Mwangi, D. K., Lipp, H.-P., & Amrein, I. (2010). Hippocampal neurogenesis and cortical cellular plasticity in Wahlberg's epauletted fruit bat: A qualitative and quantitative study. Brain, Behavior and Evolution, 76(2), 116–127. https://doi.org/10.1159/000320210"
+sequence,c
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Gatome
+other author(s),etal
+year,2010
+Publication name,Gatome_etal_2010_c
+DOI (or Alt),10.1159%2F000320210
+Item name,Gatome_etal_2010_c_Table1
+Item encoded,10.1159%2F000320210_Table1
+DOI URL,https://doi.org/10.1159/000320210
+Item full original title,Table 1. Animal and section characteristics
+"Source format (table, figure, text; legibility notes)","table; born-digital text layer (Karger PDF, p. 118); footnote superscripts kept"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Not from the candidate list: PDF added by the owner 3 Dec 2026 (third 2010 Gatome paper). 17 wild-caught bats in 4 groups (young/adult x analysis set): sex, body and brain weight, section counts."
+Progress stage,"Built 2026-12-03 (Python parity; R run 2026-12-05, outputs byte-identical): manual snapshot, R reader, analysis CSV, checks, public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror. Group n sums to 17 and matches the Table 2 n (8 young, 9 adults; 7 + 7 in the full set)."
+Flags possible,
+Flags active (skips),
+Topic,"animal sample (age, body and brain mass)"
+Taxon,Epomophorus wahlbergi
+Main Trait(s),body mass; brain mass
+Other Trait(s),
+"Material type (e.g. histological, MRI)",specimen metadata
+Method,weighing
+Measure type,mass
+Team,Amrein/Slomianka
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

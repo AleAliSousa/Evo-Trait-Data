@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Stephan, H., Baron, G., & Frahm, H. D. (1988). Comparative size of brains and brain components. In H. D. Stelis & J. Erwin (Eds.), Neurosciences (Vol. 4, pp. 1-38). Liss."
+sequence,
+DOI if different from article or doi Alt,ISBN:0845140000
+Item number,TABLE 1
+1st Author,Stephan
+other author(s),etal
+year,1988
+Publication name,Stephan_etal_1988
+DOI (or Alt),ISBN%3A0845140000
+Item name,Stephan_etal_1988_TABLE1
+Item encoded,ISBN%3A0845140000_TABLE1
+DOI URL,
+Item full original title,"TABLE I. Body Weights (BoWs in g), Brain Weights (BrWs in mg), and Encephalization Indexes (Els) of Tenrecinae, Scandentia, and the 45 Primate Species Whose Brain Structures Were Measured. Some Ecoethological Characteristics Are Given for the Primate Species"
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Varnäs, K., Stepanov, V., & Halldin, C. (2020). Autoradiographic mapping of synaptic vesicle glycoprotein 2A in non-human primate and human brain. Synapse, 74(10), e22157. https://doi.org/10.1002/syn.22157"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Varnäs
+other author(s),etal
+year,2020
+Publication name,Varnäs_etal_2020
+DOI (or Alt),10.1002%2Fsyn.22157
+Item name,Varnäs_etal_2020_Table1
+Item encoded,10.1002%2Fsyn.22157_Table1
+DOI URL,https://doi.org/10.1002/syn.22157
+Item full original title,TABLE 1 Binding of [11C]UCB-J to synaptic vesicle glycoprotein 2A in non-human primate and human brain
+"Source format (table, figure, text; legibility notes)","table (born-digital PDF, Wiley); extracted by script from the text layer (watermark excluded) and verified against the page render"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Both printed species groups kept (Non-human primate = Macaca Fascicularis per Methods; Human = 3 post-mortem donors without neurological/psychiatric diagnosis). Built 2026-11-11 (AI assistant Claude): extract-snapshot R, build R, CSV (27 rows = 14 human + 13 NHP), definitions, species_key_proposed, README. Table checks 44 pass / 8 not evaluable."
+Progress stage,"Built 2026-11-11 (snapshot, extract R, build R, CSV, definitions, README); public TSV pending registration"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11 (extract script frozen)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Item number 'Table 1' (small-caps caption label TABLE 1; article cites 'Table 1'); folder keeps the diacritic (Varnäs, NFC)"
+Flags possible,"kBq/mm2 specific binding at a single radioligand concentration: not Bmax, not convertible to fmol/mg; NHP 20 um vs human 100 um sections; n = 1-3 human (range, not SD)"
+Flags active (skips),
+Topic,"regional SV2A binding density (in vitro autoradiography), primate and human brain"
+Taxon,Primates (Macaca fascicularis) + Humans
+Main Trait(s),the synaptic marker Synaptic Vesicle glycoprotein 2A (SV2A)
+Other Trait(s),ratio of regional to white-matter specific binding
+"Material type (e.g. histological, MRI)",post-mortem / post-sacrifice cryosections (in vitro autoradiography)
+Method,[11C]UCB-J in vitro autoradiography (0.45-2.0 nM; non-displaceable with 10 uM UCB-J); phosphor imaging with radioactivity standards
+Measure type,synaptic density (SV2A)
+Team,Karolinska Institutet (Varnäs/Halldin)
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use as a relative (rank/ratio) regional SV2A pattern within species; do not pool absolute kBq/mm2 with PET values
+Human visual check of snapshot,"Pending owner check (AI-assistant check vs 220-dpi page crops, 2026-11-11)"
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

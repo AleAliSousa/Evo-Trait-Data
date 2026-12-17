@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Grabowski, M., Kopperud, B. T., Tsuboi, M., & Hansen, T. F. (2023). Both diet and sociality affect primate brain-size evolution. Systematic Biology, 72(2), 404–418. https://doi.org/10.1093/sysbio/syac075"
+sequence,
+DOI if different from article or doi Alt,10.5061/dryad.2547d7wpg
+Item number,Data File S1 Brain Body
+1st Author,Grabowski
+other author(s),etal
+year,2023
+Publication name,Grabowski_etal_2023
+DOI (or Alt),10.5061%2Fdryad.2547d7wpg
+Item name,Grabowski_etal_2023_DataFileS1BrainBody
+Item encoded,10.5061%2Fdryad.2547d7wpg_DataFileS1BrainBody
+DOI URL,https://doi.org/10.5061/dryad.2547d7wpg
+Item full original title,"Primate Species Average Endocranial Volume (cc^3) and Body Mass (g), with sample sizes and measurement error"
+"Source format (table, figure, text; legibility notes)","table (sheet 'Prmate Brain Body Means ME Data' of the Dryad Data File S1 workbook; born-digital, fully legible; title row, description row, header row; no formulas; read positionally from stored cell values)"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"239 rows = species: ECV (cc) and body mass (g) means of males, females and species with their N, taxonomy, how the ECV species mean was computed (m/f or ind), printed sources, and the predicted log measurement-error variances of the two species means (Grabowski et al. 2016). Columns with * (green) used in the main analysis."
+Progress stage,"Built 2026-11-10 (AI assistant): R, analysis CSV, public TSV, definitions, references, README. Outputs written by a Python mirror of the R script; R NOT RUN. 239 rows x 35 columns; 239 printed names (4 unresolved), 231 accepted species; table checks 771 pass, 10 mismatch, 29 not evaluable; references 33 works; species key: new General rows for Grabowski_etal_2023 in out/_keys_General_new_rows_Grabowski_etal_2023.csv (364 rows, 8 unresolved) - append before running the script."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Grabowski_SB_Data_File_S1.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://doi.org/10.5061/dryad.2547d7wpg
+Flags pre-addressed,Column L 'Subspecies' (all n/a) not written; text trimmed; 'n/a' -> blank; ECV cc kept and mm3 added; printed names kept with underscores.
+Flags possible,"Table checks: ECV species mean (m/f) 2 mismatches (Macaca nigra, M. sylvanus: species mean from Harvey and Clutton-Brock 1985); ECV species mean (ind) 2 mismatches (Lepilemur ruficaudatus, Otolemur garnettii), 29 not evaluable (unsexed); N.species < N.male + N.female for Galago_demidoff; body-mass species mean 2 mismatches (Cercopithecus neglectus 5450 vs 5740; Macaca fuscata 9515 vs 9500); Methods totals (183 species, 3506 / 6608 observations) not reproducible from the sheet."
+Flags active (skips),
+Topic,Brain size evolution
+Taxon,Primates (239 species rows; extant)
+Main Trait(s),endocranial volume; body mass
+Other Trait(s),sample sizes; measurement-error variances of ln species means; taxonomy
+"Material type (e.g. histological, MRI)",Literature compilation (Dryad data file)
+Method,Species means from Isler et al. (2008) and other sources; measurement error as in Grabowski et al. (2016).
+Measure type,Vol.mm3; Mass.g; count
+Team,Grabowski/Hansen
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Isler et al. (2008) and the sources printed per row (Source.of.ECV, Source.of.body.mass); reference_tables/Grabowski_etal_2023_DataFileS1BrainBody_references.csv"
+recommendation,Secondary: do not merge as primary. Compare with Isler et al. 2008 if built; species means were used for the main set of 183 species (not flagged).
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)","data, metadata"

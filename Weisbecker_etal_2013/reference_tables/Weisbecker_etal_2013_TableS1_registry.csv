@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Weisbecker, V., Ashwell, K., & Fisher, D. (2013). An improved body mass dataset for the study of marsupial brain size evolution. Brain, Behavior and Evolution, 82, 81–82. https://doi.org/10.1159/000348647"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableS1
+1st Author,Weisbecker
+other author(s),etal
+year,2013
+Publication name,Weisbecker_etal_2013
+DOI (or Alt),10.1159%2F000348647
+Item name,Weisbecker_etal_2013_TableS1
+Item encoded,10.1159%2F000348647_TableS1
+DOI URL,https://doi.org/10.1159/000348647
+Item full original title,Supplementary Table 1. Marsupial brain volumes and alternative body mass estimates
+"Source format (table, figure, text; legibility notes)",supplied digital
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"See item README for sample overlap, provenance, units and interpretation."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Missing TableS2 bibliography; secondary Ashwell collection
+Topic,Marsupial body mass and endocranial volume
+Taxon,Marsupialia
+Main Trait(s),Marsupial body mass and endocranial volume
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Literature body masses; Ashwell endocranial volumes and mandible estimates
+Measure type,
+Team,Ashwell/Weisbecker
+Collection,Ashwell
+Data role (primary/secondary/both),secondary
+Source (if secondary),Ashwell2008; Weisbecker2013 TableS2 (not supplied)
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

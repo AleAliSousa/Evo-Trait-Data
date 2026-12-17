@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, H., & Heffner, H. E. (2010). The behavioral audiogram of whitetail deer (Odocoileus virginianus). J Acoust Soc Am, 127(3), EL111-114. https://doi.org/10.1121/1.3284546"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Heffner
+other author(s),Heffner
+year,2010
+Publication name,Heffner_Heffner_2010_a
+DOI (or Alt),10.1121%2F1.3284546
+Item name,Heffner_Heffner_2010_a_ResultsText
+Item encoded,10.1121%2F1.3284546_ResultsText
+DOI URL,https://doi.org/10.1121/1.3284546
+Item full original title,"60-dB-SPL audiogram summary (best freq 8 kHz/-3 dB; range 115 Hz-54 kHz) for white-tailed deer, plus wider absolute-limit range at higher intensity"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Folder-identity check: this folder's actual PDF ('The behavioral audiogram of white[tail deer]...') is the whitetail-deer paper, correctly distinct from Heffner_etal_2010 (3-author, binaural cues in bats) and Heffner_Heffner_2010_b (separate untouched candidate row) -- verified via fresh GetDriveChildren before opening either PDF; initial guess of 'white rhinoceros' from truncated filename was incorrect, corrected after reading full PDF text. No cross-contamination."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

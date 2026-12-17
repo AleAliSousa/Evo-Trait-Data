@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Coto, Z. N., Ye, D., Arganda, S., Harrison, J. F., & Traniello, J. F. A. (2026). Energy prioritization and neurometabolic scaling in a social insect brain. Proc Natl Acad Sci U S A, 123(32), e2605431123. https://doi.org/10.1073/pnas.2605431123"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Fig 7
+1st Author,Coto
+other author(s),etal
+year,2026
+Publication name,Coto_etal_2026
+DOI (or Alt),10.1073%2Fpnas.2605431123
+Item name,Coto_etal_2026_Fig7
+Item encoded,10.1073%2Fpnas.2605431123_Fig7
+DOI URL,https://doi.org/10.1073/pnas.2605431123
+Item full original title,Fig. 7. Brain metabolic scaling of T. immigrans and mammals for which data is available.
+"Source format (table, figure, text; legibility notes)",table (journal supplementary dataset sheet mammal_scaling_data_figure_7; 8 rows); digital-native
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"Registry row filled 2026-11-09 (Copilot). Values plotted in Fig. 7: brain mass (g) and whole-brain O2 consumption (mL/min) for 7 mammals and the ant Tetramorium immigrans. Mammal values are the authors' averages of literature studies (Karbowski; Mink et al. 1981 and references therein); the ant value is their own, corrected from 31 to 37 C (Q10 = 2). A trace of the mammal values is summarised in the README. Coto_etal_2026_fig7_snapshot.csv in the folder is an identical earlier export of the sheet (not used; can be deleted)."
+Progress stage,"Built 2026-11-09 (AI assistant): R reads the journal sheet directly (digital-native, no derived snapshot), analysis CSV, public TSV, definitions, README, 8 species-key rows. Outputs written by a Python mirror; R NOT RUN - rerun Coto_etal_2026_Fig7.R to confirm."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),"pnas.2605431123.sd01.xlsx (Dataset S1, sheet mammal_scaling_data_figure_7; untouched journal download)"
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Printed names kept; Felis domestica -> Felis catus, Canis familiaris -> Canis lupus familiaris (species key). Brain mass also given in mg (project unit); mass-specific rate derived (100 x rate / mass)."
+Flags possible,"Mammal values repeat literature sources already in the repo (Mink 1981, Karbowski 2007, Sahlin 1987): do not merge them as new measurements. Ref. 24 is Karbowski 2011 but the numbers match Karbowski 2007 S1. Human and macaque values not reproduced from either cited source."
+Flags active (skips),
+Topic,brain energetics; brain metabolic scaling (mammals vs ant)
+Taxon,"7 mammals (Homo sapiens, Macaca mulatta, Rattus norvegicus, Felis catus, Canis lupus familiaris, Ovis aries, Papio cynocephalus) + Tetramorium immigrans (ant)"
+Main Trait(s),whole-brain O2 consumption rate (mL/min)
+Other Trait(s),brain mass; mass-specific brain O2 consumption (derived)
+"Material type (e.g. histological, MRI)",literature compilation (mammals); respirometry of isolated ant brains (ant)
+Method,compiled averages of >= 2 studies per mammal (baboon 1); ant brain OCR measured at 31 C and Q10-corrected to 37 C
+Measure type,Mass.g / Mass.mg; O2 mL/min; O2 mL/100 g/min
+Team,Traniello
+Collection,not applicable (compilation + insect colonies)
+Data role (primary/secondary/both),both
+Source (if secondary),"Mink et al. 1981 (ref. 23); Karbowski (ref. 24; values match Karbowski 2007 S1); Sahlin 1987 (baboon, via the trace)"
+recommendation,"Use the ant row as the paper's own value. For mammals use the primary items (Mink 1981, Karbowski 2007, Sahlin 1987), not these averages."
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

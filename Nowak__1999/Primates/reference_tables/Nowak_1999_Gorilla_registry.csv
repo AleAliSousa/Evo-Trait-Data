@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Gorilla
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Gorilla
+Item encoded,10.56021%2F9780801857898_Gorilla
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Gorilla (gorilla): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 618-622)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as fourteen section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy -- the single-species paragraph's p. 618 fragment, ending mid-sentence at the page turn ('... at the'); plate_619 -- the p. 619 photo plate caption; plate_620 -- the p. 620 photo caption; taxonomy_620 -- the taxonomy paragraph's continuation (the three subspecies G. g. gorilla, G. g. graueri and G. g. beringei, the Bwindi and Mount Kahuzi assignments, the Morell 1994b mitochondrial suggestion, and the Groves 1986a generic-distinctness discussion); description -- the measurements and morphology passage; ecology -- the habitat and daily-activity paragraph's p. 620 fragment, ending mid-sentence ('Goodall and'); ecology_621 -- its continuation, closing the movement and diet matter; community -- the densities and home-range passage; social -- the intragroup-relations, group-size and emigration passage; vocalizations -- the vocalization and chest-beating passage; reproduction -- the breeding-season, reproduction and longevity passage; status -- the captive-breeding and status passage; status_622 -- the closing population-estimates paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 618-622. 28 statements, ALL species-level under Gorilla gorilla and none genus-level (the account recognises the single species; the Allenopithecus / Erythrocebus single-species precedent; the three subspecies are context in the species key and qualifiers, never separate rows): tail none, carried as TailLen_mm 0 (the Hylobates / Pan precedent); the Grzimek 1975 weights as two pooled AdultBodyMass_kg rows with the sex leading each qualifier -- females 70-140 kg, males 135-275 kg (the vocabulary's sex-specific mass forms are gram forms and this account prints kilograms; the Erythrocebus precedent) -- plus the captive extreme of 350 kg as a separate point row; densities 0.35-0.75 per sq km and the conditional maximum of nearly 1 per sq km as a point row with its condition ('if unfavorable habitat within such areas is not considered') in the qualifier (Harcourt, Fossey, and Sabater Pi 1981); four home ranges on their own bases -- the annual 4-25 sq km and its printed average of about 8 sq km as a separate point row (Fossey 1974; Fossey and Harcourt 1977; the Colobus printed-average precedent), one group at 34 sq km (A. G. Goodall 1977), and 40-50 sq km with its multi-year basis in the qualifier (Casimir and Butenandt 1973); four group sizes, not merged -- Schaller 1963's Virunga range 2-30 and his average 16.9 as a separate point row (its composition in the qualifier), Goodall and Groves 1977's 6-13 flagged as a range of regional averages, and Dixson 1981's western lowland 4-8 at species scope with the subspecies attribution in the qualifier (the Cercocebus atys precedent); interbirth interval 3.5-4.5 years with nowak_source EMPTY (uncited narrative; the Schaller 1963 citation at the head of the passage attaches to the preceding breeding-season sentence); estrous cycle about 27-28 days and estrus 1-3 days (Harcourt, Stewart, and Fossey 1981; Watts 1991); gestation as two rows -- the estimates range 251-295 days, uncited, and Dixson 1981's average of 257.6 days as a separate point row inside it (the Mandrillus average precedent); litter size 1 and birth weight about 2 kg, both uncited; weaning at 3-4 years under WeaningAge_yr (Watts 1991; the year form coined in the Pan item); physiological sexual maturity under the COINED sex-specific year forms SexualMaturityAge_female_yr (about 6-8 years) and SexualMaturityAge_male_yr (10 years), coined on the pattern of the sex-specific month forms because the account separates the sexes and prints years (the Ateles build converted to the month forms; the difference is recorded in the README); first breeding in the wild under the pooled AgeAtFirstBreeding_yr as two rows, females 9-10 years and males 15 years (the Cacajao precedent), uncited; longevity as two rows -- the wild life span hedged at up to 50 years, one-sided and uncited, and the captive record of exactly 54 years (Washington Post, 1 January 1985; the Pan precedent). NOT extracted: the standing height (1.25-1.75 meters), arm span (about 2.00-2.75 meters), chest breadth (508 mm) and male chest circumference (1.25-1.75 meters) -- body measures with no variables in the Nowak vocabulary (the Cercocebus seated-height precedent); the median group composition (a composition, not a group size); every daily-movement figure (90-1,800 meters per day; the usual 400-1,000 meters; the seasonal averages of 596 and 1,240 meters); the feeding heights; the diet and activity percentages (85.8 percent; about 45 percent); the vocalization counts (16; 22), hoot audibility (1 km) and chest-beating counts (2-20); the mortality percentages (42 percent; 5 percent); the 2-3 surviving young per female lifetime; the zoo counts (362 of 633); and every population estimate in the status paragraphs. Two page-turn breaks: the taxonomy sentence at the pp. 618-620 turn (the p. 619 plate page and the p. 620 caption between the fragments) and the ecology sentence at the pp. 620-621 turn. Species key: the single species as_printed, with its distribution, the three subspecies and their assignments, the generic-distinctness discussion and the status matter as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Gorilla_pp618-622.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

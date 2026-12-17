@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Devillard, S., Say, L., & Pontier, D. (2003). Dispersal pattern of domestic cats (Felis catus) in a promiscuous urban population: Do females disperse or die? Journal of Animal Ecology, 72(2), 203–211. https://doi.org/10.1046/j.1365-2656.2003.00692.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Colony Size
+1st Author,Devillard
+other author(s),etal
+year,2003
+Publication name,Devillard_etal_2003
+DOI (or Alt),10.1046%2Fj.1365-2656.2003.00692.x
+Item name,Devillard_etal_2003_ColonySize
+Item encoded,10.1046%2Fj.1365-2656.2003.00692.x_ColonySize
+DOI URL,https://doi.org/10.1046/j.1365-2656.2003.00692.x
+Item full original title,
+"Source format (table, figure, text; legibility notes)",text (Methods: study-colony size); constructed snapshot from the publisher full text
+"Source filetype (pdf, xlsx, csv…)",html
+N.B.,Registry row added 2026-11-09 (Copilot) for an item built earlier without one.
+Progress stage,"Built 2026-10-23/31 by an AI session (snapshot, R, CSV, definitions, README; app label via __merging_supplementary path mapping). Registry row added 2026-11-09; public TSV written 2026-11-09 by a Python mirror of the R (R NOT RUN) - rerun the item R to confirm."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Felis catus
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

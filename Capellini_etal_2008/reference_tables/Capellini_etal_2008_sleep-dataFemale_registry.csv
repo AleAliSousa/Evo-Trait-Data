@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Capellini, I., Barton, R. A., McNamara, P., Preston, B. T., & Nunn, C. L. (2008). Phylogenetic analysis of the ecology and evolution of mammalian sleep. Evolution, 62(7), 1764-1776. https://doi.org/10.1111/j.1558-5646.2008.00392.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,sleep-data_Female
+1st Author,Capellini
+other author(s),etal
+year,2008
+Publication name,Capellini_etal_2008
+DOI (or Alt),10.1111%2Fj.1558-5646.2008.00392.x
+Item name,Capellini_etal_2008_sleep-dataFemale
+Item encoded,10.1111%2Fj.1558-5646.2008.00392.x_sleep-dataFemale
+DOI URL,https://doi.org/10.1111/j.1558-5646.2008.00392.x
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,all data downloaded from database cited in paper with search term Sex = Female
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),sleep-data_Female.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.bu.edu/phylogeny/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),"sleep (total sleep time, REM, NREM)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,"sleep (h/day, REM %)"
+Team,Capellini
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,"one row per primary study x species x sex class, not per species - aggregate at the merge. Citation-dependent with HerculanoHouzel__2015_Table1 for daily sleep (both descend from Zepelin / Campbell & Tobler) - resolve, never average."
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Neves, K., Ferreira, F. M., Tovar-Moll, F., Gravett, N., Bennett, N. C., Kaswera, C., Gilissen, E., Manger, P. R., & Herculano-Houzel, S. (2014). Cellular scaling rules for the brain of afrotherians. Frontiers in Neuroanatomy, 8, 5. https://doi.org/10.3389/fnana.2014.00005"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Neves
+other author(s),etal
+year,2014
+Publication name,Neves_etal_2014
+DOI (or Alt),10.3389%2Ffnana.2014.00005
+Item name,Neves_etal_2014_Table1
+Item encoded,10.3389%2Ffnana.2014.00005_Table1
+DOI URL,https://doi.org/10.3389/fnana.2014.00005
+Item full original title,Table 1. Cellular composition of afrotherian brains
+"Source format (table, figure, text; legibility notes)","table (publisher PDF supplied by curator; born-digital full text, PMC, for cross-check)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary source for the afrotherian rows re-reported in HerculanoHouzel_etal_2015 Tables 1-5, whose per-structure Source columns cite Neves et al. (2014) in 23 cells. To be wired into __merging_cell_counts_isotropic_fractionator with precedence over the 2015 tables for shared cells. The paper's only table."
+Progress stage,"Built 2026-11-22 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot cross-checked against the publisher PDF (HH2015 primaries programme). Wired into __merging_cell_counts_isotropic_fractionator 2026-11 as a primary source over HerculanoHouzel_etal_2015 for shared cells (sec 8.2.H precedence pin). Cerebral cortex total (CxT, including hippocampus) maps to CerebralCortex_; cortex excluding hippocampus maps to CerebralCortexNoHippocampus_; one guarded fix in the merge (sec 3.4k, decision D3)."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (PMC full-text capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC3925844/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Afrotheria
+Main Trait(s),"Cell numbers, region size"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

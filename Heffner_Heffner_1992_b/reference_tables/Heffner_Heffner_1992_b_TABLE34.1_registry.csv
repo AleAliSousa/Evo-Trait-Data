@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., & Heffner, H. E. (1992). Evolution of sound localization in mammals. In D. B. Webster, R. R. Fay, & A. N. Popper (Eds.), The evolutionary biology of hearing (pp. 691–715). Springer. https://doi.org/10.1007/978-1-4612-2784-7_43"
+sequence,b
+DOI if different from article or doi Alt,
+Item number,TABLE 34.1
+1st Author,Heffner
+other author(s),Heffner
+year,1992
+Publication name,Heffner_Heffner_1992_b
+DOI (or Alt),10.1007%2F978-1-4612-2784-7_43
+Item name,Heffner_Heffner_1992_b_TABLE34.1
+Item encoded,10.1007%2F978-1-4612-2784-7_43_TABLE34.1
+DOI URL,https://doi.org/10.1007/978-1-4612-2784-7_43
+Item full original title,TABLE 34.1. Effect of head size and azimuth on interaural time difference and the frequency at which binaural phase becomes ambiguous
+"Source format (table, figure, text; legibility notes)",table (scanned book chapter); transcribed from page image
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"4 spp (house mouse, dog, human, elephant): head radius (mm); ITD (µs) and phase-ambiguity frequency (kHz) at 90° and 30°(10°) azimuth. | Built 2026-10-28: 4 spp; head radius (mm); Kuhn (1977)-calculated ITD (µs) at 90° and 10° azimuth and phase-ambiguity frequency (kHz) at 90° and 30°. Long CSV 16 rows. Table checks 8 pass / 4 mismatch; Dog 90° phase-ambiguity 1.210 kHz inconsistent with its ITD and its 30° value (erratum E001, proposed)."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions, references; 2026-10-28"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,header garbled in OCR layer -> transcribed from page image; azimuths 10° (ITD) vs 30° (phase ambiguity) kept as printed
+Flags possible,"calculated values (Kuhn 1977 formula), not measured; head radii uncited"
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Mammals (4 spp)
+Main Trait(s),head radius; interaural time difference; frequency of phase ambiguity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,physical calculation
+Measure type,mm; µs; kHz
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Optional (derived physical quantities); not for merge with measured traits.
+Human visual check of snapshot,Pending human RA; AI compared snapshot with 250-dpi page render on 2026-10-28
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sheridan, M. A., Fox, N. A., Zeanah, C. H., McLaughlin, K. A., & Nelson, C. A. (2012). Variation in neural development as a result of exposure to institutionalization early in childhood. Proceedings of the National Academy of Sciences, 109, 12927–12932. https://doi.org/10.1073/pnas.1200041109"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Sheridan
+other author(s),etal
+year,2012
+Publication name,Sheridan_etal_2012
+DOI (or Alt),10.1073%2Fpnas.1200041109
+Item name,Sheridan_etal_2012_Table2
+Item encoded,10.1073%2Fpnas.1200041109_Table2
+DOI URL,https://doi.org/10.1073/pnas.1200041109
+Item full original title,Associations between institutionalization and corpus callosum volume
+"Source format (table, figure, text; legibility notes)",table; text layer; manually transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Printed regression coefficients with parenthetical SE; reference NIG; group arms distinct
+Progress stage,Analysis CSV built; registry/public TSV and human visual signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,manual snapshot; do not regenerate silently
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Same cohort as related papers may overlap; SI source not yet available
+Flags active (skips),Do not use as independent healthy species baseline
+Topic,Institutionalization and neural development
+Taxon,human
+Main Trait(s),Cortical or callosal volume associations
+Other Trait(s),
+"Material type (e.g. histological, MRI)",MRI
+Method,Regression model as printed
+Measure type,regression coefficient and standard error
+Team,Bucharest Early Intervention Project
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Retain as source-specific item; review caveats before downstream merge
+Human visual check of snapshot,Pending human RA; Codex source and script checks 2026-11-26
+Data series,EIG; CAU; FCG versus NIG
+Series role,study groups
+"role other than data (metadata, internal check, cross-check)",

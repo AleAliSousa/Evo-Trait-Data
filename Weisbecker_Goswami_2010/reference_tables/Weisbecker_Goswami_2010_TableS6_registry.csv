@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Weisbecker, V., & Goswami, A. (2010). Brain size, life history, and metabolism at the marsupial/placental dichotomy. Proceedings of the National Academy of Sciences, 107(37), 16216-16221. https://doi.org/10.1073/pnas.0906486107"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableS6
+1st Author,Weisbecker
+other author(s),Goswami
+year,2010
+Publication name,Weisbecker_Goswami_2010
+DOI (or Alt),10.1073%2Fpnas.0906486107
+Item name,Weisbecker_Goswami_2010_TableS6
+Item encoded,10.1073%2Fpnas.0906486107_TableS6
+DOI URL,https://doi.org/10.1073/pnas.0906486107
+Item full original title,SI Table S6. Parameters used in the partial correlation and residual regression analyses of marsupials
+"Source format (table, figure, text; legibility notes)",table in SI Appendix (born-digital; constructed transcribed snapshot)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,52 marsupials (45 with gestation + 7 without). SI file has only the marsupial table; placental data are not in the SI. No per-row source codes printed. Added because Lewitus et al. 2014 cites it (ref 38).
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Marsupials
+Main Trait(s),"brain weight, body weight, BMR, gestation, lactation, litter size"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",literature compilation
+Method,literature compilation
+Measure type,life history; metabolism; brain size
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Literature compilation (sources not printed per row in the SI; litter size from Fisher et al.)
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

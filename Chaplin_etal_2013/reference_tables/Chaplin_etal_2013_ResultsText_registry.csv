@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Chaplin, T. A., Yu, H. H., Soares, J. G., Gattass, R., & Rosa, M. G. (2013). A conserved pattern of differential expansion of cortical areas in simian primates. J Neurosci, 33(38), 15120-15125. https://doi.org/10.1523/JNEUROSCI.2909-13.2013"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Chaplin
+other author(s),etal
+year,2013
+Publication name,Chaplin_etal_2013
+DOI (or Alt),10.1523%2FJNEUROSCI.2909-13.2013
+Item name,Chaplin_etal_2013_ResultsText
+Item encoded,10.1523%2FJNEUROSCI.2909-13.2013_ResultsText
+DOI URL,https://doi.org/10.1523/JNEUROSCI.2909-13.2013
+Item full original title,"Results, first paragraph — cortical surface areas of the three monkey models"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"Values, species, sexes and body masses read directly from the PDF Results text on 2026-08-31; confirmed the paper carries Figures 1-4 only and no data tables, and that the supplemental material is a video. Citation and DOI confirmed via CrossRef."
+Flags possible,"Surface areas of computational cortical models, not direct anatomical measurement, and one individual per species. Whole-cortex and both-hemisphere status must be established at build before wiring into __merging_cortical_areas (compare the Demirci et al. 2023 halving rule). Macaque body mass not reported. Cebus apella value conflicts with Mota et al. 2019 (7653) by ~12 per cent; Macaca mulatta conflicts with Turner et al. 2016 (15,230)."
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),cortical surface area
+Other Trait(s),Total cortical surface area (mm2)
+"Material type (e.g. histological, MRI)",
+Method,MRI using reference landmark registration
+Measure type,cortical surface area
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Three species with printed values, and it unblocks the Chaplin owner decision recorded in _checks/registry_audit_20260831.md: the registered DOI 10.1002/cne.23215 is the marmoset V1 retinotopy paper, this one is the surfaces paper. Establish the hemisphere convention before wiring into __merging_cortical_areas."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

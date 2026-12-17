@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jung, Y. J., Almasi, A., Sun, S. H., Yunzab, M., Cloherty, S. L., Bauquier, S. H., Renfree, M., Meffin, H., & Ibbotson, M. R. (2022). Orientation pinwheels in primary visual cortex of a highly visual marsupial. Sci Adv, 8(39), eabn0954. https://doi.org/10.1126/sciadv.abn0954"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Jung
+other author(s),etal
+year,2022
+Publication name,Jung_etal_2022
+DOI (or Alt),10.1126%2Fsciadv.abn0954
+Item name,Jung_etal_2022_TableS1
+Item encoded,10.1126%2Fsciadv.abn0954_TableS1
+DOI URL,https://doi.org/10.1126/sciadv.abn0954
+Item full original title,Table S1. Experimental Data on retinal and V1 cell density.
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"UPDATE proposal 2026-10-31 for the EXISTING row with Item name = Jung_etal_2022_TableS1. Change Progress stage (col P) only; the Data role cell is a FINDING for the owner to accept or reject, not an assertion. Build completed this pass: the .R now writes the public TSV (it previously stopped at write.csv), and a README, a definitions file and reference_tables/Jung_etal_2022_TableS1_references.csv (33 printed numeric keys, all resolved to full citations from the supplement's own reference list) were added. validate_dataset_item(): all 8 applicable checks PASS. DATA ROLE FINDING: the registry records 'both', but every measured cell in table S1 carries a numbered citation to another study (including the wallaby column); the only uncited cells are the two derived ratio rows. It reads as secondary throughout with two derived rows. Left unchanged in the registry pending the owner's decision. SNAPSHOT CAVEAT: the .xlsx snapshot is transposed relative to the publication (table S1 prints species across columns); not re-saved this pass, per instruction."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://www.science.org/doi/10.1126/sciadv.abn0954
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),orientation pinwheel density; column spacing; V1 response properties; retinal CP ratio
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

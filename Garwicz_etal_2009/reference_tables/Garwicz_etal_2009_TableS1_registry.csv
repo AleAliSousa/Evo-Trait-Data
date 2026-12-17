@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Garwicz, M., Christensson, M., & Psouni, E. (2009). A unifying model for timing of walking onset in humans and other mammals. Proc Natl Acad Sci U S A, 106(51), 21889-21893. https://doi.org/10.1073/pnas.0905777106"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Garwicz
+other author(s),etal
+year,2009
+Publication name,Garwicz_etal_2009
+DOI (or Alt),10.1073%2Fpnas.0905777106
+Item name,Garwicz_etal_2009_TableS1
+Item encoded,10.1073%2Fpnas.0905777106_TableS1
+DOI URL,https://doi.org/10.1073/pnas.0905777106
+Item full original title,Table S1. Taxonomy of species included in the sample
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://www.pnas.org/doi/suppl/10.1073/pnas.0905777106/suppl_file/0905777106si.pdf
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,behavioural/developmental (motor onset)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

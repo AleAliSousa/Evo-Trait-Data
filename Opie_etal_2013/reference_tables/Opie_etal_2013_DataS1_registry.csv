@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Opie, C., Atkinson, Q. D., Dunbar, R. I. M., & Shultz, S. (2013). Male infanticide leads to social monogamy in primates. Proceedings of the National Academy of Sciences, 110, 13328–13332. https://doi.org/10.1073/pnas.1307903110"
+sequence,
+DOI if different from article or doi Alt,
+Item number,DataS1
+1st Author,Opie
+other author(s),etal
+year,2013
+Publication name,Opie_etal_2013
+DOI (or Alt),10.1073%2Fpnas.1307903110
+Item name,Opie_etal_2013_DataS1
+Item encoded,10.1073%2Fpnas.1307903110_DataS1
+DOI URL,https://doi.org/10.1073/pnas.1307903110
+Item full original title,Supplementary Data Table. Primate reproductive and social traits
+"Source format (table, figure, text; legibility notes)",supplied digital
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"See item README for sample overlap, provenance, units and interpretation."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),DD and categorical coding preserved; column-level versus row-level references separated
+Topic,Primate social behavior and life history
+Taxon,Primates
+Main Trait(s),Primate social behavior and life history
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Comparative literature compilation and author coding
+Measure type,
+Team,Opie/Shultz
+Collection,Opie
+Data role (primary/secondary/both),secondary
+Source (if secondary),Original workbook bibliography
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

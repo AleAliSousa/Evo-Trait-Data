@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Papio
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Papio
+Item encoded,10.56021%2F9780801857898_Papio
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Papio (baboons): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 588-591)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as fourteen section blocks following the account's own structure and printed positions: heading -- the order/family/genus line, the common name, and the five-species list (hamadryas, anubis, papio, cynocephalus, ursinus); systematics -- the authority and systematics paragraph (Groves in Wilson and Reeder 1993 recognized only P. hamadryas, with the other four included therein; the account's arrangement is unchanged); description -- the measurements paragraph (hamadryas head-body and tail; then the pooled set for the other four species); ecology -- habitat and diet; ranging -- the Wolfheim densities, the group home range, and the hamadryas social-organization paragraph breaking off mid-sentence at the foot of p. 588 ('bringing up'); plate_589 -- the p. 589 photo caption; society_589a -- the continuation ('the rear ...'), the single-male-units paragraph, and the grooming paragraph breaking off mid-sentence ('males'); society_589b -- the continuation, the Sigg clan paragraph, and the three-species social-structure paragraph breaking off mid-sentence ('A young or'); plate_590 -- the p. 590 photo caption; behaviour_590 -- the continuation and the hybrid-zone paragraph; reproduction_hamadryas -- the Kummer / Hayssen / Jones paragraph; reproduction_other -- the other-species reproduction paragraph, breaking mid-word within p. 590 ('Oc-' / 'tober'); status -- the closing paragraph; plate_591 -- the final caption at the top of p. 591) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, prose pp. 588-590 with the final caption on p. 591. 33 statements: 22 species-level, 11 genus-level. Species-level: hamadryas head-body 610-762 mm and tail 382-610 mm, uncited (its 'One individual weighed 18 kg' is a single-individual observation and stands as NO weight row -- the Miopithecus anecdote precedent); five recorded densities (Wolfheim 1983): anubis 1.12-63.00, papio 2-15, cynocephalus 9.65-60.00, ursinus 2.31-43.2, hamadryas 1.8-3.4 per sq km; hamadryas troop size one-sided at 100 or more and foraging bands about 30-90 (the passage reporting Kummer 1968; the single sleeping party of 750 and the largest moving group of 494 stand in the rows' qualifiers only, never as bounds; the single-male-unit composition of 1-9, usually 2-5, females is composition, not a group size); group size about 8-198 stated jointly of cynocephalus, anubis and ursinus and carried under EACH of the three (the Muntiacus joint-sentence precedent; 'usually 30-60' qualifier-only); the hamadryas reproduction set (Kummer 1968): estrous cycle average 30 days, gestation printed '170-73 days' EXPANDED to 170-173 (the Galagoides / Saguinus compressed-form precedent; the printed form stands in value_as_printed), average lactation 239 days under WeaningAge_d with the printed word preserved, litter size 1, maturity under the sex-specific year forms coined in the Gorilla item (females 5 years, males 7 years); birth weights 600-900 grams carried as 0.6-0.9 kg and lactation 6-15 months under WeaningAge_mo (Hayssen, Van Tienhoven, and Van Tienhoven 1993) -- a second weaning row, never merged with the 239-day row; hamadryas longevity 37 years and 6 months under MaxLongevity_yr_mo (Jones pers. comm. 1995); ursinus longevity 45 years in captivity, its sentence carrying NO citation. Genus-level: the pooled measurement set printed for 'the other four species' collectively (head-body 508-1,143 mm, tail 456-711 mm, weight 14-41 kg) at genus scope with the four species named and hamadryas's exclusion stated in each qualifier (the Sus pooled-set precedent); group home range 2-40 sq km at genus scope, its subject 'These species' (the four with listed densities) stated in the qualifier, on the joint citation Altmann and Altmann 1970; Chalmers 1973; Davidge 1978; De Vore and Hall 1965; and the other-species reproduction paragraph at genus scope with the four species named in each qualifier (De Vore and Hall 1965; Hall and De Vore 1965): interbirth interval at least 15 months (one-sided), gestation 6 months, lactation 6-8 months under WeaningAge_mo, litter size 1 with 'usually a single young, rarely two' verbatim in the qualifier, female first estrus 3.5-4.0 years under SexualMaturityAge_female_yr with 'first estrus' in value_as_printed and qualifier, first offspring at 5 years under AgeAtFirstBreeding_yr, male maturity 5 years with the 'able to mate successfully until 7-10 years' development span qualifier-only. NOT extracted: the daily distances (about 3-4 km; 6.5-19.6 km), the 90 percent dry-season grass share, the 24-degree northern limit, the 4,000-year introduction span, the hybrid-zone widths (20 km; about 100 km), the natal-unit departure ages (about 2 years males, 3.5 years females -- dispersal), the commensal troops of up to 1,000, the 90 percent Ethiopia population share, birth-peak months, and the status classifications. Four sentences break across page or column turns and stand as fragments at their printed positions, the plate captions between two of them. Species key: the five species as_printed, with their distributions, the Groves single-species arrangement noted, and each species' figures listed. The snapshot was transcribed verbatim from the page images (transcriptions/Papio_pp588-591.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

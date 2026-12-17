@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Baron, G., Stephan, H., & Frahm, H. D. (1996). Comparative Neurobiology in Chiroptera: Macromorphology, Brain Structures, Tables, and Atlases. Birkhäuser."
+sequence,
+DOI if different from article or doi Alt,ISBN:9783764353704
+Item number,Table 8
+1st Author,Baron
+other author(s),etal
+year,1996
+Publication name,Baron_etal_1996
+DOI (or Alt),ISBN%3A9783764353704
+Item name,Baron_etal_1996_Table8
+Item encoded,ISBN%3A9783764353704_Table8
+DOI URL,
+Item full original title,"Volumes of net brain (NET), ventricles (VENT) and rests (REST) and their percentages relative to standard brain volumes"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Printed columns: n, then mm3 and % for each of NET, VENT and REST. Only the three mm3 columns are raw; the three percentage columns are derived from them against the standard brain volume and should not be carried as measurements. Average percentages are Table 9 — do not transcribe."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"Structure list, species count and the table's size/index role confirmed against the book's own Table 1 key (PDF pp. 264-265) and the printed column header, 2026-08-31."
+Flags possible,"Inherits the whole-source merge gate already recorded for Tables 10/32: seven historical taxon concepts in MANUAL_REVIEW, and source rows that collapse to the same species must be averaged within the item before Tier-1 recency resolution. Resolving that gate once unblocks every Baron item, so build order need not wait on it."
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),net brain volume; ventricle volume; rest volume
+Other Trait(s),net brain volume; ventricle volume; rest volume
+"Material type (e.g. histological, MRI)",histological sections
+Method,
+Measure type,volume
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Build. NET brain volume is the denominator the rest of the book's indices are built on, and the ventricle volumes are not available from any other held source. Transcribe the mm3 columns only."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

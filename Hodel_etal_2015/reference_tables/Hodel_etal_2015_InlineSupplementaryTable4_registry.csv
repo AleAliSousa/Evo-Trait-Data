@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hodel, A. S., Hunt, R. H., Cowell, R. A., Van Den Heuvel, S. E., Gunnar, M. R., & Thomas, K. M. (2015). Duration of early adversity and structural brain development in post-institutionalized adolescents. NeuroImage, 105, 112-119. https://doi.org/10.1016/j.neuroimage.2014.10.020"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Inline Supplementary Table 4
+1st Author,Hodel
+other author(s),etal
+year,2015
+Publication name,Hodel_etal_2015
+DOI (or Alt),10.1016%2Fj.neuroimage.2014.10.020
+Item name,Hodel_etal_2015_InlineSupplementaryTable4
+Item encoded,10.1016%2Fj.neuroimage.2014.10.020_InlineSupplementaryTable4
+DOI URL,https://doi.org/10.1016/j.neuroimage.2014.10.020
+Item full original title,"Inline Supplementary Table 4. Comparison of age and sex adjusted cortical lobar volumes (mm³) in non-adopted, PI-EA, and PI-LA children (corrected for total intracranial volume)."
+"Source format (table, figure, text; legibility notes)","table; born-digital journal-supplied Word supplement (1-s2.0-S1053811914008441-mmc4.docx, ScienceDirect, downloaded 2026-11-09); copy-renamed untouched as the frozen source; build reads the Word table XML"
+"Source filetype (pdf, xlsx, csv…)",docx
+N.B.,"Expected Item name Hodel_etal_2015_InlineSupplementaryTable4; expected Item encoded 10.1016%2Fj.neuroimage.2014.10.020_InlineSupplementaryTable4. CONTRASTS, not means: GLM B (SE) in mm3 for PI-EA and PI-LA vs non-adopted controls (age-, sex- and ICV-adjusted); no group mean volumes are printed anywhere in the paper. Healthy control group = non-adopted controls (n = 62; 60 for hippocampus/amygdala)."
+Progress stage,"Built 2026-11-11: frozen source (docx byte copy), build R, analysis CSV (12 rows (8 printed + 4 derived L+R)), definitions, README, errata. Public TSV pending this registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",docx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks in build: 29 pass, 3 mismatch, all publication inconsistencies kept as printed: errata Hodel_etal_2015-E002 (right occipital '.027*') and E003 (left temporal F vs p/eta2)."
+Flags possible,audit_dataset_item() reports snapshot MISSING for .docx frozen sources (pattern csv|xlsx|xls|tsv only); converting would break the born-digital rule. A percent difference needs an external control mean (substituted reference).
+Flags active (skips),
+Topic,early-life deprivation (institutional rearing) and brain structure; regional brain volume
+Taxon,"Homo sapiens (adolescents 12-14 y; 110 post-institutionalized adoptees [PI-EA 56, PI-LA 54], 62 non-adopted controls)"
+Main Trait(s),"frontal, occipital, parietal, temporal lobe grey-matter volume per hemisphere: ICV-adjusted contrasts vs controls"
+Other Trait(s),"F, p, partial eta2 of group effect; EA vs LA p"
+"Material type (e.g. histological, MRI)",in vivo structural MRI (human)
+Method,"MRI volumetry (FreeSurfer 5.1.0; Siemens 3 T Trio); GLM age-, sex- and ICV-adjusted"
+Measure type,"volume contrast B (SE), mm3"
+Team,Minnesota International Adoption Project (Thomas / Gunnar; Hodel)
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Contrasts only; pair with an explicitly chosen control mean (substituted reference, needs sign-off) before any percent-difference use."
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

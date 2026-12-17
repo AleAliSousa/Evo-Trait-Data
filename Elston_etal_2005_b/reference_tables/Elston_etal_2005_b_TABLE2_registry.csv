@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Elston, G. N., Benavides-Piccione, R., Elston, A., Manger, P. R., & DeFelipe, J. (2005). Specialization in pyramidal cell structure in the sensory-motor cortex of the chacma baboon (Papio ursinus) with comparative notes on macaque and vervet monkeys. Anatomical Record Part A, 286(1), 854–865. https://doi.org/10.1002/ar.a.20217"
+sequence,b
+DOI if different from article or doi Alt,
+Item number,TABLE 2
+1st Author,Elston
+other author(s),etal
+year,2005
+Publication name,Elston_etal_2005_b
+DOI (or Alt),10.1002%2Far.a.20217
+Item name,Elston_etal_2005_b_TABLE2
+Item encoded,10.1002%2Far.a.20217_TABLE2
+DOI URL,https://doi.org/10.1002/ar.a.20217
+Item full original title,TABLE 2. Results of Sholl analysis of the basal dendritic arbors of layer III pyramidal cells sampled in baboon 2 (mean   SEM)
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Independent source/schema/static review passed; R NOT RUN. Existing article DOI already correct; no DOI correction. AI is not human visual curation.
+Flags possible,Source placement unresolved; single-animal technical sampling; cross-publication specimen identity and method-compatible merge review pending.
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology
+Taxon,Papio ursinus (as published)
+Main Trait(s),Sholl basal dendritic intersections mean ± SEM by radius (μm)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",250 μm tangential histological sections; intracellular Lucifer Yellow
+Method,basal dendritic intersections with concentric circles centered on soma; radius interval 25 μm; apical collaterals excluded
+Measure type,cell morphology; dependent technical summaries
+Team,Elston
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Prepared-source/Python/static only; R NOT RUN; owner source placement/specimen/taxon/anatomy and method-compatible merge review required; no publication now. Copy only owner-approved nonblank descriptive values; NEVER paste this blank-containing rectangle over an existing registry row. Progress stage and Human visual curation remain blank.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

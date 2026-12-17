@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heuer, K., Gulban, O. F., Bazin, P. L., Osoianu, A., Valabregue, R., Santin, M., Herbin, M., & Toro, R. (2019). Evolution of neocortical folding: A phylogenetic comparative analysis of MRI from 34 primate species. Cortex, 118, 275-291. https://doi.org/10.1016/j.cortex.2019.04.011"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Heuer
+other author(s),etal
+year,2019
+Publication name,Heuer_etal_2019
+DOI (or Alt),10.1016%2Fj.cortex.2019.04.011
+Item name,Heuer_etal_2019_Table1
+Item encoded,10.1016%2Fj.cortex.2019.04.011_Table1
+DOI URL,https://doi.org/10.1016/j.cortex.2019.04.011
+Item full original title,Table 1 - List of species included.
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),metadata
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,Heuer/Toro
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,"Table 1 is the species list, NOT the folding data. The absolute gyrification index / folding length / wavelength / depth / surface areas are only in the Zenodo archive doi:10.5281/zenodo.2538751 and are not yet in this repo. 3-D MRI method - never pool with the Zilles 2-D GI merge."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

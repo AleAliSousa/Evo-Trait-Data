@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Miopithecus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Miopithecus
+Item encoded,10.56021%2F9780801857898_Miopithecus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Miopithecus (talapoin): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 575-576)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as eight section blocks following the account's own structure and printed positions: heading -- the order/family line, the genus and author line, the common name, and the taxonomy paragraph naming the single species in prose (no separate species list is printed); description -- the measurements and colour paragraph; ecology -- the Gautier-Hion Gabon paragraph, breaking off mid-sentence at the page turn with the word 'parasitic'; plate_576 -- the p. 576 photo caption, standing between the fragments; ecology_576 -- the continuation, with the parasitic and nonparasitic troops, their average sizes and densities; captives -- the Dixson, Scruton, and Herbert paragraph; reproduction -- the call, birth-season, Rowell captive-study and Jones longevity paragraph; status -- the closing CITES paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 575-576. 14 statements, ALL species-level under Miopithecus talapoin and none genus-level: the account names a single species. Species-level: head-body about 320-450 mm and tail 360-525 mm, uncited; weights listed by Napier and Napier 1967 as two pooled AdultBodyMass_kg rows spanning the printed individual values (males 1,230 and 1,280 grams carried as 1.23-1.28 kg; females 745 and 820 grams carried as 0.745-0.82 kg; the sex leading each qualifier, the printed grams in value_as_printed); the Gautier-Hion (1971, 1973) Gabon set -- nonparasitic troops at a density of 30/sq km averaging about 66 members, parasitic troops at a density of 92/sq km averaging 112 individuals, and the birth sentence carried as two rows (litter size 1; interbirth interval 1 year, 'every year' in value_as_printed) -- each of the six Gabon rows carrying the POPULATION CAVEAT in its qualifier: the account's distribution paragraph assigns the Gabon populations to a possible second, unnamed species, while its narrative calls the animal 'the talapoin' throughout, and the figures stand under M. talapoin, the account's only named species, with the caveat recorded; the Rowell captive study -- mean estrous cycle 35 days and gestation printed '158-66 days' EXPANDED to 158-166 (Rowell 1977a; the compressed form stands in value_as_printed, the Galagoides/Saguinus precedent), and females usually able to conceive at 4.5 years under AgeAtFirstBreeding_yr (Rowell 1977b; the Dicerorhinus precedent); longevity 27 years and 8 months under MaxLongevity_yr_mo as decimal years (Jones 1982). NOT extracted: the mean group home range of 1,216 sq meters (no square-metre form in the vocabulary and not converted to hectares -- the Callicebus precedent; a table check enforces that no row carries 1216 and no home-range variable stands); the single birth-weight observation (one female weighing 1,100 grams gave birth to a 230-gram infant -- an individual anecdote, not a species figure, the Daubentonia precedent; no NeonateBodyMass row stands); the males' sexual maturity '1-2 years after the females' (a relative statement whose implied 5.5-6.5 years Nowak never prints -- the Erythrocebus precedent; no SexualMaturityAge row stands); the foraging trips of 1,500-2,950 meters, the 450-meter river-distance limit, the one troop per 4,835 meters of river (a linear spacing, not an areal density), the activity-peak clock times, and the November-April birth-season span. One page-turn break: the Gautier-Hion paragraph mid-sentence at pp. 575-576 ('parasitic' / 'troops, which lived near human settlements ...'), the p. 576 caption between the fragments. Species key: talapoin as_printed with its distribution, figures and status (appendix 2 of the CITES; not considered threatened by Lee, Thornback, and Bennett 1988), plus a note-only row for the second, unnamed northern species the account postulates (southern Cameroon, Equatorial Guinea, Gabon, Congo, possibly the Central African Republic; Groves 1989; Lernould 1988; Wolfheim 1983), which bears no rows. The snapshot was transcribed verbatim from the page images (transcriptions/Miopithecus_pp575-576.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

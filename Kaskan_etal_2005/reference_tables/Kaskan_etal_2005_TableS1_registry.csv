@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kaskan, P. M., Franco, E. C., Yamada, E. S., Silveira, L. C., Darlington, R. B., & Finlay, B. L. (2005). Peripheral variability and central constancy in mammalian visual system evolution. Proc Biol Sci, 272(1558), 91-100. https://doi.org/10.1098/rspb.2004.2925"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Kaskan
+other author(s),etal
+year,2005
+Publication name,Kaskan_etal_2005
+DOI (or Alt),10.1098%2Frspb.2004.2925
+Item name,Kaskan_etal_2005_TableS1
+Item encoded,10.1098%2Frspb.2004.2925_TableS1
+DOI URL,https://doi.org/10.1098/rspb.2004.2925
+Item full original title,"Electronic Appendix A: Table 1. Species and cortical areas included in this analysis, with references."
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)","metadata, references, internal check"

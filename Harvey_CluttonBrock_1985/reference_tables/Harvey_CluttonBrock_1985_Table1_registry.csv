@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Harvey, P. H., & Clutton-Brock, T. H. (1985). Life history variation in primates. Evolution, 39(3), 559–581. https://doi.org/10.1111/j.1558-5646.1985.tb00395.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Harvey
+other author(s),CluttonBrock
+year,1985
+Publication name,Harvey_CluttonBrock_1985
+DOI (or Alt),10.1111%2Fj.1558-5646.1985.tb00395.x
+Item name,Harvey_CluttonBrock_1985_Table1
+Item encoded,10.1111%2Fj.1558-5646.1985.tb00395.x_Table1
+DOI URL,https://doi.org/10.1111/j.1558-5646.1985.tb00395.x
+Item full original title,Species averages for life-history variables. Column headings refer to: (1) Female weight in kg; (2) Male weight in kg; (3) Gestation length in days; (4) Weight of individual neonates in g; (5) Number of offspring per litter; (6) Weaning age in days; (7) Length of estrous cycle in days; (8) Age at first breeding for females in months; (9) Age at sexual maturity for females in months; (10) Maximum recorded lifespan in years; (11) Interbirth interval in days; (12) Age at sexual maturity for males in months; (13) Neonatal brain weight in grams; (14) Adult brain weight in grams.
+"Source format (table, figure, text; legibility notes)",table; rotated five-page PDF; coordinate text extraction corrected against rendered pages
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,135 species rows across printed pp. 562–566; 14 numbered measures. Snapshot preserves 23 taxonomic heading rows and page continuations. Body kg converted to g and brain g converted to mg in analysis. No source taxon reassignment.
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,29 PDF text-layer errors corrected against rendered table; logged in Table1_transcription_notes.csv. Source labels and dashes retained.
+Flags possible,Historical taxonomic labels and literature-derived values overlap primary sources; per-row primary citations are not printed. Require taxon crosswalk and source tracing before any merge.
+Flags active (skips),
+Topic,"Primate brain mass, body mass and life history"
+Taxon,Primates; 135 historical species labels
+Main Trait(s),Adult and neonatal brain mass; female and male body mass
+Other Trait(s),"Gestation, neonate mass, litter size, weaning, estrous cycle, female breeding and maturity ages, lifespan, interbirth interval, male maturity age"
+"Material type (e.g. histological, MRI)",Published species averages compiled from literature
+Method,Comparative literature compilation
+Measure type,Species mean or compiled estimate; maximum recorded lifespan
+Team,Harvey & Clutton-Brock
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Earlier published life-history and brain-size sources; no per-row citations printed in Table 1
+recommendation,Use as a secondary reference for species-level life-history and brain measures; prefer primary measurements for pooling and do not treat these compiled rows as independent observations.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

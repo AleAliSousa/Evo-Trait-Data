@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Microbiotheria
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Microbiotheria
+Item encoded,10.56021%2F9780801857898_Microbiotheria
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Microbiotheria: order account
+"Source format (table, figure, text; legibility notes)","text (order account, vol. 1, pp. 39-40)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Order item: assembled Dec 14, 2026 under FILING_PLAN.md S2 (per-order filing grain, decided Dec 12, 2026), as amended Dec 14, 2026 (AddON-only filing: this row is added to __ReadMeAddON.xlsx only; no row is removed from __ReadMe.xlsx and no repo file or public TSV is deleted) from the order's single per-genus build, which remains on disk as the audit layer; no re-extraction from the book. 8 datapoints, all data_role secondary (Nowak 1999 is a secondary compilation). Snapshot: scripted concatenation of the genus's frozen snapshot, 8 sections, token-identical to the per-genus snapshot (1,323 tokens -- 1,313 prose tokens plus the 10-token caption); the reader regenerates the item CSV byte-identically and its order-level table checks all pass. GroupSize to SocialGroupSize standardisation (DECIDED, S6.3): applied at assembly -- no row is remapped in this order: the build carries no GroupSize or GroupSize_max row, and its one social statement, the hedged 'reportedly lives in pairs', already stands on SocialGroupSize as built, so exactly one SocialGroupSize row stands after assembly; the per-genus build keeps its as-built form in any case. Population-form check: all 8 rows carry the standardised population-form qualifier prefix (POPULATION_FORM_SPEC.md), 0 failures, no retrofit needed in this order; population form wild on all 8 rows (Rule W(ii) -- the account's single species has no domestic or feral form anywhere in the account); captivity captive on 1 row (the longevity row, Rule R8: a wild-caught female's post-capture survival in captivity) and unspecified on 7 rows. ASSEMBLY NOTES: the build stands in the standard 11-column item layout with nowak_source ahead of source_page, so the assembler's by-name projection aligned the column order only -- nothing was dropped or renamed and no value, qualifier or citation was altered; the snapshot stands in the standard (section, locator, section_text) layout; species key merged at 5 rows in the standard four-column format, one note (the Chironectes not_used row) carrying an unquoted comma in the build's key file and rejoined exactly by the recovery parse (merged key verified content-identical); definitions: the build's definitions file uses the six-column schema (Reference / Field / Definition / Values or units / Who extracted / Source Note), not the exemplar 10-column format, so under the established merge rule it is excluded and the merged definitions carry the exemplar header only (0 rows), the build's own 11-row definitions remaining in the audit layer; scope: all 8 rows at species scope and none at genus scope, as built -- the account is monotypic ('the single living genus and species Dromiciops australis') and states its figures genus-phrased, carried at species scope under the full binomial as printed in the photograph caption (the Kerodon monotypic carry-down). No (species, variable, value, unit) tuple is duplicated across genera, and none repeats within the genus. Counts reconcile exactly with the Dec 12, 2026 tally (1 genus, 8 rows), agreeing with FILING_PLAN.md S1; no tally adjustment arises in this order. Printed order is the single genus (Dromiciops, heading p. 39; the account stands on pp. 39-40, vol. 1); no same-page sequence arises. OPEN FLAGS carried from the build: the longevity headline call -- Rageot (1978) reported catching a female that then lived in captivity for two years and two months, the POST-CAPTURE captive survival of one wild-caught female, NOT a total lifespan and NOT stated as a maximum, carried on the as-printed compound form MaxLongevity_yr_mo (2 + 2/12 years) per the Philander / Chironectes handling and the Kerodon single-individual precedent, the strike alternative (an individual anecdote carrying no lifespan, per the guide's nil-return discussion) recorded in the build README for merge; the measurement sentence's closing citation (Marshall 1978b; Redford and Eisenberg 1992) carried on all three measurement rows under sentence-level citation discipline, the weight-clause-only alternative recorded for merge; the Tier 3 (AnAge) checklist placement (the checklist's AnAge-derived rows cite Nowak 1999, BIBLIOID 434, so an AnAge cross-check for double-counting is owed at filing; the checklist's order/family agree with the printed heading, so no family discrepancy; the genus is not on the 527-genus worklist and not in the capture inventory); the programme's open monotypic-scope divergence (a minority of monotypic builds stand at genus scope), this item following the majority species-scope handling; the pooled year-phrased maturity statement standing 1-2 on SexualMaturityAge_yr with the unit as printed, the Ateles-style conversion to 12-24 months on SexualMaturityAge_mo the recorded alternative for merge; the mammae at 4 with no pairs conversion (an individual count as printed); and the deliberate absences (the tail-fat weight-doubling statement carries no absolute figure; the naked tail strip, 25-30 mm, is a pelage character; the nest diameter, about 200 mm, is not a target variable; the account states no gestation, weaning, interbirth, litters-per-year, estrous, home-range or density figure). SUPERSEDES: nothing -- this order has no live per-genus items (verified live census, FILING_PLAN.md S0/S1, and a column-J census of the AddON base on Dec 14, 2026, the candidate genus name Dromiciops checked), so the item is a pure first registration of the current build and no SUPERSEDED entry is recorded for it in _SOURCE_DISPOSITION_REGISTER.md. Human visual check: Pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

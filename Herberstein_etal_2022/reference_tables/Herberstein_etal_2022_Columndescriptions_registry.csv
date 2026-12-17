@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Herberstein, M. E., McLean, D. J., Lowe, E., Wolff, J. O., Khan, M. K., Smith, K., Allen, A. P., Bulbert, M., Buzatto, B. A., Eldridge, M. D. B., Falster, D., Fernandez Winzer, L., Griffith, S. C., Madin, J. S., Narendra, A., Westoby, M., Whiting, M. J., Wright, I. J., & Carthey, A. J. R. (2022). AnimalTraits - a curated animal trait database for body mass, metabolic rate and brain size. Sci Data, 9(1), 265. https://doi.org/10.1038/s41597-022-01364-9"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Column descriptions
+1st Author,Herberstein
+other author(s),etal
+year,2022
+Publication name,Herberstein_etal_2022
+DOI (or Alt),10.1038%2Fs41597-022-01364-9
+Item name,Herberstein_etal_2022_Columndescriptions
+Item encoded,10.1038%2Fs41597-022-01364-9_Columndescriptions
+DOI URL,https://doi.org/10.1038/s41597-022-01364-9
+Item full original title,"observations, Sheet: Column descriptions"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

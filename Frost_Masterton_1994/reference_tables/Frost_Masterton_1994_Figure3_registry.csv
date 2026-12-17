@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Frost, S. B., & Masterton, R. B. (1994). Hearing in primitive mammals: Monodelphis domestica and Marmosa elegans. Hear Res, 76, 67-72. https://doi.org/10.1016/0378-5955(94)90088-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 3
+1st Author,Frost
+other author(s),Masterton
+year,1994
+Publication name,Frost_Masterton_1994
+DOI (or Alt),10.1016%2F0378-5955(94)90088-4
+Item name,Frost_Masterton_1994_Figure3
+Item encoded,10.1016%2F0378-5955(94)90088-4_Figure3
+DOI URL,https://doi.org/10.1016/0378-5955(94)90088-4
+Item full original title,Averaged audiograms of three species of Didelphid opossums
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"2026-11-26: 18 plotted points from two primary opossum series; source-pixel snapshot, R reader, CSV, public TSV, separate replot and source comparison in item README."
+Progress stage,BUILT — Figure 3 primary opossum audiogram curves; ResultsText retained separately
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing
+Taxon,"Didelphidae (Monodelphis domestica, Marmosa elegans; third species from literature)"
+Main Trait(s),audiogram thresholds
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,conditioned avoidance
+Measure type,threshold (dB SPL) by frequency (kHz)
+Team,Masterton
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),third-species audiogram from earlier Masterton-lab work (check legend)
+recommendation,extract first — direct source of values already used in SensoryData
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

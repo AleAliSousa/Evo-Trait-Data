@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Huttenlocher, P. R. (1979). Synaptic density in human frontal cortex: Developmental changes and effects of aging. Brain Research, 163(2), 195–205. https://doi.org/10.1016/0006-8993(79)90349-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 5
+1st Author,Huttenlocher
+other author(s),
+year,1979
+Publication name,Huttenlocher__1979
+DOI (or Alt),10.1016%2F0006-8993(79)90349-4
+Item name,Huttenlocher__1979_Figure5
+Item encoded,10.1016%2F0006-8993(79)90349-4_Figure5
+DOI URL,https://doi.org/10.1016/0006-8993(79)90349-4
+Item full original title,Figure 5. Mean number of synapses per neuron as a function of age
+"Source format (table, figure, text; legibility notes)",figure; derived plot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Derived using synaptic-density and neuronal-density data from the study; confidence limits are ±1 SD.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Derived nature stated in text and caption
+Flags possible,Do not treat as independently measured; preserve derivation from Figures 3 and 4
+Flags active (skips),
+Topic,human cortical development; synapses per neuron
+Taxon,Homo sapiens
+Main Trait(s),mean synapses per neuron
+Other Trait(s),age trajectory
+"Material type (e.g. histological, MRI)",derived from postmortem histology
+Method,calculation from synaptic and neuronal density
+Measure type,synapses/neuron by age
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Optional derived item. Keep separate from directly measured densities and document its inputs.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Latimer, H. B., & Sawin, P. B. (1955). The weight of the brain, of its parts and the weight and length of the spinal cord in the rabbit (race x). Journal of Comparative Neurology, 103(3), 513-539. https://doi.org/10.1002/cne.901030307"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 4
+1st Author,Latimer
+other author(s),Sawin
+year,1955
+Publication name,Latimer_Sawin_1955
+DOI (or Alt),10.1002%2Fcne.901030307
+Item name,Latimer_Sawin_1955_TABLE4
+Item encoded,10.1002%2Fcne.901030307_TABLE4
+DOI URL,https://doi.org/10.1002/cne.901030307
+Item full original title,TABLE 4 Weights of the brain and of its parts in 35 normal and in 15 dwarf male rabbits
+"Source format (table, figure, text; legibility notes)","Printed table in a 1955 scanned journal (Acrobat Paper Capture OCR over 300-ppi bitonal page images). The OCR text layer is unreliable ('Erdn' for Brain, garbled column headers) and was not used. Hand-transcribed by an AI assistant on 2026-11-06 from the page-6 image at 1x/2x zoom into a verbatim printed-layout block in Latimer_Sawin_1955_extract_snapshot.R, which freezes it and refuses to overwrite a differing copy."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-06 (AI assistant): frozen snapshot (.xlsx, 20 x 8; same extract script as TABLE 1), build R, analysis CSV (98 rows x 21 cols), public TSV 10.1002%2Fcne.901030307_TABLE2.tsv, definitions, errata (E002), README. R NOT RUN — outputs written by a Python mirror; Alexandra to run the R. Run after TABLE 1 and the column A fix. Awaiting: column A fix; R run; human visual check; adoption of the proposed species-key row; render_errata()."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-06
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,Latimer / Sawin (University of Kansas; Roscoe B. Jackson Memorial Laboratory)
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,"Pending human RA. AI assistant transcribed and checked against the page images on 06112026 (300-ppi page image re-read at 2x zoom; all 98 numeric cells cross-read against the OCR text layer, no numeric disagreement; 46 in-table checks and 10 informative comparisons run by the Python mirror of the build R, R not run)."
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

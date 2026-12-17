@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jaeggi, A. V., Miles, M. I., Festa-Bianchet, M., Schradin, C., & Hayes, L. D. (2020). Variable social organization is ubiquitous in Artiodactyla and probably evolved from pair-living ancestors. Proceedings of the Royal Society B: Biological Sciences, 287(1926), 20200035. https://doi.org/10.1098/rspb.2020.0035"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Social States
+1st Author,Jaeggi
+other author(s),etal
+year,2020
+Publication name,Jaeggi_etal_2020
+DOI (or Alt),10.1098%2Frspb.2020.0035
+Item name,Jaeggi_etal_2020_SocialStates
+Item encoded,10.1098%2Frspb.2020.0035_SocialStates
+DOI URL,https://doi.org/10.1098/rspb.2020.0035
+Item full original title,
+"Source format (table, figure, text; legibility notes)",derived table: union of population social-organization states per species (built from the Populations snapshot)
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,Registry row added 2026-11-09 (Copilot) for an item built earlier without one.
+Progress stage,"Built 2026-10-23/31 by an AI session (snapshot, R, CSV, definitions, README; app label via __merging_supplementary path mapping). Registry row added 2026-11-09; public TSV written 2026-11-09 by a Python mirror of the R (R NOT RUN) - rerun the item R to confirm."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Jaeggi_etal_2020_Populations_snapshot.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Artiodactyla (100 species)
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Koay, G., & Heffner, H. E. (2008). Sound localization acuity and its relation to vision in large and small fruit-eating bats: II. Non-echolocating species, Eidolon helvum and Cynopterus brachyotis. Hearing Research, 241(1–2), 80–86. https://doi.org/10.1016/j.heares.2008.05.001"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Heffner
+other author(s),etal
+year,2008
+Publication name,Heffner_etal_2008
+DOI (or Alt),10.1016%2Fj.heares.2008.05.001
+Item name,Heffner_etal_2008_Table1
+Item encoded,10.1016%2Fj.heares.2008.05.001_Table1
+DOI URL,https://doi.org/10.1016/j.heares.2008.05.001
+Item full original title,Table 1. Passive sound-localization thresholds (minimum audible angles) of bats
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Public TSV upload to __Public/comparative-data timed out repeatedly against that large git-tracked folder on 2026-09-25 (3 attempts); snapshot/CSV/R/README/definitions all landed and verified. Retry the TSV upload to complete this item's public mirror.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Sensory
+Taxon,Chiroptera (bats)
+Main Trait(s),passive sound-localization acuity (minimum audible angle)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,psychoacoustic testing
+Measure type,angle (deg)
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

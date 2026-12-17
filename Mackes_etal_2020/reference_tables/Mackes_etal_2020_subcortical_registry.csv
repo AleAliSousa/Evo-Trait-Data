@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mackes, N. K., Golm, D., Sarkar, S., Kumsta, R., Rutter, M., Fairchild, G., Mehta, M. A., Sonuga-Barke, E. J. S., & the ERA Young Adult Follow-up team (2020). Early childhood deprivation is associated with alterations in adult brain structure despite subsequent environmental enrichment. PNAS, 117(1), 641-649. https://doi.org/10.1073/pnas.1911264116"
+sequence,
+DOI if different from article or doi Alt,
+Item number,subcortical
+1st Author,Mackes
+other author(s),etal
+year,2020
+Publication name,Mackes_etal_2020
+DOI (or Alt),10.1073%2Fpnas.1911264116
+Item name,Mackes_etal_2020_subcortical
+Item encoded,10.1073%2Fpnas.1911264116_subcortical
+DOI URL,https://doi.org/10.1073/pnas.1911264116
+Item full original title,"ERA adoptee subcortical volumes (7 nuclei; UK n=21, Romanian n=67); group summaries"
+"Source format (table, figure, text; legibility notes)",author-provided (personal communication)
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,ERA-team group-summary CSV; public redistribution permission pending.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Mackes_etal_2020_subcortical_snapshot.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Humans
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",subcortical regional volumes
+Method,MRI volumetry (FreeSurfer)
+Measure type,volume
+Team,ERA/Sonuga-Barke
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Checked snapshot 30102026 MJP
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Pogonomys
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Pogonomys
+Item encoded,10.56021%2F9780801857898_Pogonomys
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Pogonomys (prehensile-tailed rats): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, pp. 1540-1542)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (ten section blocks following the account's own structure: heading; species list; Cape York discovery; Chiruromys note; description; anatomy; habitat; social and reproduction; and the two plate captions) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 2: the account TEXT stands entirely on p. 1540 and pp. 1541-1542 carry plate captions only, which stand in the snapshot at their printed positions and hold no statements. FOUR species as printed (macrourus, championi, sylvestris, loriae); the printed account gives NO author/year for any species (genus POGONOMYS Milne-Edwards, 1877) and prints the family as MURIDAE, as in 1999. P. mollipilosus is named only as a synonym of P. macrourus and has no row; Chiruromys, long a subgenus, is treated as a separate genus (notes in the species key only). 10 statements: 5 genus-level (head-body 92-150 mm; tail 135-254 mm; weight 28-128 grams, converted to AdultBodyMass_kg with the gram wording preserved; six mammae as TeatNumber; colony size usually 3-5, with the printed nest maximum of 15 individuals in the qualifier, not a bound) and 5 species-level (loriae average weight about 95 grams, converted to kg; the JOINT litter-size sentence '2-3 in both P. loriae and P. sylvestris' SPLIT across the two named species, with macrourus at 3-4, McPhee 1988; macrourus captive longevity two years and five months as MaxLongevity_yr_mo, Jones 1982). P. championi carries no species-level statement (no figure of its own in the account). Not extracted: the terminal 10-20 mm tail-tip patch, the elevational range to about 3,000 meters, and the nest tunnel lengths ('many meters', no numeral). The snapshot was transcribed verbatim from the page images (transcriptions/Pogonomys_pp1540-1542.md); human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

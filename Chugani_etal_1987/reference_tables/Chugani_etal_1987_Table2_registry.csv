@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Chugani, H. T., Phelps, M. E., & Mazziotta, J. C. (1987). Positron emission tomography study of human brain functional development. Annals of Neurology, 22(4), 487–497. https://doi.org/10.1002/ana.410220408"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Chugani
+other author(s),etal
+year,1987
+Publication name,Chugani_etal_1987
+DOI (or Alt),10.1002%2Fana.410220408
+Item name,Chugani_etal_1987_Table2
+Item encoded,10.1002%2Fana.410220408_Table2
+DOI URL,https://doi.org/10.1002/ana.410220408
+Item full original title,Table 2. Local cerebral metabolic rates for glucose during development
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Age-bin mean ± SEM lCMRGlc and ratio to adult rates for cerebral hemisphere and 14 named regional measures. Groups: birth–1 year n=7; 1–2 years n=4; 3–8 years n=12; 9–15 years n=6; adults 19–30 years n=7.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Direct table extraction; units and age-bin sample sizes stated
+Flags possible,OCR should be visually checked because the table is densely typeset
+Flags active (skips),
+Topic,human brain development; regional cerebral glucose metabolism
+Taxon,Homo sapiens
+Main Trait(s),age-bin local cerebral metabolic rate for glucose
+Other Trait(s),SEM; ratio to adult; multiple brain structures
+"Material type (e.g. histological, MRI)",18F-FDG PET
+Method,tabulated age-group summaries
+Measure type,mean ± SEM µmol/min/100 g; ratio to adult
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Build as a separate summary dataset rather than mixing with individual Figure 2 observations.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

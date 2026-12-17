@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"West, M. J., & Slomianka, L. (1998). Total number of neurons in the layers of the human entorhinal cortex. Hippocampus, 8(1), 69–82. https://doi.org/10.1002/(SICI)1098-1063(1998)8:1<69::AID-HIPO7>3.0.CO;2-2"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,West
+other author(s),Slomianka
+year,1998
+Publication name,West_Slomianka_1998
+DOI (or Alt),10.1002%2F(SICI)1098-1063(1998)8%3A1%3C69%3A%3AAID-HIPO7%3E3.0.CO;2-2
+Item name,West_Slomianka_1998_Table1
+Item encoded,10.1002%2F(SICI)1098-1063(1998)8%3A1%3C69%3A%3AAID-HIPO7%3E3.0.CO;2-2_Table1
+DOI URL,https://doi.org/10.1002/(SICI)1098-1063(1998)8:1<69::AID-HIPO7>3.0.CO;2-2
+Item full original title,TABLE 1. Subjects Used in Study
+"Source format (table, figure, text; legibility notes)","table; born-digital text layer (Wiley PDF, printed p. 70); wrapped column headings joined into one header row"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"From primary-data candidate H07. The five male donors (19-58 years) of the entorhinal counts: age, sex, brain weight (g), body weight (kg), height (cm), cause of death. Not the West & Gundersen 1990 donors. Wiley PDF added by the owner 4 Dec 2026."
+Progress stage,"Built 2026-12-04 (Python parity; R run 2026-12-05, outputs byte-identical): manual snapshot, R reader, analysis CSV, checks, public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-04
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror. No totals printed; Methods agree (five males, 19-58 years)."
+Flags possible,
+Flags active (skips),
+Topic,donor information (human entorhinal cortex study)
+Taxon,Homo sapiens
+Main Trait(s),brain weight
+Other Trait(s),age; body weight; height; cause of death
+"Material type (e.g. histological, MRI)","post-mortem brains (immersion-fixed, formalin)"
+Method,autopsy records
+Measure type,mass; age; length
+Team,West/Slomianka
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

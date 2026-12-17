@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nunn, C. L., & Samson, D. R. (2018). Sleep in a comparative context: Investigating how human sleep differs from sleep in other primates. American Journal of Physical Anthropology, 166(3), 601–612. https://doi.org/10.1002/ajpa.23427"
+sequence,
+DOI if different from article or doi Alt,
+Item number,SupplementaryTable1
+1st Author,Nunn
+other author(s),Samson
+year,2018
+Publication name,Nunn_Samson_2018
+DOI (or Alt),10.1002%2Fajpa.23427
+Item name,Nunn_Samson_2018_SupplementaryTable1
+Item encoded,10.1002%2Fajpa.23427_SupplementaryTable1
+DOI URL,https://doi.org/10.1002/ajpa.23427
+Item full original title,Supplementary Table 1. Data used in the comparative analyses.
+"Source format (table, figure, text; legibility notes)",publisher-supplied
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,Built 2026-10-21. Live registry insertion pending. Secondary compilation kept separate from primary pooled measurements.
+Progress stage,Built; wired; registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,Original file copied byte-for-byte; printed names and missing values retained.
+Flags possible,Historic taxonomy and reused observations; see item README.
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),"Sleep, ecology, sociality"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published supplementary table
+Method,Scripted extraction from frozen digital source
+Measure type,Mixed traits
+Team,Nunn_Samson_2018
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),See item-scoped reference lookup and Methods
+recommendation,Source-specific compilation view; avoid counting duplicate primaries
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Strier, K. B., Lee, P. C., & Ives, A. R. (2014). Behavioral flexibility and the evolution of primate social states. PLoS ONE, 9(12), e114099. https://doi.org/10.1371/journal.pone.0114099"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableS2
+1st Author,Strier
+other author(s),etal
+year,2014
+Publication name,Strier_etal_2014
+DOI (or Alt),10.1371%2Fjournal.pone.0114099
+Item name,Strier_etal_2014_TableS2
+Item encoded,10.1371%2Fjournal.pone.0114099_TableS2
+DOI URL,https://doi.org/10.1371/journal.pone.0114099
+Item full original title,Annual data on demographic and behavioral variation
+"Source format (table, figure, text; legibility notes)",table; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Preserve repeated studies/groups, figure uncertainty and source discrepancies; see README."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Source [22] absent in published bibliography
+Topic,Annual data on demographic and behavioral variation
+Taxon,Primates
+Main Trait(s),Annual data on demographic and behavioral variation
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Compilation of longitudinal group/population and cross-sectional studies
+Measure type,
+Team,Strier
+Collection,Strier
+Data role (primary/secondary/both),secondary
+Source (if secondary),See item-level source lookup and provenance
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared source on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

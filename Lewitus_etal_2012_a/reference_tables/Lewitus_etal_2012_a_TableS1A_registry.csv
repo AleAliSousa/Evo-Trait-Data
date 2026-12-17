@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Lewitus, E., Sherwood, C. C., & Hof, P. R. (2012). Cellular signatures in the primary visual cortex of phylogeny and placentation. Brain Structure and Function, 217(2), 531-547. https://doi.org/10.1007/s00429-011-0338-5"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,TableS1A
+1st Author,Lewitus
+other author(s),etal
+year,2012
+Publication name,Lewitus_etal_2012_a
+DOI (or Alt),10.1007%2Fs00429-011-0338-5
+Item name,Lewitus_etal_2012_a_TableS1A
+Item encoded,10.1007%2Fs00429-011-0338-5_TableS1A
+DOI URL,https://doi.org/10.1007/s00429-011-0338-5
+Item full original title,Table S1A: Results of stereologic estimates of cellular densities (cells per mm3) and volumetric estimates (mm3) in all brain regions [Electronic supplementary material 1]
+"Source format (table, figure, text; legibility notes)",embedded spreadsheet (converted)
+"Source filetype (pdf, xlsx, csv…)",doc
+N.B.,STEREOLOGY. 36 non-primate species; values back-transformed from 2-dp log10 (+/-1%). Cynocephalus volans cell values duplicate Dasyprocta leporina. Primate species of the main paper are not in this ESM. 15 of 15 non-primate Lewitus 2014 S1 rows match.
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Non-primate eutherian mammals
+Main Trait(s),"Glia:neuron ratio, neuronal and glial cell density, V1"
+Other Trait(s),Brain mass; body mass (Jones 2009); gestation (Jones 2009)
+"Material type (e.g. histological, MRI)",histological
+Method,design-based stereology (StereoInvestigator)
+Measure type,cell density; ratio
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

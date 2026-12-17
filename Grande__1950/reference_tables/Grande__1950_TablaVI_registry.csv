@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Grande, F. (1950). El consumo de oxígeno del cerebro. Revista Clínica Española, 39(1), 1-17."
+sequence,
+DOI if different from article or doi Alt,RevClinEsp:39:1-17
+Item number,Tabla VI
+1st Author,Grande
+other author(s),
+year,1950
+Publication name,Grande__1950
+DOI (or Alt),RevClinEsp%3A39%3A1-17
+Item name,Grande__1950_TablaVI
+Item encoded,RevClinEsp%3A39%3A1-17_TablaVI
+DOI URL,
+Item full original title,"TABLA VI. Metabolismo cerebral en tanto por ciento del metabolismo total en reposo del organismo adulto, en varias especies de mamíferos."
+"Source format (table, figure, text; legibility notes)","Printed table in a 1950 scanned journal (OCR text layer unusable). Hand transcription (HOWTO method 5) by an AI assistant (Claude) on 2026-11-03 from page renders, typed as a verbatim printed-layout block into Grande__1950_extract_snapshot.R, which freezes it and refuses to overwrite a differing frozen copy."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-03: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, references, README, errata. validate_dataset_item(): see README/report; registry_row pending this paste. Awaiting: human visual check; adoption of Grande__1950_species_key_proposed.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-03
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),none (print only; PDF kept in the item folder)
+Flags pre-addressed,"Table checks: 29 pass, 1 mismatch, 0 not evaluable of 30 (second Elefante brain O2 prints 182 vs 181.2; errata E001)."
+Flags possible,"Spanish number format in the snapshot ('.' thousands, ',' decimal); species names are Spanish common names, no binomials."
+Flags active (skips),
+Topic,brain energetics; brain share of whole-body oxygen consumption
+Taxon,"Mammals (15 printed rows: Elefante x2, Caballo x2, Vaca, Cerdo, Hombre, Oveja, Chimpancé, Perro, Monos (ateles), Conejo, Cobayo, Rata, Ratón)"
+Main Trait(s),body mass; brain mass; resting whole-body O2 consumption; brain O2 as % of total (CALCULATED from an assumed 3.7 c.c./100 g/min)
+Other Trait(s),"brain O2 (calculated, not measured)"
+"Material type (e.g. histological, MRI)",literature compilation (no new material)
+Method,literature compilation (older); values calculated by the author
+Measure type,Mass.g; Mass.mg; MR.umol_O2_min; pct.BMR
+Team,Grande (Madrid)
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Rate 3,7 c.c./100 g/min = Schmidt, Kety & Pennes 1945 (monkey); monkey rows (3,8 kg) Schmidt et al., dog row (16,4 kg) Himwich & Nahum 1932 (text-derived). Sources of the other rows not stated."
+recommendation,"Do not merge: brain O2 is an assumed-constant-rate calculation, not a measurement. Use only as a provenance/compilation record of the old brain-share-of-BMR claim; ingest the primaries."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) transcribed and re-read every cell against zoomed page images on 2026-11-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Christensen, J. R., Larsen, K. B., Lisanby, S. H., Scalia, J., Arango, V., Dwork, A. J., & Pakkenberg, B. (2007). Neocortical and hippocampal neuron and glial cell numbers in the rhesus monkey. The Anatomical Record, 290, 330–340. https://doi.org/10.1002/ar.20504"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Christensen
+other author(s),etal
+year,2007
+Publication name,Christensen_etal_2007
+DOI (or Alt),10.1002%2Far.20504
+Item name,Christensen_etal_2007_Table2
+Item encoded,10.1002%2Far.20504_Table2
+DOI URL,https://doi.org/10.1002/ar.20504
+Item full original title,"Unilateral estimates of cell numbers, volume, density and neuron/glia ratio in neocortical regions"
+"Source format (table, figure, text; legibility notes)",table; exact PDF; manual transcription checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Seven regions with printed Average, St Dev and CV rows; counts in millions converted to absolute numbers. Processed volume/density; frontal subregions nest within frontal; total neocortex overlaps Table 4 cohort."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Regional means are nested and partly overlapping; use non-overlapping scopes. Processed volumes/densities are shrinkage affected.
+Flags active (skips),
+Topic,Rhesus macaque neocortical and hippocampal cell counts
+Taxon,Macaca mulatta
+Main Trait(s),"Neocortical neuron and glial cell number, density, processed volume and neuron/glia ratio"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Perfusion-fixed and processed cerebral tissue
+Method,Optical fractionator for cell numbers; Cavalieri principle for volume
+Measure type,Mean; SD; CV; CE; density; processed volume
+Team,Christensen et al.
+Collection,General
+Data role (primary/secondary/both),primary group summary
+Source (if secondary),
+recommendation,"For species summary, use Total neocortex; do not pool it with its component regions or the same-cohort Table 4 individuals."
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

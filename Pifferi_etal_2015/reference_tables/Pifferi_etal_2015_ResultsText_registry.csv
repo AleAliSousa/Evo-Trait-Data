@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pifferi, F., Dorieux, O., Castellano, C.-A., Croteau, E., Masson, M., Guillermier, M., Van Camp, N., Guesnet, P., Alessandri, J.-M., Cunnane, S., Dhenain, M., & Aujard, F. (2015). Long-chain n-3 PUFAs from fish oil enhance resting state brain glucose utilization and reduce anxiety in an adult nonhuman primate, the grey mouse lemur. Journal of Lipid Research, 56(8), 1511–1518. https://doi.org/10.1194/jlr.M058933"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Pifferi
+other author(s),etal
+year,2015
+Publication name,Pifferi_etal_2015
+DOI (or Alt),10.1194%2Fjlr.M058933
+Item name,Pifferi_etal_2015_ResultsText
+Item encoded,10.1194%2Fjlr.M058933_ResultsText
+DOI URL,https://doi.org/10.1194/jlr.M058933
+Item full original title,"RESULTS, 'Brain glucose uptake and metabolism' (p. 1515): SUVmax and CMRglu values (control vs. n-3) in the whole brain and seven regions (data plotted in Fig. 3 and Fig. 4)"
+"Source format (table, figure, text; legibility notes)","text; born-digital typeset PDF; values only in two Results sentences, extracted from the PDF text layer at run time (method 3) into a constructed snapshot; checked against a 300-dpi page render"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"NEW row (item not yet in Sheet1). One row per region x diet group; healthy control = group 'control' (olive oil, is_control = 1); 'n-3' = tuna-oil treatment arm. Build writes the CSV only until this row is registered."
+Progress stage,"Built 2026-11-11: extract script (pdftools), frozen constructed snapshot (.csv), build R, analysis CSV (16 rows x 20 cols), definitions, errata (2), species_key_proposed, README; public TSV pending registration"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Subscripts 'max'/'glu' displaced in the text layer; sentence frames anchored accordingly.
+Flags possible,"Errata E001 (n-3 caudate SUVmax printed '4.83 versus 0.68'; SEM left NA, proposed 0.68), E002 (dispersion: Methods say mean ± SEM, Fig. 4 shows median (min, max))."
+Flags active (skips),
+Topic,brain energetics; cerebral metabolic rate; diet (n-3 PUFA) intervention
+Taxon,"Microcebus murinus (grey mouse lemur), 12 males, n = 6 per diet group"
+Main Trait(s),regional and whole-brain CMRglu (µmol/min/100 g) by diet group
+Other Trait(s),SUVmax of [18F]FDG (g/ml)
+"Material type (e.g. histological, MRI)","in vivo FDG PET (MicroPET Focus 220) with 7 T MRI VOIs, isoflurane-anaesthetised animals"
+Method,"Patlak graphical analysis, image-derived (liver) input function, lumped constant 0.344, CBV 5%; isoflurane 1-2% after atropine; 24 h fast"
+Measure type,"metabolic (regional cerebral glucose, PET); region x diet-group mean ± SEM; n = 6"
+Team,Aujard / Pifferi (MNHN Brunoy) with Dhenain (MIRCen)
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Primary item for __merging_cerebral_metabolic_rate provenance only (control arm is anaesthetised with isoflurane: rule 4; n-3 arm is a treatment arm). Per-100 g units match the merge; all 8 VOIs map one-to-one. New taxon for the merge; not cited by Kaufman or Karbowski.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) transcribed/extracted and checked against 300-dpi page renders on 2026-11-11 (see item README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

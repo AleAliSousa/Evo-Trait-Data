@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Frost, S. B., Milliken, G. W., Plautz, E. J., Masterton, R. B., & Nudo, R. J. (2000). Somatosensory and motor representations in cerebral cortex of a primitive mammal (Monodelphis domestica): a window into the early evolution of sensorimotor cortex. J Comp Neurol, 421(1), 29-51. https://doi.org/10.1002/(SICI)1096-9861(20000522)421:1<29::AID-CNE3>3.0.CO;2-9"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Frost
+other author(s),etal
+year,2000
+Publication name,Frost_etal_2000
+DOI (or Alt),10.1002%2F(SICI)1096-9861(20000522)421%3A1%3C29%3A%3AAID-CNE3%3E3.0.CO;2-9
+Item name,Frost_etal_2000_TABLE1
+Item encoded,10.1002%2F(SICI)1096-9861(20000522)421%3A1%3C29%3A%3AAID-CNE3%3E3.0.CO;2-9_TABLE1
+DOI URL,https://doi.org/10.1002/(SICI)1096-9861(20000522)421:1<29::AID-CNE3>3.0.CO;2-9
+Item full original title,TABLE 1. Area Measurements (in mm2) and Percentages of Body Part Representations Within Somatosensory Cortex
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"R NOT RUN — outputs written by a Python mirror; Alexandra to run the R. Built 2026-11-06 by an AI assistant (Claude). Born-digital PDF (XPP/PDFlib 2000, clean text layer): Frost_etal_2000_TABLE1_extract_snapshot.R writes the snapshot from the text layer (frozen guard; ± is U+2AFE in the text layer and is mapped back), checked against a 300-dpi render of PDF p. 8 (journal p. 36). Long analysis CSV, 28 rows: cases 9213, 9321, 9324 + printed Average (mean ± SD) x Tot. SS, S1, S2, Digits, Vibrissae, Rostrum, HL/trunk; area_mm2 and percentage. DOI not printed on the PDF; its embedded metadata DOI and Europe PMC (PMID 10813771) match the citation. Not registered but worth items: Results-text ICMS / low-impedance / surface motor-map areas, thresholds and laterality; per-site ICMS thresholds in Figs 12 and 14 (see README)."
+Progress stage,"Built 2026-11-06 (AI assistant) — R NOT RUN — outputs written by a Python mirror; Alexandra to run the R: extract script, frozen snapshot (csv), build R, analysis CSV (28 rows x 22 cols), public TSV, definitions, proposed species-key row, README. Awaiting: R run (extract should report 'identical; nothing written'; build 52/52 checks), human visual check, adoption of reference_tables/Frost_etal_2000_species_key_proposed.csv into _keys/General/species_key.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-06
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Frost_etal_2000_TABLE1_snapshot.csv (built by Frost_etal_2000_TABLE1_extract_snapshot.R from the PDF text layer)
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks in the build (Python mirror; R NOT RUN): 52 pass, 0 mismatch, 0 not evaluable — Tot. SS = S1 + S2 (4); % = 100 x area / base (18); S1 % + S2 % = 100 (4); Average = mean and sample SD of the 3 cases (26). 51/52 exact at printed precision. Text-layer glyphs restored in the snapshot: ± (U+2AFE), mm², footnote mark ^1."
+Flags possible,"HL/trunk Average % printed '(17.7% ± 1.0%)': a second '%', and the SD 1.0 reproduces from 100 x area / S1 (1.018) but not from the printed 18/18/17% (0.577); within rounding, kept as printed, row note. Vibrissae lies within Rostrum (Results p. 33): the S1 body-part columns overlap, never sum them. Dispersion not labelled in print: inferred SD (n − 1). Average % are means of the printed integer percentages, not ratios of mean areas."
+Flags active (skips),
+Topic,somatosensory cortical surface area; sensorimotor cortex
+Taxon,"Monodelphis domestica (grey short-tailed opossum); 3 animals (cases 9213, 9321, 9324)"
+Main Trait(s),"S1, S2 and total somatosensory (S1 + S2) area; S1 body-part representations: digits, vibrissae, rostrum, hindlimb/trunk (mm² and percentages)"
+Other Trait(s),S1 and S2 as % of total somatosensory area; body parts as % of S1
+"Material type (e.g. histological, MRI)","electrophysiological cortical mapping (multiunit microelectrode recordings, anaesthetised adults)"
+Method,multiunit microelectrode somatosensory mapping; field borders drawn midway between recording sites; areas of the 3 most complete of 5 maps
+Measure type,surface area mm2; percent
+Team,Nudo/Masterton
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Primary S1/S2 and body-part areas for a sequenced marsupial. After the R run and the human check: candidate for a cortical-areas merge (use the case rows or the printed Average, not both; never recompute the printed Average). Next items from this paper: Results-text motor-map quantities (ICMS map area 3.3 ± 2.1 mm², thresholds, laterality; low-impedance and surface maps) and per-site ICMS thresholds in Figs 12 and 14."
+Human visual check of snapshot,"Pending human RA. AI assistant checked the snapshot against the page render on 06112026 (300-dpi render of PDF p. 8 / journal p. 36: all 28 value cells (65 numbers), caption, headers and footnote read across rows, all match; only the text-layer glyphs ±, mm² and ^1 restored; OCR of a 400-dpi render agrees on all 68 numbers)."
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

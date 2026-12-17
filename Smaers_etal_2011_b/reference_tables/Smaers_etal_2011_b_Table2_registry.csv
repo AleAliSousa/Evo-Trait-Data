@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Smaers, J. B., Steele, J., & Zilles, K. (2011). Modeling the evolution of cortico-cerebellar systems in primates. Annals of the New York Academy of Sciences, 1225, 176–190. https://doi.org/10.1111/j.1749-6632.2011.06003.x"
+sequence,b
+DOI if different from article or doi Alt,
+Item number,Table2
+1st Author,Smaers
+other author(s),etal
+year,2011
+Publication name,Smaers_etal_2011_b
+DOI (or Alt),10.1111%2Fj.1749-6632.2011.06003.x
+Item name,Smaers_etal_2011_b_Table2
+Item encoded,10.1111%2Fj.1749-6632.2011.06003.x_Table2
+DOI URL,https://doi.org/10.1111/j.1749-6632.2011.06003.x
+Item full original title,Table2
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,N/FR/NF/Cereb repeat Smaers2010; CC/SC/FL are current study. Brain/Str/Hipp/Piri/Medulla are Stephan records; starred brain values from MacLeod. Keep specimen rows and blanks. Registry routes only current-study structures into the additional anatomy merge.
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),N; FR; NF; Cereb; CC; SC; FL; Brain; Str; Hipp; Piri; Medulla
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Comparative volumetry and evolutionary analysis
+Measure type,Volume / morphology (verify table units)
+Team,Smaers_etal_2011_b
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

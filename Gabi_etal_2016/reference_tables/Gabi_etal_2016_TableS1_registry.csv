@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gabi, M., Neves, K., Masseron, C., Ribeiro, P. F., Ventura-Antunes, L., Torres, L., Mota, B., Kaas, J. H., & Herculano-Houzel, S. (2016). No relative expansion of the number of prefrontal neurons in primate and human evolution. Proc Natl Acad Sci U S A, 113(34), 9617-9622. https://doi.org/10.1073/pnas.1610178113"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Gabi
+other author(s),etal
+year,2016
+Publication name,Gabi_etal_2016
+DOI (or Alt),10.1073%2Fpnas.1610178113
+Item name,Gabi_etal_2016_TableS1
+Item encoded,10.1073%2Fpnas.1610178113_TableS1
+DOI URL,https://doi.org/10.1073/pnas.1610178113
+Item full original title,Table S1. Percent volume and number of cortical neurons in prefrontal region
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates (incl. human)
+Main Trait(s),"prefrontal share of cortical gray/white volume, WM non-neuronal cells and cortical neurons"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,"regional share of cortex (pct, not counts)"
+Team,HH
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"8 primates incl. human, from the SI Appendix (pnas.201610178si.pdf p.2) added 2026-08-06. The ARTICLE has no main-text table - Item number was corrected from 'Table 1' to 'Table S1'. EVERY VALUE IS A PERCENTAGE, a share of a whole-cortex total, never a count: the absolute prefrontal values are not published (Fig. 6 plots them, no table gives them), so the share is the only published form and HOWTO sec 7 does not bite. Multiply pct.neurons/100 by a species' whole-cortex neuron count to get an absolute - a derivation for the merge to make explicitly. REGIONAL: never pool with CerebralCortex_N.n. Mean %neurons = 8.17 (paper: ~8%) and human 7.8 ranks 3rd of 8, reproducing the paper's finding of no relative prefrontal expansion. The HUMAN hemisphere is the SAME SPECIMEN as Ribeiro_etal_2013 - needs a specimen_crosswalk entry before both contribute a human value. Table S2 (regression slopes) is not registered and not built."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Assaf, Y., Bouznach, A., Zomet, O., Marom, A., & Yovel, Y. (2020). Conservation of brain connectivity and wiring across the mammalian class. Nature Neuroscience, 23, 805–808. https://doi.org/10.1038/s41593-020-0641-7"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Connectivity Matrices
+1st Author,Assaf
+other author(s),etal
+year,2020
+Publication name,Ashwell__2020
+DOI (or Alt),10.1038%2Fs41593-020-0641-7
+Item name,Ashwell__2020_ConnectivityMatrices
+Item encoded,10.1038%2Fs41593-020-0641-7_ConnectivityMatrices
+DOI URL,https://doi.org/10.1038/s41593-020-0641-7
+Item full original title,"MAMI connectivity matrices data deposit — data/connectivity/mami (conn_50, conn_100, conn_150, coords); 902 .npy files frozen in this folder"
+"Source format (table, figure, text; legibility notes)",data files
+"Source filetype (pdf, xlsx, csv…)",npy
+N.B.,
+Progress stage,Registered as frozen dataset reference; not itemised
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-10
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammalia
+Main Trait(s),brain connectivity matrices (three parcellation scales)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

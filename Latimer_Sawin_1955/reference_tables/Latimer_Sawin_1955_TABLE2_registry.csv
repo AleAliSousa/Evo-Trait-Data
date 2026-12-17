@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Latimer, H. B., & Sawin, P. B. (1955). The weight of the brain, of its parts and the weight and length of the spinal cord in the rabbit (race x). Journal of Comparative Neurology, 103(3), 513-539. https://doi.org/10.1002/cne.901030307"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 2
+1st Author,Latimer
+other author(s),Sawin
+year,1955
+Publication name,Latimer_Sawin_1955
+DOI (or Alt),10.1002%2Fcne.901030307
+Item name,Latimer_Sawin_1955_TABLE2
+Item encoded,10.1002%2Fcne.901030307_TABLE2
+DOI URL,https://doi.org/10.1002/cne.901030307
+Item full original title,TABLE 2 Weights in grams and percentage weights of the brain and of its parts in 50 male and in 50 female rabbits
+"Source format (table, figure, text; legibility notes)","Printed table in a 1955 scanned journal (Acrobat Paper Capture OCR over 300-ppi bitonal page images). The OCR text layer is unreliable ('Erdn' for Brain, garbled column headers) and was not used. Hand-transcribed by an AI assistant on 2026-11-06 from the page-6 image at 1x/2x zoom into a verbatim printed-layout block in Latimer_Sawin_1955_extract_snapshot.R, which freezes it and refuses to overwrite a differing copy."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"R NOT RUN — outputs written by a Python mirror; Alexandra to run the R. REGISTRY FIX NEEDED (owner): column A of this row ends 'https://doi.org/https://doi.org/10.1002/cne.901030307 ' (duplicated prefix + trailing space), so Item encoded resolves to 'https%3A%2F%2Fdoi.org%2F10.1002%2Fcne.901030307 _TABLE2'. Paste column A from this file: Item encoded becomes 10.1002%2Fcne.901030307_TABLE2, the name the public TSV was uploaded under. Until then the R script stops before writing the TSV. Three blocks: weights in grams (no printed heading), percentages of net body weight, percentages of total brain weight; 50 males vs 50 females, normal and dwarf animals pooled (TABLES 4 and 5 split them). 'Medulla' includes the pons. Rows are group summaries (mean, SD, CV) and t values. Brain mass also in mg (mass.mg, project unit)."
+Progress stage,"Built 2026-11-06 (AI assistant): frozen snapshot (.xlsx, 20 x 8; same extract script as TABLE 1), build R, analysis CSV (98 rows x 21 cols), public TSV 10.1002%2Fcne.901030307_TABLE2.tsv, definitions, errata (E002), README. R NOT RUN — outputs written by a Python mirror; Alexandra to run the R. Run after TABLE 1 and the column A fix. Awaiting: column A fix; R run; human visual check; adoption of the proposed species-key row; render_errata()."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-06
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"OCR text layer not used; all 98 numeric cells read from the 300-ppi page image and cross-read against the text layer (no numeric disagreement; labels and headers garbled in the text layer). Table checks in the build (Python mirror): Coef. var. 28/28 pass; t 13 pass, 1 mismatch; Brain = sum of parts 1 pass, 1 mismatch; percentages of total brain weight sum to 100, 2/2 pass; 10 informative ratio-of-means comparisons (no pass criterion). Printed values kept everywhere."
+Flags possible,"Male Brain Average 9.156 g, but the four printed part Averages add to 9.141 g (TABLE 4's normal and dwarf males pool to 9.140 g): errata Latimer_Sawin_1955-E002 (proposed, publication_ambiguity); flag before using the male brain mass. Brain-weight t printed 1.48 vs 1.52 recomputed (1.51 with divisor-n SDs). Both flagged in the CSV note column."
+Flags active (skips),none
+Topic,brain mass; brain-part mass and proportions; sex differences
+Taxon,"Oryctolagus cuniculus (domestic rabbit, inbred race X; 50 males, 50 females; 15 M and 20 F carry the dwarf gene)"
+Main Trait(s),"brain weight; weights of prosencephalon, mesencephalon, cerebellum and medulla (incl. pons)"
+Other Trait(s),the same as percentages of net body weight and (parts) of total brain weight; Coef. var.; male vs female t
+"Material type (e.g. histological, MRI)","fresh brains dissected after chloroform, weighed on an analytical balance (0.1 mg) from a moist chamber"
+Method,"Brain severed from the cord at the first cervical root filaments, meninges and large vessels removed (pia kept), divided into prosencephalon, mesencephalon, cerebellum and medulla incl. pons (Latimer 1938a method), parts weighed fresh; brain weight = sum of the 4 parts. Group mean, SD, CV and t (formula not stated)."
+Measure type,"Mass.g (+ Mass.mg); pct of net body weight; pct of brain; CV %; t (group summary statistics, long format)"
+Team,Latimer / Sawin (University of Kansas; Roscoe B. Jackson Memorial Laboratory)
+Collection,"not applicable (experimental study; race X rabbits from the Roscoe B. Jackson Memorial Laboratory, Bar Harbor)"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Primary source of record for race X rabbit brain and brain-part mass (sexes separate; normal and dwarf pooled). Merge brain mass (mass.mg) as primary, carrying errata E002 for the male mean. Prefer it to the MacLarnon 1996 / Mink 1981 copies, which use the NORMAL groups of TABLES 4 and 5 (not yet built)."
+Human visual check of snapshot,"Pending human RA. AI assistant transcribed and checked against the page images on 06112026 (300-ppi page image re-read at 2x zoom; all 98 numeric cells cross-read against the OCR text layer, no numeric disagreement; 46 in-table checks and 10 informative comparisons run by the Python mirror of the build R, R not run)."
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

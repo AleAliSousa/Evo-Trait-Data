@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Hylobates
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Hylobates
+Item encoded,10.56021%2F9780801857898_Hylobates
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Hylobates (gibbons): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 608-613)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as nine section blocks following the account's own structure: heading -- the order/family line, the genus heading, the common name and the 11-species list in the four printed subgenera; systematics; description; the plate captions of pp. 609, 610, 611 and 612 at their printed positions; ecology; status) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 608-613. 7 statements: 3 species-level, 4 genus-level. Species-level (p. 608, uncited narrative): syndactylus head and body length 750-900 mm, weight 8-13 kg, and no tail. Genus-level: the pooled measurements of the ten other species (head and body length 440-635 mm; weight usually 4-8 kg), carried at genus scope with the syndactylus exclusion named in the qualifiers and NOT fanned out to the ten species (the Sus / Eulemur pooled-set precedent); and the usual group size of three or four individuals (p. 611; Chivers 1972, 1974, 1977, 1984; Ellefson 1974; Tilson 1981; Whitten 1982). THE TAIL ZERO: the account states 'there is no tail' for syndactylus and again for the pooled other species; both statements stand as TailLen_mm rows at 0 (printed wording 'no tail' preserved), a true anatomical zero carried as a datum, not a missing value -- no earlier Nowak item carries a zero tail length. THE ACCOUNT GIVES NO REPRODUCTION FIGURES: it prints no gestation, litter-size, weaning, maturity or longevity figure anywhere, and the item carries no reproduction variable. GROUP DENSITIES NOT CARRIED: the account's densities are printed in GROUPS per sq km (0.8 groups of syndactylus per sq km; about 0.7 to 6.5 groups per sq km for the smaller species; at least 4, about 2, and about 1 group per sq km regionally) -- the dataset's density variable counts individuals and no groups-per-area variable exists, and the figures are NOT converted using the group size, which would fabricate derived values. Also not extracted: the census estimates (Chivers 1977 species totals and the 3,950,000 total; Kool 1992; MacKinnon and MacKinnon 1987; Eames and Robson 1993; IUCN mature-individual figures; annual-loss figures -- no census variable, the standing pattern); the Srikosamatara (1984) daily travel distances (no day-range variable); the syndactylus arm-spread of 1.5 meters (no arm-span variable); the leap and swing distances; the diet percentages; the subgenus chromosome numbers (52, 50, 38, 44); the syndactylus adolescence at around five or six years (a dispersal age as printed, NOT sexual maturity); the 2,000 m altitude; and the two-to-four-years final-colour age. The solitary animals of the group-size paragraph are subadults between groups and are NOT a group-size bound of 1. Species key: all 11 species as_printed in the four printed subgenera, with the alternative classifications the account reports as notes (the three-genera view -- Hylobates with 10 species, Symphalangus with syndactylus, Nomascus with concolor; Chivers 1977's 8 species, merging leucogenys, gabriellae, muelleri, and agilis into other species; Wilson and Reeder 1993's 8 species on the same lines; Prouty et al. 1983 separating Bunopithecus as a distinct genus). The snapshot was transcribed verbatim from the page images (transcriptions/Hylobates_pp608-613.md), with five illegible colour words on p. 608 standing as [illegible]; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

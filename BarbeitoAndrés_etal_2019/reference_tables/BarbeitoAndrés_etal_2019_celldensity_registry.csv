@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Barbeito-Andrés, J., Castro-Fonseca, E., Qiu, L. R., Bernal, V., Lent, R., Henkelman, M., Lukowiak, K., Gleiser, P. M., Hallgrímsson, B., & González, P. N. (2019). Region-specific changes in Mus musculus brain size and cell composition under chronic nutrient restriction. J Exp Biol, 222(Pt 17). https://doi.org/10.1242/jeb.204651"
+sequence,
+DOI if different from article or doi Alt,
+Item number,cell density
+1st Author,BarbeitoAndrés
+other author(s),etal
+year,2019
+Publication name,BarbeitoAndrés_etal_2019
+DOI (or Alt),10.1242%2Fjeb.204651
+Item name,BarbeitoAndrés_etal_2019_celldensity
+Item encoded,10.1242%2Fjeb.204651_celldensity
+DOI URL,https://doi.org/10.1242/jeb.204651
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

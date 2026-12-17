@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pontzer, H., & Kamilar, J. M. (2009). Great ranging associated with greater reproductive investment in mammals. Proceedings of the National Academy of Sciences, 106(1), 192–196. https://doi.org/10.1073/pnas.0806105106"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableS1
+1st Author,Pontzer
+other author(s),Kamilar
+year,2009
+Publication name,Pontzer_Kamilar_2009
+DOI (or Alt),10.1073%2Fpnas.0806105106
+Item name,Pontzer_Kamilar_2009_TableS1
+Item encoded,10.1073%2Fpnas.0806105106_TableS1
+DOI URL,https://doi.org/10.1073/pnas.0806105106
+Item full original title,Ranging and life history data
+"Source format (table, figure, text; legibility notes)",table; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Preserve repeated studies/groups, figure uncertainty and source discrepancies; see README."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Source/sample overlap documented
+Topic,Ranging and life history data
+Taxon,Mammalia
+Main Trait(s),Ranging and life history data
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Literature compilation of daily ranging and life history
+Measure type,
+Team,Pontzer
+Collection,Pontzer
+Data role (primary/secondary/both),secondary
+Source (if secondary),See item-level source lookup and provenance
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared source on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

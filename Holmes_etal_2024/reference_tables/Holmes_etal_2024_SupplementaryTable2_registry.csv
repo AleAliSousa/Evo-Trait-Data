@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Holmes, S. E., Honhar, P., Tinaz, S., Naganawa, M., Hilmer, A. T., Gallezot, J.-D., Dias, M., Yang, Y., Toyonaga, T., Esterlis, I., Mecca, A., Van Dyck, C., Henry, S., Ropchan, J., Nabulsi, N., Louis, E. D., Comley, R., Finnema, S. J., Carson, R. E., & Matuskey, D. (2024). Synaptic loss and its association with symptom severity in Parkinson's disease. npj Parkinson's Disease, 10(1), 42. https://doi.org/10.1038/s41531-024-00655-9"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table 2
+1st Author,Holmes
+other author(s),etal
+year,2024
+Publication name,Holmes_etal_2024
+DOI (or Alt),10.1038%2Fs41531-024-00655-9
+Item name,Holmes_etal_2024_SupplementaryTable2
+Item encoded,10.1038%2Fs41531-024-00655-9_SupplementaryTable2
+DOI URL,https://doi.org/10.1038/s41531-024-00655-9
+Item full original title,Supplementary Table 2. BPND values across HC and PD groups. Reported values are Mean (SD).
+"Source format (table, figure, text; legibility notes)","table (journal-supplied supplementary PDF, born-digital text layer); extracted by script from the text layer and verified against the page render; plus reference-region (centrum semiovale) VT and K1 from Methods text p. 7 (constructed text snapshot Holmes_etal_2024_data_from_text_snapshot.csv)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Disease paper: Group kept as printed; HC group = healthy controls (n = 30, control group), PD group = Parkinson's disease (n = 30). Built 2026-11-11 (AI assistant Claude): extract-snapshot R from the PDF text layer, build R, CSV (56 rows: 26 regions x 2 groups BPND + 4 CSO VT/K1 rows), definitions, region_methods, species_key_proposed, README. Table checks 52/52 pass."
+Progress stage,"Built 2026-11-11 (snapshot, extract R, build R, CSV, definitions, README); public TSV pending registration"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11 (extract script frozen)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,HC vs PD: HC (is_healthy_control = 1) is the healthy reference; MG-PVC only for cortical/striatal/cerebellar ROIs (per-region status in reference_tables/Holmes_etal_2024_SupplementaryTable2_region_methods.csv)
+Flags possible,"BPND (SRTM2, centrum semiovale reference) is not Bmax/VT; small subcortical nuclei not PVC-corrected (biased low); cohort older (HC 61.0 +/- 8.8 y); Supplementary Tables 3-5 not built"
+Flags active (skips),
+Topic,regional synaptic density (SV2A PET) in Parkinson's disease vs healthy controls
+Taxon,Humans
+Main Trait(s),the synaptic marker Synaptic Vesicle glycoprotein 2A (SV2A)
+Other Trait(s),"reference-region VT and K1 (1TCM); HC vs PD p, % difference, Cohen's d"
+"Material type (e.g. histological, MRI)","in vivo PET ([11C]UCB-J, HRRT)"
+Method,"[11C]UCB-J PET, SRTM2 BPND with centrum semiovale reference and fixed population k2'; AAL ROIs (hand-drawn SN, LC, raphe); Mueller-Gaertner PVC for cortical, striatal and cerebellar ROIs"
+Measure type,synaptic density (SV2A)
+Team,Yale PET Center (Matuskey/Carson)
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use the HC rows (is_healthy_control = 1) as a healthy human regional SV2A BPND map; check per-region PVC status before comparing small nuclei with cortex
+Human visual check of snapshot,"Pending owner check (AI-assistant check vs 200-dpi page render, 2026-11-11)"
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jacobs, L. F., & Spencer, W. D. (1994). Natural space-use patterns and hippocampal size in kangaroo rats. Brain, Behavior and Evolution, 44, 125–132. https://doi.org/10.1159/000113584"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Jacobs
+other author(s),Spencer
+year,1994
+Publication name,Jacobs_Spencer_1994
+DOI (or Alt),10.1159%2F000113584
+Item name,Jacobs_Spencer_1994_Table1
+Item encoded,10.1159%2F000113584_Table1
+DOI URL,https://doi.org/10.1159/000113584
+Item full original title,Table 1. Summary statistics for study specimens (mean ± SE)
+"Source format (table, figure, text; legibility notes)",table; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"See item README for sample overlap, provenance, units and interpretation."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),All-animal/sex summaries overlap; fixed tissue; preserve SE
+Topic,"Hippocampus, brain and body size"
+Taxon,Dipodomys
+Main Trait(s),"Hippocampus, brain and body size"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Fixed-brain weighing and serial-section planimetry
+Measure type,
+Team,Jacobs
+Collection,Jacobs
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared PDF table on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

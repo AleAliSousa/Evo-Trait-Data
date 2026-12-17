@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Dupont, E., Klein, F., Métais, G., & Toussaint, S. L. D. (2026). Morphometric and ecological correlates of phalangeal elongation in extant arboreal mammals and implication for inferring arboreality in fossils. Proceedings of the Royal Society B, 293(2083), 20262257. https://doi.org/10.1098/rspb.2026.2257"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S2
+1st Author,Dupont
+other author(s),etal
+year,2026
+Publication name,Dupont_etal_2026
+DOI (or Alt),10.1098%2Frspb.2026.2257
+Item name,Dupont_etal_2026_TableS2
+Item encoded,10.1098%2Frspb.2026.2257_TableS2
+DOI URL,https://doi.org/10.1098/rspb.2026.2257
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table; digital supplementary spreadsheet
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"Fossil/extinct taxa, one specimen each; PI primary, body mass and TimeArbo are estimates/model output. all printed names have paper-scoped keys; 3 Messel taxa are lower confidence (README). Specimen-level: do not pool."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://rs.figshare.com/collections/Supplementary_material_from_Morphometric_and_ecological_correlates_of_phalangeal_elongation_in_extant_arboreal_mammals_and_implication_for_inferring_arboreality_in_fossils_/8759094
+Flags pre-addressed,
+Flags possible,"3 Messel taxa kept as printed with our_judgment; specimen-level fossil data, not for pooling"
+Flags active (skips),
+Topic,
+Taxon,Mammals (fossil)
+Main Trait(s),"phalangeal index (digit I and III+IV, fore- and hindfoot); inferred % time arboreal"
+Other Trait(s),body mass
+"Material type (e.g. histological, MRI)",skeletal (fossil specimens and casts)
+Method,
+Measure type,index
+Team,
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),Body mass: estimate cited by the authors; TimeArbo: the authors' model inference
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

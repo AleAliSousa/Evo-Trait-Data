@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jacobs, B., Schall, M., Prather, M., Kapler, E., Driscoll, L., Baca, S., Jacobs, J., Ford, K., Wainwright, M., & Treml, M. (2001). Regional dendritic and spine variation in human cerebral cortex: a quantitative golgi study. Cereb Cortex, 11(6), 558-571. https://doi.org/10.1093/cercor/11.6.558"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Jacobs
+other author(s),etal
+year,2001
+Publication name,Jacobs_etal_2001
+DOI (or Alt),10.1093%2Fcercor%2F11.6.558
+Item name,Jacobs_etal_2001_Table1
+Item encoded,10.1093%2Fcercor%2F11.6.558_Table1
+DOI URL,https://doi.org/10.1093/cercor/11.6.558
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table/figure
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,overlapping publication lineage; retain specimen and source-level provenance
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology
+Taxon,Primates
+Main Trait(s),dendritic morphology; spine measures; sample metadata
+Other Trait(s),"Subject age/sex code, body weight, autolysis time, cause of death, occupation/education"
+"Material type (e.g. histological, MRI)",
+Method,"Golgi or intracellular Lucifer Yellow morphology, as specified in source"
+Measure type,cell morphology / metadata
+Team,
+Collection,
+Data role (primary/secondary/both),primary sample metadata; notes BA10 reuse from Jacobs 1997
+Source (if secondary),
+recommendation,Add for provenance; use note to identify overlapping BA10 samples.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

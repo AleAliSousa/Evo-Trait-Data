@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Brodmann, K. (1913). Neue Forschungsergebnisse der Großhirnrindenanatomie mit besonderer Berücksichtigung anthropologischer Fragen. Verhandlungen der Gesellschaft Deutscher Naturforscher und Ärzte, 85(1), 200-240"
+sequence,
+DOI if different from article or doi Alt,Verhandlungen:85:200-240
+Item number,Tabelle 1
+1st Author,Brodmann
+other author(s),
+year,1913
+Publication name,Brodmann__1913
+DOI (or Alt),Verhandlungen%3A85%3A200-240
+Item name,Brodmann__1913_Tabelle1
+Item encoded,Verhandlungen%3A85%3A200-240_Tabelle1
+DOI URL,
+Item full original title,"Tabelle 1. Gesamtrindenfläche, Furchenrinde und Hirngewicht bei verschiedenen Säugetieren"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"The citation and alternate source identifier now match the title page of the held 1913 Verhandlungen paper, 85(1):200–240. Its Table 1 is built once. The separately titled Anatomischer Anzeiger paper is a distinct bibliographic work; no local table for it is claimed."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammalia (all orders)
+Main Trait(s),total cortical surface area; sulcal cortex; brain weight
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,surface area (mm2) + mass (g)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

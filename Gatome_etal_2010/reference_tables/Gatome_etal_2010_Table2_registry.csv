@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gatome, C. W., Slomianka, L., Lipp, H. P., & Amrein, I. (2010). Number estimates of neuronal phenotypes in layer II of the medial entorhinal cortex of rat and mouse. Neuroscience, 170(1), 156–165. https://doi.org/10.1016/j.neuroscience.2010.06.048"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Gatome
+other author(s),etal
+year,2010
+Publication name,Gatome_etal_2010
+DOI (or Alt),10.1016%2Fj.neuroscience.2010.06.048
+Item name,Gatome_etal_2010_Table2
+Item encoded,10.1016%2Fj.neuroscience.2010.06.048_Table2
+DOI URL,https://doi.org/10.1016/j.neuroscience.2010.06.048
+Item full original title,Mean cell counts and proportions in CE and ME fields by neuronal phenotype
+"Source format (table, figure, text; legibility notes)",table; local exact PDF; manual transcription checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"16 phenotype/field rows × two species; number SD, CE, proportion SD and printed P values retained."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Source text, units and summary/individual distinction retained."
+Flags possible,Check specimen and source overlap before downstream merge.
+Flags active (skips),
+Topic,Entorhinal neuron types
+Taxon,Rattus norvegicus; Mus musculus
+Main Trait(s),Layer II phenotype counts and proportions
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Histological entorhinal sections
+Method,Nissl morphology and design-based stereology
+Measure type,Neuron count; percent; SD; CE
+Team,Gatome
+Collection,General
+Data role (primary/secondary/both),primary group mean
+Source (if secondary),
+recommendation,P1 H01 phenotype numbers and proportions
+Human visual check of snapshot,Pending human RA; AI checked source PDF table 2026-11-24
+Data series,CE; ME; MEA
+Series role,source table rows; source summary separated
+"role other than data (metadata, internal check, cross-check)",

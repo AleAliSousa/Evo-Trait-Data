@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kappeler, P. M., & Pereira, M. E. (2003). A primate life history database. In P. M. Kappeler & M. E. Pereira (Eds.), Primate life histories and socioecology (pp. 313–330). University of Chicago Press."
+sequence,
+DOI if different from article or doi Alt,Kappeler_Pereira_2003
+Item number,Appendix
+1st Author,Kappeler
+other author(s),Pereira
+year,2003
+Publication name,Kappeler_Pereira_2003
+DOI (or Alt),Kappeler_Pereira_2003
+Item name,Kappeler_Pereira_2003_Appendix
+Item encoded,Kappeler_Pereira_2003_Appendix
+DOI URL,
+Item full original title,A primate life history database
+"Source format (table, figure, text; legibility notes)","table (electronic workbook, sheet Tabelle1); 309 species rows, 13 trait columns; per-cell source keyed by font colour, key in the workbook's trailing notes"
+"Source filetype (pdf, xlsx, csv…)",xls
+N.B.,"Electronic workbook of the published appendix database, supplied by Peter Kappeler on 2026-11-25 in response to a request for the database behind the appendix; public sharing confirmed permitted by the project owner (2026-11-25). 1,181 nonempty trait cells extracted with printed values preserved verbatim (lists and approximations uninterpreted) and the per-cell source key taken from font colour: Smith & Jungers 1997 (automatic/black), Ross chapter 11 (blue), Godfrey et al. 2001 (magenta), Lee & Kappeler chapter 3 (green), Smith & Leigh 1998 (red). This appendix database is the source AnAge cites as its BIBLIOID 681 and sits behind later life-history compilations."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),LH_appendix_cells.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Multi-value cells, approximate values and missing values preserved verbatim in the extraction; no value interpreted or averaged at build."
+Flags possible,"Secondary compilation: cells trace to chapter-level sources keyed by font colour, not to primary literature; do not pool as primary data. Species names as printed in 2003 (e.g. Cebus apella for Sapajus apella). One cell (Tarsius syrichta, Birth weight) is date-formatted in the workbook; its raw serial 36944.0 is preserved as extracted and is not a plausible birth weight."
+Flags active (skips),
+Topic,"Primate life history, body size and brain size"
+Taxon,Primates; 309 species
+Main Trait(s),Body mass; brain weight; cranial capacity; age at first reproduction; gestation length; interbirth interval; juvenility; birth weight; litter size; litter weight; litter growth rate; weaning age; weaning weight
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published species-level literature compilation (author-supplied electronic workbook)
+Method,Cell-level extraction of the workbook preserving printed values and the font-colour source key (Kappeler_Pereira_2003_Appendix.R)
+Measure type,"Species values as printed (single values, lists of values, and approximations)"
+Team,Kappeler/Pereira
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Per-cell chapter sources keyed by font colour: Smith & Jungers 1997; Ross (chapter 11); Godfrey et al. 2001; Lee & Kappeler (chapter 3); Smith & Leigh 1998
+recommendation,Use for provenance tracing and cross-checks of compiled life-history values; do not merge as primary data
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Changizi, M. A. (2003). Relationship between number of muscles, behavioral repertoire size, and encephalization in mammals. Journal of Theoretical Biology, 220(2), 157–168. https://doi.org/10.1006/jtbi.2003.3125"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Changizi
+other author(s),
+year,2003
+Publication name,Changizi__2003
+DOI (or Alt),10.1006%2Fjtbi.2003.3125
+Item name,Changizi__2003_Table1
+Item encoded,10.1006%2Fjtbi.2003.3125_Table1
+DOI URL,https://doi.org/10.1006/jtbi.2003.3125
+Item full original title,"Estimates for number of ethobehavior types, encephalization index, and number of muscle types for mammalian orders and species."
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Source table and interpretation checked against attached PDF
+Flags possible,"Verify taxon names and whether values are raw, derived, or model summaries before merge"
+Flags active (skips),
+Topic,comparative intelligence
+Taxon,Mammals
+Main Trait(s),Behavioral repertoire size; encephalization; muscle types
+Other Trait(s),Behavioral repertoire size; encephalization; muscle types
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,observed counts / derived index
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,Ingest this rather than averaging it with Johnson Table 1; use Johnson as provenance/cross-check.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

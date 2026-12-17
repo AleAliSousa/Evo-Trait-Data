@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hevner, R. F., & Wong-Riley, M. T. (1992). Entorhinal cortex of the human, monkey, and rat: metabolic map as revealed by cytochrome oxidase. J Comp Neurol, 326(3), 451-469. https://doi.org/10.1002/cne.903260310"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Ordinal Laminar
+1st Author,Hevner
+other author(s),WongRiley
+year,1992
+Publication name,Hevner_WongRiley_1992
+DOI (or Alt),10.1002%2Fcne.903260310
+Item name,Hevner_WongRiley_1992_OrdinalLaminar
+Item encoded,10.1002%2Fcne.903260310_OrdinalLaminar
+DOI URL,https://doi.org/10.1002/cne.903260310
+Item full original title,"Ordinal laminar cytochrome-oxidase statements for the entorhinal cortex of human, monkey and rat: Abstract p. 451; Results pp. 453-461 (fields Eo, ER, EI, Ec, ECL, ELr/ELc; rat EM, EL); Figs. 2, 6, 9 legends; Discussion 'Comparative laminar and field analysis' pp. 463-467. The paper prints no table and no densitometry."
+"Source format (table, figure, text; legibility notes)","Running text and figure legends in a scanned journal PDF (OCR layer). CONSTRUCTED snapshot: one row per printed qualitative laminar CO statement, with page, section, verbatim clause, our ordinal state coding and comparison target. ORDINAL READINGS OF THE AUTHORS' WORDS, NOT MEASUREMENTS."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Expected Item name Hevner_WongRiley_1992_OrdinalLaminar; expected Item encoded 10.1002%2Fcne.903260310_OrdinalLaminar. The owner's existing row for this paper (blank Item number) is left as is; this is a NEW row. Sibling item Hevner_WongRiley_1992_Text holds every printed number.
+Progress stage,"Built 2026-11-18: snapshot script, frozen snapshot (175 statements), build R, analysis CSV (175 x 31), definitions, README, species-key rows (9), registry row. Awaiting registration + public TSV + human check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Vocabulary check in the build (every state in the fixed list; every relative state has a comparison target). Group statements ('all three species') expanded per species and noted. Legend vs text sources kept separate with locators.
+Flags possible,Ordinal only - no numbers; state_score spacing is not interval; field identity in tangential sections was 'probable' per the authors; monkey rows are genus-level (three macaque species pooled).
+Flags active (skips),
+Topic,"brain energetics; cytochrome oxidase (oxidative metabolic capacity) by cortical layer, laminar compartment and area - ordinal"
+Taxon,"Homo sapiens (4 individuals, 6 hemispheres, 3 days-80 y); Macaca sp. (6: 2 M. fascicularis, 2 M. radiata, 2 M. mulatta, pooled); Rattus norvegicus (7 Sprague-Dawley)"
+Main Trait(s),"CO laminar intensity (ordinal state, score 1-7, rank 1 = darkest) by EC layer I, II, III, IV (lamina dissecans), Vab/Va/Vb/Vc, VI and compartment (neuron clusters, interstices, islands, bridges) per EC field and species; relative statements (clusters vs interstices)"
+Other Trait(s),"presence/absence of CO islands, bridges, layer-I dark regions, modularity; island diameter 200-800 um and island count (also in _Text)"
+"Material type (e.g. histological, MRI)",histological: cytochrome-oxidase histochemistry (and CO immunohistochemistry) on fixed sections
+Method,CO histochemistry (Wong-Riley 1979) read by eye by the authors; our coding: printed adjective -> ordinal state (1-7) -> dense rank within species x area x subfield x condition (1 = darkest). No densitometry of layers in the paper.
+Measure type,ordinal categorical state (darkest .. lightest) + derived state_score (1-7) + ordinal_rank; relative states keep comparison_target; no interval scale implied
+Team,Wong-Riley (Medical College of Wisconsin)
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Use trait == CO_laminar_intensity with rank_scope == 'layers within area' for per-field laminar rankings (human EI: II/III clusters > Vab, VI > I, IV, Vc); 'EC (general)' subfield = Discussion cross-species summary. Treat ranks as ordinal; never average state_score."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-18 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

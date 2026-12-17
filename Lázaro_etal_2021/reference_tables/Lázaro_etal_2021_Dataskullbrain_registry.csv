@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Lázaro, J., Novakova, L., Hertel, M., Taylor, J. R. E., Muturi, M., Zub, K., & Dechmann, D. K. N. (2021). Geographic patterns in seasonal changes of body mass, skull, and brain size of common shrews. Ecol Evol, 11(6), 2431-2448. https://doi.org/10.1002/ece3.7238"
+sequence,
+DOI if different from article or doi Alt,10.5061/dryad.n2z34tmvq
+Item number,Data_skull_brain
+1st Author,Lázaro
+other author(s),etal
+year,2021
+Publication name,Lázaro_etal_2021
+DOI (or Alt),10.5061%2Fdryad.n2z34tmvq
+Item name,Lázaro_etal_2021_Dataskullbrain
+Item encoded,10.5061%2Fdryad.n2z34tmvq_Dataskullbrain
+DOI URL,https://doi.org/10.5061/dryad.n2z34tmvq
+Item full original title,Data_skull_brain.csv
+"Source format (table, figure, text; legibility notes)",table; born-digital individual records
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"516 records across Bialowieza, Czech Republic, Radolfzell and Gugny. Brain mass (brm, g) is available only for a subset; brmst is brain mass corrected by tooth-row length. Skull dimensions (skh/skw/skl, mm), body mass, sex, age, stage, location and capture date support summer juvenile (s), winter subadult (w), and adult (a) comparisons. Braincase height is a skull proxy, not brain volume. Preserve missing measurements and distinguish historical/museum and newly sampled cohorts."
+Progress stage,"Built 2026-11-22: frozen source, R reader, analysis CSV, DOI-coded TSV, definitions and README; builder validation passed; not merged"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (frozen source copy)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),NA
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Only 75/516 records have brm; braincase height is a skull proxy, not brain volume; cohorts and locations differ."
+Flags possible,
+Flags active (skips),
+Topic,seasonal brain shrinkage; Dehnel phenomenon
+Taxon,Sorex araneus
+Main Trait(s),brain mass; braincase dimensions
+Other Trait(s),body mass; sex; location; seasonal stage
+"Material type (e.g. histological, MRI)",specimen morphometry; individual records
+Method,brain weighing; skull calipers; tooth-row correction
+Measure type,mass (g); linear dimensions (mm); corrected mass (g/mm)
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Includes historical/museum and previously published Radolfzell observations alongside new sampling.
+recommendation,"Built; use nonmissing brm for direct brain mass and keep age, stage and location in comparisons."
+Human visual check of snapshot,Not applicable: tabulated and digital already; frozen copy byte-verified
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

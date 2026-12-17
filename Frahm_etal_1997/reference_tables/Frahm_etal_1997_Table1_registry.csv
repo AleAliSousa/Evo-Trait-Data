@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Frahm, H. D., Rehkämper, G., & Nevo, E. (1997). Brain structure volumes in the mole rat, Spalax ehrenbergi (Spalacidae, Rodentia) in comparison to the rat and subterrestrial insectivores. J Hirnforsch, 38(2), 209-222. https://www.ncbi.nlm.nih.gov/pubmed/9176733"
+sequence,
+DOI if different from article or doi Alt,PMID:9176733
+Item number,Table 1
+1st Author,Frahm
+other author(s),etal
+year,1997
+Publication name,Frahm_etal_1997
+DOI (or Alt),PMID%3A9176733
+Item name,Frahm_etal_1997_Table1
+Item encoded,PMID%3A9176733_Table1
+DOI URL,
+Item full original title,"Table 1. Frahm, Rehkämper & Nevo (1997) brain structure volumes in the mole rat Spalax ehrenbergi vs rat and insectivores."
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"Insectivora, Scandentia & Primates"
+Main Trait(s),brain structure volumes (Spalax)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

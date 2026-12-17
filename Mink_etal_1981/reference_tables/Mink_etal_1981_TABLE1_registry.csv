@@ -1,0 +1,50 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mink, J. W., Blumenschine, R. J., & Adams, D. B. (1981). Ratio of central nervous system to body metabolism in vertebrates: its constancy and functional basis. Am J Physiol, 241(3), R203-212. https://doi.org/10.1152/ajpregu.1981.241.3.R203"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Mink
+other author(s),etal
+year,1981
+Publication name,Mink_etal_1981
+DOI (or Alt),10.1152%2Fajpregu.1981.241.3.R203
+Item name,Mink_etal_1981_TABLE1
+Item encoded,10.1152%2Fajpregu.1981.241.3.R203_TABLE1
+DOI URL,https://doi.org/10.1152/ajpregu.1981.241.3.R203
+Item full original title,TABLE 1. *Ratios of CNS metabolism to resting body metabolism*
+"Source format (table, figure, text; legibility notes)","Printed table in a 1981 scanned journal, set sideways across two pages (R208 rows 1-30, R209 rows 31-42 plus the whole footnote block). The PDF text layer is OCR and unusable: it drops the Animal column entirely and garbles digits. Hand-transcribed from 500-dpi page renders into a verbatim printed-layout block inside Mink_etal_1981_TABLE1_extract_snapshot.R, which freezes it and refuses to overwrite a differing frozen copy."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"UPDATE proposal for the existing Sheet1 row (Item name Mink_etal_1981_TABLE1). Only the descriptive columns N-AH are proposed; A and D repeat what is already there so the paste is harmless, and B and E-M are left blank because they are formula/generated.
+
+TAXON (cell was blank). Proposed 'Vertebrates (42 species: 3 fishes, 3 amphibians, 2 reptiles, 6 birds, 28 mammals)'. Reasoning: the printed table has exactly 42 animal rows and no blank or section rows, which matches the RESULTS statement that ratios 'for 42 vertebrate species are presented in Table 1'. The class split was counted from the printed taxon names and reproduces the paper's own arithmetic independently: 3+3+2 = 8 cold-blooded and 6+28 = 34 warm-blooded, exactly the 'eight cold-blooded vertebrates' and '34 warm-blooded vertebrates' the DISCUSSION counts. 19 of the 42 rows are genus-level ('Bufo sp', 'Pongo sp', 'Bos sp', ...), so a species-level taxon list is not available from this table.
+
+DATA ROLE (cell was blank). Proposed 'secondary'. Reasoning: every value in the table is either taken from one of the paper's 92 cited references or computed by the authors from such values using their own equations. Columns A (body weight), B (brain weight) and D (body weight of the metabolism specimen) carry a printed reference number on all 42 rows; column C (spinal cord weight) carries one on 26 of 42 and a footnote letter on the other 16; columns F and G (brain and spinal metabolic rate) carry a reference number on only 5 and 3 rows respectively, the remainder being predictions from the paper's Eqs. 1, 3 and 4; and H, I, J, K and the metabolic ratio are arithmetic on those columns (footnotes e-i). The single primary component is three cells: footnotes j, m and n report the authors' OWN direct observation of a cord-to-brain weight percentage (Carassius auratus 14%, Rana catesbiana 79.6%, Squalus acanthias 70%) with no source cited, supplying column C for the Goldfish, Bullfrog and Shark rows - but even those percentages are applied to a cited brain weight. 'both' is therefore arguable on three cells out of the whole table; 'secondary' is the honest call and keeps the item out of the merges, which is the right outcome. If the owner prefers to surface those three cells, change to 'both' and merge only spinal_cord_weight for those rows.
+
+CAUTION for any future merge: columns F and G are model predictions on 37 and 39 of 42 rows and must never be merged as measured metabolic rates."
+Progress stage,"Built 2026-10-31: extract script, frozen snapshot (.xlsx), R, analysis CSV (42 rows x 32 cols), public TSV, definitions, item-scoped references lookup, errata, README. validate_dataset_item() all invariants pass. Awaiting: human visual check of the snapshot; adoption of reference_tables/Mink_etal_1981_species_key_proposed.csv into _keys/General/species_key.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-10-31
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Publisher watermark overprinted along column H on both pages: blue glyphs removed by channel difference, the three cells still covered by black glyphs (Goldfish, Bat, Sparrow) resolved against footnote e and the OCR layer and flagged in the CSV note column. Table's own arithmetic (footnotes e-i) re-run as table_checks: 206 pass, 3 mismatch, 1 not evaluable of 210."
+Flags possible,"Three publication arithmetic slips found by the table checks and filed as errata E002-E004 (Rabbit column I, Human column J, Dolphin column K); printed values kept everywhere. Footnote l is defined but attached to no row - errata E001 (Trout spinal cord weight prints '0.312 (1)', which may be reference 1 or a typeset superscript l). Species names NOT harmonised: no rows for this paper in any _keys/ species_key.csv yet, and 19 of 42 printed names are genus-level."
+Flags active (skips),
+Topic,metabolism; brain and spinal cord mass; CNS energetics
+Taxon,"Vertebrates (42 species: 3 fishes, 3 amphibians, 2 reptiles, 6 birds, 28 mammals)"
+Main Trait(s),ratio of CNS metabolism to resting body metabolism; CNS / brain / spinal cord metabolism
+Other Trait(s),"body mass; brain mass; spinal cord mass; mass-specific body, brain and spinal metabolic rate"
+"Material type (e.g. histological, MRI)","literature compilation (no new material); source values from respirometry, cerebral blood-flow/AV-difference studies and published organ-weight tables"
+Method,"Compilation. Body, brain and spinal cord weights and body metabolic rates taken from 92 cited sources. Brain and spinal metabolic rates direct where available, otherwise predicted from the paper's Eq. 1 / Eq. 3 (brain) and Eq. 4 (spinal). Body metabolic rate rescaled to the CNS specimen's weight by log BM2 - log BM1 = 0.75 (log BW2 - log BW1) where the two specimens differ by more than 10% (footnote b). Absolute metabolism and the ratio computed from those columns (footnotes e-i). One single individual per species (METHODS)."
+Measure type,Mass.g / Mass.mg; MR.cm3O2_100g_min (mass-specific); MR.cm3O2_min (absolute); ratio
+Team,Mink / Blumenschine / Adams
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),"92 numbered references, listed in the sibling item Mink_etal_1981_REFERENCES. 54 of them are cited by TABLE 1 itself; reference_tables/Mink_etal_1981_TABLE1_references.csv maps every printed key to its citation (54/54 resolved, 0 unresolved, no year mismatch)."
+recommendation,"Keep as a provenance roadmap, not a data source: do not merge the compiled columns. The highest-value follow-up is ingesting the primary sources it points at - refs 20 (Crile & Quiring 1940, body and organ weights of 3,690 animals) and 52 (Krompecher & Lipak 1966) are the two most heavily cited in the table. Adopt the proposed species key rows before any species-resolving use."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) transcribed and checked on 2026-10-31: row count reproduces the paper's own 42 species and 8/34 cold/warm split; the table's five printed arithmetic relations re-run; OCR text layer cross-read where legible.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

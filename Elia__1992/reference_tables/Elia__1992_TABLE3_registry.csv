@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Elia, M. (1992). Organ and tissue contribution to metabolic rate. In J. M. Kinney & H. N. Tucker (Eds.), Energy metabolism: Tissue determinants and cellular corollaries (pp. 61-79). Raven Press. ISBN 978-0-88167-871-0"
+sequence,
+DOI if different from article or doi Alt,ISBN:9780881678710
+Item number,TABLE 3
+1st Author,Elia
+other author(s),
+year,1992
+Publication name,Elia__1992
+DOI (or Alt),ISBN%3A9780881678710
+Item name,Elia__1992_TABLE3
+Item encoded,ISBN%3A9780881678710_TABLE3
+DOI URL,
+Item full original title,"TABLE 3. Relation of organ weight to body weight (organ weight = K x body weight^x) in approximately mature mammals, p. 66."
+"Source format (table, figure, text; legibility notes)","Printed table in a British Library photocopy of a book chapter (pp. 61-77); OCR text layer garbled. Hand-transcribed from 200-800-dpi renders into a verbatim printed-layout block in Elia__1992_extract_snapshot.R (freezes the snapshot, refuses to overwrite)."
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,"Built 2026-11-03: extract script, frozen snapshot (.csv), R, analysis CSV (11 rows x 17 cols), public TSV, allometry-as-printed table, definitions, references lookup, errata, README. Awaiting: owner registry paste; human visual check; species key adoption."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-03
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://books.google.com/books/about/Energy_Metabolism.html?id=589qAAAAMAAJ
+Flags pre-addressed,"Table checks re-run: 30 pass, 9 mismatch, 2 not evaluable of 41. Horse sum columns swapped as printed; Dairy cow (-60 g) and Hog (-100 g) sums off in both columns; K constants of Brain (0.76) and Heart (0.03) do not reproduce from the printed rows (refit 0.0654 / 0.0132). Printed values kept; errata Elia__1992-E005..E013."
+Flags possible,"Right edge of the scan cuts the last column: header ""All orga[ns minus lung]"", cells ""39.[cut]"" and ""17.[cut]"", ""0.448W^[cut]"", ""0.[cut]"" frozen as cut, parsed NA. Elephant lung printed in parentheses (6,650) with no explanation."
+Flags active (skips),
+Topic,organ and tissue contribution to energy metabolism; brain share of metabolic rate
+Taxon,"Mammals (11 approximately mature animals: elephant, steer, horse, dairy cow, hog, human, sheep, dog, monkey, guinea pig, rat)"
+Main Trait(s),"brain weight; body weight; organ weights (liver, kidneys, heart, lung)"
+Other Trait(s),allometric K x W^x fits and correlations (printed)
+"Material type (e.g. histological, MRI)",literature compilation (organ and body weights of approximately mature mammals calculated from Brody 1945)
+Method,"Compilation: organ weights calculated from Brody (1945) ""Bioenergetics and growth""; power laws organ weight = K x body weight^x fitted by the author."
+Measure type,Mass.g; Mass.mg (brain); allometric K and exponent (as printed)
+Team,Elia
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),Brody S. (1945) Bioenergetics and growth. New York: Reinhold (ref 17 of the chapter); reference_tables/Elia__1992_TABLE3_references.csv.
+recommendation,"Provenance roadmap: ingest Brody (1945) as the primary; do not merge. Do not use the Horse, Dairy cow, Hog sum columns or the Brain/Heart K constants."
+Human visual check of snapshot,"Pending human RA. AI assistant (Claude) transcribed 2026-11-03 from page renders and re-ran the table's arithmetic (table_checks); the OCR layer of the scan is unusable, so there was no second reading from it."
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

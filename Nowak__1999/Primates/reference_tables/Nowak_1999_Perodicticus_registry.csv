@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Perodicticus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Perodicticus
+Item encoded,10.56021%2F9780801857898_Perodicticus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Perodicticus (potto): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 498-500)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as eight section blocks following the account's own structure and printed positions: heading -- the order/family/genus line with the author, the common name, and the opening paragraph (a single species, P. potto, stated with Petter and Petter-Rousseaux 1979; the measurements and description, ending mid-sentence at the page turn); plate_499 -- the photo caption at the top of p. 499; nuchal -- the scapular-shield continuation; ecology -- the paragraph opening with the account's framing sentence and the habitat and diet matter; plate_499_hand -- the hand-and-foot photo caption (it interrupts the remainder paragraph in the printed column layout and stands as delivered, after that paragraph); gabon -- the Gabon studies paragraph; reproduction -- the estrous cycle, estrus and gestation sentence and the Gabon births sentence, breaking off mid-word at the page turn ('from Au-'); reproduction_500 -- the continuation (the weaning, birth weight, litter, growth and maturity milestones, dispersal ages and longevity, closing with the CITES line)) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 498-500. 15 statements, ALL species-level under Perodicticus potto and none genus-level: the account is monotypic. Species-level: head-body printed '305-90 mm' EXPANDED to 305-390 (the Galagoides compressed-form precedent, named in the README; the printed form stands in value_as_printed), uncited; tail 37-100 mm, uncited; weight 850-1,600 grams carried as 0.85-1.6 kg (Charles-Dominique 1977, cited in its own sentence); THE FRAMING SOURCE -- the account states 'The remainder of this account, except as noted, is taken from Charles-Dominique (1977)', and eight rows rest on that framing attribution, stated in their qualifiers (the Erythrocebus Hall framing precedent): the Gabon densities (8-10 per sq km in primary forest; 28 per sq km in flooded forest, a point row) and home ranges (6-9 ha for females under HomeRange_female_ha; 9-40 ha for males under HomeRange_male_ha), and on p. 500 the weaning (4-5 months under WeaningAge_mo, the Gabon birth season in the qualifier), the birth weight (30-52 grams carried as 0.030-0.052 kg), the litter size (1, 'normally a single young', with the twins reported once in captivity standing in the qualifier, NOT as a bound) and the maturity (18 months pooled under SexualMaturityAge_mo); estrous cycle averaging 39 days (Van Horn and Eaton 1979); estrus 'less than 2 days' one-sided, low NA and high 2 (Hayssen, Van Tienhoven, and Van Tienhoven 1993); gestation 180-205 days on the joint citation (Cowgill, States, and States 1989; Müller in Grzimek 1990); longevity 'more than 26 years' in captivity one-sided, low 26 and high NA, under MaxLongevity_yr (Cowgill, States, and States 1989; the Nycticebus precedent). Exactly two NA bounds stand in the table (the estrus low; the longevity high). NOT extracted: the tree heights of 5-30 meters; the urine trails about 1 meter long; the following milestone at 3-4 months; 'Adult weight is attained at 8-14 months' -- a growth milestone, not maturity (a table check enforces that no row carries the 8-14 pair); the dispersal ages (young males leaving at 6 months; young females independent after 8 months); the season spans (births August to January; weaning January to March); and any group size -- the account prints no group-size numeral (no SocialGroupSize row). One page-turn break: the Gabon births sentence mid-word at pp. 499-500 ('from Au-' / 'gust ...'). Species key: the single species as_printed, with its distribution, the CITES appendix 2 status as a note only, and the figures as built. The snapshot was transcribed verbatim from the page images (transcriptions/Perodicticus_pp498-500.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

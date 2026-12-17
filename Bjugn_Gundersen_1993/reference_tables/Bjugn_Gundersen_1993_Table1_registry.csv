@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bjugn, R., & Gundersen, H. J. G. (1993). Estimate of the total number of neurons and glial and endothelial cells in the rat spinal cord by means of the optical disector. Journal of Comparative Neurology, 328(3), 406–414. https://doi.org/10.1002/cne.903280307"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Bjugn
+other author(s),Gundersen
+year,1993
+Publication name,Bjugn_Gundersen_1993
+DOI (or Alt),10.1002%2Fcne.903280307
+Item name,Bjugn_Gundersen_1993_Table1
+Item encoded,10.1002%2Fcne.903280307_Table1
+DOI URL,https://doi.org/10.1002/cne.903280307
+Item full original title,Data on the Five Rat Spinal Cords Used
+"Source format (table, figure, text; legibility notes)",table; scanned exact PDF; manual transcription checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Five individual rats plus mean, SD, CV; animal weight, cord length and white/gray volume."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Same five animals and cell totals as companion tables; avoid duplicate specimen accounting.
+Flags active (skips),
+Topic,Spinal cord specimen and volume
+Taxon,Rattus norvegicus
+Main Trait(s),"Spinal-cord white/gray volume, length and animal weight"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Rat spinal cord histology
+Method,Optical disector stereology
+Measure type,g; mm; mm3; individual and summary
+Team,Bjugn and Gundersen
+Collection,General
+Data role (primary/secondary/both),primary individual plus source summary
+Source (if secondary),
+recommendation,Join by animal number to Table 2; avoid double-counting summary rows.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,five rats
+Series role,individual and summary
+"role other than data (metadata, internal check, cross-check)",

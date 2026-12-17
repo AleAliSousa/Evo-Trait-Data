@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sherwood, C. C., Raghanti, M. A., Stimpson, C. D., Bonar, C. J., de Sousa, A. A., Preuss, T. M., & Hof, P. R. (2007). Scaling of inhibitory interneurons in areas V1 and V2 of anthropoid primates as revealed by calcium-binding protein immunohistochemistry. Brain, Behavior and Evolution, 69(3), 176–195. https://doi.org/10.1159/000096986"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Sherwood
+other author(s),etal
+year,2007
+Publication name,Sherwood_etal_2007_a
+DOI (or Alt),10.1159%2F000096986
+Item name,Sherwood_etal_2007_a_Table2
+Item encoded,10.1159%2F000096986_Table2
+DOI URL,https://doi.org/10.1159/000096986
+Item full original title,Table 2. Results of stereologic estimates of cellular densities in layer II/III (genus mean cells per mm3)
+"Source format (table, figure, text; legibility notes)","table; born-digital text layer; printed across two pages (V1 block p. 184, V2 block p. 185)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate C04. 18 genera, 27 individuals; V1 and V2 layer II/III densities of total neurons and CB (ovoid, multipolar), CR and PV interneurons; brain weight. PDF added to the folder by the owner 3 Dec 2026; snapshot re-checked against it."
+Progress stage,"Built 2026-12-03 (Python parity; R run 2026-12-05, outputs byte-identical): snapshot, R reader, analysis CSV, checks, public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,frozen (refresh_snapshot <- FALSE)
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,R run 2026-12-05: CSV/TSV/checks reproduced byte-identically by the R script. CB = ovoid + multipolar holds within 1 cell/mm3 in all 36 rows.
+Flags possible,Printed Table 3 slopes for CB ovoid and CB multipolar look swapped when recomputed from these genus means (V1 multipolar r also differs); the Table 2 values themselves pass all checks.
+Flags active (skips),
+Topic,inhibitory interneurons (calcium-binding proteins)
+Taxon,"Anthropoidea (hominoids, Old World monkeys, New World monkeys)"
+Main Trait(s),"V1 & V2 layer II/III: total neuron, CB-, CR-, PV-ir interneuron density"
+Other Trait(s),brain weight
+"Material type (e.g. histological, MRI)","histological (immunohistochemistry, Nissl)"
+Method,"optical disector (fractionator sampling), StereoInvestigator"
+Measure type,cell density
+Team,Sherwood/Hof
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

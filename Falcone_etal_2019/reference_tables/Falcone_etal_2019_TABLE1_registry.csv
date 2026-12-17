@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Falcone, C., Wolf-Ochoa, M., Amina, S., Hong, T., Vakilzadeh, G., Hopkins, W. D., Hof, P. R., Sherwood, C. C., Manger, P. R., Noctor, S. C., & Martínez-Cerdeño, V. (2019). Cortical interlaminar astrocytes across the therian mammal radiation. J Comp Neurol, 527(10), 1654-1674. https://doi.org/10.1002/cne.24605"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Falcone
+other author(s),etal
+year,2019
+Publication name,Falcone_etal_2019
+DOI (or Alt),10.1002%2Fcne.24605
+Item name,Falcone_etal_2019_TABLE1
+Item encoded,10.1002%2Fcne.24605_TABLE1
+DOI URL,https://doi.org/10.1002/cne.24605
+Item full original title,TABLE 1 Pial and subpial ILA presence in mammalian species analyzed. Highlighted in red are the species where proper subpial ILA are present
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates & other mammals
+Main Trait(s),interlaminar astrocyte morphology
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,cell morphology (interlaminar astrocytes)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

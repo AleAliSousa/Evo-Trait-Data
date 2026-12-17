@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kruska, D. C. T. (1980). Domestikationsbedingte Hirngrößenänderungen bei Säugetieren. Zeitschrift für zoologische Systematik und Evolutionsforschung, 18(3), 161–195. https://doi.org/10.1111/j.1439-0469.1980.tb00738.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Tabelle 1
+1st Author,Kruska
+other author(s),
+year,1980
+Publication name,Kruska__1980
+DOI (or Alt),10.1111%2Fj.1439-0469.1980.tb00738.x
+Item name,Kruska__1980_Tabelle1
+Item encoded,10.1111%2Fj.1439-0469.1980.tb00738.x_Tabelle1
+DOI URL,https://doi.org/10.1111/j.1439-0469.1980.tb00738.x
+Item full original title,"Frischhirngewichte in g und prozentuale Abnahme durch Formolfixierung und während der histologischen Bearbeitung von Tylopoden, Schweinen und Ratten"
+"Source format (table, figure, text; legibility notes)",table; scanned journal PDF; transcribed and verified against page images
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-18 (AI assistant): snapshot-first build per _skills/build-dataset-item (one frozen snapshot per item; R script reads only the snapshot and was run and verified against the committed outputs 2026-11-18); analysis CSV, definitions and public TSV in Evo-Trait-Data main; registry fields completed 2026-11-18 via _tools/registry_apply.R"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),fresh brain mass; shrinkage (fixation/processing)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,fresh mass (g); shrinkage (%)
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI transcribed and checked against page images 2026-11-18
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

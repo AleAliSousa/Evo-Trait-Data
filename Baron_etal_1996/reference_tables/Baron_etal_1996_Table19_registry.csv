@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Baron, G., Stephan, H., & Frahm, H. D. (1996). Comparative Neurobiology in Chiroptera: Macromorphology, Brain Structures, Tables, and Atlases. Birkhäuser."
+sequence,
+DOI if different from article or doi Alt,ISBN:9783764353704
+Item number,Table 19
+1st Author,Baron
+other author(s),etal
+year,1996
+Publication name,Baron_etal_1996
+DOI (or Alt),ISBN%3A9783764353704
+Item name,Baron_etal_1996_Table19
+Item encoded,ISBN%3A9783764353704_Table19
+DOI URL,
+Item full original title,Volumes of the vestibular nuclei of the medulla oblongata
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"Structure list, species count and the table's size/index role confirmed against the book's own Table 1 key (PDF pp. 264-265) and the printed column header, 2026-08-31."
+Flags possible,"Inherits the whole-source merge gate already recorded for Tables 10/32: seven historical taxon concepts in MANUAL_REVIEW, and source rows that collapse to the same species must be averaged within the item before Tier-1 recency resolution. Resolving that gate once unblocks every Baron item, so build order need not wait on it."
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),vestibular nucleus volumes
+Other Trait(s),vestibular nucleus volumes
+"Material type (e.g. histological, MRI)",histological sections
+Method,
+Measure type,volume
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Not yet transcribed. PDF pages 98-102; N = 150 printed rows. Extend Baron_etal_1996_extract_snapshots.py, which already reads this PDF's text layer for Tables 10 and 32 with an explicit literal OCR-repair table."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nykjær, C. H., Brudek, T., Salvesen, L., & Pakkenberg, B. (2017). Changes in the cell population in brain white matter in multiple system atrophy. Movement Disorders, 32(7), 1074-1082. https://doi.org/10.1002/mds.26979"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Nykjær
+other author(s),etal
+year,2017
+Publication name,Nykjær_etal_2017
+DOI (or Alt),10.1002%2Fmds.26979
+Item name,Nykjær_etal_2017_Table2
+Item encoded,10.1002%2Fmds.26979_Table2
+DOI URL,https://doi.org/10.1002/mds.26979
+Item full original title,TABLE 2. Estimate of total cell number
+"Source format (table, figure, text; legibility notes)","table; born-digital typeset PDF; transcribed, checked against text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"New item 2026-11-11 (AI assistant). Healthy control = 'Control' (n = 11); 'MSA' (n = 10) kept as printed. Bilateral whole cerebral white matter, paraffin basis (not shrinkage corrected)."
+Progress stage,"Built 2026-11-11: snapshot, R, CSV, definitions, README; public TSV pending registration"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11 (manual transcription into frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,No table relation to check; consistent with Results-text totals
+Flags possible,"Disease paper: use Control rows only; controls overlap earlier Pakkenberg-lab studies (refs 9,16,18,19)"
+Flags active (skips),
+Topic,brain cell numbers and densities (design-based stereology)
+Taxon,Humans
+Main Trait(s),"total number of white-matter interstitial neurons, oligodendrocytes, astrocytes, microglia"
+Other Trait(s),CV; P value
+"Material type (e.g. histological, MRI)","histological (post-mortem; paraffin, modified Giemsa)"
+Method,stereology (optical disector)
+Measure type,cell count
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Filter is_healthy_control = 1
+Human visual check of snapshot,Pending human RA; AI transcribed and checked against page images 2026-11-11
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

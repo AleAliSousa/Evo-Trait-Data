@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Fox, J. H., & Wilczynski, W. (1986). Allometry of major CNS divisions: towards a reevaluation of somatic brain-body scaling. Brain Behav Evol, 28(4), 157-169. https://doi.org/10.1159/000118700"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table I
+1st Author,Fox
+other author(s),Wilczynski
+year,1986
+Publication name,Fox_Wilczynski_1986
+DOI (or Alt),10.1159%2F000118700
+Item name,Fox_Wilczynski_1986_TableI
+Item encoded,10.1159%2F000118700_TableI
+DOI URL,https://doi.org/10.1159/000118700
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Source paper and target table identified
+Flags possible,"Verify taxonomy, specimen metadata, units, and structure ontology before merge"
+Flags active (skips),
+Topic,comparative brain volumes
+Taxon,Rodents
+Main Trait(s),Body mass; whole brain; forebrain; cerebellum; brainstem
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Gross dissection and analytical weighing; formalin-fixed brains
+Measure type,mass (g); spinal cord area (mm²)
+Team,
+Collection,
+Data role (primary/secondary/both),primary and secondary
+Source (if secondary),
+recommendation,"Extract Table I only as primary data, mark measurement type as weight. Do not duplicate Stephan-derived nonrodent data. Stephan-compatible brain structure volumes"
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Lemur
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Lemur
+Item encoded,10.56021%2F9780801857898_Lemur
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Lemur (ring-tailed lemur): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 513-514)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as twelve section blocks following the account's own structure and printed positions: heading -- the order/family/genus line with the author line, and the common name; taxonomy -- the single-species paragraph; description -- the measurements paragraph; anatomy -- the glands and karyotype paragraph; ecology -- the activity paragraph, ending mid-sentence at the page turn ('... may be moderately'); plate_514 -- the p. 514 photo caption, printed between the fragments; ecology_514 -- the split sentence's completion and the diet sentence; density_home_range -- the densities and home ranges paragraph; social -- the group sizes and troop organisation paragraph; territory -- the territories and vocalizations paragraph; reproduction -- the long reproduction paragraph; status -- the closing paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 513-514. 24 statements, ALL species-level under Lemur catta and none genus-level: the account recognises a single species and attributes every figure to it (the Allenopithecus / Erythrocebus precedent). Measurements (Tattersall 1982): head-body 385-455 mm, tail 560-624 mm, weight about 2.3-3.5 kg. Densities on the joint citation string (Harcourt and Thornback 1990; Pollock 1979; Sussman 1975, 1977; Sussman and Richard 1974): most reported densities about 150-350 per sq km, and the disturbed-forest estimate of only 17.4 per sq km as a separate point row with its habitat in the qualifier -- the two never merged. Home ranges: Jolly (1966) one group of 20 at 5.7 ha (point, group size in the qualifier); Sussman 1977 and Sussman and Richard 1974, 6.0-8.8 ha; Budnitz and Dainis (1975) as TWO rows -- the closed-canopy and open-forest troops' 6 ha. and 8.1 ha. as ONE value-set row spanning both values verbatim, and the brush, scrub and open-forest troop's 23.1 ha as a point row, habitats in the qualifiers; Sauther and Sussman (1993) known size 6-35 ha (the wet-habitats-average-twice note in the qualifier). Group sizes: Jolly (1966) 12-24; Budnitz and Dainis (1975) as THREE rows -- range 5-22, the pre-birth-season average 12.8 and the post-birth-season average 17.3 each as its own point row with its season in the qualifier (the Colobus / Schaller average precedent); the average troop composition (6 adult females, 4 adult males, 4 young) is NOT a group-size figure and is not extracted. Reproduction: interbirth -- 'Most females give birth annually in the wild' (Sauther and Sussman 1993) as an InterbirthInterval_yr point row at 1 with the printed word 'annually' in value_as_printed; the Hayssen, Van Tienhoven, and Van Tienhoven (1993) set -- estrous cycle averaging 40 days (point), estrus 1 day, birth weight 50-80 grams carried as 0.05-0.08 kg; gestation a precise 136 days (Doyle 1979); litter size 1 (Van Horn and Eaton 1979, 'twins are not rare' in the qualifier); weaning -- 'Infants may suckle until they are 5 months old' (UNCITED sentence, nowak_source empty) as a WeaningAge_mo upper-bound-only row (low NA, high 5) with the printed wording in the qualifier; female first conception at an average of 19.56 months (Van Horn and Eaton 1979) under AgeAtFirstBreeding_mo (the Cercocebus form; a first-breeding statement, not a maturity age, the Dicerorhinus precedent); male sexual maturity at 2.5 years (Budnitz and Dainis 1975) under SexualMaturityAge_male_yr (the form coined in the Gorilla build). Longevity: a captive specimen still living at about 33 years (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995) as a one-sided MaxLongevity_yr (33, high NA) at SPECIES scope -- the account names a single species, unlike the Hapalemur and Cheirogaleus Jones sentences, which name no species and stand at genus scope. NOT extracted: the daily movement of 900-1,000 meters; the 15 vocalizations and the 1,000-meter howl audibility; the male group-change interval of every 3-5 years (dispersal, not reproduction); the mating months (April to June) and birth months (August to October); the second-month solid-food and two-week clinging milestones; and the population estimate of 10,000-100,000 individuals. Species key: the single species as_printed, with its distribution, figures and status notes. The snapshot was transcribed verbatim from the page images (transcriptions/Lemur_pp513-514.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

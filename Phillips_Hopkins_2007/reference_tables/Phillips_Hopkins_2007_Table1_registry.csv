@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Phillips, K. A., & Hopkins, W. D. (2007). Exploring the relationship between cerebellar asymmetry and handedness in chimpanzees (Pan troglodytes) and capuchins (Cebus apella). Neuropsychologia, 45(10), 2333–2339. https://doi.org/10.1016/j.neuropsychologia.2007.02.010"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Phillips
+other author(s),Hopkins
+year,2007
+Publication name,Phillips_Hopkins_2007
+DOI (or Alt),10.1016%2Fj.neuropsychologia.2007.02.010
+Item name,Phillips_Hopkins_2007_Table1
+Item encoded,10.1016%2Fj.neuropsychologia.2007.02.010_Table1
+DOI URL,https://doi.org/10.1016/j.neuropsychologia.2007.02.010
+Item full original title,"Mean handedness indices (MHI), classification into dextral group, cerebellar volume, and anterior and posterior cerebellar asymmetry quotients (AQ) for chimpanzees and capuchins."
+"Source format (table, figure, text; legibility notes)",table; open PMC structured HTML; direct transcription
+"Source filetype (pdf, xlsx, csv…)",html
+N.B.,"27 individual TUBE-task MHI values (16 chimpanzees, 11 capuchins), plus same-subject cerebellar measures. No extraction PDF needed; compare subjects across related publications before pooling."
+Progress stage,"Built: Table 1 HTML snapshot, R, CSV, TSV, definitions; 2026-11-23"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Source group and individual identity preserved; Cebus apella synonym mapping recorded in key
+Flags possible,Potential overlap with other Hopkins or Phillips handedness cohorts; no subject-level cross-paper merge yet
+Flags active (skips),
+Topic,Primate manual laterality and cerebellar asymmetry
+Taxon,Pan troglodytes; Cebus apella (key: Sapajus apella)
+Main Trait(s),Individual TUBE-task mean handedness index (MHI)
+Other Trait(s),Whole cerebellar volume; anterior and posterior cerebellar AQ
+"Material type (e.g. histological, MRI)",Captive primate behavior and MRI
+Method,Coordinated bimanual TUBE task; MRI volumetry
+Measure type,MHI (−1 to 1); cerebellar volume (cc); asymmetry quotient
+Team,Phillips and Hopkins
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Second accessible Püschel primary source; compare compiled species-level MHI separately
+Human visual check of snapshot,Pending human RA; AI checked PMC HTML Table 1 on 2026-11-23
+Data series,chimpanzees; capuchins
+Series role,two primary species series
+"role other than data (metadata, internal check, cross-check)",

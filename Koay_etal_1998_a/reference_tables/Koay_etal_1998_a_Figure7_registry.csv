@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Koay, G., Heffner, R. S., & Heffner, H. E. (1998). Hearing in a megachiropteran fruit bat (Rousettus aegyptiacus). J Comp Psychol, 112(4), 371-382. https://doi.org/10.1037/0735-7036.112.4.371"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,Figure 7
+1st Author,Koay
+other author(s),etal
+year,1998
+Publication name,Koay_etal_1998_a
+DOI (or Alt),10.1037%2F0735-7036.112.4.371
+Item name,Koay_etal_1998_a_Figure7
+Item encoded,10.1037%2F0735-7036.112.4.371_Figure7
+DOI URL,https://doi.org/10.1037/0735-7036.112.4.371
+Item full original title,Figure 7. Relation between the highest and lowest frequencies audible at 60 dB for 58 species of mammals
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"For species in Koay et al 1998, values were taken from primary sources used by Koay and cited under ""Koay et al 1998"". If the original primary value was not found, extracted value from Koay et al 1998 fig. 6 & 7 was used instead. Fig. 7 key to species = Fig. 6 caption. Digitised by the Bath team in the same extract sheet as Fig. 6 (separate block); beluga appears in Fig. 7 only. Subterranean and marine species excluded from the regression lines."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),"Koay_etal_1998_Figure7_snapshot.csv (constructed: own digitisation, see extract_snapshot.py)"
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,digitised values; per-point references via Fig. 6 caption
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Mammalia (58 spp)
+Main Trait(s),high-frequency hearing limit (60 dB SPL); low-frequency hearing limit (60 dB SPL)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,figure digitisation
+Measure type,kHz
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Audiogram references in Fig. 6 caption
+recommendation,Use primary-source values first; figure value only as fallback.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

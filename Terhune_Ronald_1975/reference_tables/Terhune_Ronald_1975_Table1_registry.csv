@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Terhune, J. M., & Ronald, K. (1975). Underwater hearing sensitivity of two ringed seals (Pusa hispida). Canadian Journal of Zoology, 53(3), 227-231. https://doi.org/10.1139/z75-028"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Terhune
+other author(s),Ronald
+year,1975
+Publication name,Terhune_Ronald_1975
+DOI (or Alt),10.1139%2Fz75-028
+Item name,Terhune_Ronald_1975_Table1
+Item encoded,10.1139%2Fz75-028_Table1
+DOI URL,https://doi.org/10.1139/z75-028
+Item full original title,"Ringed seal (Pusa hispida) underwater hearing sensitivity, two subjects"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Registry row added 2026-09-27. Species flag: distinct species from the companion Terhune_Ronald_1972 folder (harp seal) despite similar folder naming -- confirmed via title/abstract. Built same day; TSV upload pending (connector timeout, retry later)."
+Progress stage,BUILT (TSV upload pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

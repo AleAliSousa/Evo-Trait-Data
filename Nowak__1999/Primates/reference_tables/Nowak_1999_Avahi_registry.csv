@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Avahi
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Avahi
+Item encoded,10.56021%2F9780801857898_Avahi
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,"Avahi (avahi, or woolly lemur): genus account"
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 525-526)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as eight section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy -- the single-species paragraph (a single species, A. laniger, with two subspecies, recognised following Groves 1989 and in Wilson and Reeder 1993, Harcourt and Thornback 1990, Mittermeier et al. 1992, Petter and Petter-Rousseaux 1979, and Tattersall 1982; Mittermeier et al. 1994 recognised the two taxa as separate species on the karyological analysis of Rumpler et al. 1990; an isolated population probably referable to occidentalis reported by Rakotoarison, Mutschler, and Thalmann 1993); description_525 -- the measurements sentence's first fragment; plate_526 -- the p. 526 photo caption, printed between the fragments; description_526 -- the sentence's continuation and the fur and head paragraph; ecology -- the rainforest paragraph (habitat, behaviour and diet); reproduction -- the final data paragraph with the densities, home ranges, social structure, gestation and litter; status -- the closing paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 525-526 (it begins about halfway down p. 525, after the end of the INDRI account; the following genus is PROPITHECUS). 9 statements: 8 genus-level and 1 species-level. Genus-level: head-body 300-450 mm (p. 525, uncited); tail about 325-400 mm and weight about 600-1,200 grams carried as 0.6-1.2 kg (p. 526, uncited; the measurements sentence breaks across the page turn with the photo caption between its fragments, the printed 'about' standing on both p. 526 rows); population density 72-100 per sq km and home range sizes of up to 4 ha under HomeRange_ha one-sided (low NA, high 4), both Harcourt and Thornback 1990; group size one-sided (low NA, high 5) on 'Groups consist of up to five individuals', UNCITED -- the sentence's citations (Klopfer and Boskoff 1979; Pollock 1979) attach to the composition suggestion following the figure, and the monogamy conclusion of the same paragraph (Harcourt 1991) stands in the qualifier as context, not a row; gestation four to five months under GestationLen_mo (the spelled-out words standing in value_as_printed) and litter size 1 on 'there is normally a single young per birth' (the Allenopithecus precedent), both from the one uncited sentence -- the Hayssen, Van Tienhoven, and Van Tienhoven 1993 citation in the next sentence attaches to the birth season, not to them. Species-level: A. laniger home ranges of 1-2 ha under HomeRange_ha (Ganzhorn, Abraham, and Razanahoera-Rakotomalala 1985), printed for 10 groups of the subspecies A. l. laniger and carried at species scope under laniger with the subspecies attribution verbatim in the qualifier. NOT extracted: the wild population counts of the status paragraph (more than 100,000 for A. l. laniger; 10,000-100,000 for A. l. occidentalis, Mittermeier et al. 1994 -- census estimates, with a table check enforcing that no such bound stands in the table); the birth season (August-November, a season); the Ganzhorn study size (10 groups -- the sample, not a group size); the comparative occidentalis range statement (no figure printed, so occidentalis has NO row and stands in the species key as a note only); the Ganzhorn birth report; and the status classifications (endangered by the USDI; CITES appendix 1; occidentalis vulnerable under the IUCN). Species key: laniger as the account's species, carrying the one species-level figure; occidentalis recorded as a subspecies in the account's main arrangement and a separate species per Mittermeier et al. (1994) and the IUCN, note only. The snapshot was transcribed verbatim from the page images (transcriptions/Avahi_pp525-526.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

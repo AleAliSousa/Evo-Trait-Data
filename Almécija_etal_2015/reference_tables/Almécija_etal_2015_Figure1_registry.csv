@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Almécija, S., Smaers, J. B., & Jungers, W. L. (2015). The evolution of human and ape hand proportions. Nature Communications, 6, 7717. https://doi.org/10.1038/ncomms8717"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 1
+1st Author,Almécija
+other author(s),etal
+year,2015
+Publication name,Almécija_etal_2015
+DOI (or Alt),10.1038%2Fncomms8717
+Item name,Almécija_etal_2015_Figure1
+Item encoded,10.1038%2Fncomms8717_Figure1
+DOI URL,https://doi.org/10.1038/ncomms8717
+Item full original title,Intrinsic hand proportions of humans and other anthropoid primates
+"Source format (table, figure, text; legibility notes)","figure; publisher PDF, article p. 2 (Fig. 1b); fossil values digitised from the 600-dpi page render; extant boxplots not digitised"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate J02. Owner decision 2026-12-09: digitise the fossil hand proportions from the figures (Supplementary Tables 1-8 hold no species-level proportions). 5 analysis rows: 3 primary (Pr. heseloni mean of KNM-KPS 1, KNM-KPS 3, KNM-RU 2036; Ho. neanderthalensis Kebara 2; fossil Ho. sapiens Qafzeh 9) and 2 secondary (Ar. ramidus ex Lovejoy et al. 2009; Au. sediba ex Kivell et al. 2011). Reading precision about +/- 0.0015. Pierolapithecus is not plotted anywhere in the paper and is not built."
+Progress stage,"Built 2026-12-09 (Buddy): constructed snapshot from located pixels, R reader run on the VM, in-reader cross-check vs the Supplementary Figure 1 item passes (max |difference| 0.0053, tolerance 0.01)"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,frozen; digitised
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"MH2 and Qafzeh 9 ticks are 12 px (0.004) apart; assigned by label-arrow geometry, documented in the item README. Hispanopithecus has no IHP value (no thumb elements preserved); its proportions are in the Supplementary Figure 1 item."
+Flags possible,"Pr. heseloni value is a three-specimen mean with one element (KNM-RU 2036 pollical metacarpal) taken from the literature (Napier & Davis 1959; Walker & Pickford 1983), flagged in the row provenance."
+Flags active (skips),
+Topic,hand proportions
+Taxon,"Ardipithecus ramidus; Proconsul heseloni; Homo neanderthalensis; Australopithecus sediba; Homo sapiens (fossil, Qafzeh 9)"
+Main Trait(s),relative thumb length (intrinsic hand proportions): pollical ray length / fourth ray length excluding the distal fourth phalanx
+Other Trait(s),
+"Material type (e.g. histological, MRI)",osteological (manual ray long bones)
+Method,figure digitisation (axis-calibrated pixel reading of marker centres)
+Measure type,length ratio
+Team,Almécija; Smaers; Jungers
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Lovejoy et al. (2009); Kivell et al. (2011)
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

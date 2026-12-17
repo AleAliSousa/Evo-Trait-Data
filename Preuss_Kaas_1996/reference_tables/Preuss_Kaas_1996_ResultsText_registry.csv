@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Preuss, T. M., & Kaas, J. H. (1996). Cytochrome oxidase ‘blobs’ and other characteristics of primary visual cortex in a lemuroid primate, Cheirogaleus medius. Brain, Behavior and Evolution, 47(2), 103-112. https://doi.org/10.1159/000113231"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Preuss
+other author(s),Kaas
+year,1996
+Publication name,Preuss_Kaas_1996
+DOI (or Alt),10.1159%2F000113231
+Item name,Preuss_Kaas_1996_ResultsText
+Item encoded,10.1159%2F000113231_ResultsText
+DOI URL,https://doi.org/10.1159/000113231
+Item full original title,
+"Source format (table, figure, text; legibility notes)",constructed snapshot from Results text
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"One adult female, approximately 20 years old, left hemisphere; not a species mean."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Single-specimen scope, cataracts/blindness, hemisphere, and cortical-mantle denominator recorded."
+Flags possible,Immersion-fixed postmortem brain; single aged individual.
+Flags active (skips),
+Topic,V1 surface area; cortical modules
+Taxon,Cheirogaleus medius
+Main Trait(s),V1 area 66 mm²; approximately 12% cortical mantle
+Other Trait(s),"median CO-blob width, length, and spacing"
+"Material type (e.g. histological, MRI)",histological; flattened and transverse sections
+Method,"immersion fixation; cytochrome oxidase, myelin, AChE, and Nissl architectonics"
+Measure type,surface area mm2; percent; linear dimensions mm
+Team,Kaas
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jacobs, B., Driscoll, L., & Schall, M. (1997). Life-span dendritic and spine changes in areas 10 and 18 of human cortex: a quantitative Golgi study. The Journal of Comparative Neurology, 386(4), 661-680. https://doi.org/10.1002/(SICI)1096-9861(19971006)386:4<661::AID-CNE11>3.0.CO;2-N"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Jacobs
+other author(s),etal
+year,1997
+Publication name,Jacobs_etal_1997
+DOI (or Alt),10.1002%2F(SICI)1096-9861(19971006)386%3A4%3C661%3A%3AAID-CNE11%3E3.0.CO;2-N
+Item name,Jacobs_etal_1997_Table1
+Item encoded,10.1002%2F(SICI)1096-9861(19971006)386%3A4%3C661%3A%3AAID-CNE11%3E3.0.CO;2-N_Table1
+DOI URL,https://doi.org/10.1002/(SICI)1096-9861(19971006)386:4<661::AID-CNE11>3.0.CO;2-N
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table/figure
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Registry row added 2026-09-26; snapshot/CSV/R/README/definitions and public TSV were already built and uploaded prior to this row's addition.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Baldwin, M. K. L., Cooke, D. F., & Krubitzer, L. (2017). Intracortical microstimulation maps of motor, somatosensory, and posterior parietal cortex in tree shrews (Tupaia belangeri) reveal complex movement representations. Cerebral Cortex, 27(2), 1439–1456. https://doi.org/10.1093/cercor/bhv329"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 7
+1st Author,Baldwin
+other author(s),etal
+year,2017
+Publication name,Baldwin_etal_2017
+DOI (or Alt),10.1093%2Fcercor%2Fbhv329
+Item name,Baldwin_etal_2017_Figure7
+Item encoded,10.1093%2Fcercor%2Fbhv329_Figure7
+DOI URL,https://doi.org/10.1093/cercor/bhv329
+Item full original title,"Figure 7. Short-train (ST, 50 ms) and long-train (LT, 500 ms) intracortical microstimulation (ICMS) maps of Case 14–89."
+"Source format (table, figure, text; legibility notes)","figure; raster (embedded JPEG, ~175 ppi, PDF p.8); colour-coded Voronoi tiles with white dots / grey X; ratio-class colour tiles; hybrid trace (template detection + manual additions)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate I01. Case 14–89: 86 sites × panels B (50 ms), C (500 ms), D (50:500), E (500:800) = 344 rows. Dots 40 / 58 match Table 2/3; 86 sites vs 84 tested (2 extra Xs, one a probable X under a line). Table 3 complexity 26/12/18/4 all match. Fig 7 inset legend swaps Elbow/Wrist vs Fig 6B. 43 sites hand-added."
+Progress stage,"Built 2026-12-03 (Python parity; R run 2026-12-05, outputs byte-identical): constructed snapshot, R reader, replot, analysis CSV, public TSV, definitions, calibration, digitisation check, legend colours, internal checks, README."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC6075024/pdf/bhv329.pdf
+Flags pre-addressed,"R run 2026-12-05: CSV/TSV/replot reproduced byte-identically by the R scripts. Figure counts reported against Table 2/3, never balanced; unclear colours/markers flagged, not guessed; thresholds as legend-class intervals only."
+Flags possible,Inset legend Elbow/Wrist swap; 86 vs 84 sites; 5 ST-X sites with numeric 7D ratios
+Flags active (skips),
+Topic,motor cortex map (ICMS)
+Taxon,Tupaia belangeri
+Main Trait(s),ICMS-evoked movement category per penetration site (50 and 500 ms trains); 50:500 and 500:800 current-threshold ratio classes
+Other Trait(s),
+"Material type (e.g. histological, MRI)",electrophysiological (ICMS)
+Method,"intracortical microstimulation, figure digitisation"
+Measure type,"site coordinates (mm, px); movement category (legend colour class); ratio class"
+Team,Krubitzer
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Digitised from figure; categories are legend colour classes; human visual check first on unclear rows and manual additions.
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

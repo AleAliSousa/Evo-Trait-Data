@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kaskan, P. M., Franco, E. C., Yamada, E. S., Silveira, L. C., Darlington, R. B., & Finlay, B. L. (2005). Peripheral variability and central constancy in mammalian visual system evolution. Proc Biol Sci, 272(1558), 91-100. https://doi.org/10.1098/rspb.2004.2925"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 3
+1st Author,Kaskan
+other author(s),etal
+year,2005
+Publication name,Kaskan_etal_2005
+DOI (or Alt),10.1098%2Frspb.2004.2925
+Item name,Kaskan_etal_2005_Figure3
+Item encoded,10.1098%2Frspb.2004.2925_Figure3
+DOI URL,https://doi.org/10.1098/rspb.2004.2925
+Item full original title,Figure 3. Visual cortical scaling in nocturnal and diurnal species.
+"Source format (table, figure, text; legibility notes)",digitised scatter plot (pixel-estimated coordinates; constructed capture snapshot)
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Frozen snapshot and build script added 2026-10-31; the analysis CSV is unchanged and the script reproduces it byte-for-byte. DIGITISED, NOT PRINTED: +-0.05-0.1 log10-unit uncertainty and an incomplete capture. Two findings from the new checks correct the earlier README: panel b resolves only 6 of 8 diurnal points (the earlier '8/8 in both panels' claim, which was the stated basis for confidence in the method, does not hold), and the Saimiri sciureus panel-a identification fails the cross-panel x check at 0.20 log units against a 0.10 tolerance - treat it as unresolved, not merely uncertain. Nothing was repaired in the data."
+Progress stage,"built (digitised, low confidence); human visual check pending"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,visual cortical scaling; nocturnal/diurnal
+Taxon,Mammals (30 species plotted per panel; 23 markers resolved per panel)
+Main Trait(s),log V1 area and log total visual cortex area against log total neocortex
+Other Trait(s),activity pattern group (nocturnal/diurnal/Monotremata)
+"Material type (e.g. histological, MRI)","compiled published cortical areas, read off a published plot"
+Method,pixel digitisation of a published scatter plot against a calibrated axis grid
+Measure type,log10(mm2) coordinates
+Team,Finlay/Darlington
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Per-species areas compiled in Kaskan_etal_2005_TableS1; these are plot coordinates, not those values"
+recommendation,"Roadmap only - never use at printed precision and never merge. unidentified_NN is a capture index, not a species identity."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

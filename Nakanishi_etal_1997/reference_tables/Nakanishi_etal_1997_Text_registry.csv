@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nakanishi, O., Ishikawa, T., Imamura, Y., & Hirakawa, T. (1997). Inhibition of cerebral metabolic and circulatory responses to nitrous oxide by 6-hydroxydopamine in dogs. Canadian Journal of Anaesthesia, 44(9), 1008-1013. https://doi.org/10.1007/BF03011974"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,Nakanishi
+other author(s),etal
+year,1997
+Publication name,Nakanishi_etal_1997
+DOI (or Alt),10.1007%2FBF03011974
+Item name,Nakanishi_etal_1997_Text
+Item encoded,10.1007%2FBF03011974_Text
+DOI URL,https://doi.org/10.1007/BF03011974
+Item full original title,"Text: values printed in running text (Abstract p. 1008, Results p. 1010, Discussion p. 1012)"
+"Source format (table, figure, text; legibility notes)",Constructed snapshot of values printed in running text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, R build, analysis CSV, public TSV, definitions, errata, species-key proposal."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Transcribed blind from page images; TABLE II re-read at 500 dpi.
+Flags possible,"Errata: Nakanishi_etal_1997-E002, Nakanishi_etal_1997-E003, Nakanishi_etal_1997-E001 (TABLE II dispersions)"
+Flags active (skips),
+Topic,brain energetics; cerebral metabolic rate; cerebral blood flow; nitrous oxide; 6-OHDA
+Taxon,Canis lupus familiaris
+Main Trait(s),CMRO2; CBF
+Other Trait(s),
+"Material type (e.g. histological, MRI)","in vivo physiology (halothane-anesthetized dogs, N2O addition/withdrawal, sham vs 6-OHDA)"
+Method,electromagnetic flow-meter on sagittal-sinus outflow + arterial-sagittal sinus O2 content difference
+Measure type,CMRO2.ml_100g_min; CBF.ml_100g_min
+Team,Nakanishi
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),one cited row (ref. 3): reference_tables/Nakanishi_etal_1997_data_from_text_references.csv
+recommendation,Primary source for auditing Kaufman/Karbowski dog CMRO2; merge the arm explicitly (control vs N2O).
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) transcribed and checked 2026-11-02.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

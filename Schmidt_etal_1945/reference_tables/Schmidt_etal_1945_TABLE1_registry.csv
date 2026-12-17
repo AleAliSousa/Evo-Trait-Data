@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Schmidt, C. F., Kety, S. S., & Pennes, H. H. (1945). The gaseous metabolism of the brain of the monkey. American Journal of Physiology, 143(1), 33-52. https://doi.org/10.1152/ajplegacy.1945.143.1.33"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Schmidt
+other author(s),etal
+year,1945
+Publication name,Schmidt_etal_1945
+DOI (or Alt),10.1152%2Fajplegacy.1945.143.1.33
+Item name,Schmidt_etal_1945_TABLE1
+Item encoded,10.1152%2Fajplegacy.1945.143.1.33_TABLE1
+DOI URL,https://doi.org/10.1152/ajplegacy.1945.143.1.33
+Item full original title,TABLE 1
+"Source format (table, figure, text; legibility notes)","Printed table in a scanned journal; OCR text layer, unusable for tables (TABLE 4 is printed sideways); values read from 300/500-dpi renders"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, R build, analysis CSV (116 rows), public TSV, definitions, errata, species-key proposal. Table checks 36 pass / 5 mismatch / 0 not evaluable."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Transcribed blind from page images (OCR text layer not used for values); every row re-read against fresh crops after the arithmetic checks.
+Flags possible,"Publication slips/ambiguities filed as errata Schmidt_etal_1945-E001, Schmidt_etal_1945-E002, Schmidt_etal_1945-E003, Schmidt_etal_1945-E004, Schmidt_etal_1945-E005; printed values kept."
+Flags active (skips),
+Topic,brain energetics; cerebral metabolic rate; cerebral blood flow
+Taxon,Macaca mulatta + Ateles (3 expts)
+Main Trait(s),CMRO2; CBF
+Other Trait(s),"arterial gases, blood pressure, brain weight, RQ (as printed)"
+"Material type (e.g. histological, MRI)",in vivo physiology (nembutal-anesthetized monkeys)
+Method,bubble flow meter (carotid inflow) + internal-jugular A-V O2 difference
+Measure type,CMRO2.ml_100g_min; CBF.ml_100g_min
+Team,Schmidt
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Primary source for auditing the Kaufman/Karbowski/Mink compilations; merge the arm explicitly (see README), never the cited rows."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) transcribed and checked 2026-11-02 (row-across re-read against page crops; table checks).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Olivares, R., Montiel, J., & Aboitiz, F. (2001). Species differences and similarities in the fine structure of the mammalian corpus callosum. Brain, Behavior and Evolution, 57(2), 98–105. https://doi.org/10.1159/000047229"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Olivares
+other author(s),etal
+year,2001
+Publication name,Olivares_etal_2001
+DOI (or Alt),10.1159%2F000047229
+Item name,Olivares_etal_2001_Table1
+Item encoded,10.1159%2F000047229_Table1
+DOI URL,https://doi.org/10.1159/000047229
+Item full original title,Table 1. Fiber composition of the callosal splenium in different species
+"Source format (table, figure, text; legibility notes)","table; publisher PDF (Karger), printed p. 100; transcribed from the rendered page image (300 dpi)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate O01. Whole table snapshotted and built (owner rule 2026-12-09: no partial tables): 12 analysis rows (6 species x mean and SD), all primary. The table names species by genus only; species and strains come from Materials and Methods (printed p. 99). The sheet proposed a single item 'Olivares_etal_2001_callosalfibres'; the build follows the per-table precedent (West 1990, Beecher 1974) with one item per table -- see the folder README. This study's fiber-number and diameter results are not tabled (Figures 3-5 only) and were not digitised."
+Progress stage,"Built 2026-12-09 (Buddy): manual snapshot from page images, R reader run on the VM, in-reader table checks pass (12 rows, all primary); public TSV withheld pending this registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Species named by genus only in the table; binomials and strains taken from the paper's own Materials and Methods and recorded per row, with the Methods misprint 'Oryctolagus cuniculi' [sic] documented rather than propagated."
+Flags possible,"The table footnote's t statistic (Canis vs Rattus, t = 5.389, n = 6, p < 0.05) does not reproduce from the printed means and SDs (recomputed about 7.6); the test was presumably run on unrounded or per-point data. The footnote is carried in the snapshot only."
+Flags active (skips),
+Topic,corpus callosum (white matter)
+Taxon,Rattus norvegicus; Oryctolagus cuniculus; Felis catus; Canis familiaris; Equus caballus; Bos taurus
+Main Trait(s),"percentage of unmyelinated fibers in the callosal splenium (mean and SD, %), electron microscopy"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",brain tissue (perfused with 4% glutaraldehyde; cow and horse brains extracted and fixed after sacrifice; splenium sampled for electron microscopy)
+Method,"transmission electron microscopy (counting frame 19 x 16 cm at 33,000x; three equidistant splenial points S1-S3 averaged; internal axon diameters, myelin sheath excluded)"
+Measure type,percentage of unmyelinated fibers (mean and standard deviation over 6 animals per species)
+Team,Aboitiz
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

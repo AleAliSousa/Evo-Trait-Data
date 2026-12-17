@@ -1,0 +1,45 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Chang, L., Fang, Q., Zhang, S., Poo, M.-M., & Gong, N. (2015). Mirror-induced self-directed behaviors in rhesus monkeys after visual-somatosensory training. Current Biology, 25(2), 212–217. https://doi.org/10.1016/j.cub.2014.11.016"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure4
+1st Author,Chang
+other author(s),etal
+year,2015
+Publication name,Chang_etal_2015
+DOI (or Alt),10.1016%2Fj.cub.2014.11.016
+Item name,Chang_etal_2015_Figure4
+Item encoded,10.1016%2Fj.cub.2014.11.016_Figure4
+DOI URL,https://doi.org/10.1016/j.cub.2014.11.016
+Item full original title,Constructed endpoints from Figure4
+"Source format (table, figure, text; legibility notes)",Constructed exact endpoint snapshot
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Exact group summaries in Results; ± retained without assigning SD/SEM. One hour/day for five days. M1–M3 tested about one year after training; M4–M7 within days. Genital-related behaviour alone is explicitly not a reliable mark-test indicator. Same trained subjects as Figure2.
+Exact reported endpoints; full response curves not digitized."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),subjects.N; events_in_5_days_mean
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Visual-somatosensory training followed by mirror tests
+Measure type,"Behavioural observation (retain endpoint, individual and condition)"
+Team,Chang_etal_2015
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

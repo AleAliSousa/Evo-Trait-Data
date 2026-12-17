@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sarabdjitsingh, R. A., Loi, M., Joëls, M., Dijkhuizen, R. M., & van der Toorn, A. (2017). Early life stress-induced alterations in rat brain structures measured with high resolution MRI. PLOS ONE, 12(9), e0185061. https://doi.org/10.1371/journal.pone.0185061"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Sarabdjitsingh
+other author(s),etal
+year,2017
+Publication name,Sarabdjitsingh_etal_2017
+DOI (or Alt),10.1371%2Fjournal.pone.0185061
+Item name,Sarabdjitsingh_etal_2017_Table1
+Item encoded,10.1371%2Fjournal.pone.0185061_Table1
+DOI URL,https://doi.org/10.1371/journal.pone.0185061
+Item full original title,"Table 1. Volumes of the different ROIs based on high-resolution anatomical MRI. N = 10 rats per group. Data represents mean ± SEM in μl and was analyzed using 2-way ANOVA with MD and mifepristone treatment as main factors. Statistical significance based on p-values for the main effect is presented in the last three columns: * p < 0.05, ** p < 0.01, ns = not significant."
+"Source format (table, figure, text; legibility notes)",table; printed-layout transcription checked against source PDF
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Maternal deprivation for 24 h at P3. Four experimental arms retained; primary deprivation contrast is MD vs noMD within vehicle. PFC overlaps its OFC, mPFC and insular subdivisions; never sum or fit parent and children together. Table n=10 per group retained as nominal; model degrees of freedom vary. 1 μl = 1 mm3."
+Progress stage,Snapshot and CSV built; main-registry registration and human RA signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-20
+Snashot locked,yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0185061
+Flags pre-addressed,All source arms and printed markers retained; primary and sensitivity contrasts separated downstream
+Flags possible,Published group summaries only; covariance and animal/litter IDs unavailable
+Flags active (skips),
+Topic,Early-life deprivation and regional brain anatomy
+Taxon,Rattus norvegicus
+Main Trait(s),Brain region volume
+Other Trait(s),Source-normalized anatomy; areas where explicitly defined
+"Material type (e.g. histological, MRI)",MRI
+Method,Regional MRI volumetry; source-layout table transcription
+Measure type,group means and SEM
+Team,Sarabdjitsingh_etal_2017
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Analyze experimental groups separately; no species-mean pooling
+Human visual check of snapshot,Pending human RA; AI PDF and script checks completed 2026-11-20
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

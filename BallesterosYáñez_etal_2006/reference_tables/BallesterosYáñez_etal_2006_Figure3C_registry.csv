@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ballesteros-Yáñez, I., Benavides-Piccione, R., Elston, G. N., Yuste, R., & DeFelipe, J. (2006). Density and morphology of dendritic spines in mouse neocortex. Neuroscience, 138(2), 403-409. https://doi.org/10.1016/j.neuroscience.2005.11.038"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 3C
+1st Author,BallesterosYáñez
+other author(s),etal
+year,2006
+Publication name,BallesterosYáñez_etal_2006
+DOI (or Alt),10.1016%2Fj.neuroscience.2005.11.038
+Item name,BallesterosYáñez_etal_2006_Figure3C
+Item encoded,10.1016%2Fj.neuroscience.2005.11.038_Figure3C
+DOI URL,https://doi.org/10.1016/j.neuroscience.2005.11.038
+Item full original title,
+"Source format (table, figure, text; legibility notes)","the text is written on the figure so no image analysis required, just take the numbers for the regions"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

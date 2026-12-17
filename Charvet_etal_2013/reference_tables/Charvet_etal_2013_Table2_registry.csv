@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Charvet, C. J., Cahalane, D. J., & Finlay, B. L. (2013). Systematic, cross-cortex variation in neuron numbers in rodents and primates. Cerebral Cortex. Advance online publication. https://doi.org/10.1093/cercor/bht214"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Charvet
+other author(s),etal
+year,2013
+Publication name,Charvet_etal_2013
+DOI (or Alt),10.1093%2Fcercor%2Fbht214
+Item name,Charvet_etal_2013_Table2
+Item encoded,10.1093%2Fcercor%2Fbht214_Table2
+DOI URL,https://doi.org/10.1093/cercor/bht214
+Item full original title,Total unilateral isocortical neuron numbers estimated in layers II–VI in 3 rodent and 3 primate species
+"Source format (table, figure, text; legibility notes)",table; selectable PDF; transcribed from published layer-count table and rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Six species; unilateral total, layers II–IV and layers V–VI neuron estimates. Source units are millions of neurons; analysis converts to neuron counts. This table supplies this paper's Figure 8 count values. Article appeared online 2013 and in the 2015 journal issue."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Source species order and common labels retained; three layers sum to total within printed precision.
+Flags possible,Isocortex and isotropic-fractionator cerebral cortex have different anatomical boundaries; verify volumes separately before remaking Figure 8.
+Flags active (skips),
+Topic,Isocortical neuron number
+Taxon,Three primates and three rodents
+Main Trait(s),Total unilateral isocortical neuron count; supragranular and infragranular counts
+Other Trait(s),Hemisphere scope and cortical layer grouping
+"Material type (e.g. histological, MRI)",Nissl-stained brain sections
+Method,Optical disector stereology with 3D curvature correction
+Measure type,Unilateral estimated neuron counts
+Team,Charvet et al.
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Primary source for this paper's Figure 8 neuron counts; obtain isocortex volume values separately.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

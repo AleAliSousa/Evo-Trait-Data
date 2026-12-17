@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Graham, K. L. (2011). Coevolutionary relationship between striatum size and social play in nonhuman primates. Am J Primatol, 73(4), 314-322. https://doi.org/10.1002/ajp.20898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE I
+1st Author,Graham
+other author(s),
+year,2011
+Publication name,Graham__2011
+DOI (or Alt),10.1002%2Fajp.20898
+Item name,Graham__2011_TABLEI
+Item encoded,10.1002%2Fajp.20898_TABLEI
+DOI URL,https://doi.org/10.1002/ajp.20898
+Item full original title,"TABLE I. Percentages of Social and Nonsocial Play, Adult Body and Brain Weights and Striatum Volumes in Nonhuman Primates"
+"Source format (table, figure, text; legibility notes)",table; extracted from the PDF text layer into a frozen snapshot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Per-row literature citations are extracted as data to reference_tables/Graham__2011_TABLEI_references.csv (37 printed keys). 'Lewis, 1997' is cited in the table but absent from the paper's reference list - recorded, not corrected."
+Progress stage,"BUILT; WIRED LOCALLY (extract script, snapshot, R, CSV, TSV, definitions, references, README; 2 labels in __merging_supplementary); validation 8/8 2026-10-28; hosted app not published in this batch"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Graham__2011_TABLEI_snapshot.csv (built by Graham__2011_extract_snapshot.R from the PDF text layer)
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Brain and body size are Barton [1999] and striatum volume is Stephan et al. [1981] - republished, so only the two play-percentage columns are wired into a merge; printed en dash kept as NA."
+Flags possible,"Play percentages are means Graham derived across studies that differ in age classes, denominators and captive/wild setting; two rows are genus-level (Papio spp., Pithecia spp.)."
+Flags active (skips),
+Topic,social play and striatum size
+Taxon,Primates
+Main Trait(s),percentage of activity budget in social play and in nonsocial play
+Other Trait(s),"adult brain size (g), adult body size (g), striatum volume (mm3) - all republished"
+"Material type (e.g. histological, MRI)",published compilation of behavioural observations
+Method,compilation of per-species play percentages from 37 captive and wild studies; independent contrasts analysis in the paper
+Measure type,percentage of activity budget
+Team,Graham (Lewis)
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),play % derived from the studies listed per row; brain and body size Barton [1999]; striatum Stephan et al. [1981]
+recommendation,"Use the two play-percentage columns only; take brain, body and striatum from the volume/mass merges, which are authoritative for them."
+Human visual check of snapshot,Pending human RA; AI compared the table against a 200-dpi render of p.317 on 2026-10-28
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

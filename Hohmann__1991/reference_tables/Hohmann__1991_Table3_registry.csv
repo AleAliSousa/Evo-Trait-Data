@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hohmann, G. (1991). Comparative analyses of age-and sex-specific patterns of vocal behaviour in four species of old world monkeys. Folia Primatologica, 56(3), 133-156. https://doi.org/10.1159/000156538"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Hohmann
+other author(s),
+year,1991
+Publication name,Hohmann__1991
+DOI (or Alt),10.1159%2F000156538
+Item name,Hohmann__1991_Table3
+Item encoded,10.1159%2F000156538_Table3
+DOI URL,https://doi.org/10.1159/000156538
+Item full original title,Table 3. Size
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"232 analysis rows; species × call × age-sex. Scanned table visually inspected. Preserve original species labels and age-sex codes; normalized rates, percentages and diversity indices are distinct measures. Several tables describe the same observations."
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),repertoire membership by age/sex
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Source transcription / structured extraction; see README
+Measure type,species × call × age-sex
+Team,Hohmann__1991
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Pending owner/RA visual check; machine source inspection 2026-10-21
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

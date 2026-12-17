@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Lyamin, O. I., Manger, P. R., Ridgway, S. H., Mukhametov, L. M., & Siegel, J. M. (2008). Cetacean sleep: an unusual form of mammalian sleep. Neurosci Biobehav Rev, 32(8), 1451-1484. https://doi.org/10.1016/j.neubiorev.2008.05.023"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Lyamin
+other author(s),etal
+year,2008
+Publication name,Lyamin_etal_2008
+DOI (or Alt),10.1016%2Fj.neubiorev.2008.05.023
+Item name,Lyamin_etal_2008_Table1
+Item encoded,10.1016%2Fj.neubiorev.2008.05.023_Table1
+DOI URL,https://doi.org/10.1016/j.neubiorev.2008.05.023
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

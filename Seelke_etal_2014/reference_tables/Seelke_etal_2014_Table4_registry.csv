@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Seelke, A. M. H., Dooley, J. C., & Krubitzer, L. A. (2014). The cellular composition of the marsupial neocortex. Journal of Comparative Neurology, 522(10), 2286-2298. https://doi.org/10.1002/cne.23534"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Seelke
+other author(s),etal
+year,2014
+Publication name,Seelke_etal_2014
+DOI (or Alt),10.1002%2Fcne.23534
+Item name,Seelke_etal_2014_Table4
+Item encoded,10.1002%2Fcne.23534_Table4
+DOI URL,https://doi.org/10.1002/cne.23534
+Item full original title,Table 4. Proportion of Neurons Contained Within Each Cortical Region
+"Source format (table, figure, text; legibility notes)",table (constructed transcribed snapshot)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Group means (n=5) of cells, % neurons, neurons, non-neurons per cortical region. Isotropic fractionator, not stereology. Lewitus 2014 ref 61. Text says V1 neurons 0.25 vs table 0.23."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Monodelphis domestica (short-tailed opossum)
+Main Trait(s),total cells; neurons; non-neuronal cells; percent neurons
+Other Trait(s),"cortical region (V1, S1, A1, remaining)"
+"Material type (e.g. histological, MRI)","fixed brain tissue (paraformaldehyde-perfused), dissociated nuclei"
+Method,isotropic fractionator (DAPI nuclei count + NeuN flow cytometry)
+Measure type,C.n; N.n; O.n; p.C.N
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

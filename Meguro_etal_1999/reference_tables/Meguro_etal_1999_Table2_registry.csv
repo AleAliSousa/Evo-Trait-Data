@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Meguro, K., Blaizot, X., Kondoh, Y., Le Mestric, C., Baron, J.-C., & Chavoix, C. (1999). Neocortical and hippocampal glucose hypometabolism following neurotoxic lesions of the entorhinal and perirhinal cortices in the non-human primate as shown by PET: implications for Alzheimer's disease. Brain, 122(8), 1519-1531. https://doi.org/10.1093/brain/122.8.1519"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Meguro
+other author(s),etal
+year,1999
+Publication name,Meguro_etal_1999
+DOI (or Alt),10.1093%2Fbrain%2F122.8.1519
+Item name,Meguro_etal_1999_Table2
+Item encoded,10.1093%2Fbrain%2F122.8.1519_Table2
+DOI URL,https://doi.org/10.1093/brain/122.8.1519
+Item full original title,"Table 2. Regional CMRglc values in the 19 brain regions in each group (n = 3 per group; analysis II, see Results) at the four time points, and corresponding statistical findings"
+"Source format (table, figure, text; legibility notes)","Printed table in a journal. Hand transcription (method 5) by an AI assistant (Claude) on 2026-11-02 from 280-dpi renders of PDF page 7, typed as a verbatim printed-layout block into `Meguro_etal_1999_extract_snapshot.R` (freezes; refuses to overwrite). The text layer was used afterwards as an independent second reading: all 152 mean (SD) pairs agree. A first freeze had a spurious empty 10th column (structural slip, no value affected); it was moved to `archive/` before any comparison and the table re-frozen with 9 columns."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,", p. 1525. Expected Item name Meguro_etal_1999_Table2; expected Item encoded 10.1093%2Fbrain%2F122.8.1519_Table2 (public TSV written under that derived name). Arms: RH_baseline/day30/day45/day80 (rhinal-lesioned, n = 3) and SH_baseline/day30/day45/day80 (sham, n = 3); Baseline = pre-surgery; mean (SD), mg/100 g/min."
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README, errata. validate_dataset_item(): file invariants pass; registry_row pending this paste. Awaiting human visual check; adoption of Meguro_etal_1999_species_key_proposed.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks: 2 pass, 2 mismatch, 0 not evaluable of 4. Snapshot frozen BEFORE comparison with Kaufman 2004 / Karbowski 2007."
+Flags possible,"Errata Meguro_etal_1999-E001, Meguro_etal_1999-E002 (proposed). See README ""Compilation comparison"" for which arm each compilation copied."
+Flags active (skips),
+Topic,brain energetics; regional cerebral glucose metabolism
+Taxon,Papio anubis (8 young adult male baboons; Table 2: n = 3 per group)
+Main Trait(s),"regional cerebral metabolic rate for glucose (CMRglc, µmol/100 g/min)"
+Other Trait(s),effect of bilateral rhinal-cortex lesion over 80 days
+"Material type (e.g. histological, MRI)",in vivo [18F]FDG-PET (anaesthetized baboon)
+Method,"RH_baseline/day30/day45/day80 (rhinal-lesioned, n = 3) and SH_baseline/day30/day45/day80 (sham, n = 3); Baseline = pre-surgery; mean (SD), mg/100 g/min."
+Measure type,CMRglc.umol_100g_min (group mean ± SD per arm)
+Team,"Meguro / Baron / Chavoix (Caen, CYCERON)"
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Merge as primary after registration. Use Baseline (pre-surgery) arms for a normal baseline: the pooled RH+SH baseline (n = 6) is better sampled than the sham-only baseline Karbowski used. Post-surgery arms are lesion/sham-operated states.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-02 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

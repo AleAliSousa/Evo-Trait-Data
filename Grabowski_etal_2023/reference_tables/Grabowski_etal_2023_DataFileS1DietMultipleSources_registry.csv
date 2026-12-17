@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Grabowski, M., Kopperud, B. T., Tsuboi, M., & Hansen, T. F. (2023). Both diet and sociality affect primate brain-size evolution. Systematic Biology, 72(2), 404–418. https://doi.org/10.1093/sysbio/syac075"
+sequence,
+DOI if different from article or doi Alt,10.5061/dryad.2547d7wpg
+Item number,Data File S1 Diet Multiple Sources
+1st Author,Grabowski
+other author(s),etal
+year,2023
+Publication name,Grabowski_etal_2023
+DOI (or Alt),10.5061%2Fdryad.2547d7wpg
+Item name,Grabowski_etal_2023_DataFileS1DietMultipleSources
+Item encoded,10.5061%2Fdryad.2547d7wpg_DataFileS1DietMultipleSources
+DOI URL,https://doi.org/10.5061/dryad.2547d7wpg
+Item full original title,Percentage Average Diet Data when Multiple Sources with Sample Sizes (individuals per study group) are Available. Spaces in rows separate species groups.
+"Source format (table, figure, text; legibility notes)","table (sheet 'Diet Data - Multiple Sources' of the Dryad Data File S1 workbook; born-digital, fully legible; 13 blocks separated by blank rows; average rows are formulas read as cached values, 3 cached #VALUE!; footnote row for N*)"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"48 rows in 13 species blocks: one row per source (study group, population, season or month) with N and % feeding time, and an average row per block (N-weighted). Derived columns block and row_role."
+Progress stage,"Built 2026-11-10 (AI assistant): R, analysis CSV, public TSV, definitions, references, README. Outputs written by a Python mirror of the R script; R NOT RUN. 48 rows x 21 columns; 13 printed names (0 unresolved), 13 accepted species; table checks 265 pass, 70 mismatch, 19 not evaluable; references 23 works; species key: new General rows for Grabowski_etal_2023 in out/_keys_General_new_rows_Grabowski_etal_2023.csv (364 rows, 8 unresolved) - append before running the script."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Grabowski_SB_Data_File_S1.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://doi.org/10.5061/dryad.2547d7wpg
+Flags pre-addressed,"Blank separator rows and footnote row dropped; columns Roots, Fungus, Nectar, Buds and unnamed T (all n/a) not written; block / row_role derived and checked; formula cells read as cached values."
+Flags possible,Table checks: average N and N-weighted averages reproduce; sheet 'Diet Data' prints the UNWEIGHTED means of the sources for these species (65 of 87 comparable values differ from the weighted averages; 82 of 87 match the unweighted means; Propithecus verreauxi cites other sources in Diet Data); 18 species that Diet Data refers to this sheet have no block here.
+Flags active (skips),
+Topic,Brain size evolution; diet
+Taxon,Primates (13 species)
+Main Trait(s),diet: percentage of feeding time per food category (per source and averaged)
+Other Trait(s),sample size per study group
+"Material type (e.g. histological, MRI)",Literature compilation (Dryad data file)
+Method,Per-source percentages from field studies; N-weighted averages by the authors.
+Measure type,pct.diet; count
+Team,Grabowski/Hansen
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),Field studies printed in Reference; reference_tables/Grabowski_etal_2023_DataFileS1DietMultipleSources_references.csv
+recommendation,"Secondary. Note that the analysis sheet (Diet Data) uses unweighted means, not these averages."
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)","data, metadata"

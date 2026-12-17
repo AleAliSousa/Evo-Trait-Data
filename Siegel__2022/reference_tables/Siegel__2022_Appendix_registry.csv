@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Siegel, J. M. (2022). Sleep function: an evolutionary perspective. Lancet Neurol, 21(10), 937-946. https://doi.org/10.1016/S1474-4422(22)00210-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Appendix
+1st Author,Siegel
+other author(s),
+year,2022
+Publication name,Siegel__2022
+DOI (or Alt),10.1016%2FS1474-4422(22)00210-1
+Item name,Siegel__2022_Appendix
+Item encoded,10.1016%2FS1474-4422(22)00210-1_Appendix
+DOI URL,https://doi.org/10.1016/S1474-4422(22)00210-1
+Item full original title,"Appendix: REM, non-REM, and total sleep amounts in homeotherms"
+"Source format (table, figure, text; legibility notes)","table (supplement, author-supplied appendix)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"52 printed mammal rows (47 placental incl. a duplicated Phalanger, 3 marsupial, 2 monotreme); total, REM, non-REM sleep h"
+Progress stage,Built; registry update pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Snapshot verified 52/52 vs PDF; total = REM + non-REM checked (56/56 pass); errata E001 duplicate Phalanger, E002 main-text opossum binomial"
+Flags possible,Common names only - most binomials are curator judgments; per-species original sources not given
+Flags active (skips),Drop duplicate_printed_row == TRUE before species-level use
+Topic,sleep
+Taxon,Mammalia (51 distinct taxa)
+Main Trait(s),Total sleep time; REM sleep time; non-REM sleep time
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Literature compilation of polygraphic sleep studies
+Method,Compiled sleep amounts (h)
+Measure type,duration (h)
+Team,AI-assisted verification of existing transcription; human visual check pending
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Appendix refs 2-5 (section level only); per-species originals not stated
+recommendation,Use as secondary sleep compilation; prefer original sleep studies / earlier compilations for primary values; legacy Siegel__2022_Homeotherms.csv superseded
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

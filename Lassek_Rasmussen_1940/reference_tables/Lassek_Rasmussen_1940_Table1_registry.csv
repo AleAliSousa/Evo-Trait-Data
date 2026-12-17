@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Lassek, A. M., & Rasmussen, G. L. (1940). A comparative fiber and numerical analysis of the pyramidal tract. Journal of Comparative Neurology, 72(2), 417–428. https://doi.org/10.1002/cne.900720209"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Lassek
+other author(s),Rasmussen
+year,1940
+Publication name,Lassek_Rasmussen_1940
+DOI (or Alt),10.1002%2Fcne.900720209
+Item name,Lassek_Rasmussen_1940_Table1
+Item encoded,10.1002%2Fcne.900720209_Table1
+DOI URL,https://doi.org/10.1002/cne.900720209
+Item full original title,Table 1 comparative fiber and numerical analysis of the pyramidal tract
+"Source format (table, figure, text; legibility notes)",table; scanned PDF; manual printed-layout transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Earlier provisional row 734 merged into this completed Table 1 entry on 2026-11-26. Human values trace to Lassek and Rasmussen 1939; seven printed animal rows retained.
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Source row and measure roles distinguish primary and reused human data.
+Flags possible,Check species identity and secondary overlap before merge.
+Flags active (skips),
+Topic,Pyramidal tract
+Taxon,Mammals
+Main Trait(s),"Pyramidal tract area, fibers and density"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Pyramidal tract
+Method,Silver stain and square fiber sampling
+Measure type,mm2; count; count/mm2
+Team,Lassek
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,P1 A04 complete; merge review pending
+Human visual check of snapshot,Pending human RA; prior AI source check 2026-10-10
+Data series,Pyramidal tract
+Series role,primary and secondary rows separated
+"role other than data (metadata, internal check, cross-check)",

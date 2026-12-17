@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, H. E. (1983). Hearing in large and small dogs: Absolute thresholds and size of the tympanic membrane. Behavioral Neuroscience, 97(2), 310-318. https://doi.org/10.1037/0735-7044.97.2.310"
+sequence,
+DOI if different from article or doi Alt,
+Item number,audiogram
+1st Author,Heffner
+other author(s),
+year,1983
+Publication name,Heffner__1983
+DOI (or Alt),10.1037%2F0735-7044.97.2.310
+Item name,Heffner__1983_audiogram
+Item encoded,10.1037%2F0735-7044.97.2.310_audiogram
+DOI URL,https://doi.org/10.1037/0735-7044.97.2.310
+Item full original title,"Fig. 3. Audiograms of four dogs (A, Chihuahua; B, Dachshund; C, Poodle; E, Saint Bernard). Letters indicate individual dogs."
+"Source format (table, figure, text; legibility notes)","Figure; scanned PDF, 9 pp.; Fig. 3, printed p. 314 (PDF p. 5). The four audiograms are plotted as letter glyphs joined by lines; thresholds are absolute thresholds for 500-ms tones (two-choice procedure, printed pp. 311-313). Digitised from a 600-dpi render of the printed page: glyph centres located by connected-component analysis and template matching; axis calibrations in reference_tables/Heffner__1983_audiogram_calibration.csv (max residuals 0.15 dB, 0.018 octave); every glyph circled in reference_tables/Heffner__1983_audiogram_digitisation_check.png. The lowest points of the Poodle (0.04 kHz) and Saint Bernard (0.045 kHz) curves and the highest point of each curve (45/50 kHz) are printed off-tick and carry the nearest test frequency, flagged in frequency_basis."
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Sheet condition L07 met on the Kojima L06 basis: the owner authorised the build-then-register cycle for the in-hand candidates (Dec 9, 2026) and supplied this PDF; the full curves are the item, built on the Heffner_Masterton_1980 (L01) template the sheet names. All 46 rows are primary (this paper's own measurements on these four dogs). Dog hearing limits are already held second-hand - Heffner__1998_Table1 Dog row (67 Hz-44 kHz, best -1 dB at 8 kHz) and single points sourced to this paper in Heffner_Heffner_1985_Figure6 and Koay_etal_1998_a_Figure6/7 - but those are species-level summaries of these same curves; no individual curve or per-dog value is held anywhere, so nothing here double-counts. The fifth dog (D, Pointer) has no audiogram; see Heffner__1983_Table1. Fig. 2 (tympanic-membrane area vs body weight, 15 dogs, only two labelled) is not built - the sheet proposes no such item and the points are not individually identified; Fig. 4 is a compilation of other studies' audiograms and is not built."
+Progress stage,"done, final"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,hearing
+Taxon,Canis lupus familiaris
+Main Trait(s),absolute pure-tone threshold (dB SPL) by frequency (audiogram)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,"threshold (dB SPL) by frequency (kHz), per individual dog"
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

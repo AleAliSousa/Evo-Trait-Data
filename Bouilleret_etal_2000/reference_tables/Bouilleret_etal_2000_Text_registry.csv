@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bouilleret, V., Boyet, S., Marescaux, C., & Nehlig, A. (2000). Mapping of the progressive metabolic changes occurring during the development of hippocampal sclerosis in a model of mesial temporal lobe epilepsy. Brain Research, 852(2), 255-262. https://doi.org/10.1016/S0006-8993(99)02092-2"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,Bouilleret
+other author(s),etal
+year,2000
+Publication name,Bouilleret_etal_2000
+DOI (or Alt),10.1016%2FS0006-8993(99)02092-2
+Item name,Bouilleret_etal_2000_Text
+Item encoded,10.1016%2FS0006-8993(99)02092-2_Text
+DOI URL,https://doi.org/10.1016/S0006-8993(99)02092-2
+Item full original title,"Dentate-gyrus values printed in RESULTS 3.3, p. 259."
+"Source format (table, figure, text; legibility notes)","Constructed snapshot from printed text (one row per printed value, sentence quoted). Text-layer extraction (HOWTO method 3, Jacob_etal_2021 pattern): `Bouilleret_etal_2000_extract_snapshot.R` reads the born-digital text layer with `pdftools` at run time (no table value is typed in the script), decodes the publisher symbol font with a fixed documented map (`""` -> ±, trailing `U`/`UU` -> `*`/``, `Ž n s 4.` -> `(n = 4)`, `mmolr100 grmin` -> µmol/100 g/min), anchors on printed literals, and freezes the snapshots (refuses to overwrite). Every decoded cell and significance mark was then checked by an AI assistant (Claude) on 2026-11-02 against 330-dpi renders of PDF pages 4-5. In the RESULTS passage the parenthesis glyphs are separate, mis-positioned tokens in the text layer; they are dropped from the quoted passage (no digit affected)."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Dentate-gyrus values printed in RESULTS 3.3, p. 259. Expected Item name Bouilleret_etal_2000_data_from_text; expected Item encoded 10.1016%2FS0006-8993(99)02092-2_data_from_text (public TSV already written under that derived name). Arms: control_saline group value; KA_any_day single-animal extremes Rows are printed group means per arm (long format), not species means."
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README. validate_dataset_item(): all file invariants pass; registry_row pending this paste. Awaiting: human visual check; adoption of Bouilleret_etal_2000_species_key_proposed.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks run in the build script: 1 pass, 0 mismatch, 0 not evaluable of 1. Snapshot frozen BEFORE any comparison with Kaufman 2004 / Karbowski 2007; no printed value changed."
+Flags possible,"Compilation copies differ in arm/composite/dispersion handling: see README ""Compilation comparison"" and the restricted _compilation_check_glucose_primaries_5.csv."
+Flags active (skips),
+Topic,brain energetics; local cerebral glucose utilization
+Taxon,Mus musculus
+Main Trait(s),"local/regional cerebral metabolic rate for glucose (CMRglc, µmol/100 g/min)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",quantitative [14C]2-deoxyglucose autoradiography
+Method,Sokoloff deoxyglucose method; control_saline group value; KA_any_day single-animal extremes
+Measure type,CMRglc.umol_100g_min (group mean ± dispersion per arm)
+Team,Bouilleret / Nehlig (INSERM U398 Strasbourg)
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Merge as primary CMRglc after registration; choose the arm explicitly (control/awake for baseline). Use this item, not the Kaufman/Karbowski copies, as the source of record."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-02 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

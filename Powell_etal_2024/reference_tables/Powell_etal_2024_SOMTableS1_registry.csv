@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Powell, V. C. R., Barr, W. A., Hammond, A. S., & Wood, B. A. (2024). Behavioral and phylogenetic correlates of limb length proportions in extant apes and monkeys: Implications for interpreting hominin fossils. Journal of Human Evolution, 190, 103494. https://doi.org/10.1016/j.jhevol.2024.103494"
+sequence,
+DOI if different from article or doi Alt,
+Item number,SOM Table S1
+1st Author,Powell
+other author(s),etal
+year,2024
+Publication name,Powell_etal_2024
+DOI (or Alt),10.1016%2Fj.jhevol.2024.103494
+Item name,Powell_etal_2024_SOMTableS1
+Item encoded,10.1016%2Fj.jhevol.2024.103494_SOMTableS1
+DOI URL,https://doi.org/10.1016/j.jhevol.2024.103494
+Item full original title,SOM Table S1. Complete anthropoid sample included in the current study.
+"Source format (table, figure, text; legibility notes)","table (sheet 'SOM Table S1' of the journal SOM workbook mmc2; born-digital, fully legible; title, caption and header rows, one footnote row with abbreviations; no formulas; lengths in mm not printed)"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"1,825 rows = adult specimens (1,270 Homo sapiens; 555 non-human anthropoids of 38 species): collection, locality, ID, sex, superfamily, maximum lengths of femur, tibia, humerus and radius, Mosimann-adjusted ratios, fore- and hindlimb length, IMI, HFI, BRI, CRI."
+Progress stage,"Built 2026-11-10 (AI assistant): R, analysis CSV, public TSV, definitions, references, README. Outputs written by a Python mirror of the R script; R NOT RUN. 1825 rows x 26 columns; 41 printed names (0 unresolved), 39 accepted species; table checks 18404 pass, 7 mismatch, 0 not evaluable; references 1 works; species key: new General rows for Powell_etal_2024 in out/_keys_General_new_rows_Powell_etal_2024.csv (67 rows, 0 unresolved) - append before running the script."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),1-s2.0-S0047248424000022-mmc2.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,Footnote row dropped; species_as_published = Genus + Species; printed Species kept as species_epithet; IDs as printed (numeric IDs to 15 significant digits); data_role per row from Collection.
+Flags possible,"Table checks: all 18,250 derived values reproduce (fl, hl, indices, Mosimann ratios); footnote totals match; vs article Table 1: Gorilla gorilla n 64 vs 66, G. beringei 9 vs 7, Trachypithecus cristatus all 'uk' in S1 (Table 1: 5 m, 5 f), Saguinus oedipus one 'u' (Table 1 counts it female). Sex code 'u' not defined."
+Flags active (skips),
+Topic,Limb proportions; locomotion
+Taxon,"Anthropoidea (39 species incl. Homo sapiens; 1,825 specimens)"
+Main Trait(s),"long-bone maximum lengths (humerus, radius, femur, tibia); limb indices (IMI, HFI, BRI, CRI)"
+Other Trait(s),Mosimann shape ratios; fore- and hindlimb length; sex; locality
+"Material type (e.g. histological, MRI)",Skeletal measurements (osteometric) and published dataset (Goldman Osteometric Dataset)
+Method,"Maximum lengths with calipers / osteometric boards or 3D scans (first author; data also provided by J.M. Plavcan, C.B. Ruff, M. Tocheri); human data mostly from the Goldman Osteometric Dataset (Auerbach and Ruff 2004, 2006)."
+Measure type,Length.mm; ratio; index
+Team,Powell/Wood
+Collection,AMNH; CMNH; MCZ; NMK; NMNH (incl. Terry Collection); PCM; RMAC; Zürich Zoo; Goldman Osteometric Dataset (published)
+Data role (primary/secondary/both),both
+Source (if secondary),"Goldman Osteometric Dataset (Auerbach and Ruff 2004, 2006) for 1,166 Homo sapiens rows (data_role secondary); MCZ rows 'both' (Table 1 footnote f)"
+recommendation,Mixed: use data_role per row; only primary rows are mergeable as primary. Check Püschel_etal_2026 S1 Data imi for Sapajus xanthosternos (not in this sample).
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)","data, metadata"

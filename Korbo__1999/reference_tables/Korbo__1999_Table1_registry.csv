@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Korbo, L. (1999). Glial cell loss in the hippocampus of alcoholics. Alcoholism: Clinical and Experimental Research, 23(1), 164-168. https://doi.org/10.1111/j.1530-0277.1999.tb04039.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Korbo
+other author(s),
+year,1999
+Publication name,Korbo__1999
+DOI (or Alt),10.1111%2Fj.1530-0277.1999.tb04039.x
+Item name,Korbo__1999_Table1
+Item encoded,10.1111%2Fj.1530-0277.1999.tb04039.x_Table1
+DOI URL,https://doi.org/10.1111/j.1530-0277.1999.tb04039.x
+Item full original title,Table 1. Mean Total Number of Neurons (10^6) in Five Subregions of Hippocampus in Alcoholics and Controls
+"Source format (table, figure, text; legibility notes)",table; scanned page; transcribed from page images
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"New item 2026-11-11 (AI assistant). Supplied PDF misnamed 'Korbo-2006'; it is the 1999 single-author paper. Healthy control group = 'Controls' (5 males, 34-56 y); 'Alcoholics' kept as printed. Left hippocampus."
+Progress stage,"Built 2026-11-11: snapshot, R, CSV, definitions, README; public TSV pending registration"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11 (manual transcription into frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Table checks 2/2 pass (subregions sum to total)
+Flags possible,Disease paper: use Controls rows only for healthy reference
+Flags active (skips),
+Topic,brain cell numbers and densities (design-based stereology)
+Taxon,Humans
+Main Trait(s),"total number of neurons in hippocampal subregions (granule, hilus, CA3/2, CA1, subiculum) and total"
+Other Trait(s),
+"Material type (e.g. histological, MRI)","histological (post-mortem; glycolmethacrylate, modified Giemsa)"
+Method,stereology (optical fractionator)
+Measure type,cell count
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Filter is_healthy_control = 1
+Human visual check of snapshot,Pending human RA; AI transcribed and checked against page images 2026-11-11
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

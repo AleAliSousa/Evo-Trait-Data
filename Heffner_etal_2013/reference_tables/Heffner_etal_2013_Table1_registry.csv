@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Koay, G., & Heffner, H. E. (2013). Hearing in American leaf-nosed bats. IV: the Common vampire bat, Desmodus rotundus. Hear Res, 296, 42-50. https://doi.org/10.1016/j.heares.2012.09.011"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Heffner
+other author(s),etal
+year,2013
+Publication name,Heffner_etal_2013
+DOI (or Alt),10.1016%2Fj.heares.2012.09.011
+Item name,Heffner_etal_2013_Table1
+Item encoded,10.1016%2Fj.heares.2012.09.011_Table1
+DOI URL,https://doi.org/10.1016/j.heares.2012.09.011
+Item full original title,High-frequency hearing of echolocating bats relative to that predicted from functional interaural distance
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Not built -- see Resultstext item (priority 1) for this folder's built data.
+Progress stage,"Built 2026-10-30: snapshot, R, CSV, public TSV, definitions, README"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Chiroptera (echolocating spp; count on extraction)
+Main Trait(s),high-frequency hearing limit; predicted limit; functional interaural distance
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,literature compilation
+Measure type,kHz; µs
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Heffner-lab compilation
+recommendation,extract if full curve/individuals wanted
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

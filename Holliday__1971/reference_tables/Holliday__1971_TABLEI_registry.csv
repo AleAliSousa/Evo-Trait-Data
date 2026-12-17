@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Holliday, M. A. (1971). Metabolic rate and organ size during growth from infancy to maturity and during late gestation and early infancy. Pediatrics, 47(1, Suppl. 2), 169-179. PMID 5551034."
+sequence,
+DOI if different from article or doi Alt,PMID:5551034
+Item number,TABLE I
+1st Author,Holliday
+other author(s),
+year,1971
+Publication name,Holliday__1971
+DOI (or Alt),PMID%3A5551034
+Item name,Holliday__1971_TABLEI
+Item encoded,PMID%3A5551034_TABLEI
+DOI URL,
+Item full original title,"TABLE I. VO2, organ metabolic rate (OMR/kilogram body weight), metabolic rate and percent BMR derived from each organ system in adult man, p. 170."
+"Source format (table, figure, text; legibility notes)","Printed table in a poor scan of a bound volume (garbled OCR layer). Hand transcription (method 5) by an AI assistant (Claude) on 2026-11-03 from 170/330-dpi renders of PDF page 2, typed into `Holliday__1971_extract_snapshot.R` (freezes; refuses to overwrite); read against the earlier working transcription (brain row and total BMR agree). Muscle superscript faint (read as 4)."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-03: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README, references, errata. validate_dataset_item(): see README. Awaiting: owner registry paste; human visual check; owner sign-off on the appended _keys/General rows."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-03
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pubmed.ncbi.nlm.nih.gov/5551034/
+Flags pre-addressed,"Table checks: 21 pass, 4 mismatch, 0 not evaluable of 25. Snapshot frozen BEFORE comparison with the working transcriptions / compilations."
+Flags possible,Errata Holliday__1971-E001..E004 (proposed): kidney % BMR 7.1 vs 6.5 (so Total 1-4 66.7 vs 66.1); 70 kg man 25.5 vs 25.4; muscle rate 17.6 vs VO2-derived 18.3.
+Flags active (skips),
+Topic,brain energetics; whole-body and organ energy partition (classic compilation)
+Taxon,"Homo sapiens (adult man, 70 kg)"
+Main Trait(s),"organ O2 uptake (VO2 mL/100 g/min; µmol/100 g/min), organ metabolic rate kcal/kg/day, % of BMR; brain 4.2 mL/100 g/min = 187.5 µmol, 23.3% of BMR"
+Other Trait(s),organ weights; OMR kcal/day
+"Material type (e.g. histological, MRI)",literature values per cited primary (secondary)
+Method,Compiled from literature; conversion at 4.9 kcal/L O2 (R.Q. 0.9) stated in the footnote
+Measure type,organ values of a reference man (8 rows)
+Team,Holliday (UCSF)
+Collection,not applicable (secondary compilation)
+Data role (primary/secondary/both),secondary
+Source (if secondary),Per-row footnotes: 6 Kennedy & Sokoloff 1957 (brain); 7 Brauer 1963 (liver); 8 Rowe et al. 1959 (heart); 9 Crosley et al. 1961 (kidney); 4 Andres et al. 1956 (muscle); 10 Peters & Van Slyke 1946 (factor).
+recommendation,Secondary compilation: do NOT merge into __merging_cerebral_metabolic_rate as a primary. Use only to compare compilation shares (brain % of body O2/energy) and as a roadmap to the cited primaries. The brain value is NOT an independent measurement (ref 6 is a study in children).
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

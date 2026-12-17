@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Lophocebus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Lophocebus
+Item encoded,10.56021%2F9780801857898_Lophocebus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Lophocebus (black mangabeys): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 579-580)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as six section blocks following the account's own structure and printed positions: heading -- the genus line and author line, and the common name; taxonomy -- the taxonomic-discussion paragraph (the account first treats the southern populations as a subspecies, L. albigena aterrimus, and then recognises aterrimus as a separate species following Groves 1989; both stand as species here); description -- the measurements and pelage paragraph; ecology_579 -- the long Dandelot paragraph (the Jones and Sabater Pi Equatorial Guinea study, the Chalmers Uganda study, the Olupot Kibale studies and the start of the Waser investigation), ending mid-sentence at the page turn ('One group'); ecology_580 -- the same paragraph's continuation (the Waser home range and group size and the Waser and Floody group); aterrimus -- the closing paragraph (the Horn Zaire study, the Gevaerts birth season, the Kingdon gestation, the Jones longevity record and the status matter)) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 579-580. 18 statements: 3 genus-level and 15 species-level (albigena 13, aterrimus 2). Genus-level: head-body 400-720 mm, tail 550-1,000 mm, weight about 4-11 kg (Van Hoof in Grzimek 1990). Albigena: group size 9-11 in Equatorial Guinea (Jones and Sabater Pi 1968); the Chalmers (1968a, 1968b) Uganda set -- density about 78/sq km, group home range about 0.13-0.26 sq km under HomeRange_km2, group size 7-25, male sexual maturity about 5-7 years under SexualMaturityAge_male_yr -- carried on the passage-structure basis stated in each row's qualifier (the paragraph's framing sentence names Chalmers as the observer; the Erythrocebus Hall framing precedent); the Kibale set (Olupot et al. 1994) -- densities 6-7/sq km in 1971 and 13-14/sq km in 1991 as two separate dated rows, never merged, and home ranges of approximately 1 sq km; home range 4.1 sq km and group size 6-28 (Waser 1977); one particular group of 15-16 (Waser and Floody 1974); gestation about 174 days (Kingdon 1971, printed for East African black mangabeys and carried under albigena on the basis stated in the qualifier); longevity 32 years and 8 months in captivity under MaxLongevity_yr_mo (Jones 1982). Aterrimus: two groups' home ranges of 48 ha. and 70 ha. as one HomeRange_ha value-set row spanning 48-70, and group size 14-19 (Horn 1987a). NOT extracted: the Cercocebus torquatus comparison figures (groups 14-23) in the Jones and Sabater Pi sentence -- they belong to the CERCOCEBUS account, and a table check enforces their absence; the 1,700-meter elevation ceiling; the three daily feeding periods (0800-0900, 1200-1300, 1600-1700 hours); the Kibale groups' movement of about 1,000 meters per day; the whoopgobble call audible more than 500 meters away; the July-August birth months (Gevaerts 1992); and the status classifications (both species appendix 2 of the CITES; aterrimus near threatened). One page-turn break: the Dandelot/Waser paragraph mid-sentence at pp. 579-580 ('One group' / 'had a home range of 4.1 sq km.'). Species key: the two species as_printed, with their distributions, the subspecies-to-species taxonomic discussion, the figures each carries, and the status classifications as notes. The snapshot was transcribed verbatim from the page images (transcriptions/Lophocebus_pp579-580.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

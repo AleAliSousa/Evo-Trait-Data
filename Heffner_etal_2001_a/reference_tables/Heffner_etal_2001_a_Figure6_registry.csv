@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Koay, G., & Heffner, H. E. (2001). Sound localization in a new-world frugivorous bat, Artibeus jamaicensis: Acuity, use of binaural cues, and relationship to vision. J Acoust Soc Am, 109(1), 412-421. https://doi.org/10.1121/1.1329620"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,Figure 6
+1st Author,Heffner
+other author(s),etal
+year,2001
+Publication name,Heffner_etal_2001_a
+DOI (or Alt),10.1121%2F1.1329620
+Item name,Heffner_etal_2001_a_Figure6
+Item encoded,10.1121%2F1.1329620_Figure6
+DOI URL,https://doi.org/10.1121/1.1329620
+Item full original title,
+"Source format (table, figure, text; legibility notes)","figure (log-log scatter) - constructed snapshot of caption, legend, axis titles, tick labels and printed statistics; no point coordinates"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Primary version of the relationship reproduced as Figure 5 of Heffner & Heffner (2016) for 22 of these 24 species. Caption legend prints a letter code, common name AND binomial for every point."
+Progress stage,"PREPARED (snapshot, R, CSV, definitions, README built and table check passed 2026-10-29; owner registry paste / public TSV pending - re-run the .R after pasting)"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),"Heffner_etal_2001_a_Figure6_snapshot.csv (constructed: caption, 24 legend entries, axis titles, tick labels, caption and panel statistics)"
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Roster only, matching Heffner_Heffner_2016_Figure5 - figure not digitized. 24 legend entries checked against the caption's '24 species of mammals': passes. Printed binomials resolve the two identities the 2016 item could only flag (marmot = Marmota monax; hamster printed as Mesocricetus auritus = M. auratus)."
+Flags possible,"No measured values: the caption itself points elsewhere for them ('for citations, see Heffner et al., 1994'). Printed quirks kept verbatim: Felis domesticus, Canis familiaris, Mesocricetus auritus, lowercase 'virginia opossum', and caption r = 0.916 vs panel r = .916."
+Flags active (skips),
+Topic,sound-localization acuity and vision
+Taxon,Mammals
+Main Trait(s),"figure membership for the relationship between width of field of best vision (deg) and sound-localization threshold (deg); printed r = 0.916, P < 0.0001, n = 24"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published compilation figure
+Method,"behavioural sound-localization thresholds vs retinal ganglion-cell isodensity mapping (75% contour), compiled by the authors"
+Measure type,species roster + printed regression statistics (no point coordinates)
+Team,Heffner
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),per-species values compiled from earlier studies; the caption cites Heffner et al. (1994). Only Artibeus jamaicensis is measured in this paper (see Heffner_etal_2001_a_ResultsText)
+recommendation,"Use as the authoritative species roster and identity source for this relationship; take values from Heffner_Heffner_1992_a_TABLE1 and Heffner_etal_2001_a_ResultsText, not from the figure."
+Human visual check of snapshot,"Pending human RA; AI verified every quoted value and the figure legend against 200-dpi renders of printed pp. 412, 416, 418 and 419 on 2026-10-29"
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

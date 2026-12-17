@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Crile, G., & Quiring, D.P. (1940). A record of the body weight and certain organ and gland weights of 3690 animals. Ohio J Sci 40(5):219-259."
+sequence,
+DOI if different from article or doi Alt,HDL:1811/3110
+Item number,Table 1
+1st Author,Crile
+other author(s),Quiring
+year,1940
+Publication name,Crile_Quiring_1940
+DOI (or Alt),HDL%3A1811%2F3110
+Item name,Crile_Quiring_1940_Table1
+Item encoded,HDL%3A1811%2F3110_Table1
+DOI URL,
+Item full original title,"A record of the body weight and certain organ and gland weights of 3690 animals - main table, all mammal sections (pp. 227-233, 238-243, 245-259)"
+"Source format (table, figure, text; legibility notes)",scan/print -> hand-transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"All MAMMAL sections transcribed (453 printed data rows, all kept: exact duplicates are flagged, not dropped; owner ruling 2026-10-21); non-mammal pages not built. Per-lot rows, not species means. species_assigned fills blank scientific names from a reference table (118 of 120)."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"Brain weight; organ weights (thyroid, adrenal, heart, liver, eyes, kidney, lung, spleen, gut); body weight"
+Other Trait(s),Sex; age class; locality
+"Material type (e.g. histological, MRI)",Fresh organ weights
+Method,Dissection weights
+Measure type,Mean
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

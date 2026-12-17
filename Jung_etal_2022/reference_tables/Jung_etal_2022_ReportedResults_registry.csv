@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jung, Y. J., Almasi, A., Sun, S. H., Yunzab, M., Cloherty, S. L., Bauquier, S. H., Renfree, M., Meffin, H., & Ibbotson, M. R. (2022). Orientation pinwheels in primary visual cortex of a highly visual marsupial. Sci Adv, 8(39), eabn0954. https://doi.org/10.1126/sciadv.abn0954"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Reported results
+1st Author,Jung
+other author(s),etal
+year,2022
+Publication name,Jung_etal_2022
+DOI (or Alt),10.1126%2Fsciadv.abn0954
+Item name,Jung_etal_2022_Reportedresults
+Item encoded,10.1126%2Fsciadv.abn0954_Reportedresults
+DOI URL,https://doi.org/10.1126/sciadv.abn0954
+Item full original title,Quantitative results reported in article text and figures
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://www.science.org/doi/10.1126/sciadv.abn0954
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),orientation pinwheel density; column spacing; V1 response properties; retinal CP ratio
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

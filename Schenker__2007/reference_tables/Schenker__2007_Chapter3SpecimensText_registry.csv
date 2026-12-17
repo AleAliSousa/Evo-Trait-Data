@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Schenker, N. M. (2007). Comparative analysis of Broca’s area in hominoids [Doctoral dissertation, University of California, San Diego]. https://escholarship.org/uc/item/7br1r08t"
+sequence,
+DOI if different from article or doi Alt,qt7br1r08t
+Item number,Chapter3SpecimensText
+1st Author,Schenker
+other author(s),
+year,2007
+Publication name,Schenker__2007
+DOI (or Alt),qt7br1r08t
+Item name,Schenker__2007_Chapter3SpecimensText
+Item encoded,qt7br1r08t_Chapter3SpecimensText
+DOI URL,
+Item full original title,Chapter III Materials: specimen-specific tissue processing and provenance
+"Source format (table, figure, text; legibility notes)",text; constructed specimen records from Chapter III Methods
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,14 named cases; explicit exceptions separated from qualified cohort defaults.
+Progress stage,Built: dissertation supplemental specimen and methods evidence
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-25
+Snashot locked,Yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://escholarship.org/uc/item/7br1r08t
+Flags pre-addressed,"Source labels and correction/density bases retained; specimen aliases are external evidence, not altered source data."
+Flags possible,Check future journal publication for same named specimens and endpoint; publication takes priority.
+Flags active (skips),
+Topic,Broca area homologue / specimen provenance
+Taxon,Homo sapiens; Pan; Gorilla; Pongo; gibbon
+Main Trait(s),section plane and thickness; stain; section interval
+Other Trait(s),origin; language training; neuropathology cause of death
+"Material type (e.g. histological, MRI)",postmortem histology
+Method,Published dissertation Methods transcription; case details and qualified defaults
+Measure type,14 individual specimen processing records
+Team,Schenker / Semendeferi
+Collection,UCSD / Zilles-Semendeferi collection
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use for specimen identity and tissue processing details not supplied in a matching peer-reviewed article; peer-reviewed case data take priority.
+Human visual check of snapshot,AI checked constructed records against dissertation Methods on 2026-11-25; human signoff pending
+Data series,Schenker 2007 Chapter III named hominoids
+Series role,specimen metadata
+"role other than data (metadata, internal check, cross-check)",metadata

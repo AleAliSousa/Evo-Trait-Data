@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heiss, W.-D., Pawlik, G., Herholz, K., Wagner, R., & Wienhard, K. (1985). Regional cerebral glucose metabolism in man during wakefulness, sleep, and dreaming. Brain Research, 327(1-2), 362-366. https://doi.org/10.1016/0006-8993(85)91537-9"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,Heiss
+other author(s),etal
+year,1985
+Publication name,Heiss_etal_1985
+DOI (or Alt),10.1016%2F0006-8993(85)91537-9
+Item name,Heiss_etal_1985_Text
+Item encoded,10.1016%2F0006-8993(85)91537-9_Text
+DOI URL,https://doi.org/10.1016/0006-8993(85)91537-9
+Item full original title,Values printed in the abstract (p. 362) and RESULTS (p. 364).
+"Source format (table, figure, text; legibility notes)","Constructed snapshot from printed text (one row per printed value, sentence quoted). Hand transcription (HOWTO method 5) by an AI assistant (Claude) on 2026-11-02 from 300/400-dpi renders of PDF pages 1-3, typed as a verbatim printed-layout block into `Heiss_etal_1985_extract_snapshot.R`, which freezes it and refuses to overwrite a differing frozen copy. The OCR text layer was read only afterwards, as a second reading: it agreed on every TABLE I value and every text value."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Values printed in the abstract (p. 362) and RESULTS (p. 364). Expected Item name Heiss_etal_1985_data_from_text; expected Item encoded 10.1016%2F0006-8993(85)91537-9_data_from_text (public TSV already written under that derived name). Arms: see value_status Rows are printed group means per arm (long format), not species means."
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README. validate_dataset_item(): all file invariants pass; registry_row pending this paste. Awaiting: human visual check; adoption of Heiss_etal_1985_species_key_proposed.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks run in the build script: 10 pass, 0 mismatch, 0 not evaluable of 10. Snapshot frozen BEFORE any comparison with Kaufman 2004 / Karbowski 2007; no printed value changed."
+Flags possible,"Compilation copies differ in arm/composite/dispersion handling: see README ""Compilation comparison"" and the restricted _compilation_check_glucose_primaries_5.csv."
+Flags active (skips),
+Topic,brain energetics; local cerebral glucose utilization
+Taxon,Homo sapiens
+Main Trait(s),"local/regional cerebral metabolic rate for glucose (CMRglc, µmol/100 g/min)"
+Other Trait(s),% change of CMRglc asleep vs awake
+"Material type (e.g. histological, MRI)",in vivo FDG-PET (human)
+Method,FDG-PET with a modified Sokoloff operational equation; see value_status
+Measure type,CMRglc.umol_100g_min (group mean ± dispersion per arm)
+Team,Heiss / Pawlik / Herholz / Wagner / Wienhard (MPI Köln)
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Merge as primary CMRglc after registration; choose the arm explicitly (control/awake for baseline). Use this item, not the Kaufman/Karbowski copies, as the source of record."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-02 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

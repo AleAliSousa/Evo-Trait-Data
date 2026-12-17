@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sønderby, I. E., van der Meer, D., Moreau, C., Kaufmann, T., Walters, G. B., Ellegaard, M., Abdellaoui, A., Ames, D., Amunts, K., Andersson, M., Armstrong, N. J., Bernard, M., Blackburn, N. B., Blangero, J., Boomsma, D. I., Brodaty, H., Brouwer, R. M., Bülow, R., Bøen, R., … Andreassen, O. A. (2021). 1q21.1 distal copy number variants are associated with cerebral and cognitive alterations in humans. Translational Psychiatry, 11, 182. https://doi.org/10.1038/s41398-021-01213-0"
+sequence,
+DOI if different from article or doi Alt,
+Item number,SupplementaryTable8
+1st Author,Sønderby
+other author(s),etal
+year,2021
+Publication name,Sønderby_etal_2021
+DOI (or Alt),10.1038%2Fs41398-021-01213-0
+Item name,Sønderby_etal_2021_SupplementaryTable8
+Item encoded,10.1038%2Fs41398-021-01213-0_SupplementaryTable8
+DOI URL,https://doi.org/10.1038/s41398-021-01213-0
+Item full original title,"Supplementary Table 8: Sensitivity analyses: T-tests on regional cortical surface area and mean cortical thickness. The effect size (Cohen’s D) including 95 % confidence interval is presented. T-tests were performed on normalized values of brain measures plusICV: age, age squared, sex, scanner site and ICV (except for ICV) or noICV:  age, age squared, sex, scanner site. Analysis was performed on all individuals with measures available. Analysis was performed on: ALL – all individuals, ADULTS – adults (age ≥18), CHILDREN – children (age<18 years), CHILDREN – children (age<18 years), NON-AFFECTED - individuals without a known diagnosis of a brain disorder, NON-AFFECTED ADULTS – adult individuals without a known diagnosis of a brain disorders, MATCHED CONTROLS - matching each carrier with one non-carrier based on age, gender and scannersite or matching each carrier with one non-carrier based on age, sex, scannersite and ICV, POPULATION STRUCTURE – checking effect of population structure on individuals. Only individuals with accessible ancestry information were included in the analysis. ENIGMA-CNV ONLY – ENIGMA-CNV dataset exclusively. UKB ONLY – UK biobank dataset only, INCLUDING RELATIVES– including relatives with more than third degree relationships. Results were considered statistically significant if they were below a Bonferroni-corrected P-value of 0.0014. * = P < 0.0014, ** = P < 0.00014, ***=P<0.000014."
+"Source format (table, figure, text; legibility notes)",table; born-digital; downloaded without transformation
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"Full workbook frozen unchanged; one sheet curated per item, all sensitivity blocks retained. Other workbook sheets retained in source only."
+Progress stage,Built and checked; master registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://static-content.springer.com/esm/art%3A10.1038%2Fs41398-021-01213-0/MediaObjects/41398_2021_1213_MOESM2_ESM.xlsx
+Flags pre-addressed,Size covariates and effect metric explicit; source hashes recorded.
+Flags possible,Not a species-level anatomical measurement; do not pool across contrasts.
+Flags active (skips),
+Topic,Human regional cortical size variation in clinical/genetic conditions
+Taxon,Homo sapiens
+Main Trait(s),Regional cortical surface area; cortical thickness; standardized group contrasts
+Other Trait(s),
+"Material type (e.g. histological, MRI)",T1-weighted MRI
+Method,FreeSurfer; ENIGMA QC; Desikan-Killiany atlas
+Measure type,Standardized effect sizes; group comparisons
+Team,ENIGMA
+Collection,Human cortical size conditions
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use summary contrasts only; exclude from comparative species-volume/cell-count merges.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,Sonderby_etal_2021
+Series role,regional group contrast
+"role other than data (metadata, internal check, cross-check)",

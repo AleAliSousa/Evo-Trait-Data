@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"West, M. J., & Schwerdtfeger, W. K. (1985). An allometric study of hippocampal components: A comparative study of the brains of the European hedgehog (Erinaceus europaeus), the tree shrew (Tupaia glis), and the marmoset monkey (Callithrix jacchus). Brain, Behavior and Evolution, 27, 93–105. https://doi.org/10.1159/000118723"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableIII
+1st Author,West
+other author(s),Schwerdtfeger
+year,1985
+Publication name,West_Schwerdtfeger_1985
+DOI (or Alt),10.1159%2F000118723
+Item name,West_Schwerdtfeger_1985_TableIII
+Item encoded,10.1159%2F000118723_TableIII
+DOI URL,https://doi.org/10.1159/000118723
+Item full original title,Table III. Volumes (mm³) and SI of hippocampal components
+"Source format (table, figure, text; legibility notes)",table; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"See item README for sample overlap, provenance, units and interpretation."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Standardized volumes and derived size indices; reference columns are not new observations
+Topic,Standardized hippocampal regional volume
+Taxon,Mammalia
+Main Trait(s),Standardized hippocampal regional volume
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Timm histology; allometric normalization
+Measure type,
+Team,West
+Collection,West
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared PDF table on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

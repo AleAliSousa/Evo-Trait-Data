@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Charvet, C. J., Hof, P. R., Raghanti, M. A., Van Der Kouwe, A. J., Sherwood, C. C., & Takahashi, E. (2017). Combining diffusion magnetic resonance tractography with stereology highlights increased cross-cortical integration in primates. Journal of Comparative Neurology, 525(5), 1075–1093. https://doi.org/10.1002/cne.24115"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Charvet
+other author(s),etal
+year,2017
+Publication name,Charvet_etal_2017
+DOI (or Alt),10.1002%2Fcne.24115
+Item name,Charvet_etal_2017_Table2
+Item encoded,10.1002%2Fcne.24115_Table2
+DOI URL,https://doi.org/10.1002/cne.24115
+Item full original title,"Stereological Information, Age, and Sex of the Specimens Selected in the Present Study"
+"Source format (table, figure, text; legibility notes)",table; exact local PDF; PDF text extraction checked against rendered table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"23 specimen rows; counted neurons are sampling counts, not total cortical estimates. Rendered page confirms µm units and age/source spelling corrections."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Table 1 includes earlier Charvet 2015/2016 values and taxon substitutions; reconcile source/specimen overlap before merging.
+Flags active (skips),
+Topic,Cortical neuron count methods
+Taxon,25 mammals across five orders
+Main Trait(s),Per-specimen stereological sampling and brain weight
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Histological brain sections
+Method,Optical fractionator stereology
+Measure type,"Sampled cells, brain g, age, sex, section/disector µm"
+Team,Charvet et al.
+Collection,General
+Data role (primary/secondary/both),primary specimen metadata
+Source (if secondary),
+recommendation,Join to Table 1 only after species and individual identity review.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,23 specimens
+Series role,specimen metadata
+"role other than data (metadata, internal check, cross-check)","data, metadata"

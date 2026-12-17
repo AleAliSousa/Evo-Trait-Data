@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wu, C. W.-H., Bichot, N. P., & Kaas, J. H. (2000). Converging evidence from microstimulation, architecture, and connections for multiple motor areas in the frontal and cingulate cortex of prosimian primates. Journal of Comparative Neurology, 423(1), 140–177. https://doi.org/10.1002/1096-9861(20000717)423:1<140::AID-CNE12>3.0.CO;2-3"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 21
+1st Author,Wu
+other author(s),etal
+year,2000
+Publication name,Wu_etal_2000
+DOI (or Alt),10.1002%2F1096-9861(20000717)423%3A1%3C140%3A%3AAID-CNE12%3E3.0.CO;2-3
+Item name,Wu_etal_2000_Figure21
+Item encoded,10.1002%2F1096-9861(20000717)423%3A1%3C140%3A%3AAID-CNE12%3E3.0.CO;2-3_Figure21
+DOI URL,https://doi.org/10.1002/1096-9861(20000717)423:1<140::AID-CNE12>3.0.CO;2-3
+Item full original title,Stimulation thresholds in areas identified by intracortical microstimulation as a function of evoked movement categories
+"Source format (table, figure, text; legibility notes)",figure; digitized from local EndNote PDF page 34 / printed page 173
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Twenty plotted bars (10 areas; movement categories). Means and upper SEM endpoints are approximate pixel readings. M1 whiskers not legible; blank. Source says Galago garnetti; mapped to Otolemur garnettii with source label preserved.
+Progress stage,"Built: figure snapshot, R, CSV, TSV, definitions, replot; 2026-11-23"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,script-locked
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Source axis and series order retained; image and pixel readings frozen
+Flags possible,Approximate digitization; human visual review pending
+Flags active (skips),
+Topic,Motor cortex and ICMS thresholds
+Taxon,Otolemur garnettii (source Galago garnetti)
+Main Trait(s),Mean stimulation threshold by motor area and movement category
+Other Trait(s),SEM upper endpoints
+"Material type (e.g. histological, MRI)",Prosimian cortex; microstimulation
+Method,Intracortical microstimulation
+Measure type,Threshold µA; mean and SEM
+Team,Kaas
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,P1 figure-derived source; use as approximate estimates
+Human visual check of snapshot,Pending human RA; AI compared source Figure 21 with replot on 2026-11-23
+Data series,area-by-movement-category
+Series role,primary series
+"role other than data (metadata, internal check, cross-check)",

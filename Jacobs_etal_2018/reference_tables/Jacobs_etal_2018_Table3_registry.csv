@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jacobs, B., Garcia, M. E., Shea-Shumsky, N. B., Tennison, M. E., Schall, M., Saviano, M. S., Tummino, T. A., Bull, A. J., Driscoll, L. L., Raghanti, M. A., Lewandowski, A. H., Wicinski, B., Ki Chui, H., Bertelsen, M. F., Walsh, T., Bhagwandin, A., Spocter, M. A., Hof, P. R., Sherwood, C. C., & Manger, P. R. (2018). Comparative morphology of gigantopyramidal neurons in primary motor cortex across mammals. Journal of Comparative Neurology, 526(3), 496-536. https://doi.org/10.1002/cne.24349"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Jacobs
+other author(s),etal
+year,2018
+Publication name,Jacobs_etal_2018
+DOI (or Alt),10.1002%2Fcne.24349
+Item name,Jacobs_etal_2018_Table3
+Item encoded,10.1002%2Fcne.24349_Table3
+DOI URL,https://doi.org/10.1002/cne.24349
+Item full original title,"TABLE 3 Estimated average lengths, areas, and volumes of layer V pyramidal and gigantopyramidal neuron somata in carnivore and primate species (in alphabetical order by species)a"
+"Source format (table, figure, text; legibility notes)",table/figure
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Registry row added 2026-09-26; snapshot/CSV/R/README/definitions and public TSV were already built and uploaded prior to this row's addition. See item README for printed-number-error caveats (carried verbatim, never silently corrected)."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

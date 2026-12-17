@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Piguet, O., Chareyron, L. J., Banta Lavenex, P., Amaral, D. G., & Lavenex, P. (2018). Stereological analysis of the rhesus monkey entorhinal cortex. Journal of Comparative Neurology, 526(13), 2115–2132. https://doi.org/10.1002/cne.24496"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Piguet
+other author(s),etal
+year,2018
+Publication name,Piguet_etal_2018
+DOI (or Alt),10.1002%2Fcne.24496
+Item name,Piguet_etal_2018_Table2
+Item encoded,10.1002%2Fcne.24496_Table2
+DOI URL,https://doi.org/10.1002/cne.24496
+Item full original title,"TABLE 2 Volume, neuron number, and neuron soma size in the different layers of the seven subdivisions of the rhesus monkey entorhinal cortex"
+"Source format (table, figure, text; legibility notes)","table; born-digital text layer (Wiley PDF, printed p. 2124); cells placed by printed column position; NIH author manuscript (PMC7304525) read first (typographic slips only)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate H06. 4 rhesus monkeys (2 male, 2 female; 5.3–9.4 y), unilateral: layer volume, neuron number and soma volume (mean, SD, %) for the layers of 7 entorhinal subdivisions + printed totals; 115 analysis rows. Wiley PDF added by the owner 4 Dec 2026."
+Progress stage,"Built 2026-12-04 (Python parity; R run 2026-12-05, outputs byte-identical): manual snapshot, R reader, analysis CSV, checks, public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-04
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror. Layers sum to the printed Totals; % = 100 x layer/Total; All subdivisions = sum of the 7 subdivisions; Tables 3-4 monkey values match (table checks 116/116; internal check 60/62). Elr II soma '1.915' read as 1,915 um3 (flagged correction)."
+Flags possible,"Elc II neuron SD printed 593 (CV 1.6%): kept as printed, flagged. Results text 'between 2 and 2.5' (III/II) not met by the printed means in Ec (2.59) and Ecl (1.91)."
+Flags active (skips),
+Topic,"entorhinal cortex (7 subdivisions, by layer)"
+Taxon,Macaca mulatta
+Main Trait(s),entorhinal neuron number by layer and subdivision
+Other Trait(s),layer volume; neuron soma volume
+"Material type (e.g. histological, MRI)","histological (Nissl, 60-um frozen sections)"
+Method,"stereology: optical fractionator, Cavalieri, nucleator"
+Measure type,cell number; volume; soma volume
+Team,Lavenex/Amaral
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

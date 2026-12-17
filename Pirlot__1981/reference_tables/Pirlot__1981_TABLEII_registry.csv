@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pirlot, P. (1981). A quantitative approach to the marsupial brain in an eco-ethological perspective. Revue Canadienne de Biologie, 40(2), 229–250."
+sequence,
+DOI if different from article or doi Alt,PMID:7280305
+Item number,TABLE II
+1st Author,Pirlot
+other author(s),
+year,1981
+Publication name,Pirlot__1981
+DOI (or Alt),PMID%3A7280305
+Item name,Pirlot__1981_TABLEII
+Item encoded,PMID%3A7280305_TABLEII
+DOI URL,
+Item full original title,TABLE II
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"One medulla value reads 66.0 on the scan but 566.0 in the data; 566.0 is right, because only that value makes the row add up to the printed total."
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

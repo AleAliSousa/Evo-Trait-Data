@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mota, B., & Herculano-Houzel, S. (2015). Cortical folding scales universally with surface area and thickness, not number of neurons. Science, 349(6243), 74-77. https://doi.org/10.1126/science.aaa9101"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Mota
+other author(s),HerculanoHouzel
+year,2015
+Publication name,Mota_HerculanoHouzel_2015
+DOI (or Alt),10.1126%2Fscience.aaa9101
+Item name,Mota_HerculanoHouzel_2015_TableS1
+Item encoded,10.1126%2Fscience.aaa9101_TableS1
+DOI URL,https://doi.org/10.1126/science.aaa9101
+Item full original title,Table S1. Datasets used in this study.
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),cortical folding
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,cortical folding
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

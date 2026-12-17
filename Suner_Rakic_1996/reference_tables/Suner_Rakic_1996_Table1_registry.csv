@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Suner, I., & Rakic, P. (1996). Numerical relationship between neurons in the lateral geniculate nucleus and primary visual cortex in macaque monkeys. Vis Neurosci, 13(3), 585-590. https://doi.org/10.1017/s0952523800008269"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Suner
+other author(s),Rakic
+year,1996
+Publication name,Suner_Rakic_1996
+DOI (or Alt),10.1017%2Fs0952523800008269
+Item name,Suner_Rakic_1996_Table1
+Item encoded,10.1017%2Fs0952523800008269_Table1
+DOI URL,https://doi.org/10.1017/s0952523800008269
+Item full original title,Numbers of neurons in LGN and primary visual cortex
+"Source format (table, figure, text; legibility notes)",table; born-digital PDF; transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,10 hemispheres; 95% confidence intervals; no published V1 volume in Table 1
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,primary visual cortex; Charvet 2013 Figure 7
+Taxon,Macaca mulatta
+Main Trait(s),area 17 and LGN neuron number
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,3D probe stereology
+Measure type,primary measurement
+Team,Suner
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

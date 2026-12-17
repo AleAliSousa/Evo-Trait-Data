@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pontzer, H., Raichlen, D. A., Gordon, A. D., Schroepfer-Walker, K. K., Hare, B., O'Neill, M. C., Muldoon, K. M., Dunsworth, H. M., Wood, B. M., Isler, K., Burkart, J., Irwin, M., Shumaker, R. W., Lonsdorf, E. V., & Ross, S. R. (2014). Primate energy expenditure and life history. Proc Natl Acad Sci U S A, 111(4), 1433-1437. https://doi.org/10.1073/pnas.1316940111"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Pontzer
+other author(s),etal
+year,2014
+Publication name,Pontzer_etal_2014
+DOI (or Alt),10.1073%2Fpnas.1316940111
+Item name,Pontzer_etal_2014_TableS1
+Item encoded,10.1073%2Fpnas.1316940111_TableS1
+DOI URL,https://doi.org/10.1073/pnas.1316940111
+Item full original title,Table S1. Additional information for primate TEE samples (Table 1)
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

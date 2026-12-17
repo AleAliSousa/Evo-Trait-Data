@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Chapelain, A. S., & Hogervorst, E. (2009). Hand preferences for bimanual coordination in 29 bonobos (Pan paniscus). Behavioural Brain Research, 196, 15–29. https://doi.org/10.1016/j.bbr.2008.07.012"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 6
+1st Author,Chapelain
+other author(s),Hogervorst
+year,2009
+Publication name,Chapelain_Hogervorst_2009
+DOI (or Alt),10.1016%2Fj.bbr.2008.07.012
+Item name,Chapelain_Hogervorst_2009_Table6
+Item encoded,10.1016%2Fj.bbr.2008.07.012_Table6
+DOI URL,https://doi.org/10.1016/j.bbr.2008.07.012
+Item full original title,Data with first 50 frequency data points
+"Source format (table, figure, text; legibility notes)",table; born-digital PDF text; extracted with fixed row and total checks
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,29 named bonobos; first approximately 50 frequency responses; same individuals in Tables 4–6
+Progress stage,Analysis CSV built; owner registry/public TSV and human visual signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,yes; differing PDF regeneration refused
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,All 29 response totals and printed column totals match; HI ratios within rounding tolerance
+Flags possible,Same subjects in Tables 4–6; alternative response-count schemes; Mwindu binomial p 1.112 is invalid as printed
+Flags active (skips),Do not pool tables as independent specimens; skip or resolve Mwindu p
+Topic,Bonobo manual laterality
+Taxon,Pan paniscus
+Main Trait(s),Handedness index; left/right response counts
+Other Trait(s),Absolute handedness; binomial p; classification
+"Material type (e.g. histological, MRI)",behavioral observations
+Method,Tube task; first approximately 50 frequency responses
+Measure type,individual response counts and handedness indices
+Team,Chapelain & Hogervorst 2009
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Preserve subject identity; choose one response series for a given analysis
+Human visual check of snapshot,"Pending human RA; Codex PDF page, total, and ratio checks 2026-11-26"
+Data series,first approximately 50 frequency responses
+Series role,alternative measurement series
+"role other than data (metadata, internal check, cross-check)",

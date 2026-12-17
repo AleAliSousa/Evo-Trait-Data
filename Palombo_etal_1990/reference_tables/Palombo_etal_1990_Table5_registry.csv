@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Palombo, E., Porrino, L. J., Bankiewicz, K. S., Crane, A. M., Sokoloff, L., & Kopin, I. J. (1990). Local cerebral glucose utilization in monkeys with hemiparkinsonism induced by intracarotid infusion of the neurotoxin MPTP. The Journal of Neuroscience, 10(3), 860-869. https://doi.org/10.1523/JNEUROSCI.10-03-00860.1990"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 5
+1st Author,Palombo
+other author(s),etal
+year,1990
+Publication name,Palombo_etal_1990
+DOI (or Alt),10.1523%2FJNEUROSCI.10-03-00860.1990
+Item name,Palombo_etal_1990_Table5
+Item encoded,10.1523%2FJNEUROSCI.10-03-00860.1990_Table5
+DOI URL,https://doi.org/10.1523/JNEUROSCI.10-03-00860.1990
+Item full original title,Table 5. Rates of glucose utilization (µmol/100 gm/min) in brain stem and cerebellum of MPTP-induced hemiparkinsonian monkeys (mean ± SEM)
+"Source format (table, figure, text; legibility notes)","Printed table in a journal. Hand transcription (HOWTO method 5) by an AI assistant (Claude) on 2026-11-02 from 450-dpi crops of PDF pages 4, 5 and 7, read row by row across all four columns, typed as verbatim printed-layout blocks into `Palombo_etal_1990_extract_snapshot.R` (one script writes all five table snapshots; freezes, refuses to overwrite). The OCR layer was NOT used: it confuses 5/7/1 (e.g. ""51"" for the printed 57 in Table 1 Body of caudate, ""31"" for the printed 37 in Table 2 Lateral geniculate)."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,", p. 866. Expected Item name Palombo_etal_1990_Table5; expected Item encoded 10.1523%2FJNEUROSCI.10-03-00860.1990_Table5 (public TSV already written under that derived name). Arms: control_right, control_left (Controls n = 4, right/left hemisphere); mptp_lesioned_side, mptp_unlesioned_side (Hemiparkinsonian n = 4); mean ± SEM. Rows are printed group means per arm (long format), not species means."
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README. validate_dataset_item(): all file invariants pass; registry_row pending this paste. Awaiting: human visual check; adoption of Palombo_etal_1990_species_key_proposed.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks run in the build script: 2 pass, 0 mismatch, 0 not evaluable of 2. Snapshot frozen BEFORE any comparison with Kaufman 2004 / Karbowski 2007; no printed value changed."
+Flags possible,"Compilation copies differ in arm/composite/dispersion handling: see README ""Compilation comparison"" and the restricted _compilation_check_glucose_primaries_5.csv."
+Flags active (skips),
+Topic,brain energetics; local cerebral glucose utilization
+Taxon,"Macaca mulatta (8 monkeys: 4 control, 4 hemiparkinsonian)"
+Main Trait(s),"local/regional cerebral metabolic rate for glucose (CMRglc, µmol/100 g/min)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",quantitative [14C]2-deoxyglucose autoradiography
+Method,"Sokoloff deoxyglucose method; control_right, control_left (Controls n = 4, right/left hemisphere); mptp_lesioned_side, mptp_unlesioned_side (Hemiparkinsonian n = 4); mean ± SEM."
+Measure type,CMRglc.umol_100g_min (group mean ± dispersion per arm)
+Team,Palombo / Porrino / Sokoloff / Kopin (NIMH/NINDS)
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Merge as primary CMRglc after registration; choose the arm explicitly (control/awake for baseline). Use this item, not the Kaufman/Karbowski copies, as the source of record."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-02 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

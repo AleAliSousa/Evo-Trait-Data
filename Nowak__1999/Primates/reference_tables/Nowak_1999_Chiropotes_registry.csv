@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Chiropotes
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Chiropotes
+Item encoded,10.56021%2F9780801857898_Chiropotes
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Chiropotes (bearded sakis): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 546-547)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as seven section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy -- the two-species lead-in and list (Hershkovitz 1985: C. albinasus and C. satanas); description -- the measurements and colour paragraph's p. 546 fragment, ending mid-sentence at the page turn ('the hands and feet are'); plate_546 -- the p. 546 photo caption, printed between the fragments; description_547 -- the paragraph's p. 547 continuation; ecology -- the natural-history and reproduction paragraph (the Handley specimen count, the Wolfheim density, the Vessey group size, the Eisenberg troop and home-range figures, and the Welker and Schafer-Witt reproduction sentence); status -- the closing conservation paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 546-547. 12 statements: 7 genus-level and 5 species-level, all five under C. satanas; C. albinasus carries no figure. Genus-level: head-body 327-511 mm and tail 300-507 mm (Hershkovitz 1985); weight carried as 2-4 kg under a UNIT JUDGEMENT -- the book prints 'weight is 2,000-4,000 kg', a plain unit error for grams, the printed form standing in value_as_printed, the snapshot untouched, the flag enforced by a table check; gestation about 5 months under GestationLen_mo, litter size a single young per birth, sexual maturity at 4 years under the pooled SexualMaturityAge_yr, and longevity more than 18 years as a one-sided MaxLongevity_yr (all Welker and Schafer-Witt in Grzimek 1990). Species-level (satanas): population density about 4-82 per sq km (Wolfheim 1983); group size as two rows on Vessey, Mortenson, and Muckenhirn 1978 -- the range 4 to 20 and the average 13.1 as a separate point row (the Colobus precedent); and two Eisenberg 1989 figures under a SCOPE JUDGEMENT -- troops of up to 25 as a one-sided SocialGroupSize row and one group's home range of nearly 100 ha as a HomeRange_ha point -- Eisenberg's sentence names no species but directly continues the satanas sequence with no new subject, the reasoning standing in the qualifiers. NOT extracted: the 64 specimens Handley (1976) collected (a collection count, absence table-checked); the habitat prose; and the status classifications (albinasus endangered by the USDI and on appendix 1 of the CITES; the satanas subspecies' IUCN listings). One page-turn break: the colour description mid-sentence at pp. 546-547, the p. 546 caption between the fragments. Species key: the two species as printed, with their distributions; albinasus recorded as carrying no figure, and the status classifications as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Chiropotes_pp546-547.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

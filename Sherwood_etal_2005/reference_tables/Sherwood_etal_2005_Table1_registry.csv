@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sherwood, C. C., Hof, P. R., Holloway, R. L., Semendeferi, K., Gannon, P. J., Frahm, H. D., & Zilles, K. (2005). Evolution of the brainstem orofacial motor system in primates: a comparative study of trigeminal, facial, and hypoglossal nuclei. J Hum Evol, 48(1), 45-84. https://doi.org/10.1016/j.jhevol.2004.10.003"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Sherwood
+other author(s),etal
+year,2005
+Publication name,Sherwood_etal_2005
+DOI (or Alt),10.1016%2Fj.jhevol.2004.10.003
+Item name,Sherwood_etal_2005_Table1
+Item encoded,10.1016%2Fj.jhevol.2004.10.003_Table1
+DOI URL,https://doi.org/10.1016/j.jhevol.2004.10.003
+Item full original title,Brainstem orofacial motor nuclei in primates (Table 1)
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates (+ other mammals)
+Main Trait(s),brainstem motor nuclei volumes
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,Stephan
+Collection,"Stephan Collection and Zilles Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

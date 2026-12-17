@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hevner, R. F., Liu, S., & Wong-Riley, M. T. (1995). A metabolic map of cytochrome oxidase in the rat brain: histochemical, densitometric and biochemical studies. Neuroscience, 65(2), 313-342. https://doi.org/10.1016/0306-4522(94)00514-6"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 31
+1st Author,Hevner
+other author(s),etal
+year,1995
+Publication name,Hevner_etal_1995
+DOI (or Alt),10.1016%2F0306-4522(94)00514-6
+Item name,Hevner_etal_1995_Figure31
+Item encoded,10.1016%2F0306-4522(94)00514-6_Figure31
+DOI URL,https://doi.org/10.1016/0306-4522(94)00514-6
+Item full original title,"Fig. 31. CO activity in the whole rat brain, and in eight large regions of gray matter and three white matter areas. A and B show CO activity content (by tissue wet weight) and CO specific activity, respectively, as determined by biochemical assays of tissue homogenates (n = 6 for whole brains; n = 3 for corpus callosum; n = 4 for visual cortex and trigeminal nerve; n = 5 for all other regions). C shows the optical density of CO histochemical staining, as determined densitometrically through a 625 µm aperture in the same large regions of brain (n = 4 for visual cortex; n = 6 for all other regions). ... All data shown as mean ± S.E.M. N.D., not determined. p. 336."
+"Source format (table, figure, text; legibility notes)","Figure (bar chart, 3 panels, mean + S.E.M. caps) in a scanned journal page; no printed table. Constructed snapshot: bars digitised programmatically by Hevner_etal_1995_Figure31_snapshot.R from a 600-dpi pdftools render (frame, inner ticks, bar top, cap centre; linear tick fit with skew interpolation; 1 px = 0.23 / 2.5 / 0.00007 units in A / B / C), cross-checked against an independent pypdfium2 digitisation (agreement within 1 px). Four bars also printed in the text (158, 1760 whole brain; 157 ± 17 cerebellar cortex; 1760 ± 150 visual cortex) are carried as anchors and take precedence. Legible: sharp bars at 600 dpi; one printed N.D. position."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Expected Item name Hevner_etal_1995_Figure31; expected Item encoded 10.1016%2F0306-4522(94)00514-6_Figure31 (public TSV to be written by the build once registered). Long table: one row per bar (35), measure selected by panel. DOI: CrossRef resolves this article to 10.1016/0306-4522(94)00514-6; the PII printed on p. 313 (0306-4522(94)00514-1) returns 404 at CrossRef (checked 2026-11-18); owner to confirm the DOI in the citation before pasting. No laminar quantitative values exist in the paper (cortical layers described ordinally only; see README)."
+Progress stage,"Built 2026-11-18: snapshot script (programmatic digitisation), frozen snapshot, build R, analysis CSV, definitions, README, registry row (this). validate_dataset_item(): csv / readme / definitions / frozen_source pass; registry_row and public TSV pending this paste. Awaiting: human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks run in the build script: 11 pass, 2 mismatch, 0 not evaluable of 13 (anchors vs text; highest bars; gray/white ratios). Mismatches: visual cortex S.E.M. digitised 132 vs printed 150 (7 px); OD gray/white 3.85 vs 'four to five times'. Printed values take precedence; nothing altered. Cross-item check vs Text item in internal_checks/ (13 pass, 3 mismatch of 16)."
+Flags possible,"Digitised values carry ~1-3 px uncertainty (see resolution_units_per_px, tick_fit_resid_max). Whole-brain text dispersions are S.D. (p. 335) while the figure plots S.E.M. Large-region values average over laminar/nuclear heterogeneity the authors stress (p. 337); not comparable with the 2 µm perikaryal ODs of Fig. 32. Rat-vs-primate structure homology for cross-species use must be made explicitly."
+Flags active (skips),
+Topic,brain energetics; cytochrome oxidase (oxidative metabolic capacity) distribution
+Taxon,"Rattus norvegicus (printed: adult albino rats; male Sprague-Dawley 300-400 g for histochemistry, n = 7; male and female Sprague-Dawley and Munich-Wistar 220-440 g for biochemistry, n = 14)"
+Main Trait(s),"regional cytochrome oxidase activity: CO activity content (mU/mg tissue wet weight), CO specific activity (mU/mg protein), optical density of CO histochemistry (625 µm aperture, a.u.)"
+Other Trait(s),gray/white ratio statements (Text item)
+"Material type (e.g. histological, MRI)",biochemical (spectrophotometric CO assay of homogenates; BCA protein) and histochemical (CO histochemistry with optical densitometry)
+Method,"Hevner et al. 1993 optimized CO assay (deoxycholate-solubilized 20 % homogenates; 1 U = 1 µmol cytochrome c oxidized/min); regional densitometry 625 µm aperture, x4 objective, 3-18 readings per region per animal; mean ± S.E.M. across animals (n = 3-6)"
+Measure type,CO_activity_content.mU_per_mg_tissue; CO_specific_activity.mU_per_mg_protein; OD.au (group mean ± S.E.M. per region; digitised)
+Team,"Wong-Riley (Medical College of Wisconsin, Cellular Biology and Anatomy)"
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Register, then run the build to write the public TSV. Use as the region-level oxidative-capacity proxy for rat (pair with Sokoloff_etal_1977_Table3 CMRglc for the same regions; the paper's own regression on 7 shared regions gives r² ≤ 0.32). Prefer the text-printed values for the 4 anchored bars."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-18 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

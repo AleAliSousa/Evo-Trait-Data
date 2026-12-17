@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Shultz, S., & Dunbar, R. I. M. (2010). Species differences in executive function correlate with hippocampus volume and neocortex ratio across nonhuman primates. J Comp Psych, 124(3), 252-260. https://doi.org/10.1037/a0018894"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Shultz
+other author(s),Dunbar
+year,2010
+Publication name,Shultz_Dunbar_2010
+DOI (or Alt),10.1037%2Fa0018894
+Item name,Shultz_Dunbar_2010_TableS1
+Item encoded,10.1037%2Fa0018894_TableS1
+DOI URL,https://doi.org/10.1037/a0018894
+Item full original title,Table 1. Studies and individual numbers included in the analyses.
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"The per-species behavioural data are NOT printed in the article. Main text: 122 task-by-species combinations, a minimum of 444 individual animals, 46 species, across 8 tasks (reverse reward, delay, reversal learning, patterned string, learning sets, oddity, invisible displacement, detour), performance recorded as percentage of correct trials; 'full information on individual studies is available in the supplementary information (Table S1)'. Not held. Content must be confirmed on acquisition: the text guarantees sample sizes and original sources, and Table S1 is the only candidate location for the per-species percentages."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://doi.org/10.1037/a0018894.supp
+Flags pre-addressed,All five main-paper tables read against the EndNote PDF on 2026-08-31; none carries species-level trait values. Supplement DOI confirmed via CrossRef (10.1037/a0018894.supp).
+Flags possible,"Behavioural values are aggregated over 43 studies and averaged to one value per GENUS per task in the analysed dataset, so the analysed data are genus-level. Confirm whether Table S1 preserves species and study granularity before treating it as raw."
+Flags active (skips),
+Topic,comparative intelligence
+Taxon,Primates
+Main Trait(s),executive function; task performance
+Other Trait(s),task performance (% correct) by species and task; sample sizes; original study sources
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,behavioural task performance (% correct)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)","metadata, references"

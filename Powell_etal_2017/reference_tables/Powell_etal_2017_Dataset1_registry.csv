@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Powell, L. E., Isler, K., & Barton, R. A. (2017). Re-evaluating the link between brain size and behavioural ecology in primates. Proc Biol Sci, 284(1865). https://doi.org/10.1098/rspb.2017.1765"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Dataset 1
+1st Author,Powell
+other author(s),etal
+year,2017
+Publication name,Powell_etal_2017
+DOI (or Alt),10.1098%2Frspb.2017.1765
+Item name,Powell_etal_2017_Dataset1
+Item encoded,10.1098%2Frspb.2017.1765_Dataset1
+DOI URL,https://doi.org/10.1098/rspb.2017.1765
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://figshare.com/ndownloader/files/9479092
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),ecology
+Other Trait(s),Brain and body size
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,ecology
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hutsler, J. J., Lee, D.-G., & Porter, K. K. (2005). Comparative analysis of cortical layering and supragranular layer enlargement in rodent, carnivore and primate species. Brain Research, 1052(1-2), 71-81. https://doi.org/10.1016/j.brainres.2005.06.015"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 6
+1st Author,Hutsler
+other author(s),etal
+year,2005
+Publication name,Hutsler_etal_2005
+DOI (or Alt),10.1016%2Fj.brainres.2005.06.015
+Item name,Hutsler_etal_2005_Figure6
+Item encoded,10.1016%2Fj.brainres.2005.06.015_Figure6
+DOI URL,https://doi.org/10.1016/j.brainres.2005.06.015
+Item full original title,Order-level regional supragranular thickness
+"Source format (table, figure, text; legibility notes)",digitized figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Existing snapshot/R/CSV/README/10-column definitions validated structurally; no public TSV. Figure6; axes versus caption inconsistency. Species-key proposal remains unapproved; keep order-level M1 separate from species-level S1. R unavailable; new registration PROPOSED only. Repairs prepared locally; shared publication is awaiting owner approval. Zero shared changes are confirmed in this reconciliation batch. New Branstetter TableI / Heffner2008 ResultsText TSV availability is NOT confirmed.
+Progress stage,HOLD (caption conflict; registration/R validation pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,No species-level M1 values; figure/narrative conflicts retained
+Flags active (skips),
+Topic,cortical layering
+Taxon,3 orders x 3 regions (13-species subset)
+Main Trait(s),M1/premotor/S1 supragranular thickness and proportions
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological
+Method,Nissl linear measurements; digitization for figures
+Measure type,thickness (µm); proportion; counts as applicable
+Team,Hutsler
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Owner registration then key/curation review and clean R audit/build/validate.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bjugn, R., & Gundersen, H. J. G. (1993). Estimate of the total number of neurons and glial and endothelial cells in the rat spinal cord by means of the optical disector. Journal of Comparative Neurology, 328(3), 406–414. https://doi.org/10.1002/cne.903280307"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Bjugn
+other author(s),Gundersen
+year,1993
+Publication name,Bjugn_Gundersen_1993
+DOI (or Alt),10.1002%2Fcne.903280307
+Item name,Bjugn_Gundersen_1993_Table3
+Item encoded,10.1002%2Fcne.903280307_Table3
+DOI URL,https://doi.org/10.1002/cne.903280307
+Item full original title,Data From One Rat Spinal Cord (Animal 2) Showing How the Coefficient of Error for Neuron Number in Gray Matter Was Calculated
+"Source format (table, figure, text; legibility notes)",table; scanned exact PDF; manual transcription checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Twelve sampling bits plus printed sum row; methodological Q, F, P, X, A, B and C components; published sums checked."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Same five animals and cell totals as companion tables; avoid duplicate specimen accounting.
+Flags active (skips),
+Topic,Spinal cord stereology method
+Taxon,Rattus norvegicus
+Main Trait(s),Optical disector sampling and coefficient-of-error inputs
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Rat spinal cord histology
+Method,Optical disector stereology
+Measure type,"Counts, points and product terms"
+Team,Bjugn and Gundersen
+Collection,General
+Data role (primary/secondary/both),primary method metadata
+Source (if secondary),
+recommendation,"Use for uncertainty audit, not as independent neuron estimates."
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,animal 2; 12 bits
+Series role,methodological sampling
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Baldwin, M. K. L., Cooke, D. F., & Krubitzer, L. (2017). Intracortical microstimulation maps of motor, somatosensory, and posterior parietal cortex in tree shrews (Tupaia belangeri) reveal complex movement representations. Cerebral Cortex, 27(2), 1439–1456. https://doi.org/10.1093/cercor/bhv329"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Baldwin
+other author(s),etal
+year,2017
+Publication name,Baldwin_etal_2017
+DOI (or Alt),10.1093%2Fcercor%2Fbhv329
+Item name,Baldwin_etal_2017_Table3
+Item encoded,10.1093%2Fcercor%2Fbhv329_Table3
+DOI URL,https://doi.org/10.1093/cercor/bhv329
+Item full original title,Table 3 Complex and simple movements with LT ICMS
+"Source format (table, figure, text; legibility notes)",table; open PMC PDF; manual transcription checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Ten cases; 471 tested sites and 323 responsive sites total. Complex movement categories overlap; incomplete recording footnote retained.
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC6075024/pdf/bhv329.pdf
+Flags pre-addressed,Do not sum overlapping complex-movement subcategories as an exclusive partition.
+Flags possible,"Map geometry in Figures 6, 7, 11, 12 still requires site-level digitization."
+Flags active (skips),
+Topic,ICMS movement mapping
+Taxon,Tupaia belangeri
+Main Trait(s),Case-level movement response and complexity counts
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Cortical stimulation sites
+Method,Long-train intracortical microstimulation
+Measure type,Site counts
+Team,Baldwin
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,P1 I01 count component built; map figures pending
+Human visual check of snapshot,Pending human RA; AI checked PMC PDF page 5 2026-11-23
+Data series,"M, 3a, 3b, Sc, PP, S2/Pv"
+Series role,case-level counts
+"role other than data (metadata, internal check, cross-check)",

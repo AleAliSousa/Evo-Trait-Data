@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Melchionna, M., Profico, A., Castiglione, S., Sansalone, G., Serio, C., Mondanaro, A., Di Febbraro, M., Rook, L., Pandolfi, L., Di Vincenzo, F., Manzi, G., & Raia, P. (2020). From smart apes to human brain boxes: A uniquely derived brain shape in late hominins clade. Frontiers in Earth Science, 8, 273. https://doi.org/10.3389/feart.2020.00273"
+sequence,
+DOI if different from article or doi Alt,
+Item number,DATA
+1st Author,Melchionna
+other author(s),etal
+year,2020
+Publication name,Melchionna_etal_2020_brain_shape
+DOI (or Alt),10.3389%2Ffeart.2020.00273
+Item name,Melchionna_etal_2020_brain_shape_DATA
+Item encoded,10.3389%2Ffeart.2020.00273_DATA
+DOI URL,https://doi.org/10.3389/feart.2020.00273
+Item full original title,Deposited volumes vector in DATA.rda
+"Source format (table, figure, text; legibility notes)",born-digital RData vector; no transcription
+"Source filetype (pdf, xlsx, csv…)",rda
+N.B.,123 numeric values; 19 source taxon codes; source order preserved; unit and specimen IDs absent
+Progress stage,Analysis CSV built; registry/public TSV and human visual signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,manual snapshot; do not regenerate silently
+Snapshot filename (only if not <Item name>_snapshot),DATA.rda
+"Snapshot filetype (csv, xlsx, tsv…)",rda
+Source URL (if not DOI URL),https://doi.org/10.5281/zenodo.3931032
+Flags pre-addressed,
+Flags possible,Volume unit not explicitly labeled; specimen IDs absent; source overlap unknown
+Flags active (skips),Do not merge or convert unit until verified
+Topic,Endocranial volume
+Taxon,extant hominoids and fossil hominins
+Main Trait(s),Endocranial volume
+Other Trait(s),
+"Material type (e.g. histological, MRI)",3D endocasts/landmarks
+Method,Author deposited RData vector
+Measure type,individual source numeric values
+Team,Melchionna et al. 2020
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Retain as source-specific item; review caveats before downstream merge
+Human visual check of snapshot,Pending human RA; Codex source and script checks 2026-11-26
+Data series,19 author source codes
+Series role,taxon codes
+"role other than data (metadata, internal check, cross-check)",

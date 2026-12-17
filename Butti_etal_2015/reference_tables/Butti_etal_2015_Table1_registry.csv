@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Butti, C., Janeway, C. M., Townshend, C., Wicinski, B. A., Reidenberg, J. S., Ridgway, S. H., Sherwood, C. C., Hof, P. R., & Jacobs, B. (2015). The neocortex of cetartiodactyls: I. A comparative Golgi analysis of neuronal morphology in the bottlenose dolphin (Tursiops truncatus), the minke whale (Balaenoptera acutorostrata), and the humpback whale (Megaptera novaeangliae). Brain Structure and Function, 220(6), 3339–3368. https://doi.org/10.1007/s00429-014-0860-3"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Butti
+other author(s),etal
+year,2015
+Publication name,Butti_etal_2015
+DOI (or Alt),10.1007%2Fs00429-014-0860-3
+Item name,Butti_etal_2015_Table1
+Item encoded,10.1007%2Fs00429-014-0860-3_Table1
+DOI URL,https://doi.org/10.1007/s00429-014-0860-3
+Item full original title,Table 1 Summary statistics for cetacean neurons
+"Source format (table, figure, text; legibility notes)","table; born-digital text layer; printed landscape across two pages (pp. 3348–3349, ""Table 1 continued"")"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate D03. 45 printed rows (species x region x neuron type, spiny/aspiny), 8 measures each. PDF added by the owner 3 Dec 2026. Neuron-level tracings of the same paper are in Ascoli_etal_2007_database (209 neurons with this DOI)."
+Progress stage,"Built 2026-12-03 (Python parity; R run 2026-12-05, outputs byte-identical): snapshot written from the text layer, R reader, analysis CSV, checks, public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,frozen (refresh_snapshot <- FALSE)
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,R run 2026-12-05: outputs byte-identical to the Python mirror. All 12 single-neuron rows are internally consistent (MSL = TDL/DSC; DSD = DSN/TDL).
+Flags possible,"Table 1 sums to 192 neurons, not 210: it omits 18 aspiny interneurons (2 dolphin visual, all 16 humpback), which NeuroMorpho holds. The dolphin visual aspiny ""Multipolar"" row repeats the spiny ""Multiapical"" row exactly. Two dispersions exceed their means (0.26 ± 0.4; 0.57 ± 103). Printed values kept."
+Flags active (skips),
+Topic,neuron morphology (Golgi)
+Taxon,Tursiops truncatus; Balaenoptera acutorostrata; Megaptera novaeangliae
+Main Trait(s),"dendritic volume, length, segment and spine measures, soma size by neuron type (M1, V1, frontal, temporal)"
+Other Trait(s),soma depth
+"Material type (e.g. histological, MRI)",histological (rapid Golgi)
+Method,Neurolucida tracing (60x oil)
+Measure type,cell morphology
+Team,Jacobs/Hof
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gómez, J. M., Verdú, M., González-Megías, A., & Méndez, M. (2016). The phylogenetic roots of human lethal violence. Nature, 538, 233–237. https://doi.org/10.1038/nature19758"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableIXA
+1st Author,Gómez
+other author(s),etal
+year,2016
+Publication name,Gómez_etal_2016
+DOI (or Alt),10.1038%2Fnature19758
+Item name,Gómez_etal_2016_TableIXA
+Item encoded,10.1038%2Fnature19758_TableIXA
+DOI URL,https://doi.org/10.1038/nature19758
+Item full original title,IX.A. Data on lethal aggression in mammals
+"Source format (table, figure, text; legibility notes)",table; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"See item README for sample overlap, provenance, units and interpretation."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Taxonomic footnotes and unresolved concatenated references retained; denominator-dependent measure
+Topic,Conspecific lethal violence
+Taxon,Mammalia
+Main Trait(s),Conspecific lethal violence
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Literature compilation of causes of death
+Measure type,
+Team,Gómez
+Collection,Gómez
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Item reference lookup: 1,042 printed tokens"
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared PDF table on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

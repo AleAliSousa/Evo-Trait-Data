@@ -1,3 +1,16 @@
+# ---- step 52 (17 December 2026): RETIRED --------------------------------------------------------------------
+# __ReadMe.xlsx and __ReadMeAddON.xlsx are now GENERATED views of the per-item registry records
+# (<item directory>/reference_tables/<stem>_registry.csv). An edit written into a workbook would be lost at the
+# next assembly, so this script stops here. Use instead:
+#   python3 _tools/registry/apply_edits.py <edits.csv>   the same list format (action,item_name,column,value,note),
+#                                                        applied to the records, all or nothing
+#   python3 _tools/registry/new_record.py                registers a new item (action=new is no longer used)
+#   python3 _tools/registry/assemble_registry.py         writes the workbooks and _checks/registry_snapshot.csv
+# The code below is kept unchanged as a record.
+stop("_tools/registry_apply.R is retired (step 52): the workbooks are generated from the per-item registry records. ",
+     "Apply a list of edits with: python3 _tools/registry/apply_edits.py <edits.csv>  (new item: ",
+     "python3 _tools/registry/new_record.py; then: python3 _tools/registry/assemble_registry.py).", call. = FALSE)
+# ---------------------------------------------------------------------------------------------------------------
 # registry_apply.R -- apply registry changes from a CSV instead of pasting by hand.
 #
 # WHY THIS EXISTS

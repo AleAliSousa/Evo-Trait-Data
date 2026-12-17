@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Møhl, B. (1968). Auditory sensitivity of the common seal in air and water. The Journal of Auditory Research, 8, 27-38."
+sequence,
+DOI if different from article or doi Alt,AN:1969-15508-001
+Item number,Table II
+1st Author,Møhl
+other author(s),
+year,1968
+Publication name,Møhl__1968
+DOI (or Alt),AN%3A1969-15508-001
+Item name,Møhl__1968_TableII
+Item encoded,AN%3A1969-15508-001_TableII
+DOI URL,
+Item full original title,"Common seal (Phoca vitulina) audiogram in air and water, 20 rows across both media"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Registry row added 2026-09-27. No DOI exists (pre-1970s journal) -- Alt identifier JAudRes:8:27-38 used per house convention. Built same day; public TSV uploaded (renamed from a temporary placeholder DOI used before this row existed).
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

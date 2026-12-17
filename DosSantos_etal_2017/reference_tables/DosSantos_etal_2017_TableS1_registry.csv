@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Dos Santos, S. E., Porfirio, J., da Cunha, F. B., Manger, P. R., Tavares, W., Pessoa, L., Raghanti, M. A., Sherwood, C. C., & Herculano-Houzel, S. (2017). Cellular Scaling Rules for the Brains of Marsupials: Not as ""Primitive"" as Expected. Brain Behav Evol. https://doi.org/10.1159/000452856"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,DosSantos
+other author(s),etal
+year,2017
+Publication name,DosSantos_etal_2017
+DOI (or Alt),10.1159%2F000452856
+Item name,DosSantos_etal_2017_TableS1
+Item encoded,10.1159%2F000452856_TableS1
+DOI URL,https://doi.org/10.1159/000452856
+Item full original title,
+"Source format (table, figure, text; legibility notes)","table, erratum"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://ndownloader.figstatic.com/files/7428211
+Flags pre-addressed,erratum
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Marsupials
+Main Trait(s),"Cell numbers, region size"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

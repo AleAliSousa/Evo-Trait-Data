@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Buchsbaum, M. S., Gillin, J. C., Wu, J., Hazlett, E., Sicotte, N., Dupont, R. M., & Bunney, W. E., Jr. (1989). Regional cerebral glucose metabolic rate in human sleep assessed by positron emission tomography. Life Sciences, 45(15), 1349-1356. https://doi.org/10.1016/0024-3205(89)90021-0"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,Buchsbaum
+other author(s),etal
+year,1989
+Publication name,Buchsbaum_etal_1989
+DOI (or Alt),10.1016%2F0024-3205(89)90021-0
+Item name,Buchsbaum_etal_1989_Text
+Item encoded,10.1016%2F0024-3205(89)90021-0_Text
+DOI URL,https://doi.org/10.1016/0024-3205(89)90021-0
+Item full original title,Values printed in the Summary (p. 1349) and RESULTS (p. 1353).
+"Source format (table, figure, text; legibility notes)","Constructed snapshot from printed text. Hand transcription (method 5) by an AI assistant (Claude) on 2026-11-02 from 200/400-dpi renders of PDF pages 1, 5 and 6, typed into `Buchsbaum_etal_1989_extract_snapshot.R` (freezes; refuses to overwrite). The OCR layer (typewriter face; ""i"" for ""l"") agrees on all 96 table numbers."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Values printed in the Summary (p. 1349) and RESULTS (p. 1353). Expected Item name Buchsbaum_etal_1989_data_from_text; expected Item encoded 10.1016%2F0024-3205(89)90021-0_data_from_text (public TSV written under that derived name). Arms: see value_status
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README, errata. validate_dataset_item(): file invariants pass; registry_row pending this paste. Awaiting human visual check; adoption of Buchsbaum_etal_1989_species_key_proposed.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks: 10 pass, 3 mismatch, 0 not evaluable of 13. Snapshot frozen BEFORE comparison with Kaufman 2004 / Karbowski 2007."
+Flags possible,"Errata Buchsbaum_etal_1989-E001, Buchsbaum_etal_1989-E002 (proposed). See README ""Compilation comparison"" for which arm each compilation copied."
+Flags active (skips),
+Topic,brain energetics; regional cerebral glucose metabolism
+Taxon,Homo sapiens
+Main Trait(s),"regional cerebral metabolic rate for glucose (CMRglc, µmol/100 g/min)"
+Other Trait(s),sleep stage (awake / NREM / REM)
+"Material type (e.g. histological, MRI)","in vivo [18F]FDG-PET (human, night-time sleep study)"
+Method,see value_status
+Measure type,CMRglc.umol_100g_min (group mean ± SD per arm)
+Team,Buchsbaum / Gillin / Bunney (UC Irvine / UC San Diego)
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Merge as primary after registration; the awake arm is the baseline. Its absolute values are low relative to other human FDG studies (grand mean 22.6); flag rather than rescale.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-02 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

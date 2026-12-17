@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Herculano-Houzel, S., & Kaas, J. H. (2011). Gorilla and orangutan brains conform to the primate cellular scaling rules: Implications for human evolution. Brain, Behavior and Evolution, 77(1), 33–44. https://doi.org/10.1159/000322729"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,HerculanoHouzel
+other author(s),Kaas
+year,2011
+Publication name,HerculanoHouzel_Kaas_2011
+DOI (or Alt),10.1159%2F000322729
+Item name,HerculanoHouzel_Kaas_2011_Table2
+Item encoded,10.1159%2F000322729_Table2
+DOI URL,https://doi.org/10.1159/000322729
+Item full original title,Table 2. Deviation from expected cellular composition of the cerebellum
+"Source format (table, figure, text; legibility notes)","table (publisher PDF supplied by curator; born-digital full text, PMC, for cross-check)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary source for the Gorilla gorilla and Pongo pygmaeus cerebellum rows of HerculanoHouzel_etal_2015 Table 2, the only Herculano-Houzel and Kaas (2011) citations in the 2015 dataset. The table prints observed cerebellar cell numbers alongside the numbers expected under the primate and rodent scaling rules; only the observed values are this paper's data, and the build takes the observed columns. Tables 1 and 3 of the paper are fitted scaling equations and Table 4 is model predictions whose 'observed' anchors are literature values (Semendeferi & Damasio, 2000), not this paper's measurements; none of the three is registered, following the workbook's practice for equation and prediction tables."
+Progress stage,"Built 2026-11-22 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot cross-checked against the publisher PDF (HH2015 primaries programme). Wired into __merging_cell_counts_isotropic_fractionator 2026-11 as a primary source over HerculanoHouzel_etal_2015 for shared cells (sec 8.2.H precedence pin). Only Gorilla gorilla and Pongo pygmaeus are wired, cerebellar totals only (merge sec 1.6, decision D6)."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (PMC full-text capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC3064932/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"Cell numbers, region size"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jacobs, G. H., & Neitz, J. (1987). Polymorphism of the middle wavelength cone in two species of south american monkey: Cebus apella and callicebus moloch. Vision Research, 27(8), 1263–1268. https://doi.org/10.1016/0042-6989(87)90202-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Jacobs
+other author(s),Neitz
+year,1987
+Publication name,Jacobs_Neitz_1987
+DOI (or Alt),10.1016%2F0042-6989(87)90202-1
+Item name,Jacobs_Neitz_1987_Table1
+Item encoded,10.1016%2F0042-6989(87)90202-1_Table1
+DOI URL,https://doi.org/10.1016/0042-6989(87)90202-1
+Item full original title,Table 1. Mean λmax values for dichromatic animals from three Cebid species.
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,9 analysis rows; species × pigment class. Saimiri row is explicitly reused from another Jacobs & Neitz 1987 paper; do not count as newly measured here. Empty pigment class is not an absence proof.
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),cone peak wavelengths; SD; sample counts
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Source transcription / structured extraction; see README
+Measure type,species × pigment class
+Team,Jacobs_Neitz_1987
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Pending owner/RA visual check; machine source inspection 2026-10-21
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

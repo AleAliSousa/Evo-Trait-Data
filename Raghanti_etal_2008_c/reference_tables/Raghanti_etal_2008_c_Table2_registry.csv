@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Raghanti, M. A., Stimpson, C. D., Marcinkiewicz, J. L., Erwin, J. M., Hof, P. R., & Sherwood, C. C. (2008). Cortical dopaminergic innervation among humans, chimpanzees, and macaque monkeys: A comparative study. Neuroscience, 155(1), 203–220. https://doi.org/10.1016/j.neuroscience.2008.05.008"
+sequence,c
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Raghanti
+other author(s),etal
+year,2008
+Publication name,Raghanti_etal_2008_c
+DOI (or Alt),10.1016%2Fj.neuroscience.2008.05.008
+Item name,Raghanti_etal_2008_c_Table2
+Item encoded,10.1016%2Fj.neuroscience.2008.05.008_Table2
+DOI URL,https://doi.org/10.1016/j.neuroscience.2008.05.008
+Item full original title,"Table 2. Mean TH-ir axon length density for each species/layer/area (areas 9, 32, 4)"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Candidate C02 (P1; Neuromodulation & interneurons; region: M1) from 'Evo-M1 primary-data candidates (Sep 2026).xlsx'. Gap it fills: Dopaminergic input to M1. Holdings: Not held. Already appears: No trace in either folder. Sequenced-species overlap: Homo sapiens, Pan troglodytes; genus only: Macaca (species not stated). EndNote: record 661, PDF attached (Raghanti-2008-Cortical dopaminergi.pdf). Item number = printed label read from the paper on 2026-09-30. Other tables: Table 1 = samples used; Table 5 = TH ALv/Nv."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); not yet built.
+Flags possible,Same specimen lineage as C01 and C03.
+Flags active (skips),
+Topic,neuromodulatory innervation
+Taxon,"Human, chimpanzee, macaque."
+Main Trait(s),"areas 4 (M1), 9, 32: dopaminergic (TH-ir) axon length density & neuron density by layer"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections (immunohistochemistry)
+Method,immunohistochemistry; stereology (axon length density)
+Measure type,axon length density; cell density
+Team,Raghanti/Sherwood
+Collection,"Sherwood, Hof"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Priority 1. Access: Open (PMC3177596). Suggested home: Neuromodulatory innervation (M1 regional). Registry/roadmap status at scouting: Not registered.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

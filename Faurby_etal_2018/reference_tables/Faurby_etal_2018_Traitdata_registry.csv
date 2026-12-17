@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. https://doi.org/10.1002/ecy.2443"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Trait data
+1st Author,Faurby
+other author(s),etal
+year,2018
+Publication name,Faurby_etal_2018
+DOI (or Alt),10.1002%2Fecy.2443
+Item name,Faurby_etal_2018_Traitdata
+Item encoded,10.1002%2Fecy.2443_Traitdata
+DOI URL,https://doi.org/10.1002/ecy.2443
+Item full original title,"PHYLACINE 1.2 Trait_data.csv: body mass, life habit (terrestrial/marine/freshwater/aerial) and coarse diet for 5,831 mammal species"
+"Source format (table, figure, text; legibility notes)","table (digital CSV, Zenodo 4954990); snapshot = byte-identical copy of the download"
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"Expected Item name Faurby_etal_2018_Traitdata; expected Item encoded 10.1002%2Fecy.2443_Traitdata. Life habit from IUCN 2016-3; Taxonomic (all bats aerial) 1,162 and Imputed 376 of 5,831."
+Progress stage,"Built 2026-11-13 (AI assistant Claude): snapshot copy, build R, CSV (5,831 rows), definitions, README. Public TSV pending registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-13
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://zenodo.org/records/4954990
+Flags pre-addressed,
+Flags possible,"Flags are not mutually exclusive; ""significant amount of time"" undefined; check life_habit_method."
+Flags active (skips),
+Topic,"mammal life habit, body mass and diet"
+Taxon,Mammals
+Main Trait(s),"terrestrial, marine, freshwater, aerial flags; body mass; diet percentages (plant, vertebrate, invertebrate)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,literature compilation (IUCN-derived habitat flags)
+Measure type,binary flags and categorical; see definitions
+Team,mammal macroecology databases
+Collection,not applicable (literature compilation)
+Data role (primary/secondary/both),secondary
+Source (if secondary),IUCN 2016-3 (life habit); Smith et al. 2003 and others (mass); Wilman et al. 2014 (diet)
+recommendation,Use flags for ecology resolution with life_habit_method; do not treat imputed or taxonomic values as observed.
+Human visual check of snapshot,Pending human RA.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

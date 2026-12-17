@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Boddy, A. M., McGowen, M. R., Sherwood, C. C., Grossman, L. I., Goodman, M., & Wildman, D. E. (2012). Comparative analysis of encephalization in mammals reveals relaxed constraints on anthropoid primate and cetacean brain scaling. J Evol Biol, 25(5), 981-994. https://doi.org/10.1111/j.1420-9101.2012.02491.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,brain_body_database_v2.txt
+1st Author,Boddy
+other author(s),etal
+year,2012
+Publication name,Boddy_etal_2012
+DOI (or Alt),10.1111%2Fj.1420-9101.2012.02491.x
+Item name,Boddy_etal_2012_brainbodydatabasev2.txt
+Item encoded,10.1111%2Fj.1420-9101.2012.02491.x_brainbodydatabasev2.txt
+DOI URL,https://doi.org/10.1111/j.1420-9101.2012.02491.x
+Item full original title,
+"Source format (table, figure, text; legibility notes)",the individuals values
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

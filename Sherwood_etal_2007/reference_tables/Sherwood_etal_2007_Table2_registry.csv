@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sherwood, C. C., Wahl, E., Erwin, J. M., Hof, P. R., & Hopkins, W. D. (2007). Histological asymmetries of primary motor cortex predict handedness in chimpanzees (Pan troglodytes). Journal of Comparative Neurology, 503(4), 525-537. https://doi.org/10.1002/cne.21399"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Sherwood
+other author(s),etal
+year,2007
+Publication name,Sherwood_etal_2007
+DOI (or Alt),10.1002%2Fcne.21399
+Item name,Sherwood_etal_2007_Table2
+Item encoded,10.1002%2Fcne.21399_Table2
+DOI URL,https://doi.org/10.1002/cne.21399
+Item full original title,"Table 2. Population-level asymmetries (mean AQ, SD, t and P for HI and the 11 neuroanatomical variables)"
+"Source format (table, figure, text; legibility notes)",table (PMC author-manuscript HTML; Europe PMC full-text XML unavailable for this article)
+"Source filetype (pdf, xlsx, csv…)",html
+N.B.,"Group statistics (mean AQ, SD, one-sample t, P) for HI and the 11 neuroanatomical asymmetry quotients of Table 1 of the same paper, n = 18 chimpanzees. Derivable from Table 1; the build recomputes every mean and SD from the Table 1 build and checks them against this table within printed rounding. Registered following the workbook's precedent for group-statistics tables (cf. Semendeferi_etal_2011 Tables 2-3); adds no new observations."
+Progress stage,"Built 2026-11-23 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot captured programmatically from the PMC author-manuscript HTML and cross-checked against an independent extraction. Not yet wired into any merge."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23 (PMC full-text HTML capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC2680156/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),Primary motor cortex microstructure asymmetry (group statistics)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections; MRI
+Method,histology and immunohistochemistry of primary motor cortex (hand representation); MRI (hand knob); coordinated bimanual (tube) task
+Measure type,asymmetry quotient (group mean)
+Team,Sherwood
+Collection,"Yerkes National Primate Research Center, Atlanta, Georgia"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

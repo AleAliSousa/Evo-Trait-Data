@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Noda, A., Ohba, H., Kakiuchi, T., Futatsubashi, M., Tsukada, H., & Nishimura, S. (2002). Age-related changes in cerebral blood flow and glucose metabolism in conscious rhesus monkeys. Brain Research, 936(1-2), 76-81. https://doi.org/10.1016/S0006-8993(02)02558-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Noda
+other author(s),etal
+year,2002
+Publication name,Noda_etal_2002
+DOI (or Alt),10.1016%2FS0006-8993(02)02558-1
+Item name,Noda_etal_2002_Table3
+Item encoded,10.1016%2FS0006-8993(02)02558-1_Table3
+DOI URL,https://doi.org/10.1016/S0006-8993(02)02558-1
+Item full original title,Table 3. Regional cerebral glucose metabolism in young and aged monkeys
+"Source format (table, figure, text; legibility notes)","Printed table in a journal. Hand transcription (method 5) by an AI assistant (Claude) on 2026-11-02 from 330-dpi renders of PDF page 4, typed into `Noda_etal_2002_extract_snapshot.R` (one script writes both tables; freezes; refuses to overwrite). The born-digital text layer (""±"" encoded as ""6"", superscripts detached) agrees on all 76 mean ± SD pairs."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,", p. 79. Expected Item name Noda_etal_2002_Table3; expected Item encoded 10.1016%2FS0006-8993(02)02558-1_Table3 (public TSV written under that derived name). Arms: young_/aged_ x average, R_or_A, L_or_P (n = 6 each; mean ± S.D.); Y_minus_A_* = printed Y–A (%)."
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README, errata. validate_dataset_item(): file invariants pass; registry_row pending this paste. Awaiting human visual check; adoption of Noda_etal_2002_species_key_proposed.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks: 37 pass, 6 mismatch, 0 not evaluable of 43. Snapshot frozen BEFORE comparison with Kaufman 2004 / Karbowski 2007."
+Flags possible,"Errata Noda_etal_2002-E002 (proposed). See README ""Compilation comparison"" for which arm each compilation copied."
+Flags active (skips),
+Topic,brain energetics; regional cerebral glucose metabolism
+Taxon,Macaca mulatta (6 young-adult + 6 aged males)
+Main Trait(s),"regional cerebral metabolic rate for glucose (CMRglc, µmol/100 g/min)"
+Other Trait(s),age group (young-adult vs aged); Y–A %
+"Material type (e.g. histological, MRI)","in vivo PET, [15O]H2O (rCBF) and [18F]FDG (rCMRglc), conscious monkey"
+Method,"young_/aged_ x average, R_or_A, L_or_P (n = 6 each; mean ± S.D.); Y_minus_A_* = printed Y–A (%)."
+Measure type,CMRglc.umol_100g_min (group mean ± SD per arm)
+Team,Noda / Tsukada / Nishimura (Hamamatsu Photonics PET Center)
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Merge as primary after registration; the young-adult Average is the baseline. The aged arm is adult too (20.9 y) and should be kept as a separate age group. Note errata on the temporal/frontal/cingulate Average SDs.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-02 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

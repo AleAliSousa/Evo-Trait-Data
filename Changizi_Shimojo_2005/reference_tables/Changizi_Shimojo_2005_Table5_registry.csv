@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Changizi, M. A., & Shimojo, S. (2005). Parcellation and area-area connectivity as a function of neocortex size. Brain Behavior and Evolution, 66(2), 88-98. https://doi.org/10.1159/000085942"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 5
+1st Author,Changizi
+other author(s),Shimojo
+year,2005
+Publication name,Changizi_Shimojo_2005
+DOI (or Alt),10.1159%2F000085942
+Item name,Changizi_Shimojo_2005_Table5
+Item encoded,10.1159%2F000085942_Table5
+DOI URL,https://doi.org/10.1159/000085942
+Item full original title,"Table 5. Average number of area connections per area (10 to the power of the average base-10 logarithm of the number of area connections per areas), standard deviation of the logarithm of the number of area connections per area, and brain mass for a variety of animals (ordered by brain mass)"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),average number of area connections per area
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,cortical connectivity (mean connections per area)
+Team,Changizi
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,"11 rows, derived from Table 4: 10^mean(log10 x) and the sample SD of log10 x reproduce Table 5's mean AND SD to 2 dp for all 9 recomputable animals. Rat SD = 0 is a true zero (n = 1)."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

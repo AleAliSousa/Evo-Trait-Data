@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sawaguchi, T (1988). Correlations of cerebral indices for 'extra' cortical parts and ecological variables in primates. Brain Behav Evol 32(3):129-140. https://doi.org/10.1159/000116540"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Appendix
+1st Author,Sawaguchi
+other author(s),
+year,1988
+Publication name,Sawaguchi__1988
+DOI (or Alt),10.1159%2F000116540
+Item name,Sawaguchi__1988_Appendix
+Item encoded,10.1159%2F000116540_Appendix
+DOI URL,https://doi.org/10.1159/000116540
+Item full original title,"Appendix: Estimates of ecological variables, body weight, and brain weight for the species included in the analysis (47 primates)"
+"Source format (table, figure, text; legibility notes)",scan/print -> hand-transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Nc/Ve/Se (the cerebral indices) are NOT printed; recomputed in the build script as derived columns. 3 printed HRi values disagree with HRt/TS.
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"Troop size; home range (troop, individual); body weight; brain weight"
+Other Trait(s),"Derived cerebral indices Nc, Ve, Se"
+"Material type (e.g. histological, MRI)",Literature estimates (field studies; Harvey & Clutton-Brock 1985)
+Method,"Compilation from Milton & May 1976, Clutton-Brock & Harvey 1977, Harvey & Clutton-Brock 1985"
+Measure type,Mean
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Milton & May 1976; Clutton-Brock & Harvey 1977a,b; Harvey & Clutton-Brock 1985"
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

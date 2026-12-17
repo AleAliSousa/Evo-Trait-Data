@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Burkart, J. M., Allon, O., Amici, F., Fichtel, C., Finkenwirth, C., Heschl, A., Huber, J., Isler, K., Kosonen, Z. K., Martins, E., Meulman, E. J., Richiger, R., Rueth, K., Spillmann, B., Wiesendanger, S., & van Schaik, C. P. (2014). The evolutionary origin of human hyper-cooperation. Nature Communications, 5, 4747. https://doi.org/10.1038/ncomms5747"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableS7
+1st Author,Burkart
+other author(s),etal
+year,2014
+Publication name,Burkart_etal_2014
+DOI (or Alt),10.1038%2Fncomms5747
+Item name,Burkart_etal_2014_TableS7
+Item encoded,10.1038%2Fncomms5747_TableS7
+DOI URL,https://doi.org/10.1038/ncomms5747
+Item full original title,Overview of performance per group regarding criteria 1–4
+"Source format (table, figure, text; legibility notes)",table; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Preserve repeated studies/groups, figure uncertainty and source discrepancies; see README."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Source/sample overlap documented
+Topic,Overview of performance per group regarding criteria 1–4
+Taxon,Primates
+Main Trait(s),Overview of performance per group regarding criteria 1–4
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Standardized group-service behavioral experiment
+Measure type,
+Team,Burkart
+Collection,Burkart
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared source on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

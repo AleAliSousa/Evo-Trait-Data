@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Koay, G., & Heffner, H. E. (2001). Sound localization in a new-world frugivorous bat, Artibeus jamaicensis: Acuity, use of binaural cues, and relationship to vision. J Acoust Soc Am, 109(1), 412-421. https://doi.org/10.1121/1.1329620"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Heffner
+other author(s),etal
+year,2001
+Publication name,Heffner_etal_2001_a
+DOI (or Alt),10.1121%2F1.1329620
+Item name,Heffner_etal_2001_a_ResultsText
+Item encoded,10.1121%2F1.1329620_ResultsText
+DOI URL,https://doi.org/10.1121/1.1329620
+Item full original title,
+"Source format (table, figure, text; legibility notes)","text (values stated in prose; the article has no numbered tables) - constructed snapshot, one row per measurement with the quoted sentence verbatim"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"This is the paper cited by Heffner & Heffner (2016) Figure 5 ('Modified from Heffner et al., 2001'); its own FIG. 6 is the primary version of that relationship. PDF text layer mis-maps punctuation (~ for (, ! for ), 5 for =, , for <), so every quote was checked against page renders."
+Progress stage,"PREPARED (snapshot, R, CSV, definitions, README built and table check passed 2026-10-29; owner registry paste / public TSV pending - re-run the .R after pasting)"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Heffner_etal_2001_a_ResultsText_snapshot.csv (constructed: 14 measurements with verbatim quotes and printed locations)
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"primary and quoted-comparison rows separated by data_role (10 primary on Artibeus jamaicensis, 4 secondary quoted for Eptesicus fuscus and Rousettus aegyptiacus). Mean threshold checked against the three printed per-animal values: passes exactly."
+Flags possible,"The 4 secondary rows are values quoted from R. Heffner, Koay & Heffner (1999) and Koay et al. (1998b) - do not merge them as primary. Retinal measures come from one animal; behavioural thresholds from three."
+Flags active (skips),
+Topic,sound-localization acuity and vision
+Taxon,Mammals
+Main Trait(s),"sound-localization threshold (minimum audible angle, deg); width of field of best vision (deg); peak retinal ganglion-cell density (cells/mm2); calculated visual acuity (cycles/deg); binaural phase-cue upper limit (kHz)"
+Other Trait(s),flattened retina diameter (mm)
+"Material type (e.g. histological, MRI)",behavioural testing (conditioned suppression/avoidance) + retinal wholemount ganglion-cell mapping
+Method,"two-choice left/right localization of 100-ms noise bursts at 50% corrected detection; retinal ganglion-cell isodensity mapping, field of best vision = width of the >=75% of maximum density region"
+Measure type,angle (deg); density (cells/mm2); spatial frequency (cycles/deg); frequency (kHz)
+Team,Heffner
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),"R. Heffner, Koay & Heffner (1999) and Koay et al. (1998b) for the quoted big brown bat and Egyptian fruit bat values"
+recommendation,"Use the 10 primary rows as the Artibeus jamaicensis source for sound-localization threshold and field of best vision - this closes one of the 12 species the repo lacked for Field_of_best_vision.deg, and the two quoted rows cover two more (as secondary)."
+Human visual check of snapshot,"Pending human RA; AI verified every quoted value and the figure legend against 200-dpi renders of printed pp. 412, 416, 418 and 419 on 2026-10-29"
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

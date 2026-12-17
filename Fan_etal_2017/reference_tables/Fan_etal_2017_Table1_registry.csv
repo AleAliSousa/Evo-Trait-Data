@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Fan, P., Chen, H., Liu, X., Zhao, D., Zhang, J., Liu, C., & Liu, D. (2017). Preliminary study on hand preference in captive northern white-cheeked gibbons (Nomascus leucogenys). Primates, 58(1), 75–82. https://doi.org/10.1007/s10329-016-0573-8"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Fan
+other author(s),etal
+year,2017
+Publication name,Fan_etal_2017
+DOI (or Alt),10.1007%2Fs10329-016-0573-8
+Item name,Fan_etal_2017_Table1
+Item encoded,10.1007%2Fs10329-016-0573-8_Table1
+DOI URL,https://doi.org/10.1007/s10329-016-0573-8
+Item full original title,"Table 1 Hand preference of northern white-cheeked gibbons in the ground, box and tube tasks"
+"Source format (table, figure, text; legibility notes)",table; local PDF; manual transcription of rotated table checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Nine gibbons, three tasks each. Subject 93-1 Ground prints 733 versus 285+548=833; Y00-2 Box prints 152 versus 59+83=142. Printed HIs and rounded group means agree with counts; discrepancies retained."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Two printed total/count discrepancies retained; Mean (SE) row retained in snapshot.
+Flags possible,Püschel MHI/MABSHI summary provenance and task choice still to compare.
+Flags active (skips),
+Topic,Primate manual laterality
+Taxon,Nomascus leucogenys
+Main Trait(s),"Ground, box and tube task hand counts and HI"
+Other Trait(s),"P value, preference class, sex and age class"
+"Material type (e.g. histological, MRI)",Captive gibbons
+Method,"Ground, box and tube hand-use tasks"
+Measure type,Counts; HI index
+Team,Fan
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Püschel priority 3 source; compare species summary separately
+Human visual check of snapshot,Pending human RA; AI checked rotated PDF Table 1 on 2026-11-23
+Data series,ground; box; tube
+Series role,three individual task series
+"role other than data (metadata, internal check, cross-check)",

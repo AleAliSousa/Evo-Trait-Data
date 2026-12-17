@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Cercopithecus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Cercopithecus
+Item encoded,10.56021%2F9780801857898_Cercopithecus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Cercopithecus (guenons): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 573-575)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as five section blocks following the account's own paragraph structure: heading -- the order/family line, the genus heading, the common name and the 20-species list, and the Chlorocebus paragraph; description; ecology, with the photo caption at its printed position; reproduction; status) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 573-575. 26 statements: 18 species-level, 8 genus-level. Species-level: weights as listed by Chiarelli 1972 (ascanius 1.8-6.4 kg; mona 3-6 kg; neglectus 4.5-7.8 kg; mitis 6-12 kg); home ranges in hectares as printed (campbelli 3 ha., Bourliere, Hunkeler, and Bertrand 1970; ascanius 15 ha., Galat-Luong 1975, its 5-ha. core area recorded in the qualifier only; mitis 72.5 ha. in Kenya and up to 130 ha. in Uganda, Chalmers 1973, the latter upper bound only; neglectus 4.1-6.0 ha., Wahome, Rowell, and Tsingalia 1993; and the mitis territories of 13.2-16.0 ha., DeVos and Omar 1971, carried under HomeRange_ha on the Macaca core-area precedent); group sizes (ascanius typically 30-35, Struhsaker and Leland 1988, the reported troop of about 200 named in the qualifier as an outlier, not a bound, and a studied group of 17-23, Galat-Luong 1975; mitis 13-27 with the average 20.8 in the qualifier, Rudran 1978; campbelli 9, Bourliere, Hunkeler, and Bertrand 1970; neglectus troops of 11, 13, and 16 carried as the range 11-16, Wahome, Rowell, and Tsingalia 1993); gestations in months as printed (campbelli about 6, Bourliere, Hunkeler, and Bertrand 1970; mitis 4.7, Butynski 1988); campbelli captive longevity may have reached 38 years (Marvin L. Jones, pers. comm., 1995). Genus-level: head and body length about 325-700 mm and tail length about 500-1,000 mm; gestation approximately 5.6 months in most of the other species investigated (Butynski 1988), a pooled multi-species figure at genus scope under GestationLen_mo; interbirth interval about a year in some populations but up to five years in others (Butynski 1988) under InterbirthInterval_yr; litter size a single young usual (twins occasional; the sentence is uncited and nowak_source is empty); birth weight around 400 grams (Hayssen, Van Tienhoven, and Van Tienhoven 1993) carried as 0.4 kg under NeonateBodyMass_kg; females' first young at about 4-5 years (Cords 1988) under AgeAtFirstBreeding_yr, not as a maturity age (the Dicerorhinus precedent); captive longevity more than 30 years (Marvin L. Jones, pers. comm., 1995), a hedged lower bound only. THE BADIUS FIGURE IS NOT EXTRACTED: the gestation sentence's 'up to 7.0 months in C. badius' (Butynski 1988) names a species that is not among the account's 20 listed species (the name belongs to a colobus in modern usage) and cannot be placed; it stands in the snapshot and is documented in the item README, and no badius row or species-key entry exists. NOT extracted, also: the neglectus daily movement of 330-1,001 meters per day (no day-range variable in the Nowak vocabulary); the campbelli male dispersal age of about 3-4 years; group composition counts; the 22 vocalizations; seasonality months. The account prints no teat count, so no TeatNumber row stands. Species key: all 20 species as_printed, with the erythrotis-in-cephus treatment (Thorington and Groves 1970), the albogularis-as-subspecies-of-mitis treatments (Thorington and Groves 1970; Corbet and Hill 1991; Groves in Wilson and Reeder 1993; Lawes 1990; retained by Lernould 1988), the sclateri possible hybrid origin (Lernould 1988) and the Chlorocebus inclusion as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Cercopithecus_pp573-575.md); human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

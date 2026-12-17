@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Norlén, E., Sjöström, D., Hjelm, M., Hård, T., & Laska, M. (2019). Taste responsiveness of Western chimpanzees (Pan troglodytes verus) to five food-associated saccharides. Primates, 60, 29–39. https://doi.org/10.1007/s10329-018-0697-0"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 1
+1st Author,Norlén
+other author(s),etal
+year,2019
+Publication name,Norlén_etal_2019
+DOI (or Alt),10.1007%2Fs10329-018-0697-0
+Item name,Norlén_etal_2019_Figure1
+Item encoded,10.1007%2Fs10329-018-0697-0_Figure1
+DOI URL,https://doi.org/10.1007/s10329-018-0697-0
+Item full original title,
+"Source format (table, figure, text; legibility notes)",Full-text available; no dataset extraction
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"2026-11-26: 92 approximate plotted points, 5 sugars x 3 symbol series, log concentration; source-pixel snapshot, R reader, CSV, public TSV, separate replot inspected against source. SD whiskers not reliably discernible; human signoff pending."
+Progress stage,BUILT — Figure 1 chimpanzee sugar concentration-response curves
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"Separate new chimpanzee measurements from the comparative compilation. Preserve concentration, criterion, individual and study identity. Trace compiled rows to primary studies."
+Flags active (skips),
+Topic,taste
+Taxon,Primates
+Main Trait(s),Chimpanzee concentration-response curves for five sugars
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Brief two-bottle preference tests
+Measure type,Behavioural gustatory response (retain endpoint and compound)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Start with Table 1. Reconcile with Redin Hurtado 2023 by primary study, species, compound and endpoint; keep one copy of shared observations. Separate primary extraction only for required details absent from these tables. Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold."
+Human visual check of snapshot,Pending — no snapshot created
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

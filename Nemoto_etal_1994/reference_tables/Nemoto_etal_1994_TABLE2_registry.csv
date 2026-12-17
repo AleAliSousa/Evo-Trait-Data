@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nemoto, E. M., Yao, L., Yonas, H., & Darby, J. (1994). Compartmentation of whole brain blood flow and oxygen and glucose metabolism in monkeys. Journal of Neurosurgical Anesthesiology, 6(3), 170-174. https://doi.org/10.1097/00008506-199407000-00004"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 2
+1st Author,Nemoto
+other author(s),etal
+year,1994
+Publication name,Nemoto_etal_1994
+DOI (or Alt),10.1097%2F00008506-199407000-00004
+Item name,Nemoto_etal_1994_TABLE2
+Item encoded,10.1097%2F00008506-199407000-00004_TABLE2
+DOI URL,https://doi.org/10.1097/00008506-199407000-00004
+Item full original title,"TABLE 2. Cerebral blood flow (CBF), cerebral metabolic rate of oxygen (CMRO2) and of glucose (CMRG) in six monkeys during the unanesthetized and thiopental-anesthetized states (isoelectric EEG) (values are X̄ ± SD)"
+"Source format (table, figure, text; legibility notes)",Printed table in a scanned journal; NO text layer (photographed pages); every value read from 300-dpi renders
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, R build, analysis CSV (18 rows), public TSV, definitions, errata, species-key proposal. Table checks 0 pass / 0 mismatch / 0 not evaluable."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Transcribed blind from page images (OCR text layer not used for values); every row re-read against fresh crops after the arithmetic checks.
+Flags possible,none found
+Flags active (skips),
+Topic,brain energetics; cerebral metabolic rate; cerebral blood flow
+Taxon,Macaca mulatta
+Main Trait(s),CMRO2; CBF; CMRgl
+Other Trait(s),"arterial gases, blood pressure, brain weight, RQ (as printed)"
+"Material type (e.g. histological, MRI)",in vivo physiology (conscious and thiopental-anesthetized monkeys)
+Method,H2 clearance whole-brain CBF; CMRO2/CMRG = CBF x A-V difference
+Measure type,CMRO2.ml_100g_min; CBF.ml_100g_min; CMRgl.mg_100g_min
+Team,Nemoto
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Primary source for auditing the Kaufman/Karbowski/Mink compilations; merge the arm explicitly (see README), never the cited rows."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) transcribed and checked 2026-11-02 (row-across re-read against page crops; table checks).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

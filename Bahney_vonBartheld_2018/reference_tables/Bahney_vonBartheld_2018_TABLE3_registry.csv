@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bahney, J., & von Bartheld, C. S. (2018). The cellular composition and glia–neuron ratio in the spinal cord of a human and a nonhuman primate: Comparison with other species and brain regions. Anatomical Record, 301(4), 697–710. https://doi.org/10.1002/ar.23728"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 3
+1st Author,Bahney
+other author(s),von Bartheld
+year,2018
+Publication name,Bahney_vonBartheld_2018
+DOI (or Alt),10.1002%2Far.23728
+Item name,Bahney_vonBartheld_2018_TABLE3
+Item encoded,10.1002%2Far.23728_TABLE3
+DOI URL,https://doi.org/10.1002/ar.23728
+Item full original title,"TABLE 3. Glia–neuron ratios (GNRs) for cerebral cortex, cerebellum, and spinal cord in different vertebrate species"
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,CORRECTED col A: live row prints DOI …/ar.23730 (autofill increment); article DOI is 10.1002/ar.23728. 43 rows (one per printed row). Secondary rows must not be merged as new data.
+Progress stage,"Built 2026-10-28 (snapshot, R build run clean in evom1-r, CSV, public TSV, definitions, README); owner registry update + visual check pending"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); built 2026-10-28; printed species names kept + harmonised via _keys/General/species_key.csv
+Flags possible,
+Flags active (skips),
+Topic,glia–neuron ratio
+Taxon,"Vertebrates (mammals, frogs, chicken, turtle)"
+Main Trait(s),"GNR of cerebral cortex, cerebellum, spinal cord; brain weight"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,ratio; brain mass
+Team,von Bartheld (compiled)
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),"Compilation: per-row References column -> reference_tables/Bahney_vonBartheld_2018_TABLE3_references.csv (22 keys); only the two ""This Study"" spinal-cord rows are primary"
+recommendation,
+Human visual check of snapshot,Pending owner/RA visual check; AI-assistant transcription verified against page renders 2026-10-28
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

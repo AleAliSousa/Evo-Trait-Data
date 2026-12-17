@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Inoue-Nakamura, N. (1997). Mirror self-recognition in nonhuman primates: A phylogenetic approach. Japanese Psychological Research, 39(3), 266–275. https://doi.org/10.1111/1468-5884.00059"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table3
+1st Author,InoueNakamura
+other author(s),
+year,1997
+Publication name,InoueNakamura__1997
+DOI (or Alt),10.1111%2F1468-5884.00059
+Item name,InoueNakamura__1997_Table3
+Item encoded,10.1111%2F1468-5884.00059_Table3
+DOI URL,https://doi.org/10.1111/1468-5884.00059
+Item full original title,Table3
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Circle=positive, X=negative, dash=no available data. a=infants; b=behaviour reported in a few individuals. *=present study. Self-directed behaviour is not itself a standardized mark-test result. Common names omitted from this constructed symbol transcription; taxon spelling and footnotes retained. Literature rows excluded from independent pooling."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Thirty-minute mirror observation sessions
+Measure type,"Behavioural observation (retain endpoint, individual and condition)"
+Team,InoueNakamura__1997
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Semendeferi, K., Teffer, K., Buxhoeveden, D. P., Park, M. S., Bludau, S., Amunts, K., Travis, K., & Buckwalter, J. (2011). Spatial organization of neurons in the frontal pole sets humans apart from great apes. Cerebral Cortex, 21(7), 1485-1497. https://doi.org/10.1093/cercor/bhq191"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Semendeferi
+other author(s),etal
+year,2011
+Publication name,Semendeferi_etal_2011
+DOI (or Alt),10.1093%2Fcercor%2Fbhq191
+Item name,Semendeferi_etal_2011_Table1
+Item encoded,10.1093%2Fcercor%2Fbhq191_Table1
+DOI URL,https://doi.org/10.1093/cercor/bhq191
+Item full original title,Table 1. Specimens
+"Source format (table, figure, text; legibility notes)","table (publisher PDF; no PMC full text -- open PDF copy used, text layer and word geometry clean)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Specimen list with per-specimen brain weights for the 19 hominoid brains (8 humans, 11 apes) whose layer III neuronal spacing is summarised in Tables 2 and 3 of the same paper. The gibbon rows are the specimen-crosswalk gibbon Disco (ZILLES-HYLOBATES-GPZ-5542; F, 22 yrs, 120 g) and YN81, both Hylobates lar in the collection records (de Sousa et al., 2010; MacLeod, 2000), though the table prints only 'Gibbon'. Species are printed as group names (Human, Bonobo, Chimpanzee, Gorilla, Orangutan, Gibbon); the build resolves them to binomials and records the printed forms. The bonobo of the /97 cohort is printed 'Zahlie'. YN81's age is printed 'Ad' (adult)."
+Progress stage,"Built 2026-11-23 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot captured programmatically from the publisher PDF (pdftotext -bbox geometry) and cross-checked against the paper's text. Not yet wired into any merge."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23 (publisher PDF capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pubmed.ncbi.nlm.nih.gov/21098620/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),Brain mass
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,specimen record (brain weight)
+Measure type,brain weight
+Team,Semendeferi
+Collection,"Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf (ape specimens, processed there); Semendeferi collection, UCSD (human specimens)"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

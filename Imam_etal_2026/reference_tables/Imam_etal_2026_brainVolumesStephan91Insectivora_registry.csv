@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Imam, N., Kielo, M., Trude, B. M., & Finlay, B. L. (2026). Dual computational systems in the development and evolution of mammalian brains. Sci Adv, 12(17), eaec6112. https://doi.org/10.1126/sciadv.aec6112"
+sequence,
+DOI if different from article or doi Alt,
+Item number,brainVolumes Stephan91Insectivora
+1st Author,Imam
+other author(s),etal
+year,2026
+Publication name,Imam_etal_2026
+DOI (or Alt),10.1126%2Fsciadv.aec6112
+Item name,Imam_etal_2026_brainVolumesStephan91Insectivora
+Item encoded,10.1126%2Fsciadv.aec6112_brainVolumesStephan91Insectivora
+DOI URL,https://doi.org/10.1126/sciadv.aec6112
+Item full original title,"brainVolumes.xlsx, sheet 'stephan91insectivora'"
+"Source format (table, figure, text; legibility notes)","table (author workbook sheet: header in row 1, 'Species' in A2, one row per species in rows 3-28, source and note below); digital, fully legible"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"Sheet 1 of 5 of brainVolumes.xlsx (Zenodo 10.5281/zenodo.18158106, file dual_systems_code.zip): 26 insectivores (shrews, moles, tenrecs, gymnures) copied from Stephan, Baron & Frahm (1991). The Cerebellum column is blank and Telencephalon is a SUM formula of its eight parts. The article's Data statement points to the Zenodo code deposit. Scouted 2026-12-08 (AI assistant)."
+Progress stage,"Built 2026-12-08 (Python parity; R NOT RUN): untouched deposit workbook read under its own name (sheet stephan91insectivora), R reader, analysis CSV (26 rows), table checks, public TSV, definitions; internal check of the five sheets vs the article; restricted cross-check Imam_etal_2026_brainVolumes_vs_original_sources"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-08
+Snashot locked,untouched Zenodo download; frozen
+Snapshot filename (only if not <Item name>_snapshot),brainVolumes.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://zenodo.org/records/18158106 (dual_systems_code.zip > brainVolumes.xlsx)
+Flags pre-addressed,"R NOT RUN (Python parity, 2026-12-08). 52/52 table checks pass: Telencephalon formula = sum of its 8 parts; parts below Total Brain (remainder 9.2-15.9%). Internal check (all five sheets vs the article): 23/29; 182 rows, 10 groups, 102 amygdala species and the Fig. 1-2 neocortex and hippocampus statistics reproduce."
+Flags possible,"Cerebellum blank for all 26 species (Stephan et al. 1991 Table 10 prints it); Telencephalon is the sum of its parts, not the printed value (25 of 26 differ, ratio 0.996-1.015); Parascalops breweri Schizocortex 33.82 (Stephan 1991 Table 43: 33.83). Microgale dobsoni and M. talazaci are also in sheet stephan81 (as Nesogale), with the 1981 values."
+Flags active (skips),
+Topic,brain structure volumes; limbic system vs neocortex (compiled for Imam et al. 2026 Figs. 1-2)
+Taxon,"Insectivora (Eulipotyphla, Afrosoricida): 26 species"
+Main Trait(s),"volume of medulla oblongata, mesencephalon, diencephalon, telencephalon, olfactory bulb, paleocortex, striatum, septum, amygdala, hippocampus, schizocortex, neocortex; total brain"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological serial sections (original studies)
+Method,volumetry of serial sections (original studies); compiled by the authors in one workbook
+Measure type,volume (mm3; unit not printed)
+Team,Imam/Finlay
+Collection,"not applicable (literature compilation; specimens of Stephan et al. 1991: Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf)"
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Stephan, Baron & Frahm (1991) Insectivora (Stephan_etal_1991 Tables 8, 10, 43); the sheet cites the 2012 Springer reissue"
+recommendation,Do not merge: use the original item. Keep as the record of what Imam et al. (2026) analysed; see the restricted cross-check for transcription slips.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

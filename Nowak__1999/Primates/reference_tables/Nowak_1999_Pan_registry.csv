@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Pan
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Pan
+Item encoded,10.56021%2F9780801857898_Pan
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Pan (chimpanzees): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 622-626)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as fifteen section blocks following the account's own structure and printed positions: heading -- the order/family/genus line, the common name, the two-species list, the generic-name controversy paragraph and the Napier and Napier 1967 diagnostic paragraph; the troglodytes section in seven blocks (description; plate_623; ecology; community; plate_624; social; its p. 625 continuation; reproduction; status); the paniscus section (its heading and description block; plate_625; social; reproduction; status)) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 622-626. 42 statements: 41 species-level (troglodytes 29, paniscus 12), 1 genus-level. Genus-level: tail under TailLen_mm as 0, value_as_printed 'no tail' (Napier and Napier 1967), a true anatomical zero (the Hylobates precedent). Troglodytes: head-body about 635-940 mm; wild weights 34-70 kg (males) and 26-50 kg (females) under the pooled AdultBodyMass_kg with the sex in the qualifier -- the vocabulary's sex-specific mass forms are gram forms and the account prints kilograms (the Alouatta/Mandrillus precedent) -- Jungers and Susman 1984; the captive maxima (80 kg males, 68 kg females) as separate one-sided uncited rows, the citation standing after the wild figures; densities as TWO rows, the full range 0.05-26.00/sq km and the usual 1-10/sq km (IUCN 1972; Jones and Sabater Pi 1971; the Macaca split-density precedent); eight HomeRange_km2 rows (forest/woodland estimates 5-40 with their printed average 12 as its own average-flagged row; savannah 120-560; Tutin et al. 1983 single community 228; Izawa 1970 two communities at 120; Sugiyama 1973 three group-range pairings with the group sizes in the qualifiers); community size 15-80 as SocialGroupSize; estrous cycle about 36 days and estrus duration about 6.5 days under EstrusDuration_d (the Colobus/Bos variable); interbirth interval as TWO rows, the printed minimum 3 years one-sided at the low end and the usual 5-6 years; gestation printed '202-61 days' carried as 202-261 -- the compressed form, proved by the sentence's printed average of about 230 days, which falls inside 202-261 and inside no reversed reading -- with the average as its own row (Goodall 1986; Van Lawick-Goodall 1968, 1973); litter size 1; average birth weight about 1.9 kg; weaning 3.5-4.5 years under WeaningAge_yr, the year form, new in this item (the account prints years; the other weaning forms are day/week/month); puberty about 7 years in both sexes; first birth at 13-14 years under AgeAtFirstBreeding_yr; longevity as TWO rows, deliberately not merged: the hedged wild maximum (may be 60 years, one-sided) and the Jones (pers. comm. 1995) captive record of about 59 years, with his two lesser records (53 and 56 years, both animals still living) in its qualifier. Paniscus: head-body 700-828 mm (uncited; the Jungers and Susman citation stands at the end of the weight clause); weights 37-61 kg (males) and 27-38 kg (females), pooled with the sex in the qualifier; communities 40-120, home ranges 22-68 sq km and density approximately 2/sq km (Kano and Mulavwa 1984); subgroups 2-15 as SocialGroupSize with the printed 'as many as 40' in the qualifier; estrous cycle about 46 days (uncited); gestation printed '220-30 days' carried as 220-230, birth weight 1-2 kg, female maturity about 9 years and captive longevity about 43 years (Neugebauer 1980); the passage's 'life expectancy is about 30 years' NOT carried (an expectation, not a maximum; the Sus precedent). Two sentences split across page turns: the troglodytes description at pp. 622-623 (the p. 623 caption between the fragments) and the social paragraph at pp. 624-625 ('prevent lower-' / 'ranking males'). NOT extracted: the erect height 1.0-1.7 m (no standing-height variable; not a shoulder height); the divergence times; the arm spread; the 3,000 m montane ceiling; nest heights; day ranges; diet percentages; the party statistics (498 parties); consortship durations; reproductive capability to age 40; the census totals in both status paragraphs. Species key: both species as_printed, with the troglodytes subspecies (verus, troglodytes, schweinfurthi; Tuttle's koolokamba), the Horn 1979 subspecies treatment of paniscus, and the status classifications -- including the appendix-2 CITES listing for paniscus as printed -- as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Pan_pp622-626.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

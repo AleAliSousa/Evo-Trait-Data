@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kirk, E., & Kay, R. (2004). The evolution of high visual acuity in the Anthropoidea. In C. Ross & R. Kay (Eds.), Anthropoid origins: new visions (pp. 539–602). Kluwer Academic/Plenum Publishers. https://doi.org/10.1007/978-1-4419-8873-7_20"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Kirk
+other author(s),Kay
+year,2004
+Publication name,Kirk_Kay_2004
+DOI (or Alt),10.1007%2F978-1-4419-8873-7_20
+Item name,Kirk_Kay_2004_Table1
+Item encoded,10.1007%2F978-1-4419-8873-7_20_Table1
+DOI URL,https://doi.org/10.1007/978-1-4419-8873-7_20
+Item full original title,Table 1. Behavioral measurements of visual acuity in various mammalian taxa
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

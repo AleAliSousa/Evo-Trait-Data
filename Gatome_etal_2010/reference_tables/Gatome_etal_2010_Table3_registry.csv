@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gatome, C. W., Slomianka, L., Lipp, H. P., & Amrein, I. (2010). Number estimates of neuronal phenotypes in layer II of the medial entorhinal cortex of rat and mouse. Neuroscience, 170(1), 156–165. https://doi.org/10.1016/j.neuroscience.2010.06.048"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Gatome
+other author(s),etal
+year,2010
+Publication name,Gatome_etal_2010
+DOI (or Alt),10.1016%2Fj.neuroscience.2010.06.048
+Item name,Gatome_etal_2010_Table3
+Item encoded,10.1016%2Fj.neuroscience.2010.06.048_Table3
+DOI URL,https://doi.org/10.1016/j.neuroscience.2010.06.048
+Item full original title,Dorsal and ventral mean densities and cell sectional areas in CE and ME
+"Source format (table, figure, text; legibility notes)",table; local exact PDF; manual transcription checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Six phenotype/field rows; density is count per disector, not cells/mm3; area in μm2."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Source text, units and summary/individual distinction retained."
+Flags possible,Check specimen and source overlap before downstream merge.
+Flags active (skips),
+Topic,Entorhinal neuron types
+Taxon,Rattus norvegicus; Mus musculus
+Main Trait(s),Dorsoventral density and soma area by phenotype
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Histological entorhinal sections
+Method,Disector counts and Nucleator sectional area
+Measure type,Count per disector; μm2; SD
+Team,Gatome
+Collection,General
+Data role (primary/secondary/both),primary group mean
+Source (if secondary),
+recommendation,P1 H01 dorsoventral density and size
+Human visual check of snapshot,Pending human RA; AI checked source PDF table 2026-11-24
+Data series,CE; ME; MEA
+Series role,source table rows; source summary separated
+"role other than data (metadata, internal check, cross-check)",

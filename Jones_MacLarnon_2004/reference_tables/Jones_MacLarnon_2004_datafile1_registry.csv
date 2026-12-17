@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jones, K. E., & MacLarnon, A. M. (2004). Affording larger brains: testing hypotheses of mammalian brain evolution on bats. Am Nat, 164(1), E20-31. https://doi.org/10.1086/421334"
+sequence,
+DOI if different from article or doi Alt,
+Item number,datafile1
+1st Author,Jones
+other author(s),MacLarnon
+year,2004
+Publication name,Jones_MacLarnon_2004
+DOI (or Alt),10.1086%2F421334
+Item name,Jones_MacLarnon_2004_datafile1
+Item encoded,10.1086%2F421334_datafile1
+DOI URL,https://doi.org/10.1086/421334
+Item full original title,
+"Source format (table, figure, text; legibility notes)",tab-delimited
+"Source filetype (pdf, xlsx, csv…)",txt
+N.B.,313 brain masses in mg; 69 BMR; 90 gestation values versus Methods 96; missing gestation key 123
+Progress stage,Built and validated 2026-10-29; registry metadata update
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",txt
+Source URL (if not DOI URL),https://www.journals.uchicago.edu/doi/suppl/10.1086/421334/suppl_file/datafile1.txt
+Flags pre-addressed,Secondary lineage explicit; numeric lexemes preserved; excluded from primary brain pooling
+Flags possible,Missing reference key 123; gestation coverage discrepancy; brain preparation/primary method unverified
+Flags active (skips),
+Topic,"Comparative brain size, body size and ecology"
+Taxon,Chiroptera
+Main Trait(s),Brain size
+Other Trait(s),Body mass; BMR; intestine length; gestation; diet
+"Material type (e.g. histological, MRI)",Published literature compilation
+Method,Secondary species compilation; row-specific source links retained
+Measure type,Brain mass mg; body mass g; BMR mL O2/hr; length mm; time days
+Team,Jones_MacLarnon_2004
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Variable-specific numbered source map in datafile2
+recommendation,Retain source-provenance build; resolve original source/method before independent-source pooling
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

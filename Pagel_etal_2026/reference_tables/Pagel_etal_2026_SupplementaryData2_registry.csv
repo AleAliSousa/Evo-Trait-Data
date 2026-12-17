@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pagel, M., O'Donovan, C., & Meade, A. (2026). Convergence in the size and frequency of macroevolutionary peak-shifts on the adaptive landscape in vertebrates. Nature Communications, 17, 11208. https://doi.org/10.1038/s41467-026-78289-z"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Data 2
+1st Author,Pagel
+other author(s),etal
+year,2026
+Publication name,Pagel_etal_2026
+DOI (or Alt),10.1038%2Fs41467-026-78289-z
+Item name,Pagel_etal_2026_SupplementaryData2
+Item encoded,10.1038%2Fs41467-026-78289-z_SupplementaryData2
+DOI URL,https://doi.org/10.1038/s41467-026-78289-z
+Item full original title,Supplementary Data 2: Ecology and Thermoregulation
+"Source format (table, figure, text; legibility notes)","table (born-digital journal supplementary xlsx, sheets Data and References); snapshot = byte-identical copy of the download"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"Expected Item name Pagel_etal_2026_SupplementaryData2; expected Item encoded 10.1038%2Fs41467-026-78289-z_SupplementaryData2. 95% of ecology calls (20,294 of 21,374) are a Class default (""Base ecology for Class""); only 1,080 species have a species-specific reference. Ecology column = VLOOKUP formulas to an external workbook (cached values used). Species names not reconciled to a species key."
+Progress stage,"Built 2026-11-12 (AI assistant Claude): snapshot copy, build R, CSV (21,374 rows), definitions, references lookup (35 works), README. Public TSV pending registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-12
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Ecology is a Class default for 95% of species (see N.B.); Semi-aquatic only 33 mammals; categories may overlap other ecology sources.
+Flags active (skips),
+Topic,dominant ecology and thermoregulation across vertebrates (peak-shifts in body size)
+Taxon,"Vertebrates: Mammals 3,399; Birds 6,404; Reptiles 3,917; Fish 5,219; Amphibians 2,435"
+Main Trait(s),dominant ecology (Aquatic / Semi-aquatic / Terrestrial / Volant); metabolism (Ectothermic / Endothermic)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,literature-based categorical assignment (35 cited works) plus Class default
+Measure type,"categorical (ecology, metabolism)"
+Team,Pagel / Meade (Reading)
+Collection,not applicable (literature compilation)
+Data role (primary/secondary/both),secondary
+Source (if secondary),35 works listed in sheet References (e.g. Baken & Adams 2019; Bars-Closel et al. 2017; Bonett & Blair 2017); Class default otherwise
+recommendation,Use as categorical ecology filter; down-weight class_default rows (ecology_basis column). Do not treat as brain data.
+Human visual check of snapshot,Pending human RA.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

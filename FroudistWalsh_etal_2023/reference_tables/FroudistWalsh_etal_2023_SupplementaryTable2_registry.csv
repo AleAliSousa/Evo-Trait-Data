@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Froudist-Walsh, S., Xu, T., Niu, M., Rapan, L., Zhao, L., Margulies, D. S., Zilles, K., Wang, X.-J., & Palomero-Gallagher, N. (2023). Gradients of neurotransmitter receptor expression in the macaque cortex. Nature Neuroscience. https://doi.org/10.1038/s41593-023-01351-2"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table 2
+1st Author,FroudistWalsh
+other author(s),etal
+year,2023
+Publication name,FroudistWalsh_etal_2023
+DOI (or Alt),10.1038%2Fs41593-023-01351-2
+Item name,FroudistWalsh_etal_2023_SupplementaryTable2
+Item encoded,10.1038%2Fs41593-023-01351-2_SupplementaryTable2
+DOI URL,https://doi.org/10.1038/s41593-023-01351-2
+Item full original title,Supplementary Table 2.  Standard deviation of receptor density per neuron (fmol/neuron).
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

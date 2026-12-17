@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Campos, G. B., & Welker, W. I. (1976). Comparisons between brains of a large and a small hystricomorph rodent: capybara, Hydrochoerus and guinea pig, Cavia; neocortical projection regions and measurements of brain subdivisions. Brain Behav Evol, 13(4), 243-266. https://doi.org/10.1159/000123814"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Campos
+other author(s),Welker
+year,1976
+Publication name,Campos_Welker_1976
+DOI (or Alt),10.1159%2F000123814
+Item name,Campos_Welker_1976_ResultsText
+Item encoded,10.1159%2F000123814_ResultsText
+DOI URL,https://doi.org/10.1159/000123814
+Item full original title,
+"Source format (table, figure, text; legibility notes)",constructed snapshot from Results text
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Approximate shared percentage reported for mapped brains of both capybara and guinea pig; no per-animal values.
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Modern accepted species names mapped while published common labels are retained.
+Flags possible,Approximate statement; source does not provide per-species or per-animal estimates.
+Flags active (skips),
+Topic,somatosensory cortical representation
+Taxon,Hydrochoerus hydrochaeris; Cavia porcellus
+Main Trait(s),head representation as about 80% of SI surface
+Other Trait(s),common-name provenance
+"Material type (e.g. histological, MRI)",electrophysiological cortical mapping
+Method,surface evoked-potential mapping of SI
+Measure type,approximate percent
+Team,Welker/Wisconsin
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Clipperton-Allen, A. E., Cohen, O. S., Aceti, M., Zucca, A., Levy, J., Ellegood, J., Lerch, J. P., & Page, D. T. (2019). Pten haploinsufficiency disrupts scaling across brain areas during development in mice. Transl Psychiatry, 9(1), 329. https://doi.org/10.1038/s41398-019-0656-6"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,ClippertonAllen
+other author(s),etal
+year,2019
+Publication name,ClippertonAllen_etal_2019
+DOI (or Alt),10.1038%2Fs41398-019-0656-6
+Item name,ClippertonAllen_etal_2019_TableS1
+Item encoded,10.1038%2Fs41398-019-0656-6_TableS1
+DOI URL,https://doi.org/10.1038/s41398-019-0656-6
+Item full original title,Supplementary Table S1. Absolute and relative volume differences between Pten+/+ and Pten+/- mice
+"Source format (table, figure, text; legibility notes)",table; born-digital supplementary spreadsheet
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"41398_2019_656_MOESM10_ESM.xlsx contains mean absolute MRI volumes for individual gray matter, white matter, ventricular and cranial-nerve regions at P7 and P60, separately for wild-type Pten+/+ controls and Pten+/- mice, plus percent differences, p and FDR. Relative volumes are region/whole brain x100. Use absolute columns for structure size and retain age and genotype; the table does not print a standalone total-brain row. Figure 1a-b reports total brain, total GM and total WM means graphically."
+Progress stage,"Built 2026-11-22: frozen source, R reader, analysis CSV, DOI-coded TSV, definitions and README; builder validation passed; not merged"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (frozen source copy)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),NA
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,Source prints positive P7 percent differences for paraventricular hypothalamic nucleus and medial preoptic area despite smaller mutant absolute means; retained verbatim.
+Flags possible,
+Flags active (skips),
+Topic,PTEN haploinsufficiency; developmental brain overgrowth
+Taxon,Mus musculus
+Main Trait(s),regional brain volume
+Other Trait(s),relative regional volume; genotype; postnatal age
+"Material type (e.g. histological, MRI)",ex vivo MRI
+Method,MRI atlas segmentation at P7 and P60
+Measure type,absolute volume (mm3); relative volume (%); percent difference
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Built; use absolute region means for size contrasts, keeping P7/P60 and genotype separate; investigate source percent-difference inconsistencies."
+Human visual check of snapshot,Not applicable: tabulated and digital already; frozen copy byte-verified
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

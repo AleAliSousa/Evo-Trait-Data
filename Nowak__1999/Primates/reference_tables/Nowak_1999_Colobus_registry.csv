@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Colobus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Colobus
+Item encoded,10.56021%2F9780801857898_Colobus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Colobus (black-and-white colobus monkeys): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 604-606)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as nine section blocks following the account's own paragraph structure and printed positions: heading -- the order/family line, the genus heading, the common name, the five-species list and the systematics paragraph; the p. 604 measurements-and-pelage fragment; the two photo captions at their printed positions on pp. 604-605; the p. 605 description continuation and anatomy paragraph; ecology; the p. 605 reproduction fragment; its p. 606 completion; status) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 604-606. 20 statements: 16 species-level, 4 genus-level. Genus-level: head-body 450-720 mm, tail 520-1,000 mm, weight 5.4-14.5 kg (Brandon-Jones 1984); home range up to 84 ha. as ONE one-sided HomeRange_ha row, value_low NA (Oates 1994) -- the same paragraph prints group composition (one male, 2-6 females), not a group size, and no genus group-size row is carried. Species-level: guereza 8 (densities 100-500/sq km, Oates 1977a; group size usually 3-15 plus the two printed averages as separate point rows, about 9 in large forest blocks and 7 in riparian forest and small patches, and one group's home range about 15 ha., Oates 1977b, 1977c; one young every 20 months under InterbirthInterval_mo, Oates 1977b; full sexual maturity at least 6 years in males and 4 years in females under the pooled SexualMaturityAge_yr with the sex in the qualifier -- no sex-specific year forms exist in the Nowak vocabulary -- both rows one-sided floors under the sentence's 'at least', Oates 1977c); satanas 2 (annual home range about 60 ha. and groups averaging about 15, McKey and Waterman 1982); polykomos 6 (the Hayssen, Van Tienhoven, and Van Tienhoven 1993 set: estrus 1-3 days under EstrusDuration_d, the established Bos/Cervus variable; gestation about 175 days; birth weight 820 grams carried in kg; lactation period of 6 months carried as WeaningAge_mo, the printed word preserved, on the Callithrix/Macaca precedents; sexual maturity about 2 years; and the C. Hill 1975 longevity carried as MaxLongevity_yr_mo 23.5-NA, a one-sided minimum: the specimen died after 23 years and 6 months in the San Diego Zoo having probably entered captivity at 4-7 years, so it was necessarily at least 23.5 years old; the implied total of about 27.5-30.5 years is not printed and is not carried, the full circumstances standing in the qualifier). Two sentences split across page turns: the pelage paragraph mid-word on pp. 604-605 ('a con-' / 'spicuous') and the longevity sentence mid-sentence on pp. 605-606 ('died after' / 'spending 23 years and 6 months ...'). NOT extracted: the daily foraging path of about 500 meters; the group-composition counts; the temporary aggregations of more than 300 angolensis; the 3,300-meter elevation; the infant-marking age of about 3.5 months; the satanas birth season; and the status classifications. Species key: all five species as_printed, with the vellerosus treatments (subspecies of polykomos for Groves in Wilson and Reeder 1993; full species for Oates and Trocco 1983) and the dollmani hybrid swarm as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Colobus_pp604-606.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Salvesen, L., Ullerup, B. H., Sunay, F. B., Brudek, T., Løkkegaard, A., Agander, T. K., Winge, K., & Pakkenberg, B. (2015). Changes in total cell numbers of the basal ganglia in patients with multiple system atrophy - A stereological study. Neurobiology of Disease, 74, 104-113. https://doi.org/10.1016/j.nbd.2014.11.008"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Salvesen
+other author(s),etal
+year,2015
+Publication name,Salvesen_etal_2015
+DOI (or Alt),10.1016%2Fj.nbd.2014.11.008
+Item name,Salvesen_etal_2015_Table1
+Item encoded,10.1016%2Fj.nbd.2014.11.008_Table1
+DOI URL,https://doi.org/10.1016/j.nbd.2014.11.008
+Item full original title,Table 1 Demographic and autopsy-related data.
+"Source format (table, figure, text; legibility notes)","table; born-digital PDF; values extracted from the text layer by script, every cell read against the page render"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,NOT YET REGISTERED (TSV skipped until pasted). Group summaries per assessment set (stereology PU/CN/GP n 11+11; SN/STN/RN n 10+10; qRT-PCR 14+10). Controls = healthy control group. Supplies n for Table 4 and text items.
+Progress stage,"Built 2026-11-11 (AI assistant): frozen snapshot (xlsx 13 x 7), build R (clean run OK), CSV 6 rows, definitions, README. Awaiting: registry paste, TSV, human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table check: n = male + female and n = left + right, 10 pass / 0 mismatch / 2 not evaluable (NA cells)."
+Flags possible,none
+Flags active (skips),none
+Topic,subject characteristics
+Taxon,Humans
+Main Trait(s),age; sex; post-mortem interval; hemisphere side; fixed hemisphere weight
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem human hemispheres (formalin-fixed)
+Method,clinical/autopsy records
+Measure type,subject characteristics; Mass.g
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use with Salvesen_etal_2015_Table4 / _text for n and cohort description.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) extracted from the PDF text layer by script and read every snapshot cell against 300-dpi page renders on 11112026.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

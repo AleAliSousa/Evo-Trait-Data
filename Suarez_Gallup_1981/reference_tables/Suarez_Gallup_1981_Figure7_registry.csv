@@ -1,0 +1,45 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Suarez, S. D., & Gallup, G. G., Jr. (1981). Self-recognition in chimpanzees and orangutans, but not gorillas. Journal of Human Evolution, 10(2), 175–188. https://doi.org/10.1016/S0047-2484(81)80016-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure7
+1st Author,Suarez
+other author(s),Gallup
+year,1981
+Publication name,Suarez_Gallup_1981
+DOI (or Alt),10.1016%2FS0047-2484(81)80016-4
+Item name,Suarez_Gallup_1981_Figure7
+Item encoded,10.1016%2FS0047-2484(81)80016-4_Figure7
+DOI URL,https://doi.org/10.1016/S0047-2484(81)80016-4
+Item full original title,Constructed endpoints from Figure7
+"Source format (table, figure, text; legibility notes)",Constructed exact endpoint snapshot
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Dyak did not inspect his visible wrist mark either, so the authors explicitly call the result inconclusive. Do not count Dyak as a failed test.
+Exact reported endpoints; full response curves not digitized."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Comparative mirror and mark tests
+Measure type,"Behavioural observation (retain endpoint, individual and condition)"
+Team,Suarez_Gallup_1981
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

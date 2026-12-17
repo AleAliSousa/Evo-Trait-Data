@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hevner, R. F., & Wong-Riley, M. T. (1990). Regulation of cytochrome oxidase protein levels by functional activity in the macaque monkey visual system. J Neurosci, 10(4), 1331-1340. https://doi.org/10.1523/JNEUROSCI.10-04-01331.1990"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Ordinal Laminar
+1st Author,Hevner
+other author(s),WongRiley
+year,1990
+Publication name,Hevner_WongRiley_1990
+DOI (or Alt),10.1523%2FJNEUROSCI.10-04-01331.1990
+Item name,Hevner_WongRiley_1990_OrdinalLaminar
+Item encoded,10.1523%2FJNEUROSCI.10-04-01331.1990_OrdinalLaminar
+DOI URL,https://doi.org/10.1523/JNEUROSCI.10-04-01331.1990
+Item full original title,"Ordinal cytochrome-oxidase statements for macaque LGN laminae and striate-cortex layers, normal (7 M. fascicularis) and after 3-4 weeks of monocular TTX (3 macaques): Results pp. 1333-1335; Fig. 3, 5, 6 legends."
+"Source format (table, figure, text; legibility notes)","Running text and figure legends in a scanned journal PDF (OCR layer). CONSTRUCTED snapshot: one row per printed qualitative laminar CO statement, with page, section, verbatim clause, our ordinal state coding and comparison target. ORDINAL READINGS OF THE AUTHORS' WORDS, NOT MEASUREMENTS."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Expected Item name Hevner_WongRiley_1990_OrdinalLaminar; expected Item encoded 10.1523%2FJNEUROSCI.10-04-01331.1990_OrdinalLaminar. The paper prints NO complete laminar ranking of normal V1 (puff > interpuff, beaded 4A only); densitometry is in _Table1 / _Text."
+Progress stage,"Built 2026-11-18: snapshot script, frozen snapshot (19 statements), build R, analysis CSV (19 x 31), definitions, README, registry row. Awaiting registration + public TSV + human check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,TTX changes are separate rows (condition = TTX; trait CO_change_TTX). Retina statements out of scope and not rowed. Single-statement groups not ranked.
+Flags possible,"Ordinal only; normal V1 rows are relative/presence statements with NA rank; LGN laminae 1, 4, 6 after TTX have no printed state."
+Flags active (skips),
+Topic,"brain energetics; cytochrome oxidase (oxidative metabolic capacity) by cortical layer, laminar compartment and area - ordinal"
+Taxon,"Macaca fascicularis (7 normal); Macaca sp. (3 TTX-treated: 2 M. radiata, 1 M. fascicularis)"
+Main Trait(s),"LGN: cellular laminae dark; lamina 3 and superior-medial lamina 6 relatively dark (latter darkest); TTX laminae 2, 3, 5 pale/reduced. V1: puffs darker than interpuffs (layers 2-3); beaded 4A band present; TTX decrease most in 4C, also 2, 3, 4A, 5, 6; OD stripes in 4C and 6"
+Other Trait(s),methodological: layers 1 and 6 sometimes darker immunohistochemically than histochemically
+"Material type (e.g. histological, MRI)",histological: cytochrome-oxidase histochemistry (and CO immunohistochemistry) on fixed sections
+Method,CO histochemistry (Wong-Riley 1979) read by eye by the authors; our coding: printed adjective -> ordinal state (1-7) -> dense rank within species x area x subfield x condition (1 = darkest). No densitometry of layers in the paper.
+Measure type,ordinal categorical state (darkest .. lightest) + derived state_score (1-7) + ordinal_rank; relative states keep comparison_target; no interval scale implied
+Team,Wong-Riley (Medical College of Wisconsin)
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Do not use as a macaque V1 laminar ranking (none printed). Use the LGN rows and the TTX direction-of-change rows; quantitative puff/interpuff and column ratios are in Hevner_WongRiley_1990_Table1.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-18 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

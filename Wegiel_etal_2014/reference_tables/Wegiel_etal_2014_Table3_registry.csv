@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wegiel, J., Flory, M., Kuchna, I., Nowicki, K., Ma, S. Y., Imaki, H., Wegiel, J., Cohen, I. L., London, E., Wisniewski, T., & Brown, W. T. (2014). Stereological study of the neuronal number and volume of 38 brain subdivisions of subjects diagnosed with autism reveals significant alterations restricted to the striatum, amygdala and cerebellum. Acta Neuropathol Commun, 2, 141. https://doi.org/10.1186/s40478-014-0141-7"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Wegiel
+other author(s),etal
+year,2014
+Publication name,Wegiel_etal_2014
+DOI (or Alt),10.1186%2Fs40478-014-0141-7
+Item name,Wegiel_etal_2014_Table3
+Item encoded,10.1186%2Fs40478-014-0141-7_Table3
+DOI URL,https://doi.org/10.1186/s40478-014-0141-7
+Item full original title,Table 3 Total number of neurons per region and neuronal numerical density in 15 structures and 16 cytoarchitectonic subdivisions in examined brain hemisphere of individuals with autism and control subjects*
+"Source format (table, figure, text; legibility notes)",table; born-digital journal PDF (BMC typesetting) with a clean layout-preserving text layer; no machine-readable table or supplement offered (PMC XML has none). Extracted at run time by the item's _extract_snapshot.R (pdftools; printed header literals anchored; refuses to overwrite a differing frozen copy) and read row-by-row against 300-dpi page renders.
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"NEW row (item not yet in Sheet1). Disease study: groups 'Autism' and 'Control'; HEALTHY CONTROL = 'Control' (is_healthy_control = 1). ONE hemisphere (side not stated), not doubled. Density is per mm3 of PROCESSED tissue (= N / Table 2 absolute volume), not shrinkage-corrected. Cerebellum row = Purkinje cells."
+Progress stage,"Built 2026-11-11: extract script, frozen snapshot (.xlsx, 36 x 7), R, analysis CSV (62 rows = 31 regions x 2 groups, 22 cols), definitions, README. Public TSV pending registration (script writes it once Item encoded resolves)."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks: structure total neurons = sum of printed subdivisions (5 structures x 2 groups): 10 pass, 0 mismatch. Dagger footnote mark on '- EC Islands' p peeled into its own column."
+Flags possible,"Autism cerebellar rows (Dentate nucleus, Purkinje cells) use fewer brains (n not printed). Printed spelling 'Accesory basal nucleus' kept. Proposed cell-count-methods rows in reference_tables/Wegiel_etal_2014_cell_count_methods_proposed.csv."
+Flags active (skips),
+Topic,neuroanatomy; neuron number; autism neuropathology
+Taxon,"Homo sapiens (single-species; postmortem series of 14 autism + 14 age-matched control subjects; autism 4-60 y, control 4-64 y)"
+Main Trait(s),"total neuron number and neuronal numerical density per region (one hemisphere), 31 structures/subdivisions"
+Other Trait(s),Purkinje cell number and density; between-group p
+"Material type (e.g. histological, MRI)","histological: postmortem human brain hemispheres, formalin-fixed, ethanol-dehydrated, celloidin-embedded, serial 200-um sections, cresyl violet"
+Method,"Design-based stereology: optical fractionator, systematic random sampling (Stereo Investigator, MicroBrightField), 40x objective (Purkinje cells 20x); parameters in Wegiel_etal_2014_Table1."
+Measure type,Count.N; Density.N_mm3
+Team,"Wegiel lab (NYS Institute for Basic Research in Developmental Disabilities, Staten Island) with Flory, Cohen, London, Wisniewski, Brown"
+Collection,"Autism Tissue Program (Autism Speaks); tissue from Harvard Brain Tissue Resource Center, NICHD Brain and Tissue Bank for Developmental Disorders (Univ. Maryland), and the NYS IBR Brain and Tissue Bank for Developmental Disabilities and Aging (Acknowledgments p. 15)"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Candidate for __merging_cell_counts_histology (Control rows only, flagged: one hemisphere; density per processed-tissue mm3). Adopt the proposed species-key and cell-count-method rows first."
+Human visual check of snapshot,"Pending human RA. AI assistant (Claude) 2026-11-11: extracted from the PDF text layer, read each snapshot row across against 300-dpi page renders (incl. mid-table rows and subdivision-block edges); caption row counts reproduced; 0 mismatches against an independent staged extraction of the control values (Tables 2-3)."
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

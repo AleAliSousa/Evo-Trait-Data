@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Elston, G. N., & Manger, P. (2014). Pyramidal cells in V1 of African rodents are bigger, more branched and more spiny than those in primates. Front Neuroanat, 8, 4. https://doi.org/10.3389/fnana.2014.00004"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Elston
+other author(s),Manger
+year,2014
+Publication name,Elston_Manger_2014
+DOI (or Alt),10.3389%2Ffnana.2014.00004
+Item name,Elston_Manger_2014_ResultsText
+Item encoded,10.3389%2Ffnana.2014.00004_ResultsText
+DOI URL,https://doi.org/10.3389/fnana.2014.00004
+Item full original title,Values stated in the Methods and Results text
+"Source format (table, figure, text; legibility notes)","text; constructed snapshot of Methods p.2 and Results pp.2–4 (one row per printed value, sentence kept); hand transcription by AI assistant, each value located in the text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Adds SD/SE, n, animal counts and soma areas not in Table 1. Areas printed as 'mm²' are µm² (converted, noted)."
+Progress stage,"Built 2026-12-03: constructed snapshot, R reader, analysis CSV, public TSV, definitions, README. Item reader run in R by the owner 2026-12-03 (CSV identical). Awaiting: human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Owner R run 2026-12-03: item reader reproduced the Python-built CSV byte for byte. AI comparison with page renders is not human visual curation.
+Flags possible,Included cells 108+61+62 = 231 vs printed 233 (table check mismatch). Gerbil spine density n = 2. Right vs left hemisphere contradiction. Text vs Table 1 value differences.
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology
+Taxon,Rhabdomys pumilio; Tatera branstii (as printed); Thryonomys swinderianus
+Main Trait(s),"basal dendritic tree area, peak branching, peak spine density, total spines, soma area (mean ± SD/SE, n)"
+Other Trait(s),V1 area; animals and cells sampled
+"Material type (e.g. histological, MRI)",250 µm tangential sections of flattened cortex; intracellular Lucifer yellow injection; DAB immunohistochemistry
+Method,camera lucida drawings; basal dendritic field = polygon joining outermost distal dendritic tips; Sholl circles 25 µm apart; spines per 10 µm along horizontally projecting basal dendrites
+Measure type,cell morphology
+Team,Elston
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use with Table 1; owner to decide which version wins where text and table differ.
+Human visual check of snapshot,Pending human RA. AI assistant (Copilot) compared the snapshot with page renders on 2026-12-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

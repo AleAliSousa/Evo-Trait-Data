@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Andelin, A. K., Olavarria, J. F., Fine, I., Taber, E. N., Schwartz, D., Kroenke, C. D., & Stevens, A. A. (2019). The Effect of Onset Age of Visual Deprivation on Visual Cortex Surface Area Across-Species. Cereb Cortex, 29(10), 4321-4333. https://doi.org/10.1093/cercor/bhy315"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Andelin
+other author(s),etal
+year,2019
+Publication name,Andelin_etal_2019
+DOI (or Alt),10.1093%2Fcercor%2Fbhy315
+Item name,Andelin_etal_2019_Table4
+Item encoded,10.1093%2Fcercor%2Fbhy315_Table4
+DOI URL,https://doi.org/10.1093/cercor/bhy315
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

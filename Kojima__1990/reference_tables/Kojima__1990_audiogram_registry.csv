@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kojima, S. (1990). Comparison of auditory functions in the chimpanzee and human. Folia Primatologica, 55(2), 62-72. https://doi.org/10.1159/000156501"
+sequence,
+DOI if different from article or doi Alt,
+Item number,audiogram
+1st Author,Kojima
+other author(s),
+year,1990
+Publication name,Kojima__1990
+DOI (or Alt),10.1159%2F000156501
+Item name,Kojima__1990_audiogram
+Item encoded,10.1159%2F000156501_audiogram
+DOI URL,https://doi.org/10.1159/000156501
+Item full original title,Fig. 2. Equal reaction time contours for the chimpanzees (Pen and Popo) and the human subject (S.K.). Numbers within each graph are reaction times in milliseconds.
+"Source format (table, figure, text; legibility notes)","Figure; Karger scanned PDF, 11 pp.; Fig. 2, printed p. 65 (PDF p. 4). No tables in the paper. The 800-ms equal-reaction-time contour is the absolute threshold by the paper's own definition (p. 63). Digitised from the rendered page image at 300 dpi; axis calibrations in reference_tables/Kojima__1990_audiogram_calibration.csv; sampled points circled in reference_tables/Kojima__1990_audiogram_digitisation_check.png."
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Sheet condition L06 met: the owner authorised the build-then-register cycle for the remaining in-hand candidates (Dec 9, 2026); the full curve is the item, built on the Heffner_Masterton_1980 template. All 28 rows are primary; the compiled dataset (2026-12-04 build) holds no Kojima rows and no Pan troglodytes Hearing_range row. The 250-600 ms equal-loudness contours of Fig. 2 are a different measure and are not built. Pen 0.125 kHz: the contour label '800' overlaps the contour's left end; two sampled columns read the label glyph and were rejected by the outlier rule. 'Detect 32-kHz tones at 90 dB' (p. 66) is a suprathreshold statement (90 dB was the maximum stimulus), not a 90 dB threshold; digitised 83.3/80.3 dB sit below it, as expected."
+Progress stage,"done, final"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,hearing
+Taxon,Pan troglodytes; Homo sapiens
+Main Trait(s),absolute pure-tone threshold (dB SPL) by frequency (audiogram)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,"threshold (dB SPL) by frequency (kHz), per individual subject"
+Team,Kojima
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

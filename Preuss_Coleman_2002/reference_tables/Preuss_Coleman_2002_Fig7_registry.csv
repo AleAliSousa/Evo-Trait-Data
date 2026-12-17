@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Preuss, T. M., & Coleman, G. Q. (2002). Human-specific organization of primary visual cortex: Alternating compartments of dense Cat-301 and calbindin immunoreactivity in layer 4A. Cerebral Cortex, 12(7), 671-691. https://doi.org/10.1093/cercor/12.7.671"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Fig 7
+1st Author,Preuss
+other author(s),Coleman
+year,2002
+Publication name,Preuss_Coleman_2002
+DOI (or Alt),10.1093%2Fcercor%2F12.7.671
+Item name,Preuss_Coleman_2002_Fig7
+Item encoded,10.1093%2Fcercor%2F12.7.671_Fig7
+DOI URL,https://doi.org/10.1093/cercor/12.7.671
+Item full original title,"Figure 7. The distribution of calbindin immunoreactivity in area V1 of six primate taxa, stained with a monoclonal (m) or a polyclonal (p) antibody."
+"Source format (table, figure, text; legibility notes)","figure legend(s) + citing Results text; constructed snapshot; born-digital, clean text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Registry row added by the owner; filled 5 Nov 2026 (Copilot). 6 analysis rows from 6 snapshot rows (one row = taxon x trait at one locus). Citation now APA 7 with DOI (was a PubMed link). Differences from Evo_M1_Trait_Data_Preuss_Coleman_2002.xlsx: see the item README.
+Progress stage,"Built 2026-11-05 (AI assistant): constructed snapshot, R, analysis CSV, public TSV, definitions, README. Outputs written by a Python mirror of the R script; R NOT RUN - rerun Preuss_Coleman_2002_Fig7.R to confirm. App 2026-11-05: source-table browser only (its states reach the app through the Main Text / Fig. 2 / Fig. 11 labels)."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Group statements expanded to the taxa examined (Methods); own material keyed by the Methods binomials ('Macaca' pooled -> Macaca sp.); quoted wording checked against the PDF text layer (all found).
+Flags possible,Legend sentence on 'separate zones of dark and light staining in layer 4A' (Homo and Macaca) conflicts with the Results' label-sparse macaque 4A band; Results followed.
+Flags active (skips),
+Topic,visual cortex (V1) layer 4A compartmental organization; human and hominoid specializations
+Taxon,Ateles geoffroyi; Homo sapiens; Macaca sp.; Pan troglodytes; Pongo pygmaeus; Saimiri sciureus
+Main Trait(s),Calbindin dense territories across 6 anthropoid taxa
+Other Trait(s),L4A_CB_pattern
+"Material type (e.g. histological, MRI)",histological; postmortem brain sections (immersion- or perfusion-fixed)
+Method,"Cat-301, calbindin (monoclonal CL 300; polyclonal AB 1778), NPNF (SMI-32) and MAP 2 immunohistochemistry; double immunostaining (TMB / TMB-DAB-Co)"
+Measure type,categorical (qualitative state)
+Team,Preuss
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Qualitative V1 states per taxon with n from Methods; group-expanded rows share one printed statement.
+Human visual check of snapshot,Pending human RA; AI-constructed snapshot from the PDF (text layer and page images) on 2026-11-05; quoted wording found in the text layer
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

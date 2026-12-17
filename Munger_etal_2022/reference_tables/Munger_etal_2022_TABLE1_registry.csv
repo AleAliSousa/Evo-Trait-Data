@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Munger, E. L., Edler, M. K., Hopkins, W. D., Hof, P. R., Sherwood, C. C., & Raghanti, M. A. (2022). Comparative analysis of astrocytes in the prefrontal cortex of primates: Insights into the evolution of human brain energetics. J Comp Neurol. https://doi.org/10.1002/cne.25387"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Munger
+other author(s),etal
+year,2022
+Publication name,Munger_etal_2022
+DOI (or Alt),10.1002%2Fcne.25387
+Item name,Munger_etal_2022_TABLE1
+Item encoded,10.1002%2Fcne.25387_TABLE1
+DOI URL,https://doi.org/10.1002/cne.25387
+Item full original title,"TABLE 1 Individuals included in the present study with age (years), sex, and brain weight (grams) listed."
+"Source format (table, figure, text; legibility notes)",table (born-digital; clear text layer)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"25 rows, one per individual: Macaca nemestrina 6, Papio anubis 6, Pan troglodytes 7, Homo sapiens 6. Columns: species, age (y), sex, brain weight (g) with footnote marks (* extrapolated from one hemisphere; ** species average from Robson & Wood 2008). Brain sources in Methods 2.1."
+Progress stage,"Built 2026-11-04 (AI assistant): R extracting the PDF text layer to a frozen snapshot (owner decision revised 2026-11-04), analysis CSV, public TSV, definitions, specimen-sources table, README. Confirmed by the owner's R run on 2026-11-04. Specimens registered in _keys/specimen_crosswalk (MUNGER2022-T1-01..25). App: source-table browser. Restricted: M1 cross-species specimen comparison."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-04
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Two PDF readers agree (0 mismatches in 100 cells). Footnote marks kept and spelled out in brain_weight_basis; values never changed. The TSV name needs column A without the trailing space after the DOI.
+Flags possible,"Pan troglodytes 41 y M brain weight 384** is the species average (Robson & Wood 2008), not a measurement. Text says sexes balanced; Papio prints 4 M / 2 F. Five chimpanzees are probably the same animals as Bauernfeind 2013 YN01-92a, Stimpson 2015 Table S1 subjects 1 and 5, and Hrvoj-Mihic 2026 PTF93, PTF125, PTF173 (species, sex, age and brain weight agree): never count them as independent replicates. Two candidate pairs with the Allen M1 cross-species study (restricted)."
+Flags active (skips),
+Topic,specimen sample; brain weight; prefrontal astrocytes (area 9)
+Taxon,"Primates: Macaca nemestrina, Papio anubis, Pan troglodytes, Homo sapiens (25 individuals)"
+Main Trait(s),"specimen sample: species, age, sex, brain weight"
+Other Trait(s),brain source per species (Methods 2.1)
+"Material type (e.g. histological, MRI)","postmortem brains, immersion-fixed (histology)"
+Method,brain weight at necropsy; 2 values substituted (hemisphere extrapolation; species average)
+Measure type,Mass.mg; Age; Sex
+Team,Raghanti/Sherwood/Hof
+Collection,Washington National Primate Research Center (macaques); Southwest National Primate Research Center (baboons); National Chimpanzee Brain Resource (chimpanzees); NIH NeuroBioBank (humans)
+Data role (primary/secondary/both),primary
+Source (if secondary),"one brain weight (Pan troglodytes, 41 y, M; 384**) is the species average of Robson & Wood 2008"
+recommendation,Specimen provenance item: keep registered and linked; filter brain_weight_basis = measured before any brain-mass use. Allen M1 comparison: Evo-Trait-Data-restricted/restricted_checks/_cross_table/Munger_etal_2022_vs_M1_cross_species_study.
+Human visual check of snapshot,Pending human RA; AI compared extracted snapshot with page renders on 2026-11-04
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

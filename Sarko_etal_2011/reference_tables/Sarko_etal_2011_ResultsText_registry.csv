@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sarko, D. K., Leitch, D. B., Girard, I., Sikes, R. S., & Catania, K. C. (2011). Organization of somatosensory cortex in the northern grasshopper mouse (Onychomys leucogaster), a predatory rodent. Journal of Comparative Neurology, 519(1), 64-74. https://doi.org/10.1002/cne.22504"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Sarko
+other author(s),etal
+year,2011
+Publication name,Sarko_etal_2011
+DOI (or Alt),10.1002%2Fcne.22504
+Item name,Sarko_etal_2011_ResultsText
+Item encoded,10.1002%2Fcne.22504_ResultsText
+DOI URL,https://doi.org/10.1002/cne.22504
+Item full original title,
+"Source format (table, figure, text; legibility notes)",constructed snapshot from Results text
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Group summaries only: juvenile n=2 and adult n=4, reported as mean ± SD."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Approximate printed percentages retained only where reported.
+Flags possible,No individual-level area values.
+Flags active (skips),
+Topic,cortical surface area; sensory cortex
+Taxon,Onychomys leucogaster
+Main Trait(s),total neocortex; V1; posteromedial barrel subfield of S1 (mean area mm²; SD)
+Other Trait(s),juvenile versus adult
+"Material type (e.g. histological, MRI)",histological; flattened cortex
+Method,SERT/cytochrome-oxidase architectonics with electrophysiological mapping
+Measure type,mean surface area mm2; SD; approximate percent
+Team,Kaas
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

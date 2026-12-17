@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nunn, C. L., & Samson, D. R. (2018). Sleep in a comparative context: Investigating how human sleep differs from sleep in other primates. American Journal of Physical Anthropology, 166(3), 601–612. https://doi.org/10.1002/ajpa.23427"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Nunn
+other author(s),Samson
+year,2018
+Publication name,Nunn_Samson_2018
+DOI (or Alt),10.1002%2Fajpa.23427
+Item name,Nunn_Samson_2018_Table1
+Item encoded,10.1002%2Fajpa.23427_Table1
+DOI URL,https://doi.org/10.1002/ajpa.23427
+Item full original title,Table 1. Data on sleep phenotypes used in the analyses.
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"30 analysis rows; species. Keep EEG, actigraphy and videographic estimates distinguishable; blank REM/NREM is missing, not zero. Main-table data overlap the full supplement."
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),total sleep time; REM; NREM duration
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Source transcription / structured extraction; see README
+Measure type,species
+Team,Nunn_Samson_2018
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Pending owner/RA visual check; machine source inspection 2026-10-21
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

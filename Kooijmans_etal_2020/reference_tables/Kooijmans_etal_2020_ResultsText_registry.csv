@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kooijmans, R. N., Sierhuis, W., Self, M. W., & Roelfsema, P. R. (2020). A quantitative comparison of inhibitory interneuron size and distribution between mouse and macaque V1, using calcium-binding proteins. Cerebral Cortex Communications, 1(1), tgaa068. https://doi.org/10.1093/texcom/tgaa068"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Kooijmans
+other author(s),etal
+year,2020
+Publication name,Kooijmans_etal_2020
+DOI (or Alt),10.1093%2Ftexcom%2Ftgaa068
+Item name,Kooijmans_etal_2020_ResultsText
+Item encoded,10.1093%2Ftexcom%2Ftgaa068_ResultsText
+DOI URL,https://doi.org/10.1093/texcom/tgaa068
+Item full original title,"Values stated in the Materials and Methods, Results and Discussion text"
+"Source format (table, figure, text; legibility notes)","text; constructed snapshot of the Materials and Methods, Results and Discussion (one row per printed value, sentence kept); hand transcription by an AI assistant from the PMC full text (HTML, PMC8152890; CC BY 4.0), each sentence matched to that text; journal PDF in the folder since 5 Dec 2026 (page numbers to add at the human check)"
+"Source filetype (pdf, xlsx, csv…)",html
+N.B.,"Primary-data candidate C06 (Figures 3-7 built 2026-12-05 as their own items). Mouse (2 adult male C57BL/6) and rhesus macaque (2 adult males) V1, 4 sections per animal: CBP-IR cells counted per animal; percentages of PV+, CB+ and CR+ cells and of the single-labelled and coexpressing classes; layer I share; PV-CB depth correlation in layers II/III-IV; soma diameters; the authors' macaque-vs-mouse comparisons. 62 analysis rows (41 data, 13 design, 8 comparison); 11 test-statistic records kept in the snapshot for checks only."
+Progress stage,"Built 2026-12-04; reader revised 2026-12-05 (table checks kept in memory; text-vs-figure checks in internal_checks/) (Python parity; R run 2026-12-05 for the revision, outputs byte-identical): manual snapshot, R reader, analysis CSV, public TSV, definitions, internal check vs Figures 3-7"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-04
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC8152890/
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror (reader revised 2026-12-05). Table checks 42/46 pass: animal counts sum to the species totals; single-label and coexpressing classes sum to 89.7/97.1 and 10.3/2.9 and to 100; ANOVA error df fit the design (210, 105, 3794) and the design count 320; the size analysis (3824 = 690 + 3134) equals the single-labelled cells and its per-CBP N fit the PV-only, CB-only and CR-only shares; printed folds, correlation t values and the Discussion's 5%, 14% and 21% recompute. Internal check vs Figures 3-7 (internal_checks/, 78 checks): 71 pass, 5 mismatch, 2 not evaluable; single-labelled and coexpressing percentages, class totals, folds, soma averages and most laminar statements match the figures."
+Flags possible,Mouse PV+ 45% vs 46.5% from its classes; Discussion 'CB somata 17% smaller' = 14.4% (17% is mouse relative to macaque); 'increase of 78%' not evaluable (depths not printed); mouse size N 690 vs 691 single-labelled; size classes presumably single-labelled (inferred); Methods size filter 50-500 px vs Fig. 2 legend 100-500 px; '0.2 ± 0.53' read as the mouse mean ± SD (t check fits); internal check vs the figures: any-positive PV+ 45% and CB+ 33% (mouse) and PV+ 49% (macaque) are 0.8-1.4 points below the Fig 3 slices; layer I '<3%' fails for mouse (Fig 4: 4.2%); 'CR decreases with laminar depth' fails for macaque (Fig 5: lowest in IV).
+Flags active (skips),
+Topic,interneuron classes (calcium-binding proteins) in V1
+Taxon,Mus musculus (C57BL/6); Macaca mulatta
+Main Trait(s),"percentage of CBP-IR interneurons that are PV+, CB+ or CR+ (single-labelled and coexpressing classes)"
+Other Trait(s),CBP-IR cells counted per animal; soma diameter by CBP class; PV-CB count correlation across depth (layers II/III-IV); layer I share; the authors' macaque-vs-mouse comparisons
+"Material type (e.g. histological, MRI)","histological (perfusion-fixed brains; 20-um free-floating sections; triple immunofluorescence for PV, CB and CR)"
+Method,"x10 epifluorescence images (pia to white matter, 1020 px wide); objective threshold-based automatic 2-D cell-body detection (ImageJ); 4 systematically sampled sections per animal; not stereology"
+Measure type,percentage; count; diameter (um); correlation coefficient
+Team,Roelfsema
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Keep the two species as one team (same antibodies and method). Single-labelled and any-positive percentages are different measures: never mix them. Size rows are presumably single-labelled cells.
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

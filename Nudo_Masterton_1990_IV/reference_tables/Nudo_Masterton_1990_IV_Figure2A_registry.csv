@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nudo, R. J., & Masterton, R. B. (1990). Descending pathways to the spinal cord, IV: Some factors related to the amount of cortex devoted to the corticospinal tract. Journal of Comparative Neurology, 296(4), 584–597. https://doi.org/10.1002/cne.902960406"
+sequence,IV
+DOI if different from article or doi Alt,
+Item number,Figure 2A
+1st Author,Nudo
+other author(s),Masterton
+year,1990
+Publication name,Nudo_Masterton_1990_IV
+DOI (or Alt),10.1002%2Fcne.902960406
+Item name,Nudo_Masterton_1990_IV_Figure2A
+Item encoded,10.1002%2Fcne.902960406_Figure2A
+DOI URL,https://doi.org/10.1002/cne.902960406
+Item full original title,"Fig. 2 A: Areas (in sq. mm.) of cortical regions originating corticospinal fibers, their sum ('CST cortex'), and area of total neocortex ('total cortex') for each of 22 mammals (printed as a table inside Figure 2)"
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Candidate A02 (P2; M1 output: corticospinal & pyramidal tract; region: M1) from 'Evo-M1 primary-data candidates (Sep 2026).xlsx'. Gap it fills: Amount of cortex giving rise to the CST, by region. Holdings: PDF in EndNote, not built. Already appears: On your EndNote gap list with PDF (group 'traits evo M1'); nothing extracted. Sequenced-species overlap: None named in title/abstract — check the species list. EndNote: record 8943, PDF attached (Nudo-1990-Descending pathways to the spinal co.pdf). Item number = printed label read from the paper on 2026-09-30."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); not yet built.
+Flags possible,"Same animals as A01; neocortical surface may repeat Nudo et al. 1995 Table 1 — resolve, never average."
+Flags active (skips),
+Topic,corticospinal tract
+Taxon,Same 22 mammals as A01.
+Main Trait(s),M1: absolute area of each CST-origin cortical region; total CST cortex; total neocortex
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections (HRP retrograde labelling)
+Method,HRP retrograde tracing; cortical surface planimetry
+Measure type,cortical surface area
+Team,Nudo/Masterton
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Priority 2. Access: Subscription (Wiley). Suggested home: __merging_cortical_areas (new term: CST cortex area). Registry/roadmap status at scouting: Not registered.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

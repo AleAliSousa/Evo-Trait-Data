@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"de Magalhães, J. P., & Costa, J. (2009). A database of vertebrate longevity records and their relation to other life-history traits. Journal of Evolutionary Biology, 22(8), 1770–1774. https://doi.org/10.1111/j.1420-9101.2009.01783.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,AnAge build 2009
+1st Author,deMagalhães
+other author(s),Costa
+year,2009
+Publication name,deMagalhães_Costa_2009
+DOI (or Alt),10.1111%2Fj.1420-9101.2009.01783.x
+Item name,deMagalhães_Costa_2009_AnAgebuild2009
+Item encoded,10.1111%2Fj.1420-9101.2009.01783.x_AnAgebuild2009
+DOI URL,https://doi.org/10.1111/j.1420-9101.2009.01783.x
+Item full original title,AnAge Build 11 historical tab-delimited species export (7 May 2009)
+"Source format (table, figure, text; legibility notes)",online database export; digital-native tab-delimited data
+"Source filetype (pdf, xlsx, csv…)",txt
+N.B.,"Earlier citation-only row 205 merged here on 2026-11-26. Historical 2009 AnAge build is distinct from the current 2024 database; preserve its own 4,095-row source identity and bibliography caveat."
+Progress stage,"Built; 4,095 species rows; historical bibliography unresolved"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,digital-native copy; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",txt
+Source URL (if not DOI URL),https://genomics.senescence.info/species/
+Flags pre-addressed,
+Flags possible,historical bibliography not archived with export; cross-build citation IDs require verification
+Flags active (skips),historical bibliography unavailable; 27-row release/export count difference
+Topic,life history; longevity; ageing
+Taxon,"Animalia and other taxa in AnAge Build 11; 4,095 exported species"
+Main Trait(s),maximum longevity; maturity; gestation; litter size; body mass
+Other Trait(s),mortality metrics; metabolic rate; temperature
+"Material type (e.g. histological, MRI)",database export
+Method,curated literature compilation
+Measure type,species-level summary
+Team,deMagalhães
+Collection,AnAge
+Data role (primary/secondary/both),secondary
+Source (if secondary),AnAge row Source and References keys; multiple underlying primary studies
+recommendation,Historical reference for 2009-era AnAge values; do not merge alongside Build 15 without explicit version precedence
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

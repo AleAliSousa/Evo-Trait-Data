@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Holliday, M. A., Potter, D., Jarrah, A., & Bearg, S. (1967). The relation of metabolic rate to body weight and organ size. Pediatric Research, 1(3), 185-195. https://doi.org/10.1203/00006450-196705000-00005"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table II
+1st Author,Holliday
+other author(s),etal
+year,1967
+Publication name,Holliday_etal_1967
+DOI (or Alt),10.1203%2F00006450-196705000-00005
+Item name,Holliday_etal_1967_TableII
+Item encoded,10.1203%2F00006450-196705000-00005_TableII
+DOI URL,https://doi.org/10.1203/00006450-196705000-00005
+Item full original title,"Table II. Organ metabolic rate, OMR, cal/day compared to whole body BMR for a 10 kg infant and a 70 kg adult, p. 189."
+"Source format (table, figure, text; legibility notes)","Printed table in a scanned journal reprint with NO text layer. Hand transcription (method 5) by an AI assistant (Claude) on 2026-11-03 from 170/350-dpi renders of PDF page 5, typed into `Holliday_etal_1967_extract_snapshot.R` (freezes; refuses to overwrite); re-read cell by cell against the page image and the earlier working transcription (no difference)."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-03: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README, references, errata. validate_dataset_item(): see README. Awaiting: owner registry paste; human visual check; owner sign-off on the appended _keys/General rows."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-03
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks: 26 pass, 4 mismatch, 0 not evaluable of 30. Snapshot frozen BEFORE comparison with the working transcriptions / compilations."
+Flags possible,"Errata Holliday_etal_1967-E001..E003 (proposed): infant lung weight ""12"" (decimal point lost); adult total % 79 vs 77.8; infant BMR 54 cal/kg/day vs text 56."
+Flags active (skips),
+Topic,brain energetics; whole-body and organ energy partition (classic compilation)
+Taxon,Homo sapiens (10 kg infant; 70 kg adult; no species printed)
+Main Trait(s),"organ metabolic rate (kcal/kg/day; derived mL O2/100 g/min and µmol/100 g/min), organ share of BMR; brain 260 kcal/kg/day = 3.685 mL/100 g/min"
+Other Trait(s),organ weights; total BMR (540 / 1780 kcal/day)
+"Material type (e.g. histological, MRI)",literature values per cited primary (secondary)
+Method,Compiled from literature; printed cal = kcal; converted at the paper factor 4.9 kcal/L O2
+Measure type,organ values of reference infant/adult (7 rows x 2 groups)
+Team,Holliday / Potter / Jarrah / Bearg (UCSF)
+Collection,not applicable (secondary compilation)
+Data role (primary/secondary/both),secondary
+Source (if secondary),Per-row refs printed: [21] Kety & Schmidt 1948 (brain); [39] Rowe et al. 1959 (heart); [11] Crosley et al. 1961 (kidney); [6] Brauer 1963 (liver); lung estimated.
+recommendation,Secondary compilation: do NOT merge into __merging_cerebral_metabolic_rate as a primary. Use only to compare compilation shares (brain % of body O2/energy) and as a roadmap to the cited primaries.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

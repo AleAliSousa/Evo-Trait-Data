@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Barger, N., Stefanacci, L., & Semendeferi, K. (2007). A comparative volumetric analysis of the amygdaloid complex and basolateral division in the human and ape brain. Am J Phys Anthropol, 134(3), 392-403. https://doi.org/10.1002/ajpa.20684"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Barger
+other author(s),etal
+year,2007
+Publication name,Barger_etal_2007
+DOI (or Alt),10.1002%2Fajpa.20684
+Item name,Barger_etal_2007_TABLE1
+Item encoded,10.1002%2Fajpa.20684_TABLE1
+DOI URL,https://doi.org/10.1002/ajpa.20684
+Item full original title,TABLE 1. Volumetric estimates of the amygdaloid complex and the basolateral division
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Apes & humans
+Main Trait(s),amygdala subdivision volumes
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,volume
+Team,Zilles
+Collection,"Zilles Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

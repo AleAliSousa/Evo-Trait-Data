@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Stephan, H., Frahm, H. D., & Baron, G. (1987). Comparison of brain structure volumes in Insectivora and primates. VII. Amygdaloid components. J Hirnforsch, 28(5), 571-584. https://www.ncbi.nlm.nih.gov/pubmed/3693895"
+sequence,
+DOI if different from article or doi Alt,PMID:3693895
+Item number,Table 1
+1st Author,Stephan
+other author(s),etal
+year,1987
+Publication name,Stephan_etal_1987
+DOI (or Alt),PMID%3A3693895
+Item name,Stephan_etal_1987_Table1
+Item encoded,PMID%3A3693895_Table1
+DOI URL,
+Item full original title,"Table 1. Volumes and indices of the amygdala (AMY) and amygdaloid components (LAM, MAM, MCB, NTO) in Macroscelidea, Insectivora and Scandentia"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"Insectivora, Scandentia & Primates"
+Main Trait(s),amygdaloid component volumes
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

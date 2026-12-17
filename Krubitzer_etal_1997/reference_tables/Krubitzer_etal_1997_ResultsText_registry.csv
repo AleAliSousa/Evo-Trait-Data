@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Krubitzer, L., Künzle, H., & Kaas, J. H. (1997). Organization of sensory cortex in a Madagascan insectivore, the tenrec (Echinops telfairi). Journal of Comparative Neurology, 379(3), 399-414. https://doi.org/10.1002/(SICI)1096-9861(19970317)379:3<399::AID-CNE6>3.0.CO;2-Z"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Krubitzer
+other author(s),etal
+year,1997
+Publication name,Krubitzer_etal_1997
+DOI (or Alt),10.1002%2F(SICI)1096-9861(19970317)379%3A3%3C399%3A%3AAID-CNE6%3E3.0.CO;2-Z
+Item name,Krubitzer_etal_1997_ResultsText
+Item encoded,10.1002%2F(SICI)1096-9861(19970317)379%3A3%3C399%3A%3AAID-CNE6%3E3.0.CO;2-Z_ResultsText
+DOI URL,https://doi.org/10.1002/(SICI)1096-9861(19970317)379:3<399::AID-CNE6>3.0.CO;2-Z
+Item full original title,
+"Source format (table, figure, text; legibility notes)",constructed snapshot from Results and Discussion text
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Approximate values and lower bounds for one-hemisphere neocortical surface, PV/S2, S1 and auditory-field dimensions, and processing divisions."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://doi.org/10.1002/(SICI)1096-9861(19970317)379:3%3C399::AID-CNE6%3E3.0.CO;2-Z
+Flags pre-addressed,Approximation and inequality qualifiers retained; linear dimensions are not converted to surface areas.
+Flags possible,"Mapped cases support field descriptions, but the source does not give case-specific values for the rough dimensions."
+Flags active (skips),
+Topic,cortical surface area; sensory cortex organization
+Taxon,Echinops telfairi
+Main Trait(s),total neocortex about 15 mm²; PV/S2 roughly 1.5 mm²; S1 and auditory-field dimensions
+Other Trait(s),head-related S1 fraction; 13-or-more processing divisions
+"Material type (e.g. histological, MRI)",histological; flattened cortex
+Method,microelectrode mapping aligned to myeloarchitecture
+Measure type,approximate area mm2; percent; linear dimensions mm; lower-bound count
+Team,Kaas
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

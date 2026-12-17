@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bortoff, G. A., & Strick, P. L. (1993). Corticospinal terminations in two New-World primates: Further evidence that corticomotoneuronal connections provide part of the neural substrate for manual dexterity. The Journal of Neuroscience, 13(12), 5105–5118. https://doi.org/10.1523/JNEUROSCI.13-12-05105.1993"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Bortoff
+other author(s),Strick
+year,1993
+Publication name,Bortoff_Strick_1993
+DOI (or Alt),10.1523%2FJNEUROSCI.13-12-05105.1993
+Item name,Bortoff_Strick_1993_Table1
+Item encoded,10.1523%2FJNEUROSCI.13-12-05105.1993_Table1
+DOI URL,https://doi.org/10.1523/JNEUROSCI.13-12-05105.1993
+Item full original title,Curated Table 1. Species-specific corticospinal termination extent and CM-connection inference
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,spinal cord / M1 output
+Taxon,two New-World primate species
+Main Trait(s),corticospinal termination extent and corticomotoneuronal inference
+Other Trait(s),CST ventral-horn / lamina IX termination extent; CM-connection inference
+"Material type (e.g. histological, MRI)",
+Method,WGA-HRP anterograde tract tracing from primary motor cortex
+Measure type,ordinal anatomical grade + qualitative inference
+Team,Bortoff/Strick
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Grade 0–2 is coded only from explicit species-level terminal-field evidence. CM_monosynaptic remains blank because light microscopy cannot establish direct monosynaptic presence or absence; likely/against is retained separately as inference. Data role = PRIMARY: the WGA-HRP result is Bortoff & Strick’s own, only the 0–2 grading is curatorial (see reference_tables/..._definitions.csv, Method:coding). Keyed on the article DOI — the earlier COMPILATION:Corticospinal_terminations override was removed 2026-08-15; a second CST paper gets its own folder and is pooled in __merging_behaviour, not appended to this table."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

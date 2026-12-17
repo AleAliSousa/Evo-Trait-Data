@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Salvesen, L., Ullerup, B. H., Sunay, F. B., Brudek, T., Løkkegaard, A., Agander, T. K., Winge, K., & Pakkenberg, B. (2015). Changes in total cell numbers of the basal ganglia in patients with multiple system atrophy - A stereological study. Neurobiology of Disease, 74, 104-113. https://doi.org/10.1016/j.nbd.2014.11.008"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Salvesen
+other author(s),etal
+year,2015
+Publication name,Salvesen_etal_2015
+DOI (or Alt),10.1016%2Fj.nbd.2014.11.008
+Item name,Salvesen_etal_2015_Table4
+Item encoded,10.1016%2Fj.nbd.2014.11.008_Table4
+DOI URL,https://doi.org/10.1016/j.nbd.2014.11.008
+Item full original title,Table 4 Numerical estimations of the different cell types in the basal ganglia and red nucleus of patients with MSA and control subjects.
+"Source format (table, figure, text; legibility notes)","table; born-digital PDF; values extracted from the text layer by Salvesen_etal_2015_extract_snapshot.R (no values typed), every cell read against the 300-dpi page render"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"NOT YET REGISTERED: build writes the public TSV only after this row is pasted (prints 'not yet registered - TSV skipped'). Disease paper: Group 'Controls' = healthy controls (n 11 PU/CN/GP; n 10 SN/STN/RN), 'MSA' kept. Bilateral totals and Nv per mm3 of paraffin-embedded tissue (reference volume uncorrected for shrinkage). Long format: 84 rows = 42 printed rows x 2 groups."
+Progress stage,"Built 2026-11-11 (AI assistant): extract script, frozen snapshot (xlsx 50 x 8), build R (clean Rscript run OK), CSV 84 rows, definitions, README, errata E001-E002, proposed species key. Awaiting: registry paste, TSV, human visual check, species-key adoption."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table check: printed percent change vs printed means, 22 pass / 2 mismatch of 24."
+Flags possible,"Errata Salvesen_etal_2015-E001 (GP microglia N percent change printed 145%, means give 83%) and -E002 (GP astrocyte Nv printed 46%, means give 31%). Authors: microglia and MSA RN astrocyte CE > CV/2."
+Flags active (skips),none
+Topic,cell numbers and densities; basal ganglia; neurodegeneration (MSA)
+Taxon,Humans
+Main Trait(s),"total neuron, oligodendrocyte, astrocyte and microglia numbers; numerical densities"
+Other Trait(s),CV; p-values; percent change MSA vs control
+"Material type (e.g. histological, MRI)","postmortem human hemispheres, formalin-fixed, paraffin-embedded; Giemsa 40-um sections"
+Method,"stereology (optical disector Nv x Cavalieri V uncorrected for shrinkage, x2 bilateral); morphology per Pelvig et al. 2008"
+Measure type,cell count & density
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use Controls rows for normative human SN/PU/CN/GP/STN/RN cell numbers (bilateral). Densities are paraffin-basis. Glial criteria match Karlsen & Pakkenberg 2011. Controls partly shared with Karlsen 2014 / K11.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) extracted from the PDF text layer by script and read every snapshot cell against 300-dpi page renders on 11112026.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

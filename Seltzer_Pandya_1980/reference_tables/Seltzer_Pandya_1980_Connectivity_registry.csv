@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Seltzer, B., & Pandya, D. N. (1980). Converging visual and somatic sensory cortical input to the intraparietal sulcus of the rhesus monkey. Brain research, 192, 339-351. https://doi.org/10.1016/0006-8993(80)90888-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Connectivity
+1st Author,Seltzer
+other author(s),Pandya
+year,1980
+Publication name,Seltzer_Pandya_1980
+DOI (or Alt),10.1016%2F0006-8993(80)90888-4
+Item name,Seltzer_Pandya_1980_Connectivity
+Item encoded,10.1016%2F0006-8993(80)90888-4_Connectivity
+DOI URL,https://doi.org/10.1016/0006-8993(80)90888-4
+Item full original title,Cortical connectivity observations
+"Source format (table, figure, text; legibility notes)","Text. Qualitative anatomy in source passages, with supporting tables or section maps where identified"
+"Source filetype (pdf, xlsx, csv…)",pdf / html
+N.B.,Convergence in the original lower-bank POa region; the selected record tracks the visual input from OA.
+Progress stage,Source comparison completed at documented scope; see primary records and citation audit
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://doi.org/10.1016/0006-8993(80)90888-4
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Primate cerebral cortex
+Taxon,Macaca mulatta
+Main Trait(s),Interareal anatomical connectivity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Methods, cases and anatomical labels in the source records"
+Measure type,"Directed projection, laminar distribution or evidence of presence"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

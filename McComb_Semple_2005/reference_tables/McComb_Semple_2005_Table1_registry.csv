@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"McComb, K., & Semple, S. (2005). Coevolution of vocal communication and sociality in primates. Biology Letters, 1(4), 381–385. https://doi.org/10.1098/rsbl.2005.0366"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,McComb
+other author(s),Semple
+year,2005
+Publication name,McComb_Semple_2005
+DOI (or Alt),10.1098%2Frsbl.2005.0366
+Item name,McComb_Semple_2005_Table1
+Item encoded,10.1098%2Frsbl.2005.0366_Table1
+DOI URL,https://doi.org/10.1098/rsbl.2005.0366
+Item full original title,Table 1. Repertoire size
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,42 analysis rows; species. Keep original repertoire references per species and group/grooming source notes. Repertoire definitions vary among studies.
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),vocal repertoire size; group size; grooming percentage
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Source transcription / structured extraction; see README
+Measure type,species
+Team,McComb_Semple_2005
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Pending owner/RA visual check; machine source inspection 2026-10-21
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

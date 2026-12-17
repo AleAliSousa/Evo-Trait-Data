@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kay, R. F., Organ, C. L., Morse, P. E., Allen, K. L., & Kirk, E. C. (2026). Fossil evidence favors a role for vision in the modular evolution of the primate neocortex. Science, 393(6811), 622-627. https://doi.org/10.1126/science.aee3541"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Data S1
+1st Author,Kay
+other author(s),etal
+year,2026
+Publication name,Kay_etal_2026
+DOI (or Alt),10.1126%2Fscience.aee3541
+Item name,Kay_etal_2026_DataS1
+Item encoded,10.1126%2Fscience.aee3541_DataS1
+DOI URL,https://doi.org/10.1126/science.aee3541
+Item full original title,
+"Source format (table, figure, text; legibility notes)",journal supplement (born-digital; copy-renamed untouched)
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"104 genera (84 living, 20 fossil Euarchonta) x 13 natural-log measures: brain and neocortex volume (ref 8, Stephan et al. 1981), endocast volume, neocortical/frontal/OPT endocast surface areas, olfactory bulb volume, orbit diameter/area (refs 24, 25 updated), optic foramen area, prosthion-inion, frontal and non-frontal gray matter (ref 18, Bush & Allman 2004). Units not printed: inferred mm3/mm2/mm; gray matter cm3 -> mm3."
+Progress stage,Built; registry row exists - update descriptive columns
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),"Kay_etal_2026_DataS1_snapshot.xlsx (= science.aee3541_data-s1.xlsx, bytes untouched)"
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,Genus-level rows mapped to '<Genus> sp.' anchors; secondary columns value-matched to Stephan_etal_1981 and Bush_Allman_2004_a (reference_tables/Kay_etal_2026_DataS1_value_match.csv).
+Flags possible,"Units inferred, not printed. Value differences: Nasalis brain 92000 vs Stephan 92797; Mandrillus gray matter ~half Bush & Allman. Data S5 numbering ('(8)' = Seiffert 2020) differs from main-text list (8 = Stephan 1981)."
+Flags active (skips),
+Topic,neocortex evolution; endocasts; visual system
+Taxon,"Primates (incl. fossils), Scandentia, Dermoptera, Plesiadapiformes"
+Main Trait(s),Endocast volume; neocortical surface area (frontal vs OPT)
+Other Trait(s),optic foramen area; orbit size; olfactory bulb volume; brain and neocortex volume; frontal gray matter
+"Material type (e.g. histological, MRI)",CT-derived virtual endocasts (primary); histological volumes (secondary)
+Method,virtual endocast surface/volume measurement; compilation
+Measure type,volume; surface area; length (natural log)
+Team,Kay/Kirk
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),"Stephan et al. 1981 (ref 8: brain, neocortex volume); Bush & Allman 2004 (ref 18: gray matter); Kirk & Kay 2004, Kay & Kirk 2000 (refs 24, 25: orbit, updated)"
+recommendation,"Merge only the endocast columns (EndocastVol, NeocortexSurfaceArea, FrontalLobeSurfaceArea, OPTSurfaceArea) as primary; BrainVol/NeocortexVol/gray matter are secondary copies of Stephan 1981 and Bush & Allman 2004."
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

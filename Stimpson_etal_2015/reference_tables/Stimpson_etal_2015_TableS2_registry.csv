@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Stimpson, C. D., Barger, N., Taglialatella, J. P., Gendron-Fitzpatrick, A., Hof, P. R., Hopkins, W. D., & Sherwood, C. C. (2015). Differential serotonergic innervation of the amygdala in bonobos and chimpanzees. Soc Cogn Affect Neurosci. https://doi.org/10.1093/scan/nsv128"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table_S2
+1st Author,Stimpson
+other author(s),etal
+year,2015
+Publication name,Stimpson_etal_2015
+DOI (or Alt),10.1093%2Fscan%2Fnsv128
+Item name,Stimpson_etal_2015_TableS2
+Item encoded,10.1093%2Fscan%2Fnsv128_TableS2
+DOI URL,https://doi.org/10.1093/scan/nsv128
+Item full original title,Table_S2
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,Sherwood
+Collection,Sherwood
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

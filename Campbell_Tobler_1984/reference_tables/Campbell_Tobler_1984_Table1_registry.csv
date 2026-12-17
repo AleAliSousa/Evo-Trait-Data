@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Campbell, S. S., & Tobler, I. (1984). Animal sleep: A review of sleep duration across phylogeny. Neuroscience & Biobehavioral Reviews, 8(3), 269–300. https://doi.org/10.1016/0149-7634(84)90054-X"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Campbell
+other author(s),Tobler
+year,1984
+Publication name,Campbell_Tobler_1984
+DOI (or Alt),10.1016%2F0149-7634(84)90054-X
+Item name,Campbell_Tobler_1984_Table1
+Item encoded,10.1016%2F0149-7634(84)90054-X_Table1
+DOI URL,https://doi.org/10.1016/0149-7634(84)90054-X
+Item full original title,Table 1. Sleep durations for 168 species
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"171 analysis rows; species/strain/recording condition. One table across eight pages, not eight tables. Nonmammals excluded downstream. Read annotated species accounts and cited studies to interpret measurement methods."
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Multiple animal classes; mammal subset wired
+Main Trait(s),sleep durations; sleep-stage and observation annotations
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Source transcription / structured extraction; see README
+Measure type,species/strain/recording condition
+Team,Campbell_Tobler_1984
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Pending owner/RA visual check; machine source inspection 2026-10-21
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

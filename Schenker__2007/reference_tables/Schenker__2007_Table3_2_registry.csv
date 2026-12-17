@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Schenker, N. M. (2007). Comparative analysis of Broca’s area in hominoids [Doctoral dissertation, University of California, San Diego]. https://escholarship.org/uc/item/7br1r08t"
+sequence,
+DOI if different from article or doi Alt,qt7br1r08t
+Item number,Table3_2
+1st Author,Schenker
+other author(s),
+year,2007
+Publication name,Schenker__2007
+DOI (or Alt),qt7br1r08t
+Item name,Schenker__2007_Table3_2
+Item encoded,qt7br1r08t_Table3_2
+DOI URL,
+Item full original title,Table 3.2: Neuronal number and density estimates
+"Source format (table, figure, text; legibility notes)",table; dissertation PDF transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"14 roster rows; 11 specimens have neuron estimates, three all-dash rows are retained only in snapshot."
+Progress stage,Built: dissertation-only unpublished endpoint; peer-reviewed replacement takes priority
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-25
+Snashot locked,Yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://escholarship.org/uc/item/7br1r08t
+Flags pre-addressed,"Source labels and correction/density bases retained; specimen aliases are external evidence, not altered source data."
+Flags possible,Check future journal publication for same named specimens and endpoint; publication takes priority.
+Flags active (skips),
+Topic,Broca area homologue / specimen provenance
+Taxon,Homo sapiens; Pan; Gorilla; Pongo; gibbon
+Main Trait(s),BA44/45 neuron count and density before/after volume correction
+Other Trait(s),specimen ID; area; hemisphere
+"Material type (e.g. histological, MRI)",postmortem histology
+Method,Optical fractionator; density from count and uncorrected/corrected volume
+Measure type,44 specimen × hemisphere × cortical area measurements
+Team,Schenker / Semendeferi
+Collection,UCSD / Zilles-Semendeferi collection
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use only for named-specimen neuron count/density values absent from a journal table. Any matching peer-reviewed publication supersedes this dissertation item.
+Human visual check of snapshot,AI compared source snapshot with dissertation PDF on 2026-11-25; human signoff pending
+Data series,Schenker 2007 Chapter III named hominoids
+Series role,neuron number and density
+"role other than data (metadata, internal check, cross-check)",

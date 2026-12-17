@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Galán-Acedo, C., Arroyo-Rodríguez, V., Andresen, E., & Arasa-Gisbert, R. (2019). Ecological traits of the world’s primates. Scientific Data, 6(1), 55. https://doi.org/10.1038/s41597-019-0059-9"
+sequence,
+DOI if different from article or doi Alt,
+Item number,IUCN_Poptrend_Realm
+1st Author,GalánAcedo
+other author(s),etal
+year,2019
+Publication name,GalánAcedo_etal_2019
+DOI (or Alt),10.1038%2Fs41597-019-0059-9
+Item name,GalánAcedo_etal_2019_IUCNPoptrendRealm
+Item encoded,10.1038%2Fs41597-019-0059-9_IUCNPoptrendRealm
+DOI URL,https://doi.org/10.1038/s41597-019-0059-9
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,526 analysis rows; published source grain. Versioned compilation; retain numbered references and missing-value codes. Article coverage counts are not counts of complete rows in the download. Files use legacy text encoding; preserve original bytes. Historical IUCN values are not current assessments.
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://zenodo.org/records/2600338
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),2019 conservation category; population trend; realm
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Reader of unchanged digital snapshot
+Measure type,source records
+Team,GalánAcedo_etal_2019
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Brachyteles
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Brachyteles
+Item encoded,10.56021%2F9780801857898_Brachyteles
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,"Brachyteles (muriqui, or woolly spider monkey): genus account"
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 541-543)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as ten section blocks following the account's own structure and printed positions: heading -- the genus line and author, and the common name; taxonomy -- the single-species paragraph (a single species, B. arachnoides, with two subspecies; the southern subspecies printed 'B. b. hypoxanthus' on p. 541, a printing error for B. a. hypoxanthus, the form used elsewhere in the account; hypoxanthus recognised as a full species by Rylands, Mittermeier, and Luna 1995, Strier 1995 continuing to treat it as a subspecies); description_541 -- the measurements sentence's first fragment; plate_542 -- the p. 542 photo caption, printed between the fragments; description_542 -- the sentence's continuation and the size paragraph; pelage -- the pelage paragraph; morphology -- the head, limbs and thumb paragraph; ecology -- the habitat, movements, diet and study-groups paragraph; reproduction -- the closing paragraph's communication, social and reproduction matter; status -- the closing paragraph's distribution and conservation matter, split from reproduction at the sentence boundary) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 541-543 (it begins near the foot of p. 541, after the end of the ATELES account; the following genus is ALOUATTA). 13 statements, ALL genus-level and none species-level (the Avahi precedent: genus-framed figures stand at genus scope even where the account recognises a single species, because the account also carries a two-subspecies structure and a candidate second species; no figure is attributed below genus level). Genus-level: head-body 460-630 mm and tail 650-800 mm (p. 541, uncited); weight as TWO rows kept separate by source -- Milton (1984) 12-15 kg and Peres (1994) about 7-10 kg for live-captured animals, Peres's questioning of Milton's range in the second row's qualifier (both p. 542, in the measurements sentence's continuation across the page turn) -- and Peres's Pleistocene remark (individuals of a Pleistocene population may have weighed up to 20 kg) NOT extracted, an extinct population being a different variable, with a table check enforcing that no bound of 20 stands in the table; home range 168 ha as a point (the main study group at the start of the Strier et al. 1993 nine-year study; the group's growth from about 24 to 42 members and its range's near-doubling in the qualifier) and female home ranges of about 70 ha under HomeRange_female_ha (Milton 1984, 1985; the 4-ha core area in the qualifier); the p. 543 reproduction set, all uncited narrative -- estrous cycle about 4 weeks under EstrousCycle_wk (printed weeks kept, no conversion), estrus 2-3 days, gestation 7-8.5 months, interbirth interval as a 3-year point on 'Females seem to give birth about once every 3 years', litter size 1 on 'usually a single young' (rare twins in the qualifier), weaning 18-30 months, and the earliest female reproduction at 7.5 years under AgeAtFirstBreeding_yr (a first-breeding age, not a maturity age). NO group-size row stands: the account prints study-group counts (about 24 growing to 42; another group of 18) and the Torres de Assumpcao (1983) paired observations (7 or 8 on 170 ha., 13 on 105 ha., 12 on 217 ha., 30 on 580 ha.), never a genus range -- the pairs are audit-only, with a table check enforcing their areas' absence as bounds. NOT extracted: the female emigration age (about 5-6 years -- a dispersal age, not maturity; no SexualMaturityAge row); the daily movements (about 1,000 m winter, 1,400 m summer); the diet percentages (51 / 32 / 11 percent of foraging time); the 800-ha reserve size; the study-group counts and compositions and the 23 births; the eight vocalizations; the infant's back-riding by 6 months; the birth season (May-September); the status paragraph's population estimates (not over 400; nearly twice as great; perhaps 400,000 in 1500); the 95-percent forest-loss figure; and the status classifications (endangered by the USDI; CITES appendix 1; both taxa endangered under the IUCN). Species key: arachnoides as the account's species, carrying no species-scope row; hypoxanthus recorded as a subspecies in the account's arrangement (with the printed 'B. b.' error noted) and a separate species per Rylands, Mittermeier, and Luna (1995) and the IUCN, note only. The snapshot was transcribed verbatim from the page images (transcriptions/Brachyteles_pp541-543.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

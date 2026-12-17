@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sacher, G. A., & Staffeldt, E. F. (1974). Relation of gestation time to brain weight for placental mammals: Implications for the theory of vertebrate growth. The American Naturalist, 108(963), 593-615. https://doi.org/10.1086/282938"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Appendix
+1st Author,Sacher
+other author(s),Staffeldt
+year,1974
+Publication name,Sacher_Staffeldt_1974
+DOI (or Alt),10.1086%2F282938
+Item name,Sacher_Staffeldt_1974_Appendix
+Item encoded,10.1086%2F282938_Appendix
+DOI URL,https://doi.org/10.1086/282938
+Item full original title,"Appendix table. Gestation time, litter size, neonatal and adult brain and body weights, advancement factors (105 placental and marsupial mammals)"
+"Source format (table, figure, text; legibility notes)",table (scanned landscape printout; constructed transcribed snapshot)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Scanned (JSTOR) landscape printout, journal pp. 609-612; text layer unusable so snapshot is transcribed. 13 asterisked species excluded by the authors from their analysis. Added because Lewitus et al. 2014 cites it (ref 11) for 31 species."
+Progress stage,"PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check of gestation, litter size and reference numbers pending)"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.jstor.org/stable/2459589
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),"neonatal and adult brain weight, body weight, gestation, litter size"
+Other Trait(s),advancement factors; placental type
+"Material type (e.g. histological, MRI)",weighed neonates (zoo/lab) and literature
+Method,literature compilation plus authors' own neonatal weighings
+Measure type,brain/body scaling; life history
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Kenneth & Ritchie 1953; International Zoo Yearbook 1959; Asdell 1964; numbered refs 1-37 for neonatal weights (some measured by the authors)
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

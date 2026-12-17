@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Dooley, J. C., Nguyen, H., Seelke, A. M. H., & Krubitzer, L. (2012). Visual acuity in the short-tailed opossum (Monodelphis domestica). Neuroscience, 223, 124–130. https://doi.org/10.1016/j.neuroscience.2012.07.065"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Dooley
+other author(s),etal
+year,2012
+Publication name,Dooley_etal_2012
+DOI (or Alt),10.1016%2Fj.neuroscience.2012.07.065
+Item name,Dooley_etal_2012_ResultsText
+Item encoded,10.1016%2Fj.neuroscience.2012.07.065_ResultsText
+DOI URL,https://doi.org/10.1016/j.neuroscience.2012.07.065
+Item full original title,Results text. Maximum observed visual acuity of Monodelphis domestica (optokinetic test)
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Mean max acuity 0.585 cpd ± 0.019 SEM, range 0.55–0.65 cpd; n = 6 (3 M, 3 F; 84–109 g); crepuscular; 14:10 L:D. Table 1 is stimulus stripe widths only (method) – not data."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"OPT underestimates acuity vs behavioural tasks (25% mice, 45% rats) – keep method column"
+Flags active (skips),
+Topic,sensory vision
+Taxon,Monodelphis domestica
+Main Trait(s),visual acuity (cycles/degree)
+Other Trait(s),head-tracking latency; probability of head tracking (Figs 3–4)
+"Material type (e.g. histological, MRI)",
+Method,"optokinetic test (OPT), staircase"
+Measure type,acuity (cycles/degree)
+Team,Krubitzer
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Primary opossum value from text; do not extract Table 1.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

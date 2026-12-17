@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Schmidt, S., Türke, B., & Vogler, B. (1984). Behavioural audiogram from the bat, Megaderma lyra (Geoffroy, 1810; Microchiroptera). Myotis, 21–22 (1983–1984), 62–66."
+sequence,
+DOI if different from article or doi Alt,Myotis:21-22:62-66
+Item number,Text
+1st Author,Schmidt
+other author(s),etal
+year,1984
+Publication name,Schmidt_etal_1984
+DOI (or Alt),Myotis%3A21-22%3A62-66
+Item name,Schmidt_etal_1984_Text
+Item encoded,Myotis%3A21-22%3A62-66_Text
+DOI URL,
+Item full original title,Results text (printed pp. 62–66): behavioural audiogram of Megaderma lyra; no Fig. 2 digitisation
+"Source format (table, figure, text; legibility notes)",Journal article — Results text readable; Fig. 2 not digitised
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"PDF header prints Myotis 21–22 (1983–1984), pp. 62–66; registry citation year 1984 retained. Sonic pure tones 1–22 kHz: five bats, 75%-correct threshold. Ultrasonic 20–130 kHz: mainly one bat with another corroborating, and a different threshold criterion. Myotis:21-22:62-66 is a constructed local key, NOT a DOI. Paper PDF and constructed Schmidt_etal_1984_text_snapshot.csv exist; no verified build script, analysis CSV, README, definitions or public TSV."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://alleninstitute.sharepoint.com/sites/MammalianM1/Shared%20Documents/General/Species/Evo-M1-Trait-Data/Schmidt_etal_1984/schmidt_etal_1984.pdf
+Flags pre-addressed,
+Flags possible,Different sonic and ultrasonic sample sizes/threshold criteria; Fig. 2 not digitised. Text does not establish exact 60-dB SPL frequency limits; volume spans 1983–1984.
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Megaderma lyra
+Main Trait(s),Behavioural pure-tone hearing thresholds and frequency sensitivity
+Other Trait(s),"Sonic 1–22 kHz and ultrasonic 20–130 kHz observations; reported sensitivity spans 1–130 kHz, not exact 60-dB SPL limits."
+"Material type (e.g. histological, MRI)",Acoustic pure-tone stimuli (text results; Fig. 2 not digitised)
+Method,Behavioural audiometry: sonic thresholds in five bats at 75% correct; ultrasonic mainly one bat with another corroborating under a different criterion
+Measure type,Frequency (kHz) and pure-tone threshold (dB SPL)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Build and validate from the existing text snapshot, retaining sample-size and threshold-criterion distinctions; digitise Fig. 2 only if needed and reviewed, then produce build/analysis documentation before any public TSV."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

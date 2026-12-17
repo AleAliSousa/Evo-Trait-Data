@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Feix, T., Kivell, T. L., Pouydebat, E., & Dollar, A. M. (2015). Estimating thumb–index finger precision grip and manipulation potential in extant and fossil primates. Journal of the Royal Society Interface, 12, 20150176. https://doi.org/10.1098/rsif.2015.0176"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Feix
+other author(s),etal
+year,2015
+Publication name,Feix_etal_2015
+DOI (or Alt),10.1098%2Frsif.2015.0176
+Item name,Feix_etal_2015_Table1
+Item encoded,10.1098%2Frsif.2015.0176_Table1
+DOI URL,https://doi.org/10.1098/rsif.2015.0176
+Item full original title,Position of the peak workspace and object size for a sample of extant and fossil primate taxa
+"Source format (table, figure, text; legibility notes)",table; exact PDF text; source checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Main Table 1 is subset of Supplementary Table 1. Hylobates lar real object size prints 2.20 mm here versus 22.2 mm in supplement.
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Hylobates lar 2.20 vs 22.2 mm conflict between main and supplement.
+Topic,Primate precision grip model
+Taxon,Extant and fossil primates
+Main Trait(s),Modeled peak workspace; relative and real object size
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Digit segment models
+Method,Kinematic modeling
+Measure type,Modeled workspace/object size
+Team,Feix et al.
+Collection,General
+Data role (primary/secondary/both),primary modeled output; duplicate subset
+Source (if secondary),
+recommendation,Do not count with Supplementary Table 1; resolve Hylobates cell before merging.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

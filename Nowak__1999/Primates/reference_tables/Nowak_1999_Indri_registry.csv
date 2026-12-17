@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Indri
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Indri
+Item encoded,10.56021%2F9780801857898_Indri
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Indri (indri): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 524-525)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as eight section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy -- the single-species paragraph (I. indri, northeastern Madagascar, with the subfossil former range); description -- the measurements and pelage paragraph; ecology -- the habitat paragraph, ending mid-sentence at the page turn ('... a melodious song can be heard'); plate_525 -- the p. 525 photo caption, printed beneath the photographs at the top of p. 525, before the continuation; ecology_525 -- the continuation, from 'by humans up to 2 km away' through the group paragraph; reproduction -- the litter, interbirth, maturity and Doyle sentences; status -- the closing sentences) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 524-525. 12 statements, ALL species-level under Indri indri and none genus-level (the single-species precedent): head-body 610-900 mm, tail 50-64 mm and weight about 6-10 kg, uncited; two mammae carried as TeatNumber 2, uncited; population density 9-16/sq km, UNCITED narrative -- the sentence cites no one, and the Pollock citations elsewhere in the account (diet 1977, 1979; calls 1975, 1977, 1979, 1986; group size 1977) are not borrowed for it; the ranging areas of two groups, 17.7 ha. and 18.0 ha., as ONE HomeRange_ha row spanning both printed figures, uncited; group size two to five (Pollock 1977); a single young per birth and births at two- to three-year intervals (InterbirthInterval_yr, printed words standing), uncited; maturity at seven to nine years under the pooled SexualMaturityAge_yr with the printed hedge 'presumably' standing in the qualifier, uncited; gestation 137 days and the time to weaning 180 days (Doyle 1979). NO longevity figure is printed anywhere in the account, and no longevity row stands. NOT extracted: the daily movement of 300-700 meters; the feeding heights of 2-40 meters and the 30-60 percent feeding-activity figure; the song duration of 40-240 seconds and the 2 km audibility; the carrying milestones (a month or more ventral, back-riding until about eight months); the birth months (May; December and onward; Thalmann et al. 1993); the elevation ceiling of about 1,800 meters; the population estimate of 1,000-10,000 individuals; and the status classifications (endangered by the IUCN and the USDI, appendix 1 of the CITES). One page-turn break: the ecology paragraph mid-sentence at pp. 524-525, the p. 525 caption between the fragments at its printed position (in the filed transcription the caption is written after the account text; in the snapshot it stands where it is printed). The vocalization sentence stands in the snapshot EXACTLY as printed, with no relative pronoun before 'can be heard'. Species key: the single species as_printed, with its distribution, the subfossil former range and the status classifications as notes. The snapshot was transcribed verbatim from the page images (transcriptions/Indri_pp524-525.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

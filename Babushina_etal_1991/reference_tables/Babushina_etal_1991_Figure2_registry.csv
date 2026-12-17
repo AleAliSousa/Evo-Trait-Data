@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Babushina, Y. S., Zaslavskii, G., & Yurkevich, L. (1991). Air and underwater hearing characteristics of the northern fur seal: audiograms, frequency and differential thresholds. Biophysics, 36(5), 909-913."
+sequence,
+DOI if different from article or doi Alt,Biophysics:36:909-913
+Item number,Figure 2
+1st Author,Babushina
+other author(s),etal
+year,1991
+Publication name,Babushina_etal_1991
+DOI (or Alt),Biophysics%3A36%3A909-913
+Item name,Babushina_etal_1991_Figure2
+Item encoded,Biophysics%3A36%3A909-913_Figure2
+DOI URL,
+Item full original title,"Fig. 2. Air audiograms of: 1, the northern fur seal; 2, the common seal [5]; 3, the Californian sea lion [8]; 4, humans [17]."
+"Source format (table, figure, text; legibility notes)","figure; library scan (300 ppi), legible; markers overlap at about 2 and 10 kHz"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Registry row added 2026-10-26 (Copilot). Curve 1 (northern fur seal, air; 11 points) digitised from the 300-ppi scan of p. 911; curves 2-4 (common seal [5], Californian sea lion [8], humans [17]) not digitised. Derived 60-dB SPL low-frequency limit about 190 Hz (Heffner et al. 2006, Fig. 6 bin F: 161-250 Hz); 60 dB not reached at the high end (tested to 25 kHz). See item README. Cross-checked against Fig. 3 (air curve): 11 of 11 points within 1 dB after conversion (median -0.5 dB); see Babushina_etal_1991_Figures1-3_crosscheck.csv."
+Progress stage,"Built 2026-10-30: snapshot, R, CSV, public TSV, definitions, README"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"Values read from a figure (about ±1 dB, ±0.01 decade); two markers overlap other curves' markers (P06, P08)"
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Callorhinus ursinus (1 individual)
+Main Trait(s),audiogram thresholds (air)
+Other Trait(s),60-dB hearing range (low-frequency limit)
+"Material type (e.g. histological, MRI)",behavioral (instrumental conditioned reflexes)
+Method,instrumental conditioned reflexes; threshold at 75% positive reactions; figure digitised
+Measure type,"threshold (dB re 0.0002 dyne/cm², i.e. dB SPL) by frequency (lg f, kHz)"
+Team,Babushina
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Human-check the digitised points, then build R/CSV/TSV and compute the 60-dB limits in R"
+Human visual check of snapshot,Pending human RA; AI digitised and checked against the 300-ppi scan on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

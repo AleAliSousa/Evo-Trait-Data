@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sokoloff, L., Reivich, M., Kennedy, C., Des Rosiers, M. H., Patlak, C. S., Pettigrew, K. D., Sakurada, O., & Shinohara, M. (1977). The [14C]deoxyglucose method for the measurement of local cerebral glucose utilization: theory, procedure, and normal values in the conscious and anesthetized albino rat. Journal of Neurochemistry, 28(5), 897-916. https://doi.org/10.1111/j.1471-4159.1977.tb10649.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Sokoloff
+other author(s),etal
+year,1977
+Publication name,Sokoloff_etal_1977
+DOI (or Alt),10.1111%2Fj.1471-4159.1977.tb10649.x
+Item name,Sokoloff_etal_1977_Table3
+Item encoded,10.1111%2Fj.1471-4159.1977.tb10649.x_Table3
+DOI URL,https://doi.org/10.1111/j.1471-4159.1977.tb10649.x
+Item full original title,"Table 3. Comparison of values of local cerebral glucose utilization determined at 30 and 45 min following pulse of [14C]deoxyglucose in the normal conscious rat, p. 912."
+"Source format (table, figure, text; legibility notes)","Printed table in a scanned journal page. Hand transcription (HOWTO method 5) by an AI assistant (Claude) on 2026-11-17 from a 300-dpi render of PDF page 16, checked cell by cell against zoomed crops, typed as a verbatim printed-layout block into `Sokoloff_etal_1977_Table3_snapshot.R` (freezes, refuses to overwrite a differing copy). The OCR text layer garbles ± and digits and was not used for values."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Table 3. Comparison of values of local cerebral glucose utilization determined at 30 and 45 min following pulse of [14C]deoxyglucose in the normal conscious rat, p. 912. Expected Item name Sokoloff_etal_1977_Table3; expected Item encoded 10.1111%2Fj.1471-4159.1977.tb10649.x_Table3 (public TSV to be written under that derived name by the build once registered). Arms: conscious_30min (n = 10), conscious_45min (n = 10), mean ± S.E.M.; 29 gray + 4 white structures. Footnote † (significant 30-vs-45-min difference) on one cell: Hypothalamus 45 min."
+Progress stage,"Built 2026-11-17: snapshot script, frozen snapshot, build R, analysis CSV, definitions, README, registry row (this). validate_dataset_item(): csv / readme / definitions / frozen_source pass; registry_row and public TSV pending this paste. Awaiting: human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-17
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks run in the build script: 4 pass, 0 mismatch, 0 not evaluable of 4 (33 structures; 1 † cell; inferior colliculus highest; gray/white ratio 2.83 vs 'about 3'). Preliminary transcription agreed with the page image in every cell."
+Flags possible,Rat-vs-primate structure homology for cross-species use must be made explicitly (region-group map in the analysis repo); different animal groups in Tables 3 and 4 (see Table 4 internal check).
+Flags active (skips),
+Topic,brain energetics; local cerebral glucose utilization
+Taxon,"Rattus norvegicus (printed: albino rat; male Sprague-Dawley, 325-450 g; n = 10 per arm)"
+Main Trait(s),"local/regional cerebral metabolic rate for glucose (CMRglc, µmol/100 g/min)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",quantitative [14C]2-deoxyglucose autoradiography
+Method,"Sokoloff deoxyglucose method (this is the method paper; lumped constant 0.483); conscious_30min (n = 10), conscious_45min (n = 10), mean ± S.E.M.; 29 gray + 4 white structures"
+Measure type,CMRglc.umol_100g_min (group mean ± dispersion per arm)
+Team,Sokoloff / Kennedy (NIMH Laboratory of Cerebral Metabolism)
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Merge as primary CMRglc after registration; choose the arm explicitly (Table 3 conscious_30min is the rat baseline; Table 4 control only when pairing with the thiopental arm). Rat analogue of Kennedy_etal_1978_Table.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-17 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

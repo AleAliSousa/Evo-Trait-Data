@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Seelke, A. M. H., Yuan, S.-M., Perkeybile, A. M., Krubitzer, L. A., & Bales, K. L. (2016). Early experiences can alter the size of cortical fields in prairie voles (Microtus ochrogaster). Environmental Epigenetics, 2(3), dvw019. https://doi.org/10.1093/eep/dvw019"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Seelke
+other author(s),etal
+year,2016
+Publication name,Seelke_etal_2016
+DOI (or Alt),10.1093%2Feep%2Fdvw019
+Item name,Seelke_etal_2016_Table2
+Item encoded,10.1093%2Feep%2Fdvw019_Table2
+DOI URL,https://doi.org/10.1093/eep/dvw019
+Item full original title,
+"Source format (table, figure, text; legibility notes)",digital-native; manually transcribed printed table and Methods sample sizes
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Ten group × sex summaries, 64 animals total; values are mean ± SE percentages of adjusted cortical-sheet area."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Seelke_etal_2016_Table2_snapshot.csv; Seelke_etal_2016_Table2_sample_sizes_snapshot.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Group/sex n values verified in Methods; hemisphere averaging recorded.
+Flags possible,No absolute mm² measurements available.
+Flags active (skips),
+Topic,cortical field proportions; developmental plasticity
+Taxon,Microtus ochrogaster
+Main Trait(s),S1; S2/PV; M1; V1; V2; auditory cortex; total myelinated cortex (% cortical sheet)
+Other Trait(s),sex; parental-contact and oxytocin treatment groups; SE
+"Material type (e.g. histological, MRI)",histological; flattened cortex
+Method,myelin-defined architectonic boundaries; planimetric area proportions
+Measure type,mean percent; SE
+Team,Krubitzer
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

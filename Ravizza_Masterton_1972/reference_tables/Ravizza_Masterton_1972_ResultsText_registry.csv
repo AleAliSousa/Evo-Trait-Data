@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ravizza, R. J., & Masterton, B. (1972). Contribution of neocortex to sound localization in opossum (Didelphis virginiana). J Neurophysiol, 35(3), 344-356. https://doi.org/10.1152/jn.1972.35.3.344"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Ravizza
+other author(s),Masterton
+year,1972
+Publication name,Ravizza_Masterton_1972
+DOI (or Alt),10.1152%2Fjn.1972.35.3.344
+Item name,Ravizza_Masterton_1972_ResultsText
+Item encoded,10.1152%2Fjn.1972.35.3.344_ResultsText
+DOI URL,https://doi.org/10.1152/jn.1972.35.3.344
+Item full original title,"Minimum audible angle for normal vs decorticate opossums (lesion/ablation study, not a simple audiogram paper)"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Registry row added 2026-09-27. N.B.: this is a bilateral-neocortical-ablation study; only the MAA datum (normal-opossum baseline + decorticate comparison) was extracted as comparative-hearing data. Built same day; public TSV uploaded.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

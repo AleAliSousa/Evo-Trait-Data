@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., & Heffner, H. E. (1985). Hearing in Mammals: The Least Weasel. J Mammal, 66, 745-755. https://doi.org/10.2307/1380801"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 3
+1st Author,Heffner
+other author(s),Heffner
+year,1985
+Publication name,Heffner_Heffner_1985
+DOI (or Alt),10.2307%2F1380801
+Item name,Heffner_Heffner_1985_Figure3
+Item encoded,10.2307%2F1380801_Figure3
+DOI URL,https://doi.org/10.2307/1380801
+Item full original title,Audiogram of the least weasel
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Not built -- see Resultstext item (priority 1) for this folder's built data.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Mustela nivalis (2 individuals)
+Main Trait(s),audiogram thresholds
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,conditioned suppression/avoidance
+Measure type,threshold (dB SPL) by frequency (kHz)
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,extract if full curve/individuals wanted
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

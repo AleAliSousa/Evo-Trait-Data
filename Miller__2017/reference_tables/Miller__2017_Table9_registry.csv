@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Miller, D. J. (2017). Quantitative analysis of the evolution and reorganization of microstructure in primates [Doctoral dissertation, Vanderbilt University]. https://hdl.handle.net/1803/13821"
+sequence,
+DOI if different from article or doi Alt,hdl1803-13821
+Item number,Table9
+1st Author,Miller
+other author(s),
+year,2017
+Publication name,Miller__2017
+DOI (or Alt),hdl1803-13821
+Item name,Miller__2017_Table9
+Item encoded,hdl1803-13821_Table9
+DOI URL,
+Item full original title,Table 9. Specimens used in this study
+"Source format (table, figure, text; legibility notes)",table; PDF text and visual check
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,27 cases; percentages and qualitative lesion grades retained as printed; controls are N/A.
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-11-24"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,Yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://ir.vanderbilt.edu/handle/1803/13821
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Specimen metadata and cross-paper provenance
+Taxon,Macaca; Otolemur; Saimiri
+Main Trait(s),"case, trauma degree, recovery days"
+Other Trait(s),side and stain
+"Material type (e.g. histological, MRI)",postmortem histology after experimental lesion
+Method,Published dissertation specimen roster / methods transcription
+Measure type,Individual case metadata; source units preserved or converted in R
+Team,Miller / Kaas
+Collection,Kaas laboratory / Vanderbilt
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use for specimen matching; do not count duplicate cases as independent specimens.
+Human visual check of snapshot,AI checked against PDF on 2026-11-24; human signoff pending
+Data series,Miller__2017 specimen roster
+Series role,specimen identifiers
+"role other than data (metadata, internal check, cross-check)",

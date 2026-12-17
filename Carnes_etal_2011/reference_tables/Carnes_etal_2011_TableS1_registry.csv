@@ -1,0 +1,45 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Carnes, L. M., Nunn, C. L., & Lewis, R. J. (2011). Effects of the Distribution of Female Primates on the Number of Males. PLoS ONE, 6(5), e19853. https://doi.org/10.1371/journal.pone.0019853"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableS1
+1st Author,Carnes
+other author(s),etal
+year,2011
+Publication name,Carnes_etal_2011
+DOI (or Alt),10.1371%2Fjournal.pone.0019853
+Item name,Carnes_etal_2011_TableS1
+Item encoded,10.1371%2Fjournal.pone.0019853_TableS1
+DOI URL,https://doi.org/10.1371/journal.pone.0019853
+Item full original title,Genus and species
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Unless otherwise noted, data were drawn from the following sources: (Mitani et al. 1996; Nunn & Barton 2000; Janson and Verdolin 2005; Treatman-Clark 2006; Campbell et al. 2010).  Expected overlap values were calculated following the procedure outlined in the methods section.  Dashed lines indicate data were not available.
+Later comparative source; not a recovery of the unpublished group-composition database cataloged on SOURCE_DISPOSITION, which remains unavailable. Shared group-composition values are reconciled in social_mirror_play, not averaged as independent samples."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,social
+Taxon,Mammalia
+Main Trait(s),Breeding_season.d; Estrus_duration.d; Adult_females.N; Adult_males.N; Expected_overlap; Seasonality_r
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,Carnes_etal_2011
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

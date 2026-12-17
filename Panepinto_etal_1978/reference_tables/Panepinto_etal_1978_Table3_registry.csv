@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Panepinto, L. M., Phillips, R. W., Wheeler, L. R., & Will, D. H. (1978). The Yucatan miniature pig as a laboratory animal. Laboratory Animal Science, 28(3), 308-313. https://pubmed.ncbi.nlm.nih.gov/682579"
+sequence,
+DOI if different from article or doi Alt,PMID:682579
+Item number,Table 3
+1st Author,Panepinto
+other author(s),etal
+year,1978
+Publication name,Panepinto_etal_1978
+DOI (or Alt),PMID%3A682579
+Item name,Panepinto_etal_1978_Table3
+Item encoded,PMID%3A682579_Table3
+DOI URL,
+Item full original title,TABLE 3
+"Source format (table, figure, text; legibility notes)",table (scanned; transcribed from page image)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"11 neonatal age classes x plasma glucose, plasma protein, packed cell volume, serum cholesterol, cholesterol ester, phospholipids, triglycerides (mean ± SD). Lipid columns blank for 0-10 d. Text prints PCV 41.8 ± 3.7% at birth to 47.3 ± 2.1% at 66 days, which differs from the table (42 ± 4; 42 ± 2)."
+Progress stage,Built; registry paste pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://pubmed.ncbi.nlm.nih.gov/682579
+Flags pre-addressed,
+Flags possible,Text/table disagreement on packed cell volume at 57-66 d (text 47.3 ± 2.1% vs table 42 ± 2); serum phospholipids 12.8 ± 16.6 at 11-15 d printed as is.
+Flags active (skips),
+Topic,physiology; hematology; development
+Taxon,Sus scrofa domesticus (Yucatan miniature pig)
+Main Trait(s),Neonatal blood chemistry
+Other Trait(s),plasma glucose; packed cell volume; serum lipids
+"Material type (e.g. histological, MRI)","live animals (colony, Colorado State University)"
+Method,anterior vena cava blood sampling every other week (alternating halves of growth group); nonfasting except birth samples
+Measure type,concentration; percentage
+Team,Panepinto/Phillips (Colorado State University)
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,AI-assisted transcription verified cell-by-cell against 300-dpi page render and OCR text layer (28102026); human visual check pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

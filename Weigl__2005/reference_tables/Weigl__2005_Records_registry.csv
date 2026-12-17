@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Weigl, R. (2005). Longevity of mammals in captivity; from the living collections of the world. Kleine Senckenberg-Reihe, 48. ISBN 9783510613793."
+sequence,
+DOI if different from article or doi Alt,ISBN:9783510613793
+Item number,Records
+1st Author,Weigl
+other author(s),
+year,2005
+Publication name,Weigl__2005
+DOI (or Alt),ISBN%3A9783510613793
+Item name,Weigl__2005_Records
+Item encoded,ISBN%3A9783510613793_Records
+DOI URL,
+Item full original title,Longevity of mammals in captivity; from the living collections of the world
+"Source format (table, figure, text; legibility notes)",scanned; 191 pages including loan cover sheet
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"One OCR draft table of 4,532 candidate mammal records from printed pages 21–199. Primary ages on pages 21–25, 97, 101, 105, and 107 (233 rows) visually checked; remaining fields/pages require review. Registered CSV/TSV are provisional and excluded from merges."
+Progress stage,OCR DRAFT (visual review pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Do not merge draft OCR as verified data
+Topic,captive mammal longevity
+Taxon,Mammalia
+Main Trait(s),longevity
+Other Trait(s),individual records; dates; ages in years and months
+"Material type (e.g. histological, MRI)",zoo and other captive records
+Method,compiled living-collection records
+Measure type,age and duration
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),institutional records compiled by Weigl
+recommendation,Transcribe printed names and individual records before species summaries; check original records where possible.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Boyer, D. M., & Harrington, A. R. (2019). New estimates of blood flow rates in the vertebral artery of euarchontans and their implications for encephalic blood flow scaling: A response to Seymour and Snelling (2018). J Hum Evol, 128, 93-98. https://doi.org/10.1016/j.jhevol.2018.10.002"
+sequence,
+DOI if different from article or doi Alt,
+Item number,SOM Table S6
+1st Author,Boyer
+other author(s),Harrington
+year,2019
+Publication name,Boyer_Harrington_2019
+DOI (or Alt),10.1016%2Fj.jhevol.2018.10.002
+Item name,Boyer_Harrington_2019_SOMTableS6
+Item encoded,10.1016%2Fj.jhevol.2018.10.002_SOMTableS6
+DOI URL,https://doi.org/10.1016/j.jhevol.2018.10.002
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

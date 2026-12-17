@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Naumann, R. K., Ray, S., Prokop, S., Las, L., Heppner, F. L., & Brecht, M. (2016). Conserved size and periodicity of pyramidal patches in layer 2 of medial/caudal entorhinal cortex. The Journal of Comparative Neurology, 524(4), 783–806. https://doi.org/10.1002/cne.23865"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 6
+1st Author,Naumann
+other author(s),etal
+year,2016
+Publication name,Naumann_etal_2016
+DOI (or Alt),10.1002%2Fcne.23865
+Item name,Naumann_etal_2016_Table6
+Item encoded,10.1002%2Fcne.23865_Table6
+DOI URL,https://doi.org/10.1002/cne.23865
+Item full original title,"Grid Scores, Elliptical Grid Scores, and Cartesian Scores"
+"Source format (table, figure, text; legibility notes)",table; open full-text XML; direct source extraction
+"Source filetype (pdf, xlsx, csv…)",xml
+N.B.,"Five species; three scores, mean ± SD per footnote; source sample n differs among species."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5014138/fullTextXML
+Flags pre-addressed,
+Flags possible,Sampling and region-boundary methods differ by species; human visual signoff pending.
+Flags active (skips),
+Topic,Entorhinal cortex modularity
+Taxon,Five mammal species
+Main Trait(s),"Grid, elliptical grid and Cartesian scores"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Histological entorhinal brain tissue
+Method,Image periodicity scoring
+Measure type,Dimensionless mean score and SD
+Team,Naumann et al.
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use with species-specific sample n from source footnote.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,three score types
+Series role,species summaries
+"role other than data (metadata, internal check, cross-check)",

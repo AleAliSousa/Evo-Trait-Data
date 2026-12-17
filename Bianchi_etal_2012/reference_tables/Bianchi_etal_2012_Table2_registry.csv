@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bianchi, S., Stimpson, C. D., Bauernfeind, A. L., Schapiro, S. J., Baze, W. B., McArthur, M. J., Bronson, E., Hopkins, W. D., Semendeferi, K., Jacobs, B., Hof, P. R., & Sherwood, C. C. (2012). Dendritic morphology of pyramidal neurons in the chimpanzee neocortex: regional specializations and comparison to humans. Cereb Cortex, 23(10), 2429-2436. https://doi.org/10.1093/cercor/bhs239"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Bianchi
+other author(s),etal
+year,2012
+Publication name,Bianchi_etal_2012
+DOI (or Alt),10.1093%2Fcercor%2Fbhs239
+Item name,Bianchi_etal_2012_Table2
+Item encoded,10.1093%2Fcercor%2Fbhs239_Table2
+DOI URL,https://doi.org/10.1093/cercor/bhs239
+Item full original title,"Dependent measures in areas 3b, 4, 18, and 10 in chimpanzees and humans"
+"Source format (table, figure, text; legibility notes)",table/figure
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,overlapping publication lineage; retain specimen and source-level provenance
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology
+Taxon,Primates
+Main Trait(s),dendritic morphology; spine measures; sample metadata
+Other Trait(s),"Cell soma area/depth, TDL, MSL, DSC, DSN, DSD, dendritic tree count by species and cortical area"
+"Material type (e.g. histological, MRI)",
+Method,"Golgi or intracellular Lucifer Yellow morphology, as specified in source"
+Measure type,cell morphology / metadata
+Team,
+Collection,
+Data role (primary/secondary/both),primary quantitative table; human values reuse Jacobs 1997/2001
+Source (if secondary),
+recommendation,Add; core trait table. Flag human values as reused source lineage.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

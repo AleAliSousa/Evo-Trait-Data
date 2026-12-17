@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Smaers, J. B., Steele, J., Case, C. R., & Amunts, K. (2013). Laterality and the evolution of the prefronto-cerebellar system in anthropoids. Annals of the New York Academy of Sciences, 1288(1), 59–69. https://doi.org/10.1111/nyas.12047"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Smaers
+other author(s),etal
+year,2013
+Publication name,Smaers_etal_2013
+DOI (or Alt),10.1111%2Fnyas.12047
+Item name,Smaers_etal_2013_Table1
+Item encoded,10.1111%2Fnyas.12047_Table1
+DOI URL,https://doi.org/10.1111/nyas.12047
+Item full original title,Table1
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Volumes mL → mm3. PCH measured for this study; FM/PF from previous work. Left/right kept separate. Table contains 25 rows although Methods states 29 individuals; no missing individuals invented.
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),Brain; Left_PCH; Left_FM; Left_PF; Right_PCH; Right_FM; Right_PF
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Serial-section volumetry
+Measure type,Volume / morphology (verify table units)
+Team,Smaers_etal_2013
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Resolve per-row cited primary studies; see source article
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

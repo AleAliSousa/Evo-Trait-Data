@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wegiel, J., Flory, M., Kuchna, I., Nowicki, K., Ma, S. Y., Imaki, H., Wegiel, J., Cohen, I. L., London, E., Wisniewski, T., & Brown, W. T. (2014). Stereological study of the neuronal number and volume of 38 brain subdivisions of subjects diagnosed with autism reveals significant alterations restricted to the striatum, amygdala and cerebellum. Acta Neuropathol Commun, 2, 141. https://doi.org/10.1186/s40478-014-0141-7"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Wegiel
+other author(s),etal
+year,2014
+Publication name,Wegiel_etal_2014
+DOI (or Alt),10.1186%2Fs40478-014-0141-7
+Item name,Wegiel_etal_2014_Table1
+Item encoded,10.1186%2Fs40478-014-0141-7_Table1
+DOI URL,https://doi.org/10.1186/s40478-014-0141-7
+Item full original title,Table 1 Parameters and procedures applied to estimate the volume of brain subdivisions and number of neurons
+"Source format (table, figure, text; legibility notes)",table; born-digital journal PDF (BMC typesetting) with a clean layout-preserving text layer; no machine-readable table or supplement offered (PMC XML has none). Extracted at run time by the item's _extract_snapshot.R (pdftools; printed header literals anchored; refuses to overwrite a differing frozen copy) and read row-by-row against 300-dpi page renders.
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"NEW row (item not yet in Sheet1). NOT a subject table: the paper's Table 1 is the stereology-parameters table (sections, objectives, fractionator grid, counting frame/disector height, counting spaces, neurons counted, CE per structure). The paper prints no subject table; cohort facts from the text are in reference_tables/Wegiel_etal_2014_cohort_data_from_text.csv."
+Progress stage,"Built 2026-11-11: extract script, frozen snapshot (.xlsx, 29 x 9), R, analysis CSV (22 rows x 21 cols), definitions, errata (E003-E004), README. Public TSV pending registration (script writes it once Item encoded resolves)."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,Printed group row 'Entorhinal c.' carried as structure_group for LII-LVI; two-line label 'Magnocellular basal complex (Ch1-Ch4)' joined.
+Flags possible,"Blank CE cells (LIII, LV, LVI, CA2-CA4, Putamen, Globus pallidus, Nucleus accumbens) kept blank; Methods text gives LV = 0.003 and Globus pallidus = 0.04 (errata E003, E004, publication_ambiguity)."
+Flags active (skips),
+Topic,stereology methods; autism neuropathology
+Taxon,"Homo sapiens (single-species; postmortem series of 14 autism + 14 age-matched control subjects; autism 4-60 y, control 4-64 y)"
+Main Trait(s),stereological sampling parameters per structure (methods metadata for Tables 2-3)
+Other Trait(s),coefficient of error (CE) of neuron counts; counting frame and disector height; neurons counted per case
+"Material type (e.g. histological, MRI)","histological: postmortem human brain hemispheres, formalin-fixed, ethanol-dehydrated, celloidin-embedded, serial 200-um sections, cresyl violet"
+Method,"Optical fractionator with systematic random sampling (Stereo Investigator, MicroBrightField); planimetry/volumetry objectives 1.25x-5x, counting 40x (Purkinje cells 20x)."
+Measure type,"method parameters (counts, um, CE)"
+Team,"Wegiel lab (NYS Institute for Basic Research in Developmental Disabilities, Staten Island) with Flory, Cohen, London, Wisniewski, Brown"
+Collection,"Autism Tissue Program (Autism Speaks); tissue from Harvard Brain Tissue Resource Center, NICHD Brain and Tissue Bank for Developmental Disorders (Univ. Maryland), and the NYS IBR Brain and Tissue Bank for Developmental Disabilities and Aging (Acknowledgments p. 15)"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Methods metadata only; do not merge. Use to qualify Table 3 counts (CE, sampling intensity)."
+Human visual check of snapshot,"Pending human RA. AI assistant (Claude) 2026-11-11: extracted from the PDF text layer, read each snapshot row across against 300-dpi page renders (incl. mid-table rows and subdivision-block edges); caption row counts reproduced; 0 mismatches against an independent staged extraction of the control values (Tables 2-3)."
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

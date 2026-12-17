@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Baldoni, C., Reisert, M., Smith, B., Lázaro, J., Zeng, Y., Thomas, W. R., Hertel, M., Dávalos, L. M., Nieland, J., Dechmann, D. K. N., & Von Elverfeldt, D. (2025). Programmed seasonal brain shrinkage in the common shrew via water loss without cell death. Current Biology. https://doi.org/10.1016/j.cub.2025.08.015"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 2
+1st Author,Baldoni
+other author(s),etal
+year,2025
+Publication name,Baldoni_etal_2025
+DOI (or Alt),10.1016%2Fj.cub.2025.08.015
+Item name,Baldoni_etal_2025_Figure2
+Item encoded,10.1016%2Fj.cub.2025.08.015_Figure2
+DOI URL,https://doi.org/10.1016/j.cub.2025.08.015
+Item full original title,Regional differences in brain cell numbers across seasons
+"Source format (table, figure, text; legibility notes)",figure; deposited born-digital individual-count CSV plus plotted posterior summaries
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"Fourteen individual common shrews in the deposited brain_cell_counts.csv: 5 summer juveniles and 5 winter juveniles plotted in Figure 2, plus 4 summer adults excluded by the authors Figure 2 script. Exact total-cell, neuron and available glia counts span all brain and six named regions. Circles and 95% credible intervals in the figure are Bayesian posterior summaries; these are kept separately as approximate digitizations for the replot, not substituted for individual measurements. No anatomical volume is inferred from a cell count."
+Progress stage,"Built 2026-11-22: exact deposited CSV frozen as item snapshot; R reader, 98-row analysis CSV, DOI-coded TSV, definitions, README and source-checked replot; builder invariants passed; not merged"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (exact CSV member from deposited ZIP)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),NA
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://doi.org/10.17617/3.J8V4QU
+Flags pre-addressed,"Deposited source animal a has all-cells versus neurons+glia mismatches: all brain 13,619; caudoputamen 12,908; amygdala 712. Olfactory-bulb glia column absent; retained as missing. Four Summer Adults excluded from Figure 2 remain in data with plotted flag false."
+Flags possible,
+Flags active (skips),
+Topic,seasonal brain shrinkage; cell preservation
+Taxon,Sorex araneus
+Main Trait(s),regional cell number
+Other Trait(s),neuron number; glial contribution
+"Material type (e.g. histological, MRI)",histological cell counts
+Method,stereology; Bayesian group estimates
+Measure type,individual cell count; approximate posterior mean and 95% credible interval ancillary
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Built for regional and cross-species cell-count comparison; compare juvenile seasons separately, retain source count method and investigate three deposited source mismatches before merging."
+Human visual check of snapshot,Not applicable: tabulated and digital already; ZIP member bytes verified. AI checked Figure 2 replot against PDF; human visual signoff pending.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

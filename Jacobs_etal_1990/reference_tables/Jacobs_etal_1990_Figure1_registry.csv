@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jacobs, L. F., Gaulin, S. J. C., Sherry, D. F., & Hoffman, G. E. (1990). Evolution of spatial cognition: Sex-specific patterns of spatial behavior predict hippocampal size. Proceedings of the National Academy of Sciences, 87, 6349–6352. https://doi.org/10.1073/pnas.87.16.6349"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure1
+1st Author,Jacobs
+other author(s),etal
+year,1990
+Publication name,Jacobs_etal_1990
+DOI (or Alt),10.1073%2Fpnas.87.16.6349
+Item name,Jacobs_etal_1990_Figure1
+Item encoded,10.1073%2Fpnas.87.16.6349_Figure1
+DOI URL,https://doi.org/10.1073/pnas.87.16.6349
+Item full original title,Absolute and relative hippocampal size by sex in meadow and pine voles
+"Source format (table, figure, text; legibility notes)",figure; constructed coordinate snapshot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Preserve repeated studies/groups, figure uncertainty and source discrepancies; see README."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Figure-derived estimates
+Topic,Absolute and relative hippocampal size by sex in meadow and pine voles
+Taxon,Microtus
+Main Trait(s),Absolute and relative hippocampal size by sex in meadow and pine voles
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Perfusion-fixed serial-section hippocampal planimetry; figure digitization
+Measure type,
+Team,Jacobs
+Collection,Jacobs
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared source on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

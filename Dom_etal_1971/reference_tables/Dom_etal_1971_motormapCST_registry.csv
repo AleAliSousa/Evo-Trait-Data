@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Dom, R., Martin, G. F., Fisher, B. L., Fisher, A. M., & Harting, J. K. (1971). The motor cortex and corticospinal tract of the armadillo (Dasypus novemcinctus). Journal of the Neurological Sciences, 14(2), 225–236. https://doi.org/10.1016/0022-510X(71)90092-X"
+sequence,
+DOI if different from article or doi Alt,
+Item number,motor map CST
+1st Author,Dom
+other author(s),etal
+year,1971
+Publication name,Dom_etal_1971
+DOI (or Alt),10.1016%2F0022-510X(71)90092-X
+Item name,Dom_etal_1971_motormapCST
+Item encoded,10.1016%2F0022-510X(71)90092-X_motormapCST
+DOI URL,https://doi.org/10.1016/0022-510X(71)90092-X
+Item full original title,"Motor-cortex mapping and corticospinal course/termination. Companions: Fisher et al. 1969 (J Neurol Sci 8(2):347–361) and Royce, Martin & Dom 1975 (J Comp Neurol 164(4):495–521)."
+"Source format (table, figure, text; legibility notes)",text/figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Candidate A05 (P1; M1 output: corticospinal & pyramidal tract; region: M1) from 'Evo-M1 primary-data candidates (Sep 2026).xlsx'. Gap it fills: Only xenarthran in the sequenced set; no M1/CST data for it in the repo. Holdings: Not held. Already appears: No trace in either folder. Sequenced-species overlap: Dasypus novemcinctus. EndNote: not in library (checked 2026-09-30). Item number is PROVISIONAL (paper not read) - set to the printed table/figure on build.
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); not yet built.
+Flags possible,Degeneration/light-microscopy evidence: grade conservatively and do not infer monosynaptic CM contacts (same rule as Bortoff & Strick).
+Flags active (skips),
+Topic,corticospinal tract
+Taxon,Nine-banded armadillo.
+Main Trait(s),M1: motor-cortex map extent; corticospinal course & termination
+Other Trait(s),
+"Material type (e.g. histological, MRI)",cortical stimulation; degeneration-stained sections
+Method,cortical stimulation mapping; degeneration tracing
+Measure type,map extent; CST termination grade (categorical)
+Team,Martin/Harting
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Priority 1. Access: Subscription (Elsevier). Suggested home: CST termination grade (Bortoff & Strick lineage); __merging_cortical_areas. Registry/roadmap status at scouting: Not registered.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

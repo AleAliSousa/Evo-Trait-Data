@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Naumann, R. K., Ray, S., Prokop, S., Las, L., Heppner, F. L., & Brecht, M. (2016). Conserved size and periodicity of pyramidal patches in layer 2 of medial/caudal entorhinal cortex. The Journal of Comparative Neurology, 524(4), 783–806. https://doi.org/10.1002/cne.23865"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 5
+1st Author,Naumann
+other author(s),etal
+year,2016
+Publication name,Naumann_etal_2016
+DOI (or Alt),10.1002%2Fcne.23865
+Item name,Naumann_etal_2016_Table5
+Item encoded,10.1002%2Fcne.23865_Table5
+DOI URL,https://doi.org/10.1002/cne.23865
+Item full original title,Modifiable Areal Unit Analysis
+"Source format (table, figure, text; legibility notes)",table; open full-text XML; direct source extraction
+"Source filetype (pdf, xlsx, csv…)",xml
+N.B.,"Three species; two scales; slash-separated numbers of regions with hexagonal, rectangular or no periodicity."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5014138/fullTextXML
+Flags pre-addressed,
+Flags possible,Sampling and region-boundary methods differ by species; human visual signoff pending.
+Flags active (skips),
+Topic,Entorhinal cortex modularity
+Taxon,Five mammal species
+Main Trait(s),Periodicity class counts
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Histological entorhinal brain tissue
+Method,Modifiable areal unit analysis
+Measure type,Count of sampled regions
+Team,Naumann et al.
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Keep scale and class identity.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,"two scales, three periodicity classes"
+Series role,species by scale
+"role other than data (metadata, internal check, cross-check)",

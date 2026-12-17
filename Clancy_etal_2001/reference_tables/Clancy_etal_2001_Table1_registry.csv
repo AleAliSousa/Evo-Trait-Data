@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Clancy, B., Darlington, R. B., & Finlay, B. L. (2001). Translating developmental time across mammalian species. Neuroscience, 105(1), 7-17. https://doi.org/10.1016/s0306-4522(01)00171-3"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Clancy
+other author(s),etal
+year,2001
+Publication name,Clancy_etal_2001
+DOI (or Alt),10.1016%2Fs0306-4522(01)00171-3
+Item name,Clancy_etal_2001_Table1
+Item encoded,10.1016%2Fs0306-4522(01)00171-3_Table1
+DOI URL,https://doi.org/10.1016/s0306-4522(01)00171-3
+Item full original title,Table 1. Predicted dates of neural events in post-conception days (model and empirical) for 95 events in nine species
+"Source format (table, figure, text; legibility notes)",table (rotated; constructed transcribed snapshot)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Predicted (model, all cells) and empirical (362 cells, letter-coded literature sources) timing; includes neurogenesis start/peak/end events and event/species model scores. Added because Lewitus et al. 2014 cites it (ref 43) for neurogenic period of 4 species."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"Mammals (hamster, mouse, rat, rabbit, spiny mouse, ferret, cat, macaque, human)"
+Main Trait(s),"timing of neural events (neurogenesis start/peak/end, axon/tract appearance) in post-conception days"
+Other Trait(s),event and species model scores
+"Material type (e.g. histological, MRI)",literature compilation of developmental timing (histology/autoradiography)
+Method,regression model of event order across species fitted to literature dates
+Measure type,developmental timing
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),empirical dates from Ashwell 1996; Bayer & Altman 1990/1991; Brunjes 1989; Caviness 1982; Darlington 1999; Dunlop 1997; Finlay & Darlington 1995; Kostovic & Rakic 1980; Luskin & Shatz 1985; Rakic 1974; Robinson & Dreher 1990; Woo 1991
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

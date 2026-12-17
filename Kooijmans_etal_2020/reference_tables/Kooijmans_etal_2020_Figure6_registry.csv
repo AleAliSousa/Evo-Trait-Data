@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kooijmans, R. N., Sierhuis, W., Self, M. W., & Roelfsema, P. R. (2020). A quantitative comparison of inhibitory interneuron size and distribution between mouse and macaque V1, using calcium-binding proteins. Cerebral Cortex Communications, 1(1), tgaa068. https://doi.org/10.1093/texcom/tgaa068"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 6
+1st Author,Kooijmans
+other author(s),etal
+year,2020
+Publication name,Kooijmans_etal_2020
+DOI (or Alt),10.1093%2Ftexcom%2Ftgaa068
+Item name,Kooijmans_etal_2020_Figure6
+Item encoded,10.1093%2Ftexcom%2Ftgaa068_Figure6
+DOI URL,https://doi.org/10.1093/texcom/tgaa068
+Item full original title,"Figure 6. CBP laminar profile in mouse (A) and macaque (B) as function of cortical depth. C. Detail of CB-IR and PV-IR sublaminar profiles for layers II/III and IV in mouse and macaque. Lines represent averages, shaded areas—standard error of the mean. The compared layer compartments (I, I/III, IV, V, and VI) are labeled for both species. For macaque, further borders are marked: the transition between layers II and III, as well as the subdivisions of layer IV (IVA, IVB, and IVC)."
+"Source format (table, figure, text; legibility notes)","figure; constructed snapshot of line profiles (PV, CB, CR mean lines at grid vertices) from the native 300-dpi bitmap; translucent overlapping SEM bands; some vertices hidden; coexpression lines faint"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate C06. Fraction of CBP-IR cells along the cortical depth (mouse 10, macaque 20 bins of about 100 um; 11 or 21 vertices), PV, CB and CR, per species and per animal; 288 analysis rows (236 vertices read)."
+Progress stage,"Built 2026-12-05 (Python mirror; R run 2026-12-05, outputs byte-identical): snapshot script, frozen constructed snapshot, reader, replot script, analysis CSV, public TSV, reference tables (source bitmap, digitisation points, axis calibration, review overlay, provenance), definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-05
+Snashot locked,frozen; digitised
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror. 57/96 table checks pass (7 mismatch, 32 not evaluable): species profiles equal the mean of their animals for mouse PV/CB/CR and macaque PV/CR. Vertices on an equal grid (layer ticks on vertices 1,5,6,8 / 2,9,16,18)."
+Flags possible,"Macaque CB species profile differs from the mean of Monkey A and R by up to 0.0034 at 7 vertices (kept as read); not read: coexpression lines, SEM bands, panel C, 52 hidden vertices; which bin a vertex represents is not stated."
+Flags active (skips),
+Topic,interneuron classes (calcium-binding proteins) in V1
+Taxon,Mus musculus (C57BL/6); Macaca mulatta
+Main Trait(s),"fraction of CBP-IR cells (PV, CB, CR) per depth position"
+Other Trait(s),per species and per animal; layer position of each vertex
+"Material type (e.g. histological, MRI)","histological (perfusion-fixed brains; 20-um sections; triple immunofluorescence for PV, CB and CR)"
+Method,x10 epifluorescence (pia to white matter); objective threshold-based automatic 2-D cell-body detection (ImageJ); 4 sections per animal; not stereology; values digitised from the published figure (native 300-dpi bitmap)
+Measure type,fraction of cells per depth bin (mean line)
+Team,Roelfsema
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Use vertex_k / x_position_fraction, not a depth in um; SEM bands not read."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

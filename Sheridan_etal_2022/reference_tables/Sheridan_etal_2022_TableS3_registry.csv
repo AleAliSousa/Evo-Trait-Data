@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sheridan, M. A., Mukerji, C. E., Wade, M., Humphreys, K. L., Garrisi, K., Goel, S., Patel, K., Fox, N. A., Zeanah, C. H., Nelson, C. A., & McLaughlin, K. A. (2022). Early deprivation alters structural brain development from middle childhood to adolescence. Science Advances, 8(40), eabn4316. https://doi.org/10.1126/sciadv.abn4316"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S3
+1st Author,Sheridan
+other author(s),etal
+year,2022
+Publication name,Sheridan_etal_2022
+DOI (or Alt),10.1126%2Fsciadv.abn4316
+Item name,Sheridan_etal_2022_TableS3
+Item encoded,10.1126%2Fsciadv.abn4316_TableS3
+DOI URL,https://doi.org/10.1126/sciadv.abn4316
+Item full original title,Table S3. Volume of total cortical grey and white matter as well as volume of six subcortical structures in cubic centimeters at the second (age 16 years) time point. Volume was measured using FreeSurfer analysis suite. Only differences between the EIG and NIG were significant for total grey and white matter volume.
+"Source format (table, figure, text; legibility notes)","table; Supplementary Materials PDF (sciadv.abn4316_sm.pdf p. 10, from Europe PMC); transcribed (HOWTO method 5) by an AI assistant (Claude) 2026-11-11, all 42 cells cross-checked verbatim against the PDF text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Expected Item name Sheridan_etal_2022_TableS3; expected Item encoded 10.1126%2Fsciadv.abn4316_TableS3. cm3 printed, converted to mm3 (x1000). Per hemisphere; 18 derived L+R rows added. Dispersion type not named in caption. Healthy control group = NIG (n = 33)."
+Progress stage,"Built 2026-11-11: extract script, frozen snapshot, build R, analysis CSV (42 printed + 18 derived rows), definitions, README. Public TSV pending this registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Manuscript margin line numbers (5, 10, 15) beside the NIG column omitted from snapshot (not table content)."
+Flags possible,"Printed to 0.1 cm3: rounding ~3% of mean for amygdala and pallidum. Full-precision metrics on OSF (osf.io/476m8, not accessed). Same BEIP children as McLaughlin 2014 (not independent)."
+Flags active (skips),
+Topic,early-life deprivation (institutional rearing) and brain structure; regional brain volume
+Taxon,"Homo sapiens (BEIP adolescents, 16-y time point; CAUG n = 40, FCG n = 41, NIG n = 33)"
+Main Trait(s),"total grey and white matter volume; amygdala, hippocampus, thalamus, caudate, putamen, globus pallidus volume per hemisphere (group mean, dispersion)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",in vivo structural MRI (human)
+Method,MRI volumetry (FreeSurfer 5.3; Siemens Magnetom 1.5 T)
+Measure type,volume (cm3 printed; mm3 in CSV); group mean and dispersion per group and hemisphere
+Team,"BEIP (Nelson / Fox / Zeanah; Sheridan, McLaughlin)"
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use NIG rows as control. Do not treat as independent of McLaughlin_etal_2014.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-11 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

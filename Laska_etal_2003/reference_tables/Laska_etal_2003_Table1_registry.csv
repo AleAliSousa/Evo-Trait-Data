@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Laska, M., Scheuber, H.-P., Hernandez Salazar, L. T., & Rodriguez Luna, E. (2003). Sour-taste tolerance in four species of nonhuman primates. Journal of Chemical Ecology, 29, 2637–2649. https://doi.org/10.1023/B:JOEC.0000008009.85523.7a"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Laska
+other author(s),etal
+year,2003
+Publication name,Laska_etal_2003
+DOI (or Alt),10.1023%2FB%3AJOEC.0000008009.85523.7a
+Item name,Laska_etal_2003_Table1
+Item encoded,10.1023%2FB%3AJOEC.0000008009.85523.7a_Table1
+DOI URL,https://doi.org/10.1023/B:JOEC.0000008009.85523.7a
+Item full original title,Table1
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Sucrose concentration needed for preference for a citric-acid/sucrose mixture over a 50 mM sucrose reference. The >1000 bound is censored, not an exact observation."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),Sucrose_at_citric_acid_10mM.mM; Sucrose_at_citric_acid_30mM.mM; Sucrose_at_citric_acid_50mM.mM
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Brief two-bottle preference tests
+Measure type,Behavioural gustatory response (retain endpoint and compound)
+Team,Laska_etal_2003
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

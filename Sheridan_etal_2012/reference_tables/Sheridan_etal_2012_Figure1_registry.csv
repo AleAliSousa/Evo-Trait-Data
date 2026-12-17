@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sheridan, M. A., Fox, N. A., Zeanah, C. H., McLaughlin, K. A., & Nelson, C. A. (2012). Variation in neural development as a result of exposure to institutionalization early in childhood. Proceedings of the National Academy of Sciences, 109, 12927–12932. https://doi.org/10.1073/pnas.1200041109"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 1
+1st Author,Sheridan
+other author(s),etal
+year,2012
+Publication name,Sheridan_etal_2012
+DOI (or Alt),10.1073%2Fpnas.1200041109
+Item name,Sheridan_etal_2012_Figure1
+Item encoded,10.1073%2Fpnas.1200041109_Figure1
+DOI URL,https://doi.org/10.1073/pnas.1200041109
+Item full original title,"Average total cortical gray matter volume in cubic centimeters (cm3) for the CAUG, FCG, and NIG; error bars are ± 1 SEM."
+"Source format (table, figure, text; legibility notes)",figure; embedded raster; approximate pixel reading of bar tops and SEM caps
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"3 cohort means in cc, with ±1 SEM; pixel positions and axis calibration frozen; separate replot checked"
+Progress stage,Analysis CSV built; registry/public TSV and human visual signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,manual snapshot; do not regenerate silently
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Approximate figure readings; same cohort as related papers may overlap; SI Table S2 may provide author means
+Flags active (skips),Do not use as independent healthy species baseline
+Topic,Institutionalization and neural development
+Taxon,human
+Main Trait(s),Total cortical grey matter volume
+Other Trait(s),
+"Material type (e.g. histological, MRI)",MRI
+Method,MRI volume analysis; manual figure digitization
+Measure type,cohort mean and ±1 SEM
+Team,Bucharest Early Intervention Project
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Retain as source-specific item; review caveats before downstream merge
+Human visual check of snapshot,Pending human RA; Codex source and script checks 2026-11-26
+Data series,CAU; FCG; NIG
+Series role,study groups
+"role other than data (metadata, internal check, cross-check)",

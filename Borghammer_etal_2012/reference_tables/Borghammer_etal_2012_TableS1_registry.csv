@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Borghammer, P., Hansen, S. B., Eggers, C., Chakravarty, M., Vang, K., Aanerud, J., Hilker, R., Heiss, W. D., Rodell, A., Munk, O. L., Keator, D., & Gjedde, A. (2012). Glucose metabolism in small subcortical structures in Parkinson's disease. Acta Neurol Scand, 125(5), 303-310. https://doi.org/10.1111/j.1600-0404.2011.01556.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Borghammer
+other author(s),etal
+year,2012
+Publication name,Borghammer_etal_2012
+DOI (or Alt),10.1111%2Fj.1600-0404.2011.01556.x
+Item name,Borghammer_etal_2012_TableS1
+Item encoded,10.1111%2Fj.1600-0404.2011.01556.x_TableS1
+DOI URL,https://doi.org/10.1111/j.1600-0404.2011.01556.x
+Item full original title,Supplementary Table 1. Quantitative CMRglc values in the two study samples.
+"Source format (table, figure, text; legibility notes)",table; journal-supplied digital Word .doc; first Word table read via temporary HTML conversion
+"Source filetype (pdf, xlsx, csv…)",doc
+N.B.,12 center/group/measure rows. GM and WM absolute rates in µmol/100g/min; GM/WM unitless. Significant between-center differences mean the centers should remain separate. ± dispersion type unspecified.
+Progress stage,"Built 2026-11-12: frozen source copy, R reader, analysis CSV, definitions, README; public TSV pending registration and human extraction review"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-12 (byte-identical copy of journal .doc)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",doc
+Source URL (if not DOI URL),
+Flags pre-addressed,Aarhus and Cologne are distinct arms; four sample sizes and printed significance stars retained.
+Flags possible,± quantity not labelled SD or SEM; Word-to-HTML extraction needs human source-side review.
+Flags active (skips),
+Topic,absolute global gray and white matter glucose metabolism in Parkinson disease
+Taxon,Humans
+Main Trait(s),GM and WM cerebral metabolic rate of glucose; GM/WM ratio
+Other Trait(s),"study center, clinical status, significance of center comparison"
+"Material type (e.g. histological, MRI)",in vivo [18F]FDG PET
+Method,Quantitative FDG PET with center-specific arterial input procedures; group t-tests
+Measure type,metabolic (absolute glucose utilization and GM/WM ratio)
+Team,Aarhus University Hospital / University of Cologne (Borghammer et al.)
+Collection,not applicable (clinical PET study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use as center-specific human clinical summaries; keep centers and measures separate; do not pool with Table 2 relative ratios.
+Human visual check of snapshot,Digital source copy; human review of Word-to-HTML extraction pending. AI assistant inspected converted cells on 2026-11-12.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

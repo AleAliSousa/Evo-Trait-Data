@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Elston, G. N., Benavides-Piccione, R., & DeFelipe, J. (2001). The pyramidal cell in cognition: a comparative study in human and monkey. J Neurosci, 21(17), RC163. https://doi.org/10.1523/JNEUROSCI.21-17-j0002.2001"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Elston
+other author(s),etal
+year,2001
+Publication name,Elston_etal_2001
+DOI (or Alt),10.1523%2FJNEUROSCI.21-17-j0002.2001
+Item name,Elston_etal_2001_ResultsText
+Item encoded,10.1523%2FJNEUROSCI.21-17-j0002.2001_ResultsText
+DOI URL,https://doi.org/10.1523/JNEUROSCI.21-17-j0002.2001
+Item full original title,Estimates of the number of spines in the basal dendritic arbor of the average layer III pyramidal cell (RESULTS text and Figure 3 legend)
+"Source format (table, figure, text; legibility notes)","text: RESULTS, last paragraph, p. 3 of 5; 6 of the 9 values repeated in the Figure 3 legend; typeset PDF with a text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Constructed snapshot from text (15 printed values: 9 RESULTS + 6 legend); Table 1 of the paper does not print these totals
+Progress stage,Built; registry paste pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,overlapping publication lineage: macaque prefrontal value = Elston 2000 (same 29 area-10 cells); all 9 values re-printed in Elston et al. 2006 Table 1 (footnote t)
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology
+Taxon,Primates
+Main Trait(s),"dendritic spine number (estimated total, basal arbor of the average cell)"
+Other Trait(s),"Species x region: occipital (V2), temporal (area 21/TEa/ITr), prefrontal (Brodmann area 10)"
+"Material type (e.g. histological, MRI)",
+Method,intracellular Lucifer Yellow injection; estimate = branching pattern x spine density over the basal arbor
+Measure type,cell morphology / metadata
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Add; served on the one route (Elston 2006 re-prints count as the same data)
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

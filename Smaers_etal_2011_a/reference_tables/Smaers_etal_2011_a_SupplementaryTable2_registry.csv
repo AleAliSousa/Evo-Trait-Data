@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Smaers, J. B., Steele, J., Case, C. R., Cowper, A., Amunts, K., & Zilles, K. (2011). Primate prefrontal cortex evolution: human brains are the extreme of a lateralized ape trend. Brain Behav Evol, 77(2), 67-78. https://doi.org/10.1159/000323671"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,SupplementaryTable2
+1st Author,Smaers
+other author(s),etal
+year,2011
+Publication name,Smaers_etal_2011_a
+DOI (or Alt),10.1159%2F000323671
+Item name,Smaers_etal_2011_a_SupplementaryTable2
+Item encoded,10.1159%2F000323671_SupplementaryTable2
+DOI URL,https://doi.org/10.1159/000323671
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),prefrontal cortex / cortical reorganization
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,
+Collection,"Stephan Collection and Zilles Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

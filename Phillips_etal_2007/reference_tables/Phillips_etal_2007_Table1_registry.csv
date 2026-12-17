@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Phillips, K. A., Sherwood, C. C., & Lilak, A. L. (2007). Corpus callosum morphology in capuchin monkeys is influenced by sex and handedness. PLoS ONE, 2(8), e792. https://doi.org/10.1371/journal.pone.0000792"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Phillips
+other author(s),etal
+year,2007
+Publication name,Phillips_etal_2007
+DOI (or Alt),10.1371%2Fjournal.pone.0000792
+Item name,Phillips_etal_2007_Table1
+Item encoded,10.1371%2Fjournal.pone.0000792_Table1
+DOI URL,https://doi.org/10.1371/journal.pone.0000792
+Item full original title,"Table 1. Unadjusted midsagittal area measures of the CC and its subdivisions, total brain volume, and body weight"
+"Source format (table, figure, text; legibility notes)","table (born-digital full text, PMC JATS XML)"
+"Source filetype (pdf, xlsx, csv…)",html
+N.B.,"Per-individual unadjusted midsagittal areas (mm2) of the corpus callosum and its 7 subdivisions, total CC area, brain volume (cc) and body weight (kg) for 18 Hiram College capuchins: the 13 named animals of Phillips_Sherwood_2007_Table1 plus Sabro (M), Shiro (M) and the coded M21-02 (M), M57-04 (F), M58-04 (F). The brain volumes are per-individual (specimen-level) values for the same animals as the other Phillips items, not an independent species sample. This is the three-author PLoS ONE paper, distinct from the two-author Neuropsychologia petalias paper of the same year (Phillips_Sherwood_2007_Table1)."
+Progress stage,"Built 2026-11-23 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot captured programmatically from the PMC full text (JATS XML) and cross-checked against an independent extraction of the same XML. Not yet wired into any merge."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23 (PMC full-text XML capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC1945086/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"Corpus callosum area, brain volume, body mass"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",MRI
+Method,MRI morphometry (midsagittal corpus callosum areas)
+Measure type,area; volume; mass
+Team,Phillips
+Collection,"Hiram College capuchin laboratory, Hiram, Ohio"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

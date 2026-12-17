@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nudo, R. J., Sutherland, D. P., & Masterton, R. B. (1995). Variation and evolution of mammalian corticospinal somata with special reference to primates. J Comp Neurol, 358(2), 181-205. https://doi.org/10.1002/cne.903580203"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 2
+1st Author,Nudo
+other author(s),etal
+year,1995
+Publication name,Nudo_etal_1995
+DOI (or Alt),10.1002%2Fcne.903580203
+Item name,Nudo_etal_1995_TABLE2
+Item encoded,10.1002%2Fcne.903580203_TABLE2
+DOI URL,https://doi.org/10.1002/cne.903580203
+Item full original title,TABLE 2. Number and Percentage of Corticospinal Somata in Each Region
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),number and percentage of corticospinal somata per cortical region
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,corticospinal neuron counts (regional)
+Team,Nudo/Masterton
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"24 species x regions A/B/C/C'. Verified internally: correction term = 100/(100+soma diameter) in 24/24; corrected count = profiles x correction term in 24/24; regions sum to the total in 23/24 (green monkey off by 1, rounding). Printed 0 in C/C' is a TRUE zero (region absent)."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

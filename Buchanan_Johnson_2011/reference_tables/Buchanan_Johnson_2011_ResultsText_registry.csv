@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Buchanan, K. J., & Johnson, J. I. (2011). Diversity of spatial relationships of the claustrum and insula in branches of the mammalian radiation. Annals of the New York Academy of Sciences, 1225(S1), E30–E63. https://doi.org/10.1111/j.1749-6632.2011.06022.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Buchanan
+other author(s),Johnson
+year,2011
+Publication name,Buchanan_Johnson_2011
+DOI (or Alt),10.1111%2Fj.1749-6632.2011.06022.x
+Item name,Buchanan_Johnson_2011_ResultsText
+Item encoded,10.1111%2Fj.1749-6632.2011.06022.x_ResultsText
+DOI URL,https://doi.org/10.1111/j.1749-6632.2011.06022.x
+Item full original title,
+"Source format (table, figure, text; legibility notes)",constructed qualitative snapshot from Results and Figures 2–8
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,26 selected specimens; five nominal or presence characters; explicit states only; no quantitative measurements
+Progress stage,Built; registry paste pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Dolphin island observation overlaps Baizer et al. 2014; Kowiański morphotypes not assigned
+Flags possible,Manatee claustrum identity unresolved; many states intentionally blank
+Flags active (skips),
+Topic,Comparative claustrum and insula anatomy
+Taxon,Mammalia; 26 species
+Main Trait(s),Insula operculation; anterior claustral bulb; superior triangular claustral expansion
+Other Trait(s),Opercular cover pattern; superior insula without claustrum
+"Material type (e.g. histological, MRI)",Celloidin-embedded histological brain sections from archival collections
+Method,Comparative survey of Nissl and myelin-stained sections; qualitative text/figure coding
+Measure type,Nominal categories and presence states
+Team,AI-assisted source extraction; human visual check pending
+Collection,Buchanan–Johnson
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Build as source-level qualitative traits; do not merge with Kowiański morphology types or Baizer island class without harmonization
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

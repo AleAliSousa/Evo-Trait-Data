@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Olude, M. A., Mustapha, O. A., Aderounmu, O. A., Olopade, J. O., & Ihunwo, A. O. (2015). Astrocyte morphology, heterogeneity, and density in the developing African giant rat (Cricetomys gambianus). Frontiers in Neuroanatomy, 9, 67. https://doi.org/10.3389/fnana.2015.00067"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Olude
+other author(s),etal
+year,2015
+Publication name,Olude_etal_2015
+DOI (or Alt),10.3389%2Ffnana.2015.00067
+Item name,Olude_etal_2015_Table2
+Item encoded,10.3389%2Ffnana.2015.00067_Table2
+DOI URL,https://doi.org/10.3389/fnana.2015.00067
+Item full original title,Astrocyte counts in different brain regions
+"Source format (table, figure, text; legibility notes)",table; PDF text and page image; manually transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,17 printed regions; juvenile/adult mean ± SEM; five male animals per group; ages estimated
+Progress stage,Analysis CSV built; owner registry/public TSV and human visual signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,manual snapshot; do not regenerate silently
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Printed 17 rows and 7 asterisks retained; mean and SEM parsed separately
+Flags possible,Abstract says 12 regions while Table 2 has 17; retain all printed rows
+Flags active (skips),Do not interpret source counts as per-volume cell density
+Topic,Regional astrocyte count
+Taxon,Cricetomys gambianus
+Main Trait(s),Astrocyte count
+Other Trait(s),Age-group SEM; significance
+"Material type (e.g. histological, MRI)",brain histology
+Method,GFAP immunohistochemistry; right-hemisphere sagittal section counts
+Measure type,group mean count and SEM
+Team,Olude et al. 2015
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use age-specific values with source count basis; do not treat as volumetric density
+Human visual check of snapshot,Pending human RA; Codex source-page check 2026-11-26
+Data series,Juvenile; adult
+Series role,age groups
+"role other than data (metadata, internal check, cross-check)",

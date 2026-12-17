@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ross, C. F., & Kirk, E. C. (2007). Evolution of eye size and shape in primates. J Hum Evol, 52(3), 294. https://doi.org/10.1016/j.jhevol.2006.09.006"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Appendix 1
+1st Author,Ross
+other author(s),Kirk
+year,2007
+Publication name,Ross_Kirk_2007
+DOI (or Alt),10.1016%2Fj.jhevol.2006.09.006
+Item name,Ross_Kirk_2007_Appendix1
+Item encoded,10.1016%2Fj.jhevol.2006.09.006_Appendix1
+DOI URL,https://doi.org/10.1016/j.jhevol.2006.09.006
+Item full original title,"Appendix 1. Data, activity patterns, and taxon and activity codes used for analyses"
+"Source format (table, figure, text; legibility notes)",appendix (two printed columns per page); extracted from the PDF text layer into a frozen snapshot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"260 species, the sample size stated in Materials and methods. Carries NO play data - the ACT column is an activity-pattern code. Not wired into any merge by this build; the sensory merge is the natural consumer (cf. Veilleux_Kirk_2014_SupplementalTable1, which also carries eye axial diameter)."
+Progress stage,"BUILT (extract script, snapshot, R, CSV, TSV, definitions, README); validation 8/8 2026-10-28; no merge wiring in this batch"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Ross_Kirk_2007_Appendix1_snapshot.csv (built by Ross_Kirk_2007_extract_snapshot.R from the PDF text layer)
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"51 printed names anchored in the species key against NCBI taxonomy (synonyms, four misspellings, 24 genus-level 'sp.' records); printed Order misprint 'Paramelemorphia' kept verbatim; two rows print CD equal to AD and are kept as printed."
+Flags possible,"Four printed names have no NCBI anchor and remain unresolved (Lutra annectans, Hemiechinus megalotis, Neotetracus fulvescens, Graphiurus heuti); HBL is sometimes the specimen's own measurement and sometimes a median of published ranges, not distinguished per row."
+Flags active (skips),
+Topic,eye size and shape
+Taxon,Mammals
+Main Trait(s),axial eye diameter (mm); corneal diameter (mm)
+Other Trait(s),head and body length (mm); activity pattern (cathemeral/diurnal/nocturnal); specimens per species
+"Material type (e.g. histological, MRI)","dissected preserved eyeballs (museum, university and private collections)"
+Method,direct measurement of axial and corneal diameters on dissected eyes; body length from the same specimens or published ranges (Nowak 1991; Rowe 1996)
+Measure type,linear dimension (mm)
+Team,Ross/Kirk
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),HBL partly from Nowak (1991) / Rowe (1996); some eye and body lengths culled from Ritland (1982)
+recommendation,Primary source for comparative eye axial and corneal diameters across 260 mammals; treat HBL as a mixed-basis body-size estimate.
+Human visual check of snapshot,Pending human RA; AI compared the appendix against 170-dpi renders of pp.308-310 on 2026-10-28
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Poulsen, P. H., Smith, D. F., Østergaard, L., Danielsen, E. H., Gee, A., Hansen, S. B., Astrup, J., & Gjedde, A. (1997). In vivo estimation of cerebral blood flow, oxygen consumption and glucose metabolism in the pig by [15O]water injection, [15O]oxygen inhalation and dual injections of [18F]fluorodeoxyglucose. Journal of Neuroscience Methods, 77(2), 199–209. https://doi.org/10.1016/S0165-0270(97)00127-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Poulsen
+other author(s),etal
+year,1997
+Publication name,Poulsen_etal_1997
+DOI (or Alt),10.1016%2FS0165-0270(97)00127-1
+Item name,Poulsen_etal_1997_Table1
+Item encoded,10.1016%2FS0165-0270(97)00127-1_Table1
+DOI URL,https://doi.org/10.1016/S0165-0270(97)00127-1
+Item full original title,Table 1. Physiological variables: average (standard deviation in brackets (n = 7))
+"Source format (table, figure, text; legibility notes)",table; typeset 1997 journal PDF whose text layer scrambles the table and renders ± as 9; hand transcription (method 5) by an AI assistant (Claude) 2026-11-11 from 300/400-dpi page renders
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"NEW row (item not yet in Sheet1). Single cohort of 7 anaesthetised, ventilated pigs; physiological context for Table 2. Build writes the CSV only until this row is registered."
+Progress stage,"Built 2026-11-11: extract script, frozen snapshot (.csv), build R, analysis CSV (1 row x 23 cols), definitions, species_key_proposed, README; public TSV pending registration"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"PDF text layer unusable for the table (column order scrambled, ± rendered as 9): values read from page renders only."
+Flags possible,
+Flags active (skips),
+Topic,"brain energetics; cerebral metabolic rate; physiological context (blood gases, glucose)"
+Taxon,"Pig (printed 'pig', Danish Yorkshire land race; proposed Sus scrofa domesticus)"
+Main Trait(s),"arterial Hgb, pH, MABP, HR, PaO2, arterial O2 concentration (calculated), rectal temperature, plasma glucose"
+Other Trait(s),
+"Material type (e.g. histological, MRI)","in vivo, anaesthetised ventilated animals; arterial blood samples"
+Method,"physiological monitoring and arterial blood sampling during PET (midazolam + ketamine + pancuronium anaesthesia, 30% O2)"
+Measure type,"physiological variables (cohort mean, SD; n = 7)"
+Team,Gjedde (Aarhus PET Centre)
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Context for Poulsen_etal_1997_Table2 (CaO2, plasma glucose); not an input to __merging_cerebral_metabolic_rate."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) transcribed/extracted and checked against 300-dpi page renders on 2026-11-11 (see item README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

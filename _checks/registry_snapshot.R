@@ -1,5 +1,6 @@
 #!/usr/bin/env Rscript
 # registry_snapshot.R
+# step 52 (17 December 2026): _checks/registry_snapshot.csv is now written by _tools/registry/assemble_registry.py from the per-item registry records (same format); this script is left in place and reads the generated __ReadMe.xlsx.
 # -----------------------------------------------------------------------------
 # A git-trackable CSV copy of __ReadMe.xlsx Sheet1, so a row that disappears
 # leaves a trace.

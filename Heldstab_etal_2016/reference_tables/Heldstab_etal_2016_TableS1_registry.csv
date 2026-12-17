@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heldstab, S. A., Kosonen, Z. K., Koski, S. E., Burkart, J. M., van Schaik, C. P., & Isler, K. (2016). Manipulation complexity in primates coevolved with brain size and terrestriality. Sci Rep, 6, 24528. https://doi.org/10.1038/srep24528"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Heldstab
+other author(s),etal
+year,2016
+Publication name,Heldstab_etal_2016
+DOI (or Alt),10.1038%2Fsrep24528
+Item name,Heldstab_etal_2016_TableS1
+Item encoded,10.1038%2Fsrep24528_TableS1
+DOI URL,https://doi.org/10.1038/srep24528
+Item full original title,Table S1. List of species and data used for this study — Heldstab et al. 2016 (Sci Rep 6:24528)
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://karger.com/bbe/article-pdf/86/3-4/145/2264694/000437413.pdf
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),manipulation complexity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,behavioural (manipulation complexity)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

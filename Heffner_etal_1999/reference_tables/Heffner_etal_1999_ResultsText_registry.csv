@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Koay, G., & Heffner, H. E. (1999). Sound localization in an Old-World fruit bat (Rousettus aegyptiacus): Acuity, use of binaural cues, and relationship to vision. Journal of Comparative Psychology, 113(3), 297–306. https://doi.org/10.1037/0735-7036.113.3.297"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Heffner
+other author(s),etal
+year,1999
+Publication name,Heffner_etal_1999
+DOI (or Alt),10.1037%2F0735-7036.113.3.297
+Item name,Heffner_etal_1999_ResultsText
+Item encoded,10.1037%2F0735-7036.113.3.297_ResultsText
+DOI URL,https://doi.org/10.1037/0735-7036.113.3.297
+Item full original title,"Results text. Sound-localization acuity, binaural cue use, and retinal ganglion-cell field of best vision in Rousettus aegyptiacus"
+"Source format (table, figure, text; legibility notes)",text; constructed snapshot of printed statements
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"MAA 11.6° (bats A–C: 12°, 11°, 12°; n = 3); field of best vision 27° (75% isodensity); binaural phase cue used up to 5.6 kHz; head diameter ~3 cm; retina ~11.5 mm, ~180°. Hearing range 2.25–64 kHz at 60 dB cited from Koay et al. (1998) (already in ReadMe). Comparisons in Discussion: Norway rat 12.8°, least weasel 12.0°, ferret 11.8°, Eptesicus fuscus 14° (FOV 139°). | Built 2026-10-28: 29 printed statements (15 primary Rousettus: MAA bats A-C 12/11/12°, mean 11.6°; phase cue to 5.6 kHz; calc. ambiguity 7.6 kHz; FBV 27°; retina 11.5 mm/180°; 9,704 cells/mm²; 3.15 c/deg) + 14 secondary with citations bound in references.csv. Pallid bat ±1° flagged (landing error, not MAA)."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions, references; 2026-10-28"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,pallid bat ±1° kept with exclude_flag; cow 500-Hz source recovered from Fig. 7 legend
+Flags possible,pallid bat ±1° is a different measure (flight accuracy) – exclude
+Flags active (skips),
+Topic,sensory hearing; sensory vision
+Taxon,Rousettus aegyptiacus
+Main Trait(s),minimum audible angle (deg); width of field of best vision (deg); highest frequency using binaural phase cue (kHz)
+Other Trait(s),head diameter; retina size
+"Material type (e.g. histological, MRI)",
+Method,conditioned avoidance; retinal whole mount
+Measure type,degrees; kHz
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),secondary rows: see reference_tables/Heffner_etal_1999_ResultsText_references.csv
+recommendation,Extract from text.
+Human visual check of snapshot,Pending human RA; AI compared statements with page renders on 2026-10-28
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

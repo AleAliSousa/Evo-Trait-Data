@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Reep, R. L., & O'Shea, T. J. (1990). Regional brain morphometry and lissencephaly in the Sirenia. Brain, Behavior and Evolution, 35(4), 185-194. https://doi.org/10.1159/000115866"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Reep
+other author(s),O'Shea
+year,1990
+Publication name,Reep_OShea_1990
+DOI (or Alt),10.1159%2F000115866
+Item name,Reep_OShea_1990_Table1
+Item encoded,10.1159%2F000115866_Table1
+DOI URL,https://doi.org/10.1159/000115866
+Item full original title,Table 1. Percent volume estimates of the major brain regions in 4 Florida manatees
+"Source format (table, figure, text; legibility notes)","table (scanned print, no text layer; constructed transcribed snapshot)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Four Trichechus manatus brains + printed mean. Added because Lewitus et al. 2014 cites it (ref 83).
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Sirenia (Trichechus manatus)
+Main Trait(s),brain region volume percentages; brain weight
+Other Trait(s),sections measured
+"Material type (e.g. histological, MRI)","fixed, celloidin-embedded brains sectioned coronally"
+Method,computer-based morphometry of sections
+Measure type,regional volume fractions
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

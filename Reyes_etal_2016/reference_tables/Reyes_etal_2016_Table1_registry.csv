@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Reyes, L. D., Harland, T., Reep, R. L., Sherwood, C. C., & Jacobs, B. (2016). Golgi Analysis of Neuron Morphology in the Presumptive Somatosensory Cortex and Visual Cortex of the Florida Manatee (Trichechus manatus latirostris). Brain, Behavior and Evolution, 87, 105–116. https://doi.org/10.1159/000445495"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Reyes
+other author(s),etal
+year,2016
+Publication name,Reyes_etal_2016
+DOI (or Alt),10.1159%2F000445495
+Item name,Reyes_etal_2016_Table1
+Item encoded,10.1159%2F000445495_Table1
+DOI URL,https://doi.org/10.1159/000445495
+Item full original title,Table 1. Number of Golgi-impregnated neuron types traced for each area
+"Source format (table, figure, text; legibility notes)",table (flat frozen snapshot)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Table1 p.108;10 neuron-type rows;55 tracings;1 animal. Sample metadata, not whole-cortex neuron counts. Analysis CSV is a provisional Python transformation matching the supplied R reader; not R validation. Public TSV withheld until owner registration; no official encoded filename assigned."
+Progress stage,PREPARED (provisional CSV; owner registration / public TSV / R validation pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Collection-scoped taxonomy / source-dependency review remains open; no guessed taxon mapping.
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Modified rapid Golgi stain; 120-μm sections; Neurolucida 3-D tracing; one adult female manatee; predominantly layers III/V. Selected neurons are not unbiased population counts.
+Measure type,"Counts of traced neurons, n."
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Owner review and selective paste-values; regenerate file list and verify encoded authority before clean R build/validate.
+Human visual check of snapshot,14102026_AAdS
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

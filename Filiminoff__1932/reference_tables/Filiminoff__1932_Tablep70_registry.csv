@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Filiminoff, I. N. (1932). Über die Variabilität der Großhirnrindenstruktur. Mitteilung II. Regio occipitalis beim erwachsenen Menschen. Journal für Psychologie und Neurologie, 44, 1–96. [Byline prints I. N. FILIMONOFF; folder and Van Essen & Drury (1997) spell Filiminoff]"
+sequence,
+DOI if different from article or doi Alt,JPsycholNeurol:44:1-96
+Item number,Table p70
+1st Author,Filiminoff
+other author(s),
+year,1932
+Publication name,Filiminoff__1932
+DOI (or Alt),JPsycholNeurol%3A44%3A1-96
+Item name,Filiminoff__1932_Tablep70
+Item encoded,JPsycholNeurol%3A44%3A1-96_Tablep70
+DOI URL,
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table (scan; hand-transcribed)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"13 hemispheres from 9 adult brains (Moscow); surface area (mm², Schnittserienmethode, celloidin, NOT shrinkage-corrected) of Regio occipitalis and Areas 17/18/19 with % of occipital region. Ar 1 d./s.: only Area 17 printed. Author states shrinkage coefficient 1.2 (p. 71). Case age/sex/group in reference_tables/Filiminoff_1932_Tablep70_cases.csv. Author byline spelling Filimonoff."
+Progress stage,Built; registry paste pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Text layer is unusable OCR; transcribed from page images. Printed row sums 17+18+19 = R. occ. checked; printed percentages checked.; EXCEPTION: printed percentages for case 'A kit 1 s.' (Area striata, Area 18) deviate from recomputed values by up to 0.14 pp, beyond the 0.06 pp rounding tolerance; values kept as printed (see Filiminoff_1932_errata.csv)"
+Flags possible,Item number is a locator (table unnumbered). Sex inferred from German noun gender. Area 17 printed range 2208–2877 mm² agrees with Van Essen & Drury 1997 cited 22–29 cm².
+Flags active (skips),
+Topic,primary visual cortex; occipital cortex areal extent; individual variability
+Taxon,Homo sapiens
+Main Trait(s),Area striata (Area 17) surface area per hemisphere
+Other Trait(s),"Regio occipitalis, Area 18, Area 19 surface area; % of occipital cortex"
+"Material type (e.g. histological, MRI)","histological (celloidin serial frontal sections, Nissl)"
+Method,Schnittserienmethode (serial-section reconstruction of areal boundaries; area from section maps)
+Measure type,surface area
+Team,Filimonoff (Moscow Brain Institute)
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Merge-eligible as primary human V1 area; convert x1.2 only if shrinkage-corrected values wanted (author's coefficient). Supersedes the secondary range in VanEssen_Drury_1997_ResultsTextCitedV1Ranges.
+Human visual check of snapshot,AI-assisted transcription verified cell-by-cell against 500-dpi page render; human visual check pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

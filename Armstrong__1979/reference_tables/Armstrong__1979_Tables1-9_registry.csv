@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Armstrong, E. (1979). Quantitative comparison of the hominoid thalamus. I. Specific sensory relay nuclei. Am J Phys Anthropol, 51(3), 365-382. https://doi.org/10.1002/ajpa.1330510308"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Tables 1-9
+1st Author,Armstrong
+other author(s),
+year,1979
+Publication name,Armstrong__1979
+DOI (or Alt),10.1002%2Fajpa.1330510308
+Item name,Armstrong__1979_Tables1-9
+Item encoded,10.1002%2Fajpa.1330510308_Tables1-9
+DOI URL,https://doi.org/10.1002/ajpa.1330510308
+Item full original title,"Tables 1-9. Hominoid thalamic sensory-relay nucleus volumes, neuronal densities and numbers, and neuronal-volume distributions"
+"Source format (table, figure, text; legibility notes)",tables
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Primary mixed-datatype series. Table 1 provides LGB, MGBp and VB volumes plus percent of dorsal thalamus; Tables 2-4 density; Table 5 LGB subcomponent volumes; Table 6 neuron counts; Tables 7-9 neuronal perikaryal-volume distributions. Split during build."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,mixed datatypes; specimen abbreviations require a specimen crosswalk; some literature-comparison rows are secondary
+Flags active (skips),
+Topic,thalamic sensory relay nuclei
+Taxon,Hominoids
+Main Trait(s),regional volumes; neuronal density and number; neuronal size
+Other Trait(s),LGB/LGBd; MGB parvocellular; ventrobasal complex; dorsal thalamus proportion; neuronal density; neuron number; neuronal perikaryal volume
+"Material type (e.g. histological, MRI)",
+Method,histological volumetry; neuronal density/count estimation; neuronal perikaryal morphometry
+Measure type,volume + cell density/count + neuronal perikaryal volume
+Team,Armstrong
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,"Keep specimen-level records and separate regional volume, cell density/count, and cell-size outputs."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

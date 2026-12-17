@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Andersen, K. B., Hansen, A. K., Knudsen, K., Schacht, A. C., Damholdt, M. F., Brooks, D. J., & Borghammer, P. (2022). Healthy brain aging assessed with [18F]FDG and [11C]UCB-J PET. Nuclear Medicine and Biology, 112-113, 52-58. https://doi.org/10.1016/j.nucmedbio.2022.06.007"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Andersen
+other author(s),etal
+year,2022
+Publication name,Andersen_etal_2022
+DOI (or Alt),10.1016%2Fj.nucmedbio.2022.06.007
+Item name,Andersen_etal_2022_TableS1
+Item encoded,10.1016%2Fj.nucmedbio.2022.06.007_TableS1
+DOI URL,https://doi.org/10.1016/j.nucmedbio.2022.06.007
+Item full original title,Table S1. Relative [18F]FDG uptake vs. [11C]UCB-J uptake differences (%)
+"Source format (table, figure, text; legibility notes)","table (journal-supplied supplement; born-digital Word docx, three Word tables under one caption); read by script from word/document.xml"
+"Source filetype (pdf, xlsx, csv…)",docx
+N.B.,"Both groups healthy (HC old n = 15, HC young n = 11; main-text Table 1). Frozen source = copy-rename of 1-s2.0-S0969805122020662-mmc1.docx (OneDrive sync added an empty docProps/custom.xml property; word/document.xml byte-identical). Built 2026-11-11 (AI assistant Claude). Table checks 26/26 pass; erratum Andersen_etal_2022-E001 (HC young CBL relative difference, publication_ambiguity, proposed)."
+Progress stage,"Built 2026-11-11 (snapshot, build R, CSV, definitions, README, errata); public TSV pending registration"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11 (copy-rename of download)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",docx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Same healthy subjects scanned with [18F]FDG and [11C]UCB-J; values GM-normalised (relative), not rCMRglc"
+Flags possible,Errata E001 (CBL young); SN/Amg labels undefined in paper; PVC status of GM-normalised VOI values not stated in the supplement
+Flags active (skips),
+Topic,regional glucose uptake vs synaptic density in healthy aging
+Taxon,Humans
+Main Trait(s),"the synaptic marker Synaptic Vesicle glycoprotein 2A (SV2A); regional [18F]FDG uptake (glucose metabolism, relative)"
+Other Trait(s),relative difference FDG over UCB-J (%); young vs old P
+"Material type (e.g. histological, MRI)",in vivo PET ([11C]UCB-J HRRT; [18F]FDG PET/CT)
+Method,[11C]UCB-J 60-90 min static SUVR and [18F]FDG 30-50 min SUVR; Hammers composite VOIs; whole-brain GM normalisation
+Measure type,"metabolic (regional cerebral glucose, PET, relative) and synaptic density (SV2A, relative)"
+Team,Aarhus University Hospital (Borghammer)
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use as the paired FDG-vs-SV2A regional pattern in healthy humans (relative values only); keep age groups separate or pool with n
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

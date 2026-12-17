@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Grabowski, M., Kopperud, B. T., Tsuboi, M., & Hansen, T. F. (2023). Both diet and sociality affect primate brain-size evolution. Systematic Biology, 72(2), 404–418. https://doi.org/10.1093/sysbio/syac075"
+sequence,
+DOI if different from article or doi Alt,10.5061/dryad.2547d7wpg
+Item number,Data File S1 Sociality
+1st Author,Grabowski
+other author(s),etal
+year,2023
+Publication name,Grabowski_etal_2023
+DOI (or Alt),10.5061%2Fdryad.2547d7wpg
+Item name,Grabowski_etal_2023_DataFileS1Sociality
+Item encoded,10.5061%2Fdryad.2547d7wpg_DataFileS1Sociality
+DOI URL,https://doi.org/10.5061/dryad.2547d7wpg
+Item full original title,"Social System Data - species in green are from DeCasien et al. (2017), species in light brown are new additions. Columns in green and also denoted with asterisk contain data used in main analysis."
+"Source format (table, figure, text; legibility notes)","table (sheet 'Sociality Data' of the Dryad Data File S1 workbook; born-digital, fully legible; codes padded with spaces; recode columns M and O are formulas read as cached values; colour legend row)"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"177 rows = species: social system per six sources, DeCasien et al. (2017) social system and its two recodes (Drclass*, DGT*), mating system per five sources and the DeCasien-style mating system*, notes; additions to DeCasien et al. 2017 marked Y."
+Progress stage,"Built 2026-11-10 (AI assistant): R, analysis CSV, public TSV, definitions, references, README. Outputs written by a Python mirror of the R script; R NOT RUN. 177 rows x 30 columns; 177 printed names (0 unresolved), 176 accepted species; table checks 354 pass, 1 mismatch, 0 not evaluable; references 30 works; species key: new General rows for Grabowski_etal_2023 in out/_keys_General_new_rows_Grabowski_etal_2023.csv (364 rows, 8 unresolved) - append before running the script."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Grabowski_SB_Data_File_S1.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://doi.org/10.5061/dryad.2547d7wpg
+Flags pre-addressed,Legend row dropped; column Z 'Social.Grouping' (all n/a) not written; padded codes trimmed; three 'Notes' headers named after their block; formula cells read as cached values.
+Flags possible,Table checks: both recodes reproduce on every row; 35 species marked as additions vs '32 additional species' in the Methods.
+Flags active (skips),
+Topic,Brain size evolution; sociality
+Taxon,Primates (177 species rows)
+Main Trait(s),social system; mating system; group type
+Other Trait(s),source-specific social and mating system codes
+"Material type (e.g. histological, MRI)",Literature compilation (Dryad data file)
+Method,Codes compiled from published compilations; classification following DeCasien et al. (2017) and DeCasien & Higham (2019).
+Measure type,categorical
+Team,Grabowski/Hansen
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Social system following DeCasien et al. (2017), supplemented from Plavcan (1999), Thorén et al. (2006) and Shultz et al. (2011); sources named in the column headers; reference_tables/Grabowski_etal_2023_DataFileS1Sociality_references.csv"
+recommendation,Secondary. Compare with Püschel_etal_2026 S1 Data social_system (it cites this dataset).
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Charvet, C. J., Hof, P. R., Raghanti, M. A., Van Der Kouwe, A. J., Sherwood, C. C., & Takahashi, E. (2017). Combining diffusion magnetic resonance tractography with stereology highlights increased cross-cortical integration in primates. Journal of Comparative Neurology, 525(5), 1075–1093. https://doi.org/10.1002/cne.24115"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Charvet
+other author(s),etal
+year,2017
+Publication name,Charvet_etal_2017
+DOI (or Alt),10.1002%2Fcne.24115
+Item name,Charvet_etal_2017_Table1
+Item encoded,10.1002%2Fcne.24115_Table1
+DOI URL,https://doi.org/10.1002/cne.24115
+Item full original title,Upper- and Lower-Layer Neuron Number Values in Millions Across 25 Mammalian Species
+"Source format (table, figure, text; legibility notes)",table; exact local PDF; PDF text extraction checked against rendered table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,25 species; upper layers II–IV and lower layers V–VI; numbers printed in millions. Per-row prior-study provenance not printed.
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Table 1 includes earlier Charvet 2015/2016 values and taxon substitutions; reconcile source/specimen overlap before merging.
+Flags active (skips),
+Topic,Cortical neuron counts
+Taxon,25 mammals across five orders
+Main Trait(s),Upper- and lower-layer isocortical neuron counts
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Histological brain sections
+Method,Optical fractionator stereology
+Measure type,Unilateral neuron counts; x10^6 source converted to absolute
+Team,Charvet et al.
+Collection,General
+Data role (primary/secondary/both),both; mixed primary and prior published
+Source (if secondary),
+recommendation,Use after row-level primary provenance and specimen overlap review.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,25 species; upper/lower isocortex
+Series role,mixed new and previously published
+"role other than data (metadata, internal check, cross-check)",

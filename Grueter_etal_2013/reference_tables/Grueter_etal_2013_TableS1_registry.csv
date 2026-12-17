@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Grueter, C. C., Bissonnette, A., Isler, K., & van Schaik, C. P. (2013). Grooming and group cohesion in primates: implications for the evolution of language. Evolution and Human Behavior, 34(1), 61-68. https://doi.org/10.1016/j.evolhumbehav.2012.09.004"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableS1
+1st Author,Grueter
+other author(s),etal
+year,2013
+Publication name,Grueter_etal_2013
+DOI (or Alt),10.1016%2Fj.evolhumbehav.2012.09.004
+Item name,Grueter_etal_2013_TableS1
+Item encoded,10.1016%2Fj.evolhumbehav.2012.09.004_TableS1
+DOI URL,https://doi.org/10.1016/j.evolhumbehav.2012.09.004
+Item full original title,
+"Source format (table, figure, text; legibility notes)",Publisher table
+"Source filetype (pdf, xlsx, csv…)",docx
+N.B.,Built 2026-10-21. Live registry insertion pending. Secondary compilation kept separate from primary pooled measurements.
+Progress stage,Built; wired; registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",docx
+Source URL (if not DOI URL),
+Flags pre-addressed,Original file copied byte-for-byte; printed names and missing values retained.
+Flags possible,Historic taxonomy and reused observations; see item README.
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),"Grooming, group and community size"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published supplementary table
+Method,Scripted extraction from frozen digital source
+Measure type,Mixed traits
+Team,Grueter_etal_2013
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),See item-scoped reference lookup and Methods
+recommendation,Source-specific compilation view; avoid counting duplicate primaries
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

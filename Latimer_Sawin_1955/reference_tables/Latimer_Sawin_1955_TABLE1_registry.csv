@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Latimer, H. B., & Sawin, P. B. (1955). The weight of the brain, of its parts and the weight and length of the spinal cord in the rabbit (race x). Journal of Comparative Neurology, 103(3), 513-539. https://doi.org/10.1002/cne.901030307"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Latimer
+other author(s),Sawin
+year,1955
+Publication name,Latimer_Sawin_1955
+DOI (or Alt),10.1002%2Fcne.901030307
+Item name,Latimer_Sawin_1955_TABLE1
+Item encoded,10.1002%2Fcne.901030307_TABLE1
+DOI URL,https://doi.org/10.1002/cne.901030307
+Item full original title,TABLE 1 Weight and length of the body for the entire group of 50 males and 50 females in panel A.
+"Source format (table, figure, text; legibility notes)","Printed table in a 1955 scanned journal (Acrobat Paper Capture OCR over 300-ppi bitonal page images). The OCR text layer is unreliable (it reads 2.47 for 4.47, 'XALES', 'Cody weight') and was not used. Hand-transcribed by an AI assistant on 2026-11-06 from the page-5 image at 1x/2x/4x zoom into a verbatim printed-layout block in Latimer_Sawin_1955_extract_snapshot.R, which freezes it and refuses to overwrite a differing copy."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"R NOT RUN — outputs written by a Python mirror; Alexandra to run the R. REGISTRY FIX NEEDED (owner): column A of this row ends 'https://doi.org/https://doi.org/10.1002/cne.901030307 ' (duplicated prefix + trailing space), so Item encoded resolves to 'https%3A%2F%2Fdoi.org%2F10.1002%2Fcne.901030307 _TABLE1'. Paste column A from this file (it ends 'https://doi.org/10.1002/cne.901030307', nothing after): Item encoded becomes 10.1002%2Fcne.901030307_TABLE1, the name the public TSV was uploaded under. Until then the R script stops before writing the TSV (whitespace/'https' guard). Column M of this row is truncated after 'in panel A.'; the printed caption continues 'Panels B and C show similar data for the normal and dwarf males and females'. Three panels: A all 50 males vs 50 females; B 35 normal vs 15 dwarf males; C 30 normal vs 20 dwarf females (dwarf = heterozygous for the dwarf gene). Rows are group summaries (mean, SD, CV) and t values, not individuals or species means. Units not printed: g and mm (Methods p. 516)."
+Progress stage,"Built 2026-11-06 (AI assistant): extract script, frozen snapshot (.xlsx, 21 x 8), build R, analysis CSV (63 rows x 20 cols), public TSV 10.1002%2Fcne.901030307_TABLE1.tsv, definitions, proposed species-key row, errata (E001), README. R NOT RUN — outputs written by a Python mirror; Alexandra to run the R. Run after fixing column A. Awaiting: column A fix; R run (extract, TABLE1, TABLE2); human visual check; adoption of the proposed species-key row; render_errata()."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-06
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"OCR text layer not used; all 63 numeric cells read from the 300-ppi page image and cross-read against the text layer (1 OCR error: Panel B dwarf nose-anus length Coef. var. reads 2.47, the page prints 4.47). Table checks in the build (Python mirror): Coef. var. 18/18 pass; t 8 pass, 1 mismatch; Panel A n 2/2 pass; Panel A vs pooled Panels B/C Averages 4 pass, 2 mismatch. Printed values kept everywhere."
+Flags possible,"Panel A female nose–anus length 478.3 is not the n-weighted mean of Panel C (475.80 mm): errata Latimer_Sawin_1955-E001 (proposed, publication_ambiguity). Panel C female length t printed 10.20 vs 10.08 recomputed (9.87 with divisor-n SDs). Panel A male gross body weight 1870.0 vs 1869.79 pooled from Panel B (+0.21 g, marginal). All flagged in the CSV note column."
+Flags active (skips),none
+Topic,"body size; body weight (gross, net) and nose–anus length; sex and dwarf-gene differences"
+Taxon,"Oryctolagus cuniculus (domestic rabbit, inbred race X; 50 males, 50 females; 15 M and 20 F carry the dwarf gene)"
+Main Trait(s),body weight (gross = live; net = minus gut contents and dissectable fat); body length nose–anus
+Other Trait(s),Coef. var.; t values for male vs female and normal vs dwarf
+"Material type (e.g. histological, MRI)",whole animals weighed and measured at dissection (chloroform; fresh)
+Method,"Gross body weight before anaesthesia; net body weight after removing gut contents and all dissectable fat; nose–anus length; group mean, SD, CV and t (formula not stated: 'the usual statistical constants')."
+Measure type,"Mass.g; Length.mm; CV %; t (group summary statistics, long format)"
+Team,Latimer / Sawin (University of Kansas; Roscoe B. Jackson Memorial Laboratory)
+Collection,"not applicable (experimental study; race X rabbits from the Roscoe B. Jackson Memorial Laboratory, Bar Harbor)"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Source of record for race X rabbit body size (both sexes; normal vs dwarf). Prefer it to the MacLarnon 1996 / Mink 1981 copies. Choose or pool groups explicitly (Panel A = whole sample; 35% carry the dwarf gene). Next: build TABLES 4, 5 and 7 (normal vs dwarf brain and spinal cord), the actual source of the MacLarnon and Mink rabbit rows."
+Human visual check of snapshot,"Pending human RA. AI assistant transcribed and checked against the page images on 06112026 (300-ppi page image re-read at 2x and 4x zoom; all 63 numeric cells cross-read against the OCR text layer, 1 OCR error corrected from the image; 35 in-table checks run by the Python mirror of the build R, R not run)."
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

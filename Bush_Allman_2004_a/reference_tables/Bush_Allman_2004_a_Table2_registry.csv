@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bush, E. C., & Allman, J. M. (2004). The scaling of frontal cortex in primates and carnivores. Proc Natl Acad Sci U S A, 101(11), 3962-3966. https://doi.org/10.1073/pnas.0305760101"
+sequence,a
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Bush
+other author(s),Allman
+year,2004
+Publication name,Bush_Allman_2004_a
+DOI (or Alt),10.1073%2Fpnas.0305760101
+Item name,Bush_Allman_2004_a_Table2
+Item encoded,10.1073%2Fpnas.0305760101_Table2
+DOI URL,https://doi.org/10.1073/pnas.0305760101
+Item full original title,Table 1. White matter and gray matter volumes (cm3) for neocortex and cerebellum for 45 mammals
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals (incl. primates)
+Main Trait(s),neocortex & cerebellum grey/white volumes
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,
+Team,Allman
+Collection,AFIP
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

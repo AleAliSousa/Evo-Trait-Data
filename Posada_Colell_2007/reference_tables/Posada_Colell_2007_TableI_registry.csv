@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Posada, S., & Colell, M. (2007). Another gorilla (Gorilla gorilla gorilla) recognizes himself in a mirror. American Journal of Primatology, 69(5), 576–583. https://doi.org/10.1002/ajp.20355"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableI
+1st Author,Posada
+other author(s),Colell
+year,2007
+Publication name,Posada_Colell_2007
+DOI (or Alt),10.1002%2Fajp.20355
+Item name,Posada_Colell_2007_TableI
+Item encoded,10.1002%2Fajp.20355_TableI
+DOI URL,https://doi.org/10.1002/ajp.20355
+Item full original title,TableI
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"One male Xebo; differing session durations. Printed Agonistic percentage 2 and Uncovered total 3751 do not match displayed counts; preserve and flag, not correct. Total row repeats components."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),Covered_count; Covered_percent; Uncovered_count; Uncovered_percent; Marked_count; Marked_percent
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Mirror habituation followed by mark-test observation
+Measure type,"Behavioural observation (retain endpoint, individual and condition)"
+Team,Posada_Colell_2007
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

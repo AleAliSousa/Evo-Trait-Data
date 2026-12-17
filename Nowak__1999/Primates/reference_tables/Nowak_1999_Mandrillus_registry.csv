@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Mandrillus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Mandrillus
+Item encoded,10.56021%2F9780801857898_Mandrillus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Mandrillus (drill and mandrill): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 591-592)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as eight section blocks following the account's own paragraph structure and printed positions: heading -- the order/family line, the genus heading, the common name, the two-species list and the systematics paragraph; description -- the measurements paragraph; pelage; ecology -- the beard, habitat, diet, movement, home-range and social paragraph ending mid-word at the foot of p. 591; its p. 592 continuation; reproduction; status; and the photo caption block at the end of the account text as reported, at the foot of p. 592) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 591-592. 16 statements: 11 species-level, 5 genus-level. Genus-level: head-body about 610-764 mm, tail about 52-76 mm, and the sex-specific weights (usually about 25 kg in males, 11.5 kg in females) under the pooled AdultBodyMass_kg with the sex in the qualifier -- the vocabulary's sex-specific mass forms are gram forms and the account prints kilograms (the Alouatta precedent) -- all Napier and Napier 1985; and the record longevity of 46 years (Hill 1970) at genus scope, Hill's sentence naming Mandrillus, not a species. Species-level: sphinx 8 (weight up to 54 kg, one-sided; shoulder height about 508 mm under ShoulderHeight_mm, the established Bos/Bubalus/Cervus variable; home ranges estimated at 40 and 50 sq km as ONE HomeRange_km2 row spanning the printed value set, Jouventin 1975a, the Saguinus value-set precedent; gestation 168-76 days as printed, carried as 168-176, Carman 1979, the compressed-form precedent of Galagoides/Saguinus; an average gestation of 176 days as its own average-flagged point row, Feistner 1992 -- a distinct study's figure, not the average of the Carman range; interbirth interval 13-14 months for multiparous females and female sexual maturity about 3.5 years under the pooled SexualMaturityAge_yr with the sex in the qualifier, no sex-specific year form existing, Feistner 1992, the Colobus precedent; median estrous cycle 33.5 days, Hadidian and Bernstein 1979); leucophaeus 3 (troops 14-170, Gartlan 1970, with his temporary-aggregation caveat in the qualifier; median estrous cycle 35 days, Hadidian and Bernstein 1979; gestation 7.5 months under GestationLen_mo, Hill 1970, the Cercopithecus precedent). One sentence splits across the page turn mid-word ('During the dry sea-' / 'son'). NOT extracted: the daily movement figures (about 8 km; 2.5-4.5 km); the basic social unit's composition (1 male, 5-10 females, about 10 juveniles); the dry-season troops of 200 or more (harems associating -- an aggregation); Hoshino's 13.9 individuals per adult male (a ratio); the 5.3 ha. study enclosure (in the average-gestation row's qualifier only); the facial groove counts; the birth seasons; and the census estimate of fewer than 10,000 leucophaeus. Species key: both species as_printed, with the Papio-subgenus treatments (Dandelot in Meester and Setzer 1977; Wolfheim 1983) against the distinct-genus treatments and the Disotell 1994 note as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Mandrillus_pp591-592.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

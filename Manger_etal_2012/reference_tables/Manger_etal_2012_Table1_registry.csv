@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Manger, P.R., Prowse, M., Haagensen, M., & Hemingway, J. (2012). Quantitative analysis of neocortical gyrencephaly in African elephants (Loxodonta africana) and six species of cetaceans: comparison with other mammals. J Comp Neurol 520(11):2430-2439. https://doi.org/10.1002/cne.23046"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Manger
+other author(s),etal
+year,2012
+Publication name,Manger_etal_2012
+DOI (or Alt),10.1002%2Fcne.23046
+Item name,Manger_etal_2012_Table1
+Item encoded,10.1002%2Fcne.23046_Table1
+DOI URL,https://doi.org/10.1002/cne.23046
+Item full original title,"List of the Species, Brain Mass, and Gyrification Indices Analyzed in the Current Study"
+"Source format (table, figure, text; legibility notes)",printed table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,30 animal rows (3 elephant individuals); primate row is a range summary (not built). GI for artiodactyls/5 carnivores copied from Pillay & Manger 2007. Cited by Lewitus 2014 ref 73.
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,"Mammals (elephant, cetaceans, artiodactyls, carnivores)"
+Main Trait(s),Gyrification index
+Other Trait(s),Brain mass
+"Material type (e.g. histological, MRI)",Brain (MRI / sections)
+Method,Contour ratio on MRI sections (Zilles et al. 1989)
+Measure type,Individual (elephant) / species
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),"Pillay & Manger 2007 (artiodactyls, 5 carnivores); Zilles et al. 1989 (primates)"
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

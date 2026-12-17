@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Preuss, T. M., Qi, H., & Kaas, J. H. (1999). Distinctive compartmental organization of human primary visual cortex. Proceedings of the National Academy of Sciences of the United States of America, 96(20), 11601-11606. https://doi.org/10.1073/pnas.96.20.11601"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Fig 1
+1st Author,Preuss
+other author(s),etal
+year,1999
+Publication name,Preuss_etal_1999
+DOI (or Alt),10.1073%2Fpnas.96.20.11601
+Item name,Preuss_etal_1999_Fig1
+Item encoded,10.1073%2Fpnas.96.20.11601_Fig1
+DOI URL,https://doi.org/10.1073/pnas.96.20.11601
+Item full original title,"FIG. 1. The honeycomb model of layer 4A organization, as derived from studies of macaques and other monkeys."
+"Source format (table, figure, text; legibility notes)","figure legend(s) + citing Results text; constructed snapshot; born-digital, clean text layer (a few symbol glyphs garbled: µ, α, β)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Registry row added by the owner; filled 5 Nov 2026 (Copilot). 6 analysis rows from 6 snapshot rows (one row = taxon x trait at one locus). Citation now APA 7 with DOI (was a PubMed link). Differences from Evo_M1_Trait_Data_Preuss_etal_1999.xlsx: see the item README.
+Progress stage,"Built 2026-11-05 (AI assistant): constructed snapshot, R, analysis CSV, public TSV, definitions, README. Outputs written by a Python mirror of the R script; R NOT RUN - rerun Preuss_etal_1999_Fig1.R to confirm. App 2026-11-05: source-table browser only (its states reach the app through the Main Text / Fig. 2 / Fig. 11 labels)."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Group statements expanded to the taxa examined (Methods); own material keyed by the Methods binomials ('Macaca' pooled -> Macaca sp.); quoted wording checked against the PDF text layer (all found).
+Flags possible,"Literature model, not observations; group taxon has no accepted species."
+Flags active (skips),
+Topic,visual cortex (V1) layer 4A compartmental organization; human and hominoid specializations
+Taxon,groups: macaques and other monkeys
+Main Trait(s),Honeycomb architecture model description in macaques
+Other Trait(s),"L4A_CO_dense_band, L4A_direct_LGN_input, L4A_honeycomb, L4A_pyramidal_clusters, L4B_MAP2_NPNF_dense, L4B_indirect_M_input"
+"Material type (e.g. histological, MRI)",model figure (literature)
+Method,cytochrome oxidase histochemistry; NPNF (SMI-32) and MAP 2 (HM-2) immunohistochemistry; Nissl counterstain
+Measure type,categorical (qualitative state)
+Team,Preuss/Kaas
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Literature model of macaque and other monkey layer 4A (refs 14-18 of the paper)
+recommendation,Model only: do not merge as species data.
+Human visual check of snapshot,Pending human RA; AI-constructed snapshot from the PDF (text layer and page images) on 2026-11-05; quoted wording found in the text layer
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

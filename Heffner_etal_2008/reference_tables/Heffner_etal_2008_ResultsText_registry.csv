@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Koay, G., & Heffner, H. E. (2008). Sound localization acuity and its relation to vision in large and small fruit-eating bats: II. Non-echolocating species, Eidolon helvum and Cynopterus brachyotis. Hearing Research, 241(1–2), 80–86. https://doi.org/10.1016/j.heares.2008.05.001"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Heffner
+other author(s),etal
+year,2008
+Publication name,Heffner_etal_2008
+DOI (or Alt),10.1016%2Fj.heares.2008.05.001
+Item name,Heffner_etal_2008_ResultsText
+Item encoded,10.1016%2Fj.heares.2008.05.001_ResultsText
+DOI URL,https://doi.org/10.1016/j.heares.2008.05.001
+Item full original title,Results text. Sound localization and retinal ganglion-cell topography in Eidolon helvum and Cynopterus brachyotis
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"MAA 11.7° E. helvum, 10.5° C. brachyotis (n = 2 each); E. helvum field of best vision 45.5° (75% isodensity), binocular field ~60°, retina 14.25 mm, ~190°. No retina for C. brachyotis."
+Progress stage,built; human visual check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing; sensory vision
+Taxon,Eidolon helvum; Cynopterus brachyotis
+Main Trait(s),minimum audible angle (deg); width of field of best vision (deg)
+Other Trait(s),binocular field; retina size
+"Material type (e.g. histological, MRI)",behavioural testing; retinal whole mount
+Method,conditioned avoidance; retinal whole mount
+Measure type,degrees
+Team,Heffner
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Extract from text.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

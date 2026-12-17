@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Latimer, H. B. (1938). The weights of the brain and of its parts, of the spinal cord and of the eyeballs in the adult cat. Journal of Comparative Neurology, 68(3), 395–404. https://doi.org/10.1002/cne.900680307"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Latimer
+other author(s),
+year,1938
+Publication name,Latimer__1938
+DOI (or Alt),10.1002%2Fcne.900680307
+Item name,Latimer__1938_Table1
+Item encoded,10.1002%2Fcne.900680307_Table1
+DOI URL,https://doi.org/10.1002/cne.900680307
+Item full original title,"Table 1. Weights of the brain and of its parts, the spinal cord and the eyeballs in the adult cat (A: average weights in gm.; B: percentages of body weight; C: percentages of brain weight; fifty-two males and fifty-two females)"
+"Source format (table, figure, text; legibility notes)","table; publisher PDF (Wiley), printed p. 397 (landscape page); transcribed from the rendered page image (300 dpi, page rotated upright)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate F04. 42 analysis rows: 28 primary measurement rows (14 printed rows x 2 sexes: parts A weights in gm., B percentages of body weight, C percentages of brain weight; brain, spinal cord, eyeballs and the four brain divisions) plus 14 derived-statistic rows (one per printed row) carrying the printed DIFFERENCE / P.E. DIFF. value. The 28 measurement rows are all primary values: 104 adult cats (52 males, 52 females; the body-weight material of Latimer 1936) dissected and weighed FRESH for this study. Printed definitions: &apos;Medulla&apos; includes the pons; &apos;Eyeballs&apos; is both eyeballs weighed together. The printed +/- values are probable errors (unnamed beside the values; Dunn 1929 formulae; the last column is the difference / P.E. of the difference) - carried as printed, never relabelled SD or SE. The printed DIFFERENCE / P.E. DIFF. column was originally kept in the snapshot only and verified in-reader; per the owner's decision of 2026-12-09 it is now carried into the analysis rows, flagged data_role = 'derived statistic' (Latimer's own computation from this table's male and female averages and their probable errors, not a measurement). DOI: the paper is NOT DOI-less - Wiley&apos;s retrospective DOI 10.1002/cne.900680307 is printed in the PDF&apos;s own download stamp and listed in the candidates sheet, so column C carries the paper&apos;s own bare DOI and no borrowed-DOI (Schlenska) convention was needed. Latimer (1956) Table 2 re-reports the male part A means in mg (brain stem 2980, prosencephalon 20610, cerebellum 3960): those values resolve to this primary. Tables 2 (correlations) and 3 (relative proportions incl. fetal data) NOT built."
+Progress stage,"Built 2026-12-09 (Buddy): manual snapshot from page images, R reader run on the VM, in-reader table checks pass with two documented warnings on printed anomalies (part C male Medulla CV cell; part A female Eyeballs CV +/-). Registered 2026-12-09 (PR #186); public TSV released. Amended 2026-12-09 (owner decision): the 14 DIFFERENCE / P.E. DIFF. values added as analysis rows flagged 'derived statistic' (42 analysis rows); public TSV re-released."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Printed anomaly kept as printed: part C males Medulla coefficient of variation reads 6.74 +/- 0.04, digit for digit the females' Medulla average cell; the text (p. 398) gives the part C male average CV as 6.72% and the male Medulla average +/- of 0.06 implies a CV of about 9.8 - a value of 9.84 satisfies both checks exactly. Suspected compositor's duplication; the reader warns on it."
+Flags possible,"Part A females Eyeballs CV +/- printed 0.79 against a probable-error recomputation of 0.63 (all other CV +/- values agree within 0.10): a second, weaker suspected misprint, kept as printed. Part C percentages are means of individual percentages and sum to 99.82 (males) / 100.01 (females) in both Table 1 and Table 3 - not an error. Part A male division means sum to 27.55 against the printed brain mean 27.56 (rounding)."
+Flags active (skips),
+Topic,brain-part weights; spinal cord; eyeballs
+Taxon,Felis catus
+Main Trait(s),"whole-brain weight; prosencephalon, mesencephalon, cerebellum and medulla (incl. pons) weights; spinal-cord weight; eyeball weight (both eyeballs together); the same as percentages of body weight and of brain weight"
+Other Trait(s),
+"Material type (e.g. histological, MRI)","fresh tissue (dissected and weighed fresh, not formalin-preserved)"
+Method,dissection of the fresh nervous system (pons left with the medulla; both eyeballs weighed together) and weighing in weighing bottles on a chemical balance sensitive to 0.1 mg; group statistics by the formulae of Dunn (1929)
+Measure type,"group mean (average) with printed +/- probable error, and coefficient of variation (%) with its printed +/- probable error"
+Team,Latimer
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"None outstanding: registered, public TSV released. Use as the primary source of record for these values; the Latimer (1956) Table 2 male part A means resolve to this item."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

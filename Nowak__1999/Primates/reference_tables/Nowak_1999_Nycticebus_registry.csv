@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Nycticebus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Nycticebus
+Item encoded,10.56021%2F9780801857898_Nycticebus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,"Nycticebus (slow lorises, or cu lan): genus account"
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 497-498)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as nine section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, the common name, and the two-species list (N. pygmaeus, east of the Mekong River; N. coucang, eastern Bangladesh to the Sulu Archipelago); taxonomy -- the Mindanao-records paragraph (Groves 1971b; Fooden 1991a; Timm and Birney 1992) and the paragraph recording that Petter and Petter-Rousseaux (1979) considered pygmaeus a subspecies of coucang while the account treats the two as specifically distinct; description -- the measurements and colour paragraph (coucang head-body and weight, pygmaeus head-body, the vestigial tail, the fur), breaking off mid-word at the page turn ('varying'); plate_497 -- the p. 497 photo caption (Lim Boo Liat; inset Walker); plate_498 -- the p. 498 photo caption (the two-day-old baby, Walker); description_498 -- the continuation ('ing from almost white ...') and the hand and foot paragraph; ecology -- the habitat and behaviour paragraph, opening with the account's framing sentence that the remainder 'is taken from Lekagul and McNeely (1977) and applies to N. coucang'; reproduction -- the first part of the long closing paragraph (social structure, the North Carolina colony of Izard, Weisenseel, and Ange 1988, the German captive group of Zimmermann 1989 with the estrous cycle, estrus and gestation, the litter size, the birth weight, the weaning, both maturity ages and the fathers' hostility at 12-14 months); status -- the rest of that paragraph: the Jones longevity record, the MacKinnon habitat and population estimates, the southeastern China decline and the closing status sentences) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 497-498. 12 statements, ALL species-level and none genus-level: 11 under Nycticebus coucang and 1 under Nycticebus pygmaeus. The scope follows the account's own framing sentence: after the measurement paragraph Nowak states the remainder 'is taken from Lekagul and McNeely (1977) and applies to N. coucang', so the whole reproductive block and the longevity record stand under coucang even where their sentences name no species (the basis is stated on the litter and longevity rows). Coucang: head-body 265-380 mm and weight 375-2,000 grams carried as 0.375-2 kg (Roonwal and Mohnot 1977). Pygmaeus: head-body about 180-210 mm, uncited -- its only figure. NO tail row: 'The tail is vestigial in this genus' prints no number, and a vestige is not the plain absence the Loris build carries as zero (the Arctocebus precedent). Zimmermann 1989 (captive group in Germany): estrous cycle 29-45 days; estrus 1-5 days; gestation printed '185-97 days' EXPANDED to 185-197 (the Galagoides compressed-form precedent, named in the README; the printed form stands in value_as_printed). Litter size 1: 'Litter size was always one in these two colonies, but occasional twins have been reported elsewhere' -- the sentence carries no citation, so nowak_source is empty, and the two colonies (North Carolina, Izard, Weisenseel, and Ange 1988; Germany, Zimmermann 1989) and the reported twins stand in the qualifier. Birth weight: the young weigh '30{endash}60 grams' AS PRINTED -- the book prints the literal characters {endash} where the en dash belongs, a typesetting error in the original; the snapshot keeps the printed form untouched, it stands verbatim in value_as_printed, and the row is carried as NeonateBodyMass_kg 0.030-0.060 with the error documented in the qualifier, definitions and README (a table check enforces the documentation). Weaning after 5-7 months under WeaningAge_mo, uncited. Maturity under the sex-specific month forms: females 18-24 months; males 17 months, printed as males 'may be physiologically capable of reproduction at 17 months' (the phrasing in the qualifier); no pooled row. Longevity: ONE one-sided MaxLongevity_yr row, low 26, high NA (Jones pers. comm. 1995) -- one individual 'was still living in December 1994 at an estimated age of more than 26 years', an estimated age and an incomplete lifespan; the same sentence's 'more than 20 years' for a number of individuals stands in the qualifier. NOT extracted: the fathers' hostility at 12-14 months (a dispersal behaviour, not a maturity age); the 'less than 100 km' island distances; MacKinnon 1986's habitat areas (610,570 and 227,883 sq km) and population estimate (1,139,415); the 'few hundred' animals in southeastern China; and the activity, birth and parturition season spans. One page-turn break: the colour paragraph mid-word at pp. 497-498 ('varying' / 'ing from almost white ...'), both photo captions standing between the fragments at their printed positions; the closing paragraph is split at a sentence boundary into the reproduction and status blocks. Species key: the two species as_printed, with their distributions, the subspecies question, and the status classifications as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Nycticebus_pp497-498.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

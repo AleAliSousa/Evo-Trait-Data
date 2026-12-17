@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Michenfelder, J. D., & Theye, R. A. (1968). Hypothermia: effect on canine brain and whole-body metabolism. Anesthesiology, 29, 1107–1112. https://doi.org/10.1097/00000542-196811000-00005"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1CMRO2
+1st Author,Michenfelder
+other author(s),Theye
+year,1968
+Publication name,Michenfelder_Theye_1968
+DOI (or Alt),10.1097%2F00000542-196811000-00005
+Item name,Michenfelder_Theye_1968_Table1CMRO2
+Item encoded,10.1097%2F00000542-196811000-00005_Table1CMRO2
+DOI URL,https://doi.org/10.1097/00000542-196811000-00005
+Item full original title,Cerebral metabolic rate for oxygen at 37 °C
+"Source format (table, figure, text; legibility notes)","Published table, manually transcribed source cells"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"All ten dog values plus the reported mean, SD and SE from the brain CMRO₂ column. Q₁₀ and whole-body columns are outside this item. Table 3 on p. 1110 gives observed normothermia, a different summary from the same animals."
+Progress stage,Built; source-page transcription checked by assistant
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Cerebral oxygen consumption
+Taxon,dogs
+Main Trait(s),Cerebral oxygen consumption
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Direct sagittal-sinus blood flow and oxygen differences, extrapolated to 37 °C within dog"
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

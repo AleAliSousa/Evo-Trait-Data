@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Koay, G., & Heffner, H. E. (2006). Hearing in large (Eidolon helvum) and small (Cynopterus brachyotis) non-echolocating fruit bats. Hearing Research, 221, 17-25. https://doi.org/10.1016/j.heares.2006.06.008"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Heffner
+other author(s),etal
+year,2006
+Publication name,Heffner_etal_2006
+DOI (or Alt),10.1016%2Fj.heares.2006.06.008
+Item name,Heffner_etal_2006_ResultsText
+Item encoded,10.1016%2Fj.heares.2006.06.008_ResultsText
+DOI URL,https://doi.org/10.1016/j.heares.2006.06.008
+Item full original title,"60-dB-SPL audiogram summary (best freq/threshold, hearing-range limits) for Eidolon helvum and Cynopterus brachyotis"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Transcribed from Results text (no printed summary table; Figs. 2-4 are curves only), cross-checked against extracted text layer. E. helvum's printed 4.82-octave span does not exactly recompute from its printed rounded 1.38-41 kHz boundary values (recomputes to ~4.89); kept as printed, not corrected -- see README."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

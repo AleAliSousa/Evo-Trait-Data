@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, H. E., & Heffner, R. S. (2016). The evolution of mammalian sound localization. Acoustics Today, 12(1), 20-27. https://acousticstoday.org/wp-content/uploads/2016/01/The-Evolution-of-Mammalian-Sound-Localization.pdf"
+sequence,
+DOI if different from article or doi Alt,AcousticsToday:12:1:20-27
+Item number,Figure 5
+1st Author,Heffner
+other author(s),Heffner
+year,2016
+Publication name,Heffner_Heffner_2016
+DOI (or Alt),AcousticsToday%3A12%3A1%3A20-27
+Item name,Heffner_Heffner_2016_Figure5
+Item encoded,AcousticsToday%3A12%3A1%3A20-27_Figure5
+DOI URL,
+Item full original title,
+"Source format (table, figure, text; legibility notes)","figure (log-log scatter; constructed snapshot - figure text is outlined, no PDF text layer)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Figure 5 p.24. Captioned 'Modified from Heffner et al. (2001)' = Heffner, Koay & Heffner (2001) JASA 109:412-421, which is NOT in the registry. Heffner_Heffner_1992_a_TABLE1 tabulates both axis quantities for 10 of the 22 species."
+Progress stage,"BUILT (constructed snapshot, R, CSV, TSV, definitions, README; validated 8/8 2026-10-29). Roster only: point coordinates deliberately not digitized (owner decision). Not merged."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),"Heffner_Heffner_2016_Figure5_snapshot.csv (constructed: 22 species labels, axis titles, tick labels, printed statistics, caption)"
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://acousticstoday.org/wp-content/uploads/2016/01/The-Evolution-of-Mammalian-Sound-Localization.pdf
+Flags pre-addressed,"Printed label 'Virginia opposum' kept verbatim; marmot = Marmota sp. (unspecified_in_source) and hamster = Mesocricetus auratus (hypothesis) following the sibling item Heffner_Heffner_2018. Panel n = 22, caption '22 species' and 22 plotted labels all agree (table checks pass)."
+Flags possible,"No measured values in this item: field-of-best-vision and sound-localization-threshold numbers must come from a tabulated primary. Recommend registering Heffner, Koay & Heffner (2001) JASA 109:412-421, which would add field-of-best-vision for the 12 species the repo lacks."
+Flags active (skips),
+Topic,sound-localization acuity and vision
+Taxon,Mammals
+Main Trait(s),"figure membership for the relationship between width of field of best vision (deg) and sound-localization threshold (deg); printed r = .89, p < .001, n = 22"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published compilation / review figure
+Method,"behavioural sound-localization thresholds vs retinal ganglion-cell isodensity mapping (75% contour), as compiled by the authors"
+Measure type,species roster + printed regression statistics (no point coordinates)
+Team,Heffner
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Heffner, R. S., Koay, G., & Heffner, H. E. (2001). J. Acoust. Soc. Am. 109, 412-421; also Heffner & Heffner (1992) J Comp Neurol 317:219-232 = Heffner_Heffner_1992_a_TABLE1"
+recommendation,"Do not treat as a data source for either quantity. Use Heffner_Heffner_1992_a_TABLE1 (tabulated, 10 of these species) and ingest the 2001 JASA primary for the remaining 12."
+Human visual check of snapshot,"Pending human RA; AI transcribed and verified the figure labels, axis titles, tick labels and statistics against a 420-dpi render on 2026-10-29"
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

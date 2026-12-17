@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Reep, R. L., Finlay, B. L., & Darlington, R. B. (2007). The limbic system in mammalian brain evolution. Brain Behav Evol, 70(1), 57-70. https://doi.org/10.1159/000101491"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Reep
+other author(s),etal
+year,2007
+Publication name,Reep_etal_2007
+DOI (or Alt),10.1159%2F000101491
+Item name,Reep_etal_2007_Table1
+Item encoded,10.1159%2F000101491_Table1
+DOI URL,https://doi.org/10.1159/000101491
+Item full original title,"Table 1. Estimated volumes (mm3) of brain components in 29 selected species, with University of Wisconsin specimen numbers indicated"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,formatting-fix: misplaced thousands separators documented and normalized
+Flags possible,definition-mismatch: Reep diencephalon excludes globus pallidus and striatum includes it; overlap: amygdala is included in paleocortex; published bilateral estimate
+Flags active (skips),
+Topic,major brain components / limbic system
+Taxon,"Mammals: Carnivora, Artiodactyla, Perissodactyla, Xenarthra, Sirenia"
+Main Trait(s),regional brain-structure volumes
+Other Trait(s),medulla; cerebellum; mesencephalon; diencephalon; striatum; septum; amygdala; paleocortex; hippocampus; schizocortex; isocortex
+"Material type (e.g. histological, MRI)",histological sections
+Method,histological section-area integration; shrinkage correction; one side x2
+Measure type,volume (mm3)
+Team,Reep/Finlay
+Collection,University of Wisconsin Comparative Mammalian Brain Collection
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,29 species and 29 specimen IDs; 319/319 volume cells independently matched to both printed table pages. Olingo and manatee misplaced thousands separators normalized without changing numeric value.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

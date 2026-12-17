@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ascoli, G. A., Donohue, D. E., & Halavi, M. (2007). NeuroMorpho.Org: A central resource for neuronal morphologies. Journal of Neuroscience, 27(35), 9247–9251. https://doi.org/10.1523/JNEUROSCI.2055-07.2007"
+sequence,
+DOI if different from article or doi Alt,
+Item number,database
+1st Author,Ascoli
+other author(s),etal
+year,2007
+Publication name,Ascoli_etal_2007
+DOI (or Alt),10.1523%2FJNEUROSCI.2055-07.2007
+Item name,Ascoli_etal_2007_database
+Item encoded,10.1523%2FJNEUROSCI.2055-07.2007_database
+DOI URL,https://doi.org/10.1523/JNEUROSCI.2055-07.2007
+Item full original title,"NeuroMorpho.Org neuron records (database; resource paper Ascoli et al. 2007): per-neuron metadata and morphometry for the Jacobs archive, downloaded through the REST API. Whole database: 300,495 reconstructions in release 8.7 (29 Oct 2026); about 298,000 when scouted (v8.6)."
+"Source format (table, figure, text; legibility notes)","online database (per-neuron download): one JSON record per reconstruction from the NeuroMorpho.Org REST API (metadata curated by NeuroMorpho.Org from the original articles; morphometry computed by NeuroMorpho.Org); flattened to one CSV row per neuron, API field names kept"
+"Source filetype (pdf, xlsx, csv…)",json
+N.B.,"Moved from the primary-data candidates list on 2026-12-03. Candidate D07 (P2; Neuron morphology & synapses; region: Multiple). Gap it fills: neuron-level primary data for many sequenced species and regions, including M1 and V1. Sequenced-species overlap (whole database): Pan troglodytes, Felis catus, Mustela putorius furo, Sus scrofa, Oryctolagus cuniculus, Mus musculus, Rattus norvegicus, Homo sapiens; genus only: Gorilla, Tupaia, Sapajus, Papio, Monodelphis. EndNote record 7392 (resource-paper PDF attached). Item = the database itself (no printed table), scoped to the whole Jacobs archive (q=archive:Jacobs), all regions and cell types, at one download date. Jang__2026 Table S2 lists 1,733 of these neurons (821 labelled primary motor, 21 species)."
+Progress stage,"Scripts built 2026-12-03 (not run; download pending): download script with frozen guard, R reader, definitions, README; cross-check against Jang__2026 Table S2 in the restricted repo. Awaiting: the owner runs the download on her Mac (NeuroMorpho.Org cannot be reached from Copilot), then the R reader and the cross-check."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://neuromorpho.org
+Flags pre-addressed,"Citation and DOI confirmed via CrossRef (2026-09-30). Citation = the NeuroMorpho.Org resource paper (Ascoli et al. 2007); item = the database itself. API endpoints, paging (500 per page) and record layout taken from the NeuroMorpho.Org API reference (read 2026-12-03). Scripts written by AI assistant (Copilot) on 2026-12-03; R NOT RUN."
+Flags possible,"The comparative Golgi archive is the set of tracings behind registered Jacobs-laboratory tables (e.g. Jacobs_etal_1997, 2001, 2015, 2018; Nguyen_etal_2019; Reyes_etal_2016) and Jang__2026: resolve at neuron level so nothing is counted twice (original-article DOI and PMID kept per neuron). Do not pool absolute values across archives (Jang 2026; Scorcioni et al. 2004). Imaging differs within the archive (e.g. 40× dry vs 60× oil). No spine measures. The database changes between releases."
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology; reconstruction metadata
+Taxon,"Jacobs archive: species listed after the download (at least the 25 species of Jang__2026 Table S2, plus the African elephant). Whole database (candidates list): 94 species in the v8.6 listing, including chimpanzee, cat, ferret, domestic pig, rabbit, mouse and rat, plus giraffe, felids, elephant and cetaceans."
+Main Trait(s),"per-neuron morphometry (NeuroMorpho.Org): soma surface; numbers of stems, bifurcations and branches; width, height and depth; average diameter; total length, surface and volume; maximum Euclidean and path distance; maximum branch order; contraction; fragmentation; partition asymmetry; Rall's ratio; local and remote bifurcation angles; fractal dimension"
+Other Trait(s),"per-neuron metadata: species, age, sex, body weight, brain region and cell type (hierarchical labels), stain, protocol, condition, slicing direction and thickness, objective and magnification, shrinkage, structural domains, physical integrity; original-article PMID and DOI"
+"Material type (e.g. histological, MRI)",Golgi-stained neurons from the Jacobs laboratory archive; 3-D reconstructions deposited in NeuroMorpho.Org
+Method,curated repository of deposited reconstructions: metadata curated from the original articles; morphometry computed by NeuroMorpho.Org from the standardized reconstructions; downloaded per neuron through the REST API
+Measure type,cell morphology / metadata
+Team,Ascoli (NeuroMorpho.Org); reconstructions: Jacobs
+Collection,NeuroMorpho.Org (Jacobs archive)
+Data role (primary/secondary/both),primary (repository of deposited reconstructions)
+Source (if secondary),
+recommendation,Priority 2. Access: open (per-neuron download through the API; licence for downloads reported as CC BY 4.0). Suggested home: __merging_cell_morphology (species × region × cell-type summaries). Use at neuron level and summarise within this archive only; never add these neurons to summary rows built from the same tracings (match by original-article DOI). M1 subset = brain-region labels 'primary motor' (or Brodmann area 4).
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

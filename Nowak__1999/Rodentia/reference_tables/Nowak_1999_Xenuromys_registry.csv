@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Xenuromys
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Xenuromys
+Item encoded,10.56021%2F9780801857898_Xenuromys
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Xenuromys (white-tailed New Guinea rat): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, pp. 1551-1552)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (seven section blocks following the account's own structure: heading; occurrence and specimen localities; description; the Tate 1951b quotation; habitat and diet, the account's long sentence running across the page break; the plate caption at the foot of p. 1551; and the status close on p. 1552) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 2, pp. 1551-1552. A SINGLE-SPECIES account: X. barbatus only; the printed account gives NO author/year for the species (genus XENUROMYS Tate and Archbold, 1941) and prints the family as MURIDAE, as in 1999. 3 statements, all species-level, and ALL resting on small samples of MALE specimens as printed (Flannery 1990b), the sex and sample size in each qualifier: head-body of five male specimens 275-340 mm; tail of four 220-84 mm AS PRINTED (a reversed range, evidently a misprint, presumably for 220-284) with NO numeric bounds; weight of three 900-1,100 grams, converted to AdultBodyMass_kg with the gram wording preserved. The photo caption stands at the foot of p. 1551, mid-sentence, at its printed position, and carries no statements. Not extracted: the 13-specimen count with its collection localities and years, and the elevational span of 75 to 1,200 meters (Flannery 1985). The snapshot was transcribed verbatim from the page images (transcriptions/Xenuromys_pp1551-1552.md); human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

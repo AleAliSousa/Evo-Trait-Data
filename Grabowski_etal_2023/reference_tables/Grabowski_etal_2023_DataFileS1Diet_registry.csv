@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Grabowski, M., Kopperud, B. T., Tsuboi, M., & Hansen, T. F. (2023). Both diet and sociality affect primate brain-size evolution. Systematic Biology, 72(2), 404–418. https://doi.org/10.1093/sysbio/syac075"
+sequence,
+DOI if different from article or doi Alt,10.5061/dryad.2547d7wpg
+Item number,Data File S1 Diet
+1st Author,Grabowski
+other author(s),etal
+year,2023
+Publication name,Grabowski_etal_2023
+DOI (or Alt),10.5061%2Fdryad.2547d7wpg
+Item name,Grabowski_etal_2023_DataFileS1Diet
+Item encoded,10.5061%2Fdryad.2547d7wpg_DataFileS1Diet
+DOI URL,https://doi.org/10.5061/dryad.2547d7wpg
+Item full original title,"Diet Data - species in green have data on % feeding time on each food category; columns in green and also denoted with asterisk contain data used in main analysis. This is also noted in the column ""Percent Feeding Data"" and the latter desginated using the asterisk. Also shown is a column (Species names adjusted to 10K Trees) showing modifications made to earlier datasets in Powell et al. (2017). We have included these for clarity and reference here."
+"Source format (table, figure, text; legibility notes)","table (sheet 'Diet Data' of the Dryad Data File S1 workbook; born-digital, fully legible; 2,751 formula cells read as cached values, all cached, 12 cached as #VALUE!; colour fill of column A repeats To.Use)"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"358 rows = species: % feeding time on 15 food categories, Sum and Vs.100, the four Nunn & van Schaik (2002) categories and other derived sums, and the classifications Frug/Non.Frug, Fol/Non.Fol (both from the percentages) and Fol/Non.Fol strict (by adaptation) used in the main analysis; sources per row."
+Progress stage,"Built 2026-11-10 (AI assistant): R, analysis CSV, public TSV, definitions, references, README. Outputs written by a Python mirror of the R script; R NOT RUN. 358 rows x 42 columns; 358 printed names (8 unresolved), 326 accepted species; table checks 3467 pass, 258 mismatch, 47 not evaluable; references 200 works; species key: new General rows for Grabowski_etal_2023 in out/_keys_General_new_rows_Grabowski_etal_2023.csv (364 rows, 8 unresolved) - append before running the script."
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),Grabowski_SB_Data_File_S1.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://doi.org/10.5061/dryad.2547d7wpg
+Flags pre-addressed,Formula cells read as cached values; #VALUE! cells blank; white-space-only E116 blank; text trimmed; mojibake kept as printed; printed names kept with underscores.
+Flags possible,"Table checks: AJ90:AJ203 (Frug.Non.Frug.Per*) reference the row above - 20 species carry the classification of the previous row (e.g. Lepilemur_edwardsi Frug); Excel compares text 'n/a' above numbers, so 113 Frug and 40 Fol values differ from the Methods rule; 59 sources do not sum to 100 within 1 point; 20 typed Vs.100 values differ from 100 - Sum; 4 Total.Animal values differ from Invertebrates + Vertebrates; To.Use differs from Percent Feeding Data on 2 rows."
+Flags active (skips),
+Topic,Brain size evolution; diet
+Taxon,Primates (358 species rows incl. genus-level rows)
+Main Trait(s),diet: percentage of feeding time per food category; frugivory / folivory classification
+Other Trait(s),Nunn & van Schaik (2002) diet categories
+"Material type (e.g. histological, MRI)",Literature compilation (Dryad data file)
+Method,Percentage feeding time from field studies and compilations (Campbell et al. 2011; Powell et al. 2017); categories after Nunn and van Schaik (2002).
+Measure type,pct.diet; categorical
+Team,Grabowski/Hansen
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),Field studies printed in Diet.Reference; compilations Powell et al. (2017) and Campbell et al. (2011); reference_tables/Grabowski_etal_2023_DataFileS1Diet_references.csv
+recommendation,Secondary: do not merge as primary. Do not use Frug.Non.Frug.Per*/Fol.Non.Fol.Per* without rechecking (off-by-one formulas; 'n/a' comparison); recompute from the percentages if needed.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

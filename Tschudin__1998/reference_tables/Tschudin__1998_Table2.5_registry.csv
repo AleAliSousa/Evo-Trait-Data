@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Tschudin, A. J.-P. C. (1998). Relative neocortex size and its correlates in dolphins: Comparisons with humans and implications for mental evolution (Doctoral dissertation, University of Natal)."
+sequence,
+DOI if different from article or doi Alt,CorpusID:142614626
+Item number,Table 2.5
+1st Author,Tschudin
+other author(s),
+year,1998
+Publication name,Tschudin__1998
+DOI (or Alt),CorpusID%3A142614626
+Item name,Tschudin__1998_Table2.5
+Item encoded,CorpusID%3A142614626_Table2.5
+DOI URL,
+Item full original title,Odontocete neuroanatomical volumes and ratios from MRI
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Built 2026-09-26: source is an OCR scan (Adobe Paper Capture); all 44 rows cross-checked against a 200 dpi render of PDF pp.68-69 (printed pp.58-59). Species resolved from the dissertation's own abbreviation appendix (p.84). BOT 9 carries a genuine printed arithmetic inconsistency (posterior fossa 10.00 cm3 above brainstem+cerebellum), verified against the page image and kept as printed, not corrected -- see README. Snapshot/CSV/R/README/definitions all landed; public TSV uploaded to __Public/comparative-data."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Source paper and target table identified
+Flags possible,"Verify taxonomy, specimen metadata, units, and structure ontology before merge"
+Flags active (skips),
+Topic,comparative brain volumes
+Taxon,Cetacea
+Main Trait(s),Total brain; neocortex; posterior fossa; brainstem; cerebellum; neocortex ratio
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Postmortem MRI with digitized coronal segmentation; fresh and frozen-defrosted specimens
+Measure type,volume (cm³); ratio
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Compatible for broad regions, but MRI boundaries differ from classic Stephan histological definitions. Stephan-compatible brain structure volumes"
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

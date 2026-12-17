@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"de Rooij, S. R., Caan, M. W. A., Swaab, D. F., Nederveen, A. J., Majoie, C. B., Schwab, M., Painter, R. C., & Roseboom, T. J. (2016). Prenatal famine exposure has sex-specific effects on brain size. Brain, 139, 2136–2142. https://doi.org/10.1093/brain/aww132"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,deRooij
+other author(s),etal
+year,2016
+Publication name,deRooij_etal_2016
+DOI (or Alt),10.1093%2Fbrain%2Faww132
+Item name,deRooij_etal_2016_Table3
+Item encoded,10.1093%2Fbrain%2Faww132_Table3
+DOI URL,https://doi.org/10.1093/brain/aww132
+Item full original title,DTI and FLAIR derived white matter measures according to famine exposure status
+"Source format (table, figure, text; legibility notes)",table; PDF; manually transcribed and checked against rendered page
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Printed WMH magnitudes appear anomalous; retained and flagged. Mean diffusion ×10³ scale retained. Group summaries, not comparative species traits."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),WMH values 2969–2757 ml appear implausibly large; source clarification required.
+Topic,Human brain structure after prenatal famine
+Taxon,Homo sapiens
+Main Trait(s),Fractional anisotropy; mean diffusion; white matter hyperintensity volume
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Human MRI / DTI / FLAIR
+Method,Neuroimaging
+Measure type,Group mean; total SD; P value
+Team,de Rooij et al.
+Collection,General
+Data role (primary/secondary/both),primary clinical group summary
+Source (if secondary),
+recommendation,Do not merge WMH values pending magnitude clarification; exposure-group rows are not species observations.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

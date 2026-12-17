@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Smith, R. J., & Jungers, W. L. (1997). Body mass in comparative primatology. Journal of Human Evolution, 32(6), 523–559. https://doi.org/10.1006/jhev.1996.0122"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 5
+1st Author,Smith
+other author(s),Jungers
+year,1997
+Publication name,Smith_Jungers_1997
+DOI (or Alt),10.1006%2Fjhev.1996.0122
+Item name,Smith_Jungers_1997_Table5
+Item encoded,10.1006%2Fjhev.1996.0122_Table5
+DOI URL,https://doi.org/10.1006/jhev.1996.0122
+Item full original title,
+"Source format (table, figure, text; legibility notes)",Existing EndNote full-text verified; no dataset extraction
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"2026-11-26: 317 source-layout rows, all 249 printed species labels, original male/female n and kg strings, raw source lines, reader, CSV and public TSV. Article abstract says 230 adult-mass species versus 231 numeric labels in text-layer snapshot; review that difference and source lineage before merging."
+Progress stage,BUILT — Table 5 source compilation extracted; merge overlap and visual review pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"Overlap review before extraction. Values already occur indirectly in Powell 2017 and Kamilar–Cooper 2013. Resolve sample, sex, population and primary source before claiming new coverage."
+Flags active (skips),
+Topic,Body mass
+Taxon,Primates
+Main Trait(s),Adult body mass; sex-specific estimates and sample sizes
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Literature compilation plus previously unpublished measurements
+Measure type,Behaviour / morphology (verify item)
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Resolve per-row cited primary studies; see source article
+recommendation,"Smith & Jungers 1997 is explicitly cited by Mass_ref in the built Kamilar_Cooper_2013 S2. Reuse covered values; return to the original only for a missing sex/species/population or ambiguity. This establishes some coverage, not complete equivalence. Use existing dataset values first, then a suitable compilation with original-source links. Extract a primary paper only for a documented missing observation/condition or ambiguity. A new folder or DOI is not evidence of new data. Shared observations count once; unresolved overlap stays on hold."
+Human visual check of snapshot,Pending — no snapshot created
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

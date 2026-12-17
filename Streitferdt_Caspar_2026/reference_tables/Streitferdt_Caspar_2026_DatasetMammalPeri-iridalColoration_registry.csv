@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Streitferdt, C. S., & Caspar, K. R. (2026). Photoprotective demands predict external eye pigmentation in terrestrial mammals. Ecol Evol, 16, e74783. https://doi.org/10.1002/ece3.74783"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Dataset Mammal Peri-iridal Coloration
+1st Author,Streitferdt
+other author(s),Caspar
+year,2026
+Publication name,Streitferdt_Caspar_2026
+DOI (or Alt),10.1002%2Fece3.74783
+Item name,Streitferdt_Caspar_2026_DatasetMammalPeri-iridalColoration
+Item encoded,10.1002%2Fece3.74783_DatasetMammalPeri-iridalColoration
+DOI URL,https://doi.org/10.1002/ece3.74783
+Item full original title,dataset_mammal_peri-iridal_coloration.csv: grey-scale data on peri-iridal brightness extracted from digital photographs for all subjects considered in the study and accompanying information
+"Source format (table, figure, text; legibility notes)","table (semicolon-separated CSV, Windows-1252; one row per photograph, 14 columns); digital, fully legible"
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"OSF deposit (doi:10.17605/OSF.IO/VMPYC) of Streitferdt & Caspar 2026: peri-iridal brightness of 960 photographs of 62 terrestrial non-primate mammals (930 in the interspecific sample; 30 lions and elephants outside their range only for the intraspecific test), with eye axial diameter, range latitudes and nocturnality per species and their references. Scouted 2026-12-08 (AI assistant)."
+Progress stage,"Built 2026-12-08 (Python parity; R NOT RUN): untouched OSF file read under its own name, R reader, analysis CSV (960 rows), references table (72 keys), table checks, public TSV, definitions, proposed species-key rows; internal check vs the article and README.txt"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-08
+Snashot locked,untouched OSF download; frozen
+Snapshot filename (only if not <Item name>_snapshot),dataset_mammal_peri-iridal_coloration.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://osf.io/hjc3x (file of OSF project VMPYC)
+Flags pre-addressed,"R NOT RUN (Python parity, 2026-12-08). 12/14 table checks pass. Internal check 21/23: 62 species, n = 930, native-range status 428/189/313 (46/20/34%), meerkat eye 10.5 mm, eye-size substitutes and README.txt counts reproduce."
+Flags possible,Giraffa camelopardalis 16 and Canis lupus 14 photographs (text: 15 per species); eye size printed with fewer decimals on one row each of Potamochoerus porcus (23.2 vs 23.192) and Felis silvestris (21.9 vs 21.934); 7 photo URLs used twice (two animals per photo?); README.txt 'unique' ids repeat across species (59).
+Flags active (skips),
+Topic,external eye pigmentation; peri-iridal (conjunctival) brightness and photoprotection
+Taxon,"Therian mammals except primates, 62 species: Carnivora 31, Artiodactyla 17, marsupials 6, Perissodactyla 4, Proboscidea 2, Lagomorpha 2"
+Main Trait(s),peri-iridal brightness (grey value 0-255)
+Other Trait(s),axial eye diameter (mm); minimum and median range latitude (degrees); nocturnality (yes/no) -- literature values per species
+"Material type (e.g. histological, MRI)","publicly available photographs of adult animals (mostly Flickr, iStock, Alamy, iNaturalist; URL per row)"
+Method,grey-scale luminosity in ImageJ by one coder: plot profile of a rectangular region of interest on the temporal peri-iridal tissue (most temporal visible conjunctiva to the pupil); mean of the minimum and maximum grey value
+Measure type,grey value 0-255 per photograph (one eye)
+Team,Streitferdt/Caspar
+Collection,not applicable (public photographs; no specimen collection)
+Data role (primary/secondary/both),both
+Source (if secondary),"eye size: Hall et al. 2012, Howland et al. 2004, Heard-Booth & Kirk 2012 and others; latitude: PanTHERIA (Jones et al. 2009) and others; nocturnality: Mammalian Species accounts, PanTHERIA (references in reference_tables)"
+recommendation,"Use peri_iridal_brightness per photograph (species mean of 15; in_interspecific_sample = TRUE for the article's sample). Eye size, latitude and activity are literature values: prefer their primary sources where built."
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)","data, metadata (literature references for eye size, latitude and activity)"

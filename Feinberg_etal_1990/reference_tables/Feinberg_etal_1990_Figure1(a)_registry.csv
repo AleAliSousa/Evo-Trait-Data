@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Feinberg, I., Thode, H. C., Jr., Chugani, H. T., & March, J. D. (1990). Gamma distribution model describes maturational curves for delta wave amplitude, cortical metabolic rate and synaptic density. Journal of Theoretical Biology, 142(2), 149–161. https://doi.org/10.1016/S0022-5193(05)80218-8"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 1(a)
+1st Author,Feinberg
+other author(s),etal
+year,1990
+Publication name,Feinberg_etal_1990
+DOI (or Alt),10.1016%2FS0022-5193(05)80218-8
+Item name,Feinberg_etal_1990_Figure1(a)
+Item encoded,10.1016%2FS0022-5193(05)80218-8_Figure1(a)
+DOI URL,https://doi.org/10.1016/S0022-5193(05)80218-8
+Item full original title,Figure 1(a). Raw synaptic-density observations with fitted gamma model
+"Source format (table, figure, text; legibility notes)",figure; scatterplot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Secondary replot/model of Huttenlocher 1979. Extract markers only, not fitted curve; Fig. 1(b) is synaptic density squared."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Correct panel and N=12 identified
+Flags possible,Exact overlap/mapping to Huttenlocher Fig. 3 requires validation
+Flags active (skips),
+Topic,human cortical development; synaptic pruning
+Taxon,Homo sapiens
+Main Trait(s),synaptic density
+Other Trait(s),age trajectory
+"Material type (e.g. histological, MRI)",postmortem histology
+Method,secondary figure digitisation
+Measure type,synapses/mm3 × 10^8 by age (years)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),Huttenlocher 1979 Figure 3
+recommendation,Use primarily to identify and validate the 12-point subset used by Feinberg; prefer primary values from Huttenlocher when equivalent.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

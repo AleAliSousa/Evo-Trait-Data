@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Garey, L. J. (2006). Brodmann's Localisation in the Cerebral Cortex: The principles of comparative localisation in the cerebral cortex based on cytoarchitectonics (3rd ed.; translation of K. Brodmann, 1909, Vergleichende Lokalisationslehre der Grosshirnrinde in ihren Prinzipien dargestellt auf Grund des Zellenbaues). Springer."
+sequence,
+DOI if different from article or doi Alt,ISBN:9780387269177
+Item number,Table 4
+1st Author,Garey
+other author(s),
+year,2006
+Publication name,Garey__2006
+DOI (or Alt),ISBN%3A9780387269177
+Item name,Garey__2006_Table4
+Item encoded,ISBN%3A9780387269177_Table4
+DOI URL,
+Item full original title,Table 4. Relationship between body and brain weight and cortical thickness
+"Source format (table, figure, text; legibility notes)",born-digital text layer; transcribed to snapshot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"English translation of Brodmann 1909 by Garey (Springer 2006, 3rd ed.; Smith-Gordon 1994 first ed.). Values are Brodmann's; keep separate from the German primary and from Brodmann 1913. Printed p. 79."
+Progress stage,Built; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,cortical cytoarchitecture
+Taxon,Mammalia
+Main Trait(s),body weight; brain weight; cortical thickness
+Other Trait(s),Brodmann areas 4 and 7
+"Material type (e.g. histological, MRI)",histological
+Method,Source transcription from digital PDF; see item README
+Measure type,"body and brain weight (g) and cortical thickness (mm), 13 species"
+Team,Garey__2006
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Brodmann (1909), Vergleichende Lokalisationslehre der Grosshirnrinde (German original; no repo folder yet)"
+recommendation,Use to cross-check the German scans; supersede into the German primary where transcribed; never average.
+Human visual check of snapshot,Checked snapshot 22102026 AAdS
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

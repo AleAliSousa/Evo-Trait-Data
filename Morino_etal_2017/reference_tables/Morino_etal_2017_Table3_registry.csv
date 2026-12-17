@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Morino, L., Uchikoshi, M., Bercovitch, F., Hopkins, W. D., & Matsuzawa, T. (2017). Tube task hand preference in captive hylobatids. Primates, 58, 403–412. https://doi.org/10.1007/s10329-017-0605-z"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Morino
+other author(s),etal
+year,2017
+Publication name,Morino_etal_2017
+DOI (or Alt),10.1007%2Fs10329-017-0605-z
+Item name,Morino_etal_2017_Table3
+Item encoded,10.1007%2Fs10329-017-0605-z_Table3
+DOI URL,https://doi.org/10.1007/s10329-017-0605-z
+Item full original title,Hand preference frequency (based on z-scores calculated from frequency data) and mean frequency handedness index (HI-Freq.) scores with SE for different experimental conditions of the tube task
+"Source format (table, figure, text; legibility notes)",table; PDF text and page image; manually transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"7 overlapping subsets; counts L/R/A, mean HI-Freq. and SE; wild siamangs from Morino 2011"
+Progress stage,Analysis CSV built; owner registry/public TSV and human visual signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,manual snapshot; do not regenerate silently
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Printed counts, order, SE, and superscript a provenance retained; 37 classified in sitting row"
+Flags possible,Siamang and non-siamang rows overlap the sitting subset; wild row is secondary
+Flags active (skips),Do not sum rows or count Morino 2011 wild animals as a new 2017 sample
+Topic,Hand preference and laterality
+Taxon,captive hylobatids; wild siamangs in secondary row
+Main Trait(s),Frequency handedness index
+Other Trait(s),Handedness classification counts and SE
+"Material type (e.g. histological, MRI)",behavioral observations
+Method,Tube task; individual left/right hand-use frequency and group summaries
+Measure type,"group mean, SE, classification counts"
+Team,Morino et al. 2017
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Morino 2011 for wild siamang row
+recommendation,Retain source-defined subsets separately; use siamang-only rows for species analyses after overlap review
+Human visual check of snapshot,Pending human RA; Codex source-page check 2026-11-26
+Data series,7 posture/species/finger subsets
+Series role,overlapping analysis subsets
+"role other than data (metadata, internal check, cross-check)",

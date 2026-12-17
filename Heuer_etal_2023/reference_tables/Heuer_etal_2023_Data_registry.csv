@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heuer, K., Traut, N., de Sousa, A. A., Valk, S. L., Clavel, J., & Toro, R. (2023). Diversity and evolution of cerebellar folding in mammals. eLife, 12, e85907. https://doi.org/10.7554/eLife.85907"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Data
+1st Author,Heuer
+other author(s),etal
+year,2023
+Publication name,Heuer_etal_2023
+DOI (or Alt),10.7554%2FeLife.85907
+Item name,Heuer_etal_2023_Data
+Item encoded,10.7554%2FeLife.85907_Data
+DOI URL,https://doi.org/10.7554/eLife.85907
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,data.csv — final comparative phenotype table (56 mammal species)
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),source_data/data.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://github.com/neuroanatomy/comp-cb-folding/tree/8b603fb0bf711ece57ddb658d39d3fd5e01ff20e
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,cerebellum
+Taxon,Mammals
+Main Trait(s),"cerebellar folding, folial geometry, molecular-layer thickness"
+Other Trait(s),cerebellar section area/length; folial width/perimeter; molecular-layer thickness
+"Material type (e.g. histological, MRI)",
+Method,histological-section tracing and measurement (MicroDraw)
+Measure type,"area, length, width, perimeter, and thickness (mm2 / mm)"
+Team,Heuer/Toro
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,56 species. Seven directly measured neuroanatomical fields are back-transformed to the millimetre units defined in article Table 1; released weight fields remain verbatim because the upstream naming and assembly code disagree about log base. Dedicated cerebellar-folding merge only—never pool with Ashwell PSA/ESA foliation or neocortical GI.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Lázaro, J., Novakova, L., Hertel, M., Taylor, J. R. E., Muturi, M., Zub, K., & Dechmann, D. K. N. (2021). Geographic patterns in seasonal changes of body mass, skull, and brain size of common shrews. Ecol Evol, 11(6), 2431-2448. https://doi.org/10.1002/ece3.7238"
+sequence,
+DOI if different from article or doi Alt,10.5061/dryad.n2z34tmvq
+Item number,Data_brain_regions
+1st Author,Lázaro
+other author(s),etal
+year,2021
+Publication name,Lázaro_etal_2021
+DOI (or Alt),10.5061%2Fdryad.n2z34tmvq
+Item name,Lázaro_etal_2021_Databrainregions
+Item encoded,10.5061%2Fdryad.n2z34tmvq_Databrainregions
+DOI URL,https://doi.org/10.5061/dryad.n2z34tmvq
+Item full original title,Data_brain_regions.csv
+"Source format (table, figure, text; legibility notes)",table; born-digital individual records
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"Gugny Sorex araneus: repeated brain-region rows per shrew (22 individuals; 19 named regions, including Brain). The Brain row is reconstructed one-hemisphere volume, not whole-brain volume; brain_mass is whole-brain mass. Columns include brain_mass, raw_volume, volume_CF, volume_abs, volume_tooth, volume, stage, age, sex, date proxy and location. Compare summer juvenile (s), winter subadult (w), and adult (a) within this population. Preserve raw and corrected measurements separately. The file contains 672 empty trailing rows."
+Progress stage,"Built 2026-11-22: frozen source, R reader, analysis CSV, DOI-coded TSV, definitions and README; builder validation passed; not merged"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (frozen source copy)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),NA
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Brain and region volumes are from one traced hemisphere; 672 blank trailing rows excluded; labels overlap hierarchically.
+Flags possible,
+Flags active (skips),
+Topic,seasonal brain shrinkage; Dehnel phenomenon
+Taxon,Sorex araneus
+Main Trait(s),whole-brain and regional volume
+Other Trait(s),brain mass; age/stage; sex
+"Material type (e.g. histological, MRI)",serial-section histology; individual records
+Method,left-hemisphere reconstruction; Cavalieri volume; tissue-shrinkage and tooth-row corrections
+Measure type,volume (verify unit for each CSV column); brain mass (g)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Built; compare s/w/a within location and age, retaining raw and corrected volumes separately."
+Human visual check of snapshot,Not applicable: tabulated and digital already; frozen copy byte-verified
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

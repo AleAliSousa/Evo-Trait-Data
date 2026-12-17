@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Stephan, H., Baron, G., & Frahm, H. D. (1991). Insectivora (Vol. 1). Springer. https://doi.org/10.1007/978-1-4613-9124-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 71
+1st Author,Stephan
+other author(s),etal
+year,1991
+Publication name,Stephan_etal_1991
+DOI (or Alt),10.1007%2F978-1-4613-9124-1
+Item name,Stephan_etal_1991_Table71
+Item encoded,10.1007%2F978-1-4613-9124-1_Table71
+DOI URL,https://doi.org/10.1007/978-1-4613-9124-1
+Item full original title,Table 71. Area measurements of commissures and chiasma opticum in mm2
+"Source format (table, figure, text; legibility notes)",scanned book table with an unreliable OCR text layer; values read from 300 dpi page images
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Built 2026-10-31. Printed pp.493-494 / PDF99-100: 43 historical Insectivora taxa x CCA, COA, CHO plus printed n. AREAS in mm2, not volumes - never pool with a *_Vol.mm3 column. Two printed '-.-' cells (CHO for Scalopus aquaticus and Cryptotis parva) kept as NA with the token in Missingness_note. All 43 printed names resolve through _keys/Stephan/species_key.csv (source_publication = Stephan_etal_1991), so unlike the sibling tables this item's accepted-taxon gate is RESOLVED. Text layer rejected: it drops thin '1' glyphs in n and renders 0 as Q. HUMAN visual curation pending; Primary_ingestion_eligible and Merge_eligible are FALSE."
+Progress stage,built; human visual check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,midsagittal fibre complexes
+Taxon,Insectivora (43 printed historical taxa)
+Main Trait(s),"corpus callosum area (CCA); commissura anterior (COA); chiasma opticum (CHO), midsagittal, mm2"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections (midsagittal)
+Method,planimetry of midsagittal sectional area (estimator not stated in the held extract)
+Measure type,area mm2
+Team,Stephan/Baron/Frahm
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Source table for the Table 72 size indices and Table 73 supraspecific averages. Areas, not volumes."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Beatty, J., & Laughlin, R. E. (2006). Genomic regulation of natural variation in cortical and noncortical brain volume. BMC Neuroscience, 7, 16. https://doi.org/10.1186/1471-2202-7-16"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Beatty
+other author(s),Laughlin
+year,2006
+Publication name,Beatty_Laughlin_2006
+DOI (or Alt),10.1186%2F1471-2202-7-16
+Item name,Beatty_Laughlin_2006_Table1
+Item encoded,10.1186%2F1471-2202-7-16_Table1
+DOI URL,https://doi.org/10.1186/1471-2202-7-16
+Item full original title,Summary of neocortical and related phenotypic measures in 34 BXD recombinant inbred strains and their parental strains
+"Source format (table, figure, text; legibility notes)","table; captured from publisher full-text XML (Europe PMC), checked against publisher PDF"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-18 (AI assistant): snapshot-first build per _skills/build-dataset-item (one frozen snapshot per item; R script reads only the snapshot and was run and verified against the committed outputs 2026-11-18); analysis CSV, definitions and public TSV in Evo-Trait-Data main; registry fields completed 2026-11-18 via _tools/registry_apply.R"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Rodentia
+Main Trait(s),cortical volume; non-cortical volume (mouse strains)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,"volume (mm3), strain means"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI captured from the publisher full-text XML and checked against the PDF 2026-11-18
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

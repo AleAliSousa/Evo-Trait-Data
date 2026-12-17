@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bertrand, O. C., Püschel, H. P., Schwab, J. A., Silcox, M. T., & Brusatte, S. L. (2021). The impact of locomotion on the brain evolution of squirrels and close relatives. Communications Biology, 4, 460. https://doi.org/10.1038/s42003-021-01887-8"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table 5
+1st Author,Bertrand
+other author(s),etal
+year,2021
+Publication name,Bertrand_etal_2021
+DOI (or Alt),10.1038%2Fs42003-021-01887-8
+Item name,Bertrand_etal_2021_SupplementaryTable5
+Item encoded,10.1038%2Fs42003-021-01887-8_SupplementaryTable5
+DOI URL,https://doi.org/10.1038/s42003-021-01887-8
+Item full original title,Supplementary Table 5. Dataset based on various studies and new specimens (see material and method section for more information).
+"Source format (table, figure, text; legibility notes)","table; born-digital supplementary PDF (journal SI 'Supplementary Figures, Tables and Code', p. 11; 18 columns); transcribed from the PDF text layer returned by a web fetch (PDF not viewed): run-together cells in 6 rows split by the 2-decimal format and the specimen numbers of Supp. Tables 3-4; the blue colouring of newly generated values is not in the text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate G03 (species values of the virtual endocasts). 38 taxa (13 extinct, 25 extant; 42 endocasts) x 14 printed values: body mass, endocranial volume and surface, neocortical surface, petrosal lobule and olfactory bulb volumes, 5 percentages, brain-body predicted value and residual, PEQ; plus locomotion. Long CSV (532 rows) with a status column (Extinct/Extant) so fossil taxa stay separable. SI PDF 42003_2021_1887_MOESM2_ESM.pdf to be downloaded into the folder."
+Progress stage,"Built 2026-12-04 (Python parity; R run 2026-12-05, outputs byte-identical): manual snapshot, R reader, analysis CSV, checks, public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-04
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs42003-021-01887-8/MediaObjects/42003_2021_1887_MOESM2_ESM.pdf
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror. Table checks 226/226; internal check 51/53: all 188 printed percentages = component / total x 100; Supplementary Table 1 sums of squares (26) and the Table 1 permutation chi-squared (4) recomputed from the transcribed values match; all 38 PEQs lie on one power law; Methods counts match (38 taxa, 42 endocasts, n = 37 petrosal lobules, locomotion). 2 mismatches explained: the Methods PEQ equation Ec = 0.42 BM^0.57 gives 3/38 printed PEQs; a Discussion claim of absolutely smaller fossorial petrosal lobules fails against gliders."
+Flags possible,"Printed PEQ follows Ec = 0.482 BM^0.530, not the Methods equation; USNM 294865 printed for both Funisciurus pyrropus and Callosciurus sp.; blue (newly generated) cells not captured; Predicted column: model and scale not stated; Supp. Table 1 labels the 2.NE predictor 'Endocranial volume'."
+Flags active (skips),
+Topic,brain and brain-region size (virtual endocasts); locomotion
+Taxon,"Sciuroidea (Sciuridae, Aplodontiidae) and Ischyromyidae (Rodentia): 38 species, 13 extinct and 25 extant"
+Main Trait(s),endocranial volume; olfactory bulb volume; petrosal lobule volume; neocortical surface area
+Other Trait(s),endocranial surface area; estimated body mass; component percentages; brain-body residual; PEQ; locomotor category
+"Material type (e.g. histological, MRI)",virtual endocasts from X-ray CT of museum crania (fossil and extant)
+Method,"CT segmentation in Avizo (endocast, olfactory bulb and petrosal lobule volumes; neocortical surface); body mass from cranial length equations"
+Measure type,"volume (cm3, mm3); surface area (mm2); percentage; ratio (PEQ); body mass (g)"
+Team,Bertrand/Silcox/Brusatte
+Collection,"AMNH, USNM, ROM and YPM specimens; endocasts on MorphoSource (project 83)"
+Data role (primary/secondary/both),both
+Source (if secondary),"endocasts published before by the authors (article refs 22, 26, 46, 65, 86, 87: Bertrand et al. 2016 Proc R Soc B and J Vert Paleontol, 2017 J Anat, 2018 Palaeontology, 2019 J Mamm Evol and J Zool); new: Marmota marmota, Cynomys ludovicianus, Urocitellus richardsonii, plus new regions for Xerus rutilus, Reithroparamys and Prosciurus"
+recommendation,Keep the 13 fossil taxa apart with the status column; prefer the measured columns to PEQ (equation inconsistency); confirm the blue cells on the PDF.
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

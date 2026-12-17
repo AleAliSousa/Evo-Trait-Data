@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Nudo, R. J., & Masterton, R. B. (1990). Descending pathways to the spinal cord, III: Sites of origin of the corticospinal tract. Journal of Comparative Neurology, 296(4), 559–583. https://doi.org/10.1002/cne.902960405"
+sequence,III
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Nudo
+other author(s),Masterton
+year,1990
+Publication name,Nudo_Masterton_1990_III
+DOI (or Alt),10.1002%2Fcne.902960405
+Item name,Nudo_Masterton_1990_III_ResultsText
+Item encoded,10.1002%2Fcne.902960405_ResultsText
+DOI URL,https://doi.org/10.1002/cne.902960405
+Item full original title,"Per-species corticospinal-tract origin data (Regions A, B, C: labelled-cell counts, densities and areas) reported in Results text and Figures 8-17; the paper has no data table"
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Candidate A01 (P1; M1 output: corticospinal & pyramidal tract; region: M1) from 'Evo-M1 primary-data candidates (Sep 2026).xlsx'. Gap it fills: Quantitative CST-origin data beside Heffner & Masterton tract morphometrics. Holdings: Not held. Already appears: No data in either folder. Named only in the Bortoff & Strick 1993 notes as not held; your EndNote gap list has companion paper IV, not this one. Sequenced-species overlap: None named in title/abstract — check the species list. EndNote: record 9038, PDF attached (Nudo-1990-Descending pathways to the spinal co.pdf). Item number = printed label read from the paper on 2026-09-30."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Citation and DOI confirmed via CrossRef (2026-09-30); not yet built.
+Flags possible,Probably the same HRP animals as Nudo et al. 1995 (registered): crosswalk species and animals first and keep one Nudo lineage.
+Flags active (skips),
+Topic,corticospinal tract
+Taxon,"22 mammal species (primates, Glires, insectivores and others)."
+Main Trait(s),"M1: corticospinal-tract neuron number, density, laminar & regional distribution; laterality"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections (HRP retrograde labelling)
+Method,HRP retrograde tracing after C1–C2 hemisection
+Measure type,cell count & density
+Team,Nudo/Masterton
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Priority 1. Access: Subscription (Wiley). Suggested home: __merging_behaviour (CST axis); regional M1 counts in __merging_cellcounts. Registry/roadmap status at scouting: Not registered.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

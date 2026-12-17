@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Baldwin, M. K. L., Cooke, D. F., & Krubitzer, L. (2017). Intracortical microstimulation maps of motor, somatosensory, and posterior parietal cortex in tree shrews (Tupaia belangeri) reveal complex movement representations. Cerebral Cortex, 27(2), 1439–1456. https://doi.org/10.1093/cercor/bhv329"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Baldwin
+other author(s),etal
+year,2017
+Publication name,Baldwin_etal_2017
+DOI (or Alt),10.1093%2Fcercor%2Fbhv329
+Item name,Baldwin_etal_2017_Table2
+Item encoded,10.1093%2Fcercor%2Fbhv329_Table2
+DOI URL,https://doi.org/10.1093/cercor/bhv329
+Item full original title,Case overview
+"Source format (table, figure, text; legibility notes)",table; structured PMC HTML; transcribed
+"Source filetype (pdf, xlsx, csv…)",html
+N.B.,"Ten tree-shrew cases, 16 case-by-duration rows plus three printed totals. Responsive/tested site counts by area. Printed inconsistencies in totals retained and checked. This Table 2 does not contain full ICMS map geometry or thresholds."
+Progress stage,"Built: Table 2 snapshot, R, CSV, TSV, definitions; maps remain separate; 2026-11-23"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC6075024/
+Flags pre-addressed,Table 2 case totals and published inconsistencies preserved
+Flags possible,Full map shape remains in figures; do not infer cortical areas from site counts
+Flags active (skips),
+Topic,ICMS motor maps
+Taxon,Tupaia belangeri
+Main Trait(s),Responsive ICMS sites by brain area and train duration
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Adult female tree shrew cortex
+Method,"Short (50 ms), long (500 ms), and extra-long (800 ms) train ICMS"
+Measure type,Movement-responsive sites / sites tested
+Team,Krubitzer
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"P1 source; Table 2 built, map figures remain"
+Human visual check of snapshot,Pending human RA; AI checked PMC HTML Table 2 and author PDF on 2026-11-23
+Data series,case-duration-area
+Series role,primary observations and printed totals
+"role other than data (metadata, internal check, cross-check)",

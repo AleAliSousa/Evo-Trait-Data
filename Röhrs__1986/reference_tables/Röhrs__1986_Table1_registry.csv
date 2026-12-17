@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Röhrs, M. (1986). Cephalisation, Telencephalisation und Neocorticalisation bei Mustelidae. Zeitschrift für zoologische Systematik und Evolutionsforschung, 24(3), 157–166. https://doi.org/10.1111/j.1439-0469.1986.tb00624.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Röhrs
+other author(s),
+year,1986
+Publication name,Röhrs__1986
+DOI (or Alt),10.1111%2Fj.1439-0469.1986.tb00624.x
+Item name,Röhrs__1986_Table1
+Item encoded,10.1111%2Fj.1439-0469.1986.tb00624.x_Table1
+DOI URL,https://doi.org/10.1111/j.1439-0469.1986.tb00624.x
+Item full original title,"Bruttokörpergewichte (BKG), Hirngewichte (HG) von 20 Mustelidenarten"
+"Source format (table, figure, text; legibility notes)",table; scanned journal PDF; transcribed and verified against page images
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-18 (AI assistant): snapshot-first build per _skills/build-dataset-item (one frozen snapshot per item; R script reads only the snapshot and was run and verified against the committed outputs 2026-11-18); analysis CSV, definitions and public TSV in Evo-Trait-Data main; registry fields completed 2026-11-18 via _tools/registry_apply.R"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Carnivora
+Main Trait(s),brain mass; body mass; cephalisation index
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,"mass (g), species means"
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI transcribed and checked against page images 2026-11-18
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

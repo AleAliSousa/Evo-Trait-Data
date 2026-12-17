@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Panepinto, L. M., Phillips, R. W., Wheeler, L. R., & Will, D. H. (1978). The Yucatan miniature pig as a laboratory animal. Laboratory Animal Science, 28(3), 308-313. https://pubmed.ncbi.nlm.nih.gov/682579"
+sequence,
+DOI if different from article or doi Alt,PMID:682579
+Item number,Table 1
+1st Author,Panepinto
+other author(s),etal
+year,1978
+Publication name,Panepinto_etal_1978
+DOI (or Alt),PMID%3A682579
+Item name,Panepinto_etal_1978_Table1
+Item encoded,PMID%3A682579_Table1
+DOI URL,
+Item full original title,TABLE 1
+"Source format (table, figure, text; legibility notes)",table (scanned; transcribed from page image)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"11 neonatal age classes (0 to 57-66 days) x shoulder height, girth, length (cm) and weight (kg; CSV in g), mean ± SD; 33 piglets from six litters. Age class 57-66 d carries footnote b 'Winter weather period'. Group means by age, not species means."
+Progress stage,Built; registry paste pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://pubmed.ncbi.nlm.nih.gov/682579
+Flags pre-addressed,
+Flags possible,Group-by-age means of one colony; per-age n not printed (caption n = 33).
+Flags active (skips),
+Topic,growth; body size; development
+Taxon,Sus scrofa domesticus (Yucatan miniature pig)
+Main Trait(s),Body mass (neonatal growth curve)
+Other Trait(s),shoulder height; girth; body length
+"Material type (e.g. histological, MRI)","live animals (colony, Colorado State University)"
+Method,weighed and measured at birth and every other week to weaning (same technician)
+Measure type,body mass; linear body dimensions
+Team,Panepinto/Phillips (Colorado State University)
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Use as neonatal growth trajectory for domestic (miniature) pig; text also prints adult masses (boars 83 ± 12 kg, sows 70 ± 12 kg) and birth weight 0.74 ± 0.17 kg (n = 580) not built here."
+Human visual check of snapshot,AI-assisted transcription verified cell-by-cell against 300-dpi page render and OCR text layer (28102026); human visual check pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

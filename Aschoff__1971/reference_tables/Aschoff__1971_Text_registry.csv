@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Aschoff, J. (1971). Temperaturregulation [section of: Aschoff, J., Günther, B., & Kramer, K., Energiehaushalt und Temperaturregulation]. In O. H. Gauer, K. Kramer, & R. Jung (Eds.), Physiologie des Menschen, Band 2. Urban & Schwarzenberg. (No DOI; scanned 12-page excerpt, Tabelle 1 on p. 44, Abb. 1 on p. 45.)"
+sequence,
+DOI if different from article or doi Alt,Aschoff:1971:Energiehaushalt
+Item number,Text
+1st Author,Aschoff
+other author(s),
+year,1971
+Publication name,Aschoff__1971
+DOI (or Alt),Aschoff%3A1971%3AEnergiehaushalt
+Item name,Aschoff__1971_Text
+Item encoded,Aschoff%3A1971%3AEnergiehaushalt_Text
+DOI URL,
+Item full original title,"Values printed in Abb. 1 (Topographie der Wärmebildung, p. 45) and in the running text and the Tabelle 1 caption of pp. 44-45."
+"Source format (table, figure, text; legibility notes)","Constructed snapshot from a printed figure with numbers and running text (one row per printed value, sentence/label quoted). Hand transcription by an AI assistant (Claude) on 2026-11-03 from 300-dpi renders of PDF page 2, typed into `Aschoff__1971_extract_snapshot.R` (freezes; refuses to overwrite)."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-03: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README, references, errata. validate_dataset_item(): see README. Awaiting: owner registry paste; human visual check; owner sign-off on the appended _keys/General rows."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-03
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),(book chapter; no DOI)
+Flags pre-addressed,"Table checks: 11 pass, 1 mismatch, 0 not evaluable of 12. Snapshot frozen BEFORE comparison with the working transcriptions / compilations."
+Flags possible,"Abb. 1 Haut und Muskel weight 52% vs Tabelle 1 (49.2%): grouping difference (table check mismatch, not an arithmetic error)."
+Flags active (skips),
+Topic,brain energetics; whole-body and organ energy partition (classic compilation)
+Taxon,Homo sapiens (reference resting body; no species printed)
+Main Trait(s),share of heat production at rest / at work and of body weight by organ group (brain 16 / 3 / 2 %)
+Other Trait(s),shading-class heat per 100 g; surface/volume ratios
+"Material type (e.g. histological, MRI)",figure values and text percentages (secondary)
+Method,Constructed data-from-text/figure snapshot
+Measure type,group-of-organs % shares; cal/100 g/min classes
+Team,"Aschoff (Physiologie des Menschen, 1971)"
+Collection,not applicable (secondary compilation)
+Data role (primary/secondary/both),secondary
+Source (if secondary),Abb. 1 credited to Aschoff & Wever 1958; text cites [1] (not resolvable).
+recommendation,Secondary compilation: do NOT merge into __merging_cerebral_metabolic_rate as a primary. Use only to compare compilation shares (brain % of body O2/energy) and as a roadmap to the cited primaries. The 16% brain share quoted in later papers is this Abb. 1 value.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

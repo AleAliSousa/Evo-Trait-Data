@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., Heffner, H. E., Kearns, D., Vogel, J., & Koay, G. (1994). Sound localization in chinchillas. I: Left/right discriminations. Hear Res, 80, 247-57. https://doi.org/10.1016/0378-5955(94)90116-3"
+sequence,c
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Heffner
+other author(s),etal
+year,1994
+Publication name,Heffner_etal_1994_c
+DOI (or Alt),10.1016%2F0378-5955(94)90116-3
+Item name,Heffner_etal_1994_c_Table1
+Item encoded,10.1016%2F0378-5955(94)90116-3_Table1
+DOI URL,https://doi.org/10.1016/0378-5955(94)90116-3
+Item full original title,Sound-localization thresholds (MAA) of mammals compiled for comparison with chinchilla
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"H corrected to match actual folder Heffner_etal_1994_c (was Heffner_etal_1994). Built 2026-09-27. FLAG unresolved: SensoryData_compiled labels this paper 1994b (a/b/c letters possibly swapped vs reference sheet) -- documented, not resolved."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,a/b/c label swap between SensoryData_compiled.csv and reference sheet
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Mammalia (~29 spp; rodents & non-rodents)
+Main Trait(s),sound localization threshold (MAA)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,literature compilation of conditioned-avoidance MAA tests
+Measure type,degrees
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Heffner-lab compilation; sources in table
+recommendation,extract first — direct source of values already used in SensoryData
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

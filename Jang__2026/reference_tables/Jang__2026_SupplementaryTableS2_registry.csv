@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jang, Y. J. (2026). Dendritic caliber scales with brain mass across mammals. Brain Struct Funct, 232(1). https://doi.org/10.1007/s00429-026-03243-0"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table S2
+1st Author,Jang
+other author(s),
+year,2026
+Publication name,Jang__2026
+DOI (or Alt),10.1007%2Fs00429-026-03243-0
+Item name,Jang__2026_SupplementaryTableS2
+Item encoded,10.1007%2Fs00429-026-03243-0_SupplementaryTableS2
+DOI URL,https://doi.org/10.1007/s00429-026-03243-0
+Item full original title,"Supplementary Table S2. Complete list of 1,733 neocortical pyramidal neuron reconstructions analyzed in this study. All reconstructions were obtained from the Jacobs single-archive neocortical pyramidal neuron dataset available through NeuroMorpho.Org."
+"Source format (table, figure, text; legibility notes)","table; digital supplementary spreadsheet (journal download, ESM 2)"
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"ESM 2 (429_2026_3243_MOESM2_ESM.xlsx), sheet 'Table S2'. 1,733 neurons: identifiers and metadata only (per-neuron measurements are in the author's GitHub/Zenodo repository, not downloaded). Adds neocortical_region, depth_label and hemisphere parsed from Brain region. 821 neurons in 21 species are in primary motor cortex."
+Progress stage,"Built 2026-12-03 (Python parity; R NOT RUN): frozen copy of the journal download, R reader, analysis CSV, public TSV, definitions, README. Awaiting: R run."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"R NOT RUN: CSV/TSV written by a Python parity of the R reader (2026-12-03). Snapshot = journal download copy-renamed, bytes identical (SHA-256 checked)."
+Flags possible,"Cell types include 6 'Betz-like pyramidal' and 4 'Spiny Crab-like' (giraffe) and 8 'Spiny Nonpyramidal sternzelle' (humpback whale), although the Methods exclude the gigantopyramidal/Betz class; kept as published. Table checks 2/2 pass; cross-item 136 pass, 1 not evaluable (elephant)."
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology; reconstruction metadata
+Taxon,Mammalia: 25 species
+Main Trait(s),"NeuroMorpho.Org neuron names, brain region and cell type (per neuron)"
+Other Trait(s),hemisphere; depth label
+"Material type (e.g. histological, MRI)",rapid Golgi-stained neocortical pyramidal neurons; 3-D reconstructions from NeuroMorpho.Org (Jacobs laboratory archive)
+Method,list of archived reconstructions
+Measure type,identifier / metadata
+Team,Jang
+Collection,
+Data role (primary/secondary/both),info
+Source (if secondary),
+recommendation,Use to retrieve the reconstructions from NeuroMorpho.Org or to subset Table S1 species by region (e.g. M1); not trait data.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

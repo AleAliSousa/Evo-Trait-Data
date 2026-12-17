@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ernest, S. K. M. (2003). Life history characteristics of placental nonvolant mammals. Ecology, 84(12), 3402. https://doi.org/10.1890/02-9002"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Mammal_lifehistories_v2.txt
+1st Author,Ernest
+other author(s),
+year,2003
+Publication name,Ernest__2003
+DOI (or Alt),10.1890%2F02-9002
+Item name,Ernest__2003_Mammallifehistoriesv2.txt
+Item encoded,10.1890%2F02-9002_Mammallifehistoriesv2.txt
+DOI URL,https://doi.org/10.1890/02-9002
+Item full original title,Life history characteristics of placental non-volant mammals (Ecological Archives E084-093-D1)
+"Source format (table, figure, text; legibility notes)","database export (tab-delimited), Ecological Archives data paper"
+"Source filetype (pdf, xlsx, csv…)",txt
+N.B.,"Digital-native: download copy-renamed untouched to _snapshot.tsv; metadata.htm kept as the bibliography/definitions source. All 9 published authentication sums reproduced exactly. Feeds Amniote (Myhrvold 2015, ~14,500 records cited as ""Ernest et al., 2003"") and AnAge."
+Progress stage,BUILT (R run 2026-10-23; public TSV written)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",tsv
+Source URL (if not DOI URL),https://esapubs.org/archive/ecol/E084/093/
+Flags pre-addressed,
+Flags possible,"Adult mass = female mass for dimorphic species; AFR = age at first conception (excludes gestation); refs are row-level, not per variable"
+Flags active (skips),
+Topic,life history
+Taxon,"Mammalia: placental non-volant (17 orders, 1,440 species)"
+Main Trait(s),adult body mass; gestation; newborn mass; weaning age; weaning mass; age at first reproduction; maximum lifespan; litter size; litters per year
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,literature compilation; unweighted mean across numbered sources per species
+Measure type,mass (g); time (months); count; rate (per year)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),29 numbered literature sources (reference_tables/..._references.csv); ref 1 = Hayssen & Van Tienhoven 1993 (Asdell's)
+recommendation,Comparison source for Amniote/AnAge mammal values; not for merge as primary
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

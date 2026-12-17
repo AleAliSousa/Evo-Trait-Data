@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Liu, M. J., Xiong, C. H., & Hu, D. (2016). Assessing the manipulative potentials of monkeys, apes and humans from hand proportions: implications for hand evolution. Proc Biol Sci, 283(1843). https://doi.org/10.1098/rspb.2016.1923"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Liu
+other author(s),etal
+year,2016
+Publication name,Liu_etal_2016
+DOI (or Alt),10.1098%2Frspb.2016.1923
+Item name,Liu_etal_2016_TableS1
+Item encoded,10.1098%2Frspb.2016.1923_TableS1
+DOI URL,https://doi.org/10.1098/rspb.2016.1923
+Item full original title,Table S1. Hand proportions of the anthropoid samples and their predicted results of manipulative potentials.
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"hand manipulability (workspace, global manipulation index)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,hand morphology / manipulability index
+Team,Liu
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,"137 specimens / 13 anthropoid species. NOT an independent measurement - a functional model applied to Feix et al. 2015 morphometrics, which also underlie Baker_etal_2025 peak_workspace: citation-dependent, resolve never average. Feix et al. 2015 is the upstream primary and is not yet in the repo."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Streitferdt, C. S., & Caspar, K. R. (2026). Photoprotective demands predict external eye pigmentation in terrestrial mammals. Ecol Evol, 16, e74783. https://doi.org/10.1002/ece3.74783"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Tanning
+1st Author,Streitferdt
+other author(s),Caspar
+year,2026
+Publication name,Streitferdt_Caspar_2026
+DOI (or Alt),10.1002%2Fece3.74783
+Item name,Streitferdt_Caspar_2026_Tanning
+Item encoded,10.1002%2Fece3.74783_Tanning
+DOI URL,https://doi.org/10.1002/ece3.74783
+Item full original title,tanning.csv: grey-scale data on peri-iridal brightness for lions and African elephants (an excerpt of dataset_mammal_peri-iridal_coloration.csv for the intraspecific comparison)
+"Source format (table, figure, text; legibility notes)","table (semicolon-separated CSV; one row per photograph, 3 columns; species as English names); digital, fully legible"
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,Intraspecific comparison (Fig. 4; Table A3): 15 lions and 15 elephants photographed inside and 15 of each outside their native range. Scouted 2026-12-08 (AI assistant).
+Progress stage,"Built 2026-12-08 (Python parity; R NOT RUN): untouched OSF file read under its own name, R reader, analysis CSV (60 rows), table checks, public TSV, definitions; internal check vs the article, README.txt and the main file"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-08
+Snashot locked,untouched OSF download; frozen
+Snapshot filename (only if not <Item name>_snapshot),tanning.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://osf.io/hr3c7 (file of OSF project VMPYC)
+Flags pre-addressed,"R NOT RUN (Python parity, 2026-12-08). 5/5 table checks pass. Internal check 21/22: excerpt of the main file (all 60 values); Wilcoxon W = 166 (p = 0.03) lions and 131.5 (p = 0.44) elephants; Table A3 estimates, SE and p reproduce."
+Flags possible,Table A3 prints t = 1.60 for Species (lion); the model gives 1.57 (and 0.95 / 0.61 = 1.56).
+Flags active (skips),
+Topic,external eye pigmentation; peri-iridal (conjunctival) brightness and photoprotection
+Taxon,Panthera leo and Loxodonta africana: 2 species
+Main Trait(s),peri-iridal brightness inside vs outside the native range
+Other Trait(s),
+"Material type (e.g. histological, MRI)","publicly available photographs of adult animals (mostly Flickr, iStock, Alamy, iNaturalist; URL per row)"
+Method,grey-scale luminosity in ImageJ by one coder: plot profile of a rectangular region of interest on the temporal peri-iridal tissue (most temporal visible conjunctiva to the pupil); mean of the minimum and maximum grey value
+Measure type,grey value 0-255 per photograph (one eye)
+Team,Streitferdt/Caspar
+Collection,not applicable (public photographs; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),Streitferdt_Caspar_2026_DatasetMammalPeri-iridalColoration (excerpt; same paper)
+recommendation,Intraspecific comparison only; do not pool with the main item.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

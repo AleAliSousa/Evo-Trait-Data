@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hiwatashi, T., Mikami, A., Katsumura, T., Suryobroto, B., Perwitasari-Farajallah, D., Malaivijitnond, S., ... & Kawamura, S. (2011). Gene conversion and purifying selection shape nucleotide variation in gibbon L/M opsin genes. BMC evolutionary biology, 11(1), 1-14. https://doi.org/10.1186/1471-2148-11-312"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text Results
+1st Author,Hiwatashi
+other author(s),etal
+year,2011
+Publication name,Hiwatashi_etal_2011
+DOI (or Alt),10.1186%2F1471-2148-11-312
+Item name,Hiwatashi_etal_2011_TextResults
+Item encoded,10.1186%2F1471-2148-11-312_TextResults
+DOI URL,https://doi.org/10.1186/1471-2148-11-312
+Item full original title,"Text: Results, Genotyping of L and M opsin genes"
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"9 analysis rows; species genetic sample plus total. Constructed text snapshot joined to Table S1 denominators. This is genetic evidence, not a behavioural colour-vision test. The detailed sequencing sample is only 94 individuals."
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),L/M opsin presence and absence of detected hybrids
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Source transcription / structured extraction; see README
+Measure type,species genetic sample plus total
+Team,Hiwatashi_etal_2011
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Pending owner/RA visual check; machine source inspection 2026-10-21
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

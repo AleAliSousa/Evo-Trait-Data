@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Norlén, E., Sjöström, D., Hjelm, M., Hård, T., & Laska, M. (2019). Taste responsiveness of Western chimpanzees (Pan troglodytes verus) to five food-associated saccharides. Primates, 60, 29–39. https://doi.org/10.1007/s10329-018-0697-0"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Norlén
+other author(s),etal
+year,2019
+Publication name,Norlén_etal_2019
+DOI (or Alt),10.1007%2Fs10329-018-0697-0
+Item name,Norlén_etal_2019_Table1
+Item encoded,10.1007%2Fs10329-018-0697-0_Table1
+DOI URL,https://doi.org/10.1007/s10329-018-0697-0
+Item full original title,Taste preference thresholds (in mM) for food-associated saccharides in primates
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,NA
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,taste
+Taxon,Mammalia
+Main Trait(s),Sucrose_threshold.mM; Fructose_threshold.mM; Glucose_threshold.mM; Maltose_threshold.mM; Lactose_threshold.mM
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Brief two-bottle preference tests
+Measure type,Behavioural gustatory response (retain endpoint and compound)
+Team,Norlen_etal_2019
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Resolve per-row cited primary studies; see source article
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

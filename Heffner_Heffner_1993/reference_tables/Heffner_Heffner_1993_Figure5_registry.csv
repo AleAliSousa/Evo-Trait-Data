@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., & Heffner, H. E. (1993). Degenerate hearing and sound localization in naked mole rats (Heterocephalus glaber), with an overview of central auditory structures. Journal of Comparative Neurology, 331(3), 418-433. https://doi.org/10.1002/cne.903310311"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 5
+1st Author,Heffner
+other author(s),Heffner
+year,1993
+Publication name,Heffner_Heffner_1993
+DOI (or Alt),10.1002%2Fcne.903310311
+Item name,Heffner_Heffner_1993_Figure5
+Item encoded,10.1002%2Fcne.903310311_Figure5
+DOI URL,https://doi.org/10.1002/cne.903310311
+Item full original title,"Figure 5. Sound localization at two burst durations (1.0 s filled dots, 0.1 s open dots) and two hearing levels per animal; dashed line is the .01 level of chance"
+"Source format (table, figure, text; legibility notes)",figure; publisher PDF scan (printed p. 424); digitised from the page render; dot centres measured by component centroids / grid-crop inspection; each panel calibrated from its own printed ticks (max residual 0.008)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate L04 (conditional source request: obtain the article only if the original audiogram or sound-localization measures are needed; the owner's Dec 9, 2026 instruction to carry on building the list treats the condition as met, as for Kojima 1990 and the other Heffner hearing papers). 16 analysis rows: sound-localization performance (Hits - FA*Hits) at 180 degrees for 4 naked mole rats x 2 durations x 2 hearing levels, ALL primary. Hearing levels are the levels the two durations originally had, swapped between durations (text pp. 423-424), and differ per animal (A 18/28, B 19/30, C 19/25, D 23/30 dB, printed under the panels). Verified: all eight 0.1 s performances are at or below their panel's digitised chance level, as the caption states; all eight 1.0 s performances are at least 0.25 above chance. Internal checks 4/4."
+Progress stage,"Built 2026-12-09 (Buddy): frozen manual digitisation snapshot from page images, R reader run on the VM, in-reader checks pass, no warnings; public TSV withheld pending this registration. validate_dataset_item() could not be run for this build (repo clone blocked by a Dec 9, 2026 system security notice; not routed around) - validation to be completed at registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Reading precision 0.02, or 0.03 where a dot overlaps the chance dashes or its connecting line. Panel chance levels digitised for the checks (A 0.406, B 0.399, C 0.416, D 0.408) but not built as rows."
+Flags possible,
+Flags active (skips),
+Topic,hearing; sound localization
+Taxon,Heterocephalus glaber
+Main Trait(s),"sound-localization performance by burst duration and hearing level at 180 degrees, individual animals"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",live animals (behavioural sound-localization test)
+Method,two-choice localization test; performance = Hits - (FA x Hits); each animal tested at both durations at both hearing levels (the swap retest); digitised from the dot symbols of Fig. 5 with per-panel axis calibration
+Measure type,individual-animal performance values digitised from a figure
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

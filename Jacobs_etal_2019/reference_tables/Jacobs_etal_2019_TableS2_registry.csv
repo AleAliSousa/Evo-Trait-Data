@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jacobs, R. L., Veilleux, C. C., Louis, E. E., Herrera, J. P., Hiramatsu, C., Frankel, D. C., Irwin, M. T., Melin, A. D., & Bradley, B. J. (2019). Less is more: Lemurs (Eulemur spp.) may benefit from loss of trichromatic vision. Behavioral Ecology and Sociobiology, 73(2), 22. https://doi.org/10.1007/s00265-018-2629-9"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S2
+1st Author,Jacobs
+other author(s),etal
+year,2019
+Publication name,Jacobs_etal_2019
+DOI (or Alt),10.1007%2Fs00265-018-2629-9
+Item name,Jacobs_etal_2019_TableS2
+Item encoded,10.1007%2Fs00265-018-2629-9_TableS2
+DOI URL,https://doi.org/10.1007/s00265-018-2629-9
+Item full original title,Table S2 List of plant species and plant parts foraged and fed on by E. rubriventer between September 2012 and May 2013 at three sites in RNP.
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",docx
+N.B.,"115 analysis rows; plant taxon × plant part for one mammal at three sites. Useful additional diet data; plant taxa are diet items, not mammal records."
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",docx
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),diet items; plant parts; foraging proportions
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Source transcription / structured extraction; see README
+Measure type,plant taxon × plant part for one mammal at three sites
+Team,Jacobs_etal_2019
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wimberly, A. N., Slater, G. J., & Granatosky, M. C. (2021). Evolutionary history of quadrupedal walking gaits shows mammalian release from locomotor constraint. Proc Biol Sci, 288(1957), 20210937. https://doi.org/10.1098/rspb.2021.0937"
+sequence,
+DOI if different from article or doi Alt,
+Item number,MammalGait
+1st Author,Wimberly
+other author(s),etal
+year,2021
+Publication name,Wimberly_etal_2021
+DOI (or Alt),10.1098%2Frspb.2021.0937
+Item name,Wimberly_etal_2021_MammalGait
+Item encoded,10.1098%2Frspb.2021.0937_MammalGait
+DOI URL,https://doi.org/10.1098/rspb.2021.0937
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Povinelli, D. J., Rulf, A. B., Landau, K. R., & Bierschwale, D. T. (1993). Self-recognition in chimpanzees (Pan troglodytes): Distribution, ontogeny, and patterns of emergence. Journal of Comparative Psychology, 107(4), 347–372. https://doi.org/10.1037/0735-7036.107.4.347"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table5
+1st Author,Povinelli
+other author(s),etal
+year,1993
+Publication name,Povinelli_etal_1993
+DOI (or Alt),10.1037%2F0735-7036.107.4.347
+Item name,Povinelli_etal_1993_Table5
+Item encoded,10.1037%2F0735-7036.107.4.347_Table5
+DOI URL,https://doi.org/10.1037/0735-7036.107.4.347
+Item full original title,Table5
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"30 subject rows. Section headings transcribed into columns; displayed group means are summaries of these subjects, not extra subjects. T=touch, R=rub. Prior SR group is not the outcome of this mark test. Image checked to correct the text-layer artifacts in Kirk, Baccus and Wendy."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),Control_T_plus_R; Control_T; Mirror_T_plus_R; Mirror_T; Nonmirror_T_plus_R; Nonmirror_T
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Five experiments including mirror exposure, longitudinal observation and mark tests"
+Measure type,"Behavioural observation (retain endpoint, individual and condition)"
+Team,Povinelli_etal_1993
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gamba, M., Friard, O., Riondato, I., Righini, R., Colombo, C., Miaretsoa, L., ... & Giacoma, C. (2015). Comparative analysis of the vocal repertoire of Eulemur: a dynamic time warping approach. International Journal of Primatology, 36(5), 894-910. https://doi.org/10.1007/s10764-015-9861-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table SIV
+1st Author,Gamba
+other author(s),etal
+year,2015
+Publication name,Gamba_etal_2015
+DOI (or Alt),10.1007%2Fs10764-015-9861-1
+Item name,Gamba_etal_2015_TableSIV
+Item encoded,10.1007%2Fs10764-015-9861-1_TableSIV
+DOI URL,https://doi.org/10.1007/s10764-015-9861-1
+Item full original title,Table SIV. Distribution of the vocalizations of Eulemur rubriventer in the clusters identified using the affinity
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"240 analysis rows; cluster × a priori call type, with flagged margin totals. Detailed counts underlying Table I; related views of the same recordings, not independent samples."
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),call-type by cluster counts
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Source transcription / structured extraction; see README
+Measure type,"cluster × a priori call type, with flagged margin totals"
+Team,Gamba_etal_2015
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Pending owner/RA visual check; machine source inspection 2026-10-21
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

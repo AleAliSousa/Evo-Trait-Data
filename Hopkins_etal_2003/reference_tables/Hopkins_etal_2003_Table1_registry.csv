@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hopkins, W. D., Stoinski, T. S., Lukas, K. E., Ross, S. R., & Wesley, M. J. (2003). Comparative assessment of handedness for a coordinated bimanual task in chimpanzees (Pan troglodytes), gorillas (Gorilla gorilla) and orangutans (Pongo pygmaeus). Journal of Comparative Psychology, 117(3), 302–308. https://doi.org/10.1037/0735-7036.117.3.302"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Hopkins
+other author(s),etal
+year,2003
+Publication name,Hopkins_etal_2003
+DOI (or Alt),10.1037%2F0735-7036.117.3.302
+Item name,Hopkins_etal_2003_Table1
+Item encoded,10.1037%2F0735-7036.117.3.302_Table1
+DOI URL,https://doi.org/10.1037/0735-7036.117.3.302
+Item full original title,Descriptive Data for the Gorilla and Orangutan Samples
+"Source format (table, figure, text; legibility notes)",table; local PDF; text-layer extraction with visual correction
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Fifty individuals: 31 gorillas and 19 orangutans. Printed left/right counts and z retained. Pooled LI derived from counts is not the paper’s mean-across-tests MHI. Two printed z values disagree with counts. Pongo source label is historically broad; current individual species unresolved.
+Progress stage,"Built: Table 1 snapshot, R, CSV, TSV, definitions; 2026-11-23"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Two z/count discrepancies and broad Pongo label documented
+Flags possible,Do not equate pooled count LI with MHI or split orangutan species
+Flags active (skips),
+Topic,Primate manual laterality
+Taxon,Gorilla gorilla; Pongo sp.
+Main Trait(s),Bimanual tube task left/right hand counts and handedness
+Other Trait(s),"Individual age, sex, rearing, z"
+"Material type (e.g. histological, MRI)",Captive great-ape behavior
+Method,Coordinated bimanual tube task
+Measure type,Individual hand-use counts; z; derived pooled LI
+Team,Hopkins
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Next accessible primary Püschel source; compare compiled species summaries separately
+Human visual check of snapshot,Pending human RA; AI checked PDF page 3 on 2026-11-23
+Data series,gorillas; orangutans
+Series role,two primary groups
+"role other than data (metadata, internal check, cross-check)",

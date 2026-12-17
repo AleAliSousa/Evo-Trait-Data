@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jacobs, B., Lee, L., Schall, M., Raghanti, M. A., Lewandowski, A. H., Kottwitz, J. J., Roberts, J. F., Hof, P. R., & Sherwood, C. C. (2016). Neocortical neuronal morphology in the newborn giraffe (Giraffa camelopardalis tippelskirchi) and African elephant (Loxodonta africana). Journal of Comparative Neurology, 524, 257–287. https://doi.org/10.1002/cne.23841"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Jacobs
+other author(s),etal
+year,2016
+Publication name,Jacobs_etal_2016
+DOI (or Alt),10.1002%2Fcne.23841
+Item name,Jacobs_etal_2016_Table1
+Item encoded,10.1002%2Fcne.23841_Table1
+DOI URL,https://doi.org/10.1002/cne.23841
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://www.coloradocollege.edu/dotAsset/f0f0cd15-dac1-4695-9a39-6f7eba5810f5.pdf
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,cortical layers
+Taxon,Giraffidae; Elephantidae
+Main Trait(s),cortical-layer thickness
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,absolute cortical-layer thickness
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

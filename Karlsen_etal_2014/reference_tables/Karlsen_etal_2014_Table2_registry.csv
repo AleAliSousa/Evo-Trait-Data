@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Karlsen, A. S., Korbo, S., Uylings, H. B. M., & Pakkenberg, B. (2014). A stereological study of the mediodorsal thalamic nucleus in Down syndrome. Neuroscience, 279, 253-259. https://doi.org/10.1016/j.neuroscience.2014.08.046"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Karlsen
+other author(s),etal
+year,2014
+Publication name,Karlsen_etal_2014
+DOI (or Alt),10.1016%2Fj.neuroscience.2014.08.046
+Item name,Karlsen_etal_2014_Table2
+Item encoded,10.1016%2Fj.neuroscience.2014.08.046_Table2
+DOI URL,https://doi.org/10.1016/j.neuroscience.2014.08.046
+Item full original title,Table 2. Estimated quantities of the MDT nucleus (unilateral)
+"Source format (table, figure, text; legibility notes)","table; born-digital PDF; values extracted from the text layer by Karlsen_etal_2014_extract_snapshot.R (no values typed), every cell read against the page render"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,NOT YET REGISTERED (TSV skipped until pasted). Disease paper: 'Controls' (N 6 females) = healthy control group; 'DS' kept. UNILATERAL values; volume NOT shrinkage-corrected. Glia total = oligodendrocytes + astrocytes (microglia not counted).
+Progress stage,"Built 2026-11-11 (AI assistant): frozen snapshot (xlsx 10 x 9), build R (clean run OK), CSV 2 rows, definitions, README, errata E006-E007. Awaiting: registry paste, TSV, human visual check, species-key adoption."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks: neurons total = large + small, glia total = oligo + astro, 4 pass / 0 mismatch."
+Flags possible,Errata Karlsen_etal_2014-E006/E007: Results text CVs (controls neurons 0.13; DS glia 0.47) differ from Table 2 (0.15; 0.51).
+Flags active (skips),none
+Topic,cell numbers; thalamus; Down syndrome
+Taxon,Humans
+Main Trait(s),"MDT volume; total, large and small neuron numbers; total glia, oligodendrocyte and astrocyte numbers"
+Other Trait(s),CE; CV
+"Material type (e.g. histological, MRI)","postmortem human hemispheres, formalin-fixed, paraffin-embedded; Giemsa 40-um sections"
+Method,stereology (optical fractionator; Cavalieri volume uncorrected for shrinkage)
+Measure type,cell count; volume
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,x2 for bilateral comparisons. Glial classification only partly matches K11 (no explicit astro/oligo criteria; microglia excluded). Controls overlap K11.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) extracted from the PDF text layer by script and read every snapshot cell against 300-dpi page renders on 11112026.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

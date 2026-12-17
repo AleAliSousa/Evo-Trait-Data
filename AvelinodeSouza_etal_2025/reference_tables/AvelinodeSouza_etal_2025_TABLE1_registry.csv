@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Avelino-de-Souza, K., Patzke, N., Karlsson, K. A. E., Manger, P. R., & Herculano-Houzel, S. (2025). Cellular Composition of the Brain of a Northern Minke Whale. J Comp Neurol, 533(9), e70089. https://doi.org/10.1002/cne.70089"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,AvelinodeSouza
+other author(s),etal
+year,2025
+Publication name,AvelinodeSouza_etal_2025
+DOI (or Alt),10.1002%2Fcne.70089
+Item name,AvelinodeSouza_etal_2025_TABLE1
+Item encoded,10.1002%2Fcne.70089_TABLE1
+DOI URL,https://doi.org/10.1002/cne.70089
+Item full original title,Table 1. Cellular composition of the brain of a Northern minke whale (Balaenoptera acutorostrata)
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Cetaceans & others
+Main Trait(s),neuron number
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count
+Team,HH
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

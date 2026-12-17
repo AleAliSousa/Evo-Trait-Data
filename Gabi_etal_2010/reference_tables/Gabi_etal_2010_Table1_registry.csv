@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gabi, M., Collins, C. E., Wong, P., Torres, L. B., Kaas, J. H., & Herculano-Houzel, S. (2010). Cellular scaling rules for the brains of an extended number of primate species. Brain, Behavior and Evolution, 76(1), 32–44. https://doi.org/10.1159/000319872"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Gabi
+other author(s),etal
+year,2010
+Publication name,Gabi_etal_2010
+DOI (or Alt),10.1159%2F000319872
+Item name,Gabi_etal_2010_Table1
+Item encoded,10.1159%2F000319872_Table1
+DOI URL,https://doi.org/10.1159/000319872
+Item full original title,Table 1. Cellular composition of the brain of a new set of primate species
+"Source format (table, figure, text; legibility notes)","table (publisher PDF supplied by curator; born-digital full text, PMC, for cross-check)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary source for the primate rows re-reported in HerculanoHouzel_etal_2015 Tables 1-5, whose per-structure Source columns cite Gabi et al. (2010) in 18 cells. To be wired into __merging_cell_counts_isotropic_fractionator with precedence over the 2015 tables for shared cells. Tables 2 and 3 of the paper are fitted scaling equations for the current and expanded samples (no species data) and are not registered, following the workbook's practice for equation tables."
+Progress stage,"Built 2026-11-22 (AI assistant): frozen snapshot, R build script, analysis CSV, DOI-coded public TSV, definitions and README; snapshot cross-checked against the publisher PDF (HH2015 primaries programme). Wired into __merging_cell_counts_isotropic_fractionator 2026-11 as a primary source over HerculanoHouzel_etal_2015 for shared cells (sec 8.2.H precedence pin). Two printed cells are corrected in the merge (sec 3.4i/3.4j, decision D2)."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (PMC full-text capture to frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC2980814/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"Cell numbers, region size"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

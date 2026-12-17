@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Fobbs, A. J., Jr., & Johnson, J. I. (2011). Brain collections at the National Museum of Health and Medicine. Ann N Y Acad Sci, 1225 Suppl 1(S1), E20-29. https://doi.org/10.1111/j.1749-6632.2011.06036.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S3
+1st Author,Fobbs
+other author(s),etal
+year,2011
+Publication name,Fobbs_etal_2011
+DOI (or Alt),10.1111%2Fj.1749-6632.2011.06036.x
+Item name,Fobbs_etal_2011_TableS3
+Item encoded,10.1111%2Fj.1749-6632.2011.06036.x_TableS3
+DOI URL,https://doi.org/10.1111/j.1749-6632.2011.06036.x
+Item full original title,"Table S3: List of specimens in the Johnson Michigan State Collection, arranged in approximate phylogenetic order, according to the Universal Species Identification System.5 The specimen numbers for the Michigan State Collection carry the following information. The first two digits represent the year of acquisition. The third digit gives some information about the purpose of acquiring the specimen – 0 is a normal marsupial or monotreme specimen, 1 is an experimental specimen, 2 is a normal specimen, 3 is a cat, 4 is an opossum, and 5 is a raccoon. The last two digits represent the sequence during that year in which the specimen was acquired. Thus 65063 indicates a normal monotreme or marsupial specimen, the 63rd specimen acquired in 1965."
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

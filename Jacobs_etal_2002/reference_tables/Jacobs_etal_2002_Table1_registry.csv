@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jacobs, G. H., Deegan II, J. F., Tan, Y., & Li, W.-H. (2002). Opsin gene and photopigment polymorphism in a prosimian primate. Vision Research, 42(1), 11–18. https://doi.org/10.1016/S0042-6989(01)00264-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Jacobs
+other author(s),etal
+year,2002
+Publication name,Jacobs_etal_2002
+DOI (or Alt),10.1016%2FS0042-6989(01)00264-4
+Item name,Jacobs_etal_2002_Table1
+Item encoded,10.1016%2FS0042-6989(01)00264-4_Table1
+DOI URL,https://doi.org/10.1016/S0042-6989(01)00264-4
+Item full original title,Table 1. Comparison of results from genetic screening and spectral sensitivity measurements.
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,10 analysis rows; individual. Keep predicted and measured peak wavelengths separate; preserve subject and sex.
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),opsin genotype; predicted and ERG-measured pigment peak
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Source transcription / structured extraction; see README
+Measure type,individual
+Team,Jacobs_etal_2002
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Pending owner/RA visual check; machine source inspection 2026-10-21
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gattass, R., Sousa, A. P. B., Mishkin, M., & Ungerleider, L. G. (1997). Cortical projections of area V2 in the macaque. Cerebral Cortex, 7, 110–129. https://doi.org/10.1093/cercor/7.2.110"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Connectivity
+1st Author,Gattass
+other author(s),etal
+year,1997
+Publication name,Gattass_etal_1997
+DOI (or Alt),10.1093%2Fcercor%2F7.2.110
+Item name,Gattass_etal_1997_Connectivity
+Item encoded,10.1093%2Fcercor%2F7.2.110_Connectivity
+DOI URL,https://doi.org/10.1093/cercor/7.2.110
+Item full original title,Cortical connectivity observations
+"Source format (table, figure, text; legibility notes)","Text. Qualitative anatomy in source passages, with supporting tables or section maps where identified"
+"Source filetype (pdf, xlsx, csv…)",pdf / html
+N.B.,"V2 termination layers in V3 and V4, including the relationship to the 1983 meeting report."
+Progress stage,Source comparison completed at documented scope; see primary records and citation audit
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://doi.org/10.1093/cercor/7.2.110
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Primate cerebral cortex
+Taxon,Macaca mulatta
+Main Trait(s),Interareal anatomical connectivity
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,"Methods, cases and anatomical labels in the source records"
+Measure type,"Directed projection, laminar distribution or evidence of presence"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

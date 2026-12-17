@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Varecia
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Varecia
+Item encoded,10.56021%2F9780801857898_Varecia
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,"Varecia (variegated lemur, or ruffed lemur): genus account"
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 515-517)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as ten section blocks following the account's own structure and printed positions: plate_515 -- the p. 515 photo caption, printed before the genus heading; heading -- the order/family/genus line and the common name; taxonomy -- the single-species paragraph (two subspecies, V. v. ruber on the Masoala Peninsula east of the Antainambalana River and V. v. variegata from the Antainambalana River to the Mananara River, with their distributions; the systematics; the measurements sentence; the pelage; the distinguishing characters); ecology -- the habitat and activity paragraph, ending mid-sentence at the page turn ('commonly heard (Petter'); plate_516_variegata -- the black-and-white ruffed lemur caption, printed between the split sentence's fragments; ecology_516 -- the sentence's completion and the diet sentence, the daily-movement paragraph and the density paragraph; social -- the pair, Masoala and Nosy Mangabe paragraphs with the vocalizations and scent-marking paragraphs; reproduction -- the reproduction paragraph, opening with its seven-source topic list and ending mid-word at the page turn ('declining be-'); plate_516_ruber -- the red ruffed lemur caption, printed between the split word's fragments; status -- the p. 517 closing paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 515-517. 18 statements, ALL species-level under Varecia variegata and none genus-level: the account recognises a single species and attributes no figure to either subspecies. Species-level: head-body printed '510-60 mm' EXPANDED to 510-560 (the Galagoides compressed-form precedent, named in the README; the printed form stands in value_as_printed), tail 560-650 mm and weight about 3.2-4.5 kg (Tattersall 1982); population density 20-30/sq km on Nosy Mangabe Island (Harcourt and Thornback 1990); the southeastern pair as two rows from the one sentence -- group size 2 and home range 197 ha (Harcourt and Thornback 1990); the Masoala groups -- group size 5-6 (printed '5 or 6') and home ranges of about 25 ha (Rigamonti 1993); the Nosy Mangabe groups 8-16 (Morland 1991), their cool-season subgroups of 2-5 standing in the qualifier only and their common home range printing no figure, so no home-range row stands on that study; the reproduction set on NO citation -- gestation 90-102 days, estrous cycle about 30 days, estrus averaging 6.25 days, litter size spanning the printed extremes 1-6 with the full distribution in the qualifier (more than half of births are twins, the remainder mostly single or triplets, litters of as many as six in captivity), birth weight 80-100 grams carried as 0.08-0.1 kg, weaning at around 135 days under WeaningAge_d, females pregnant at 20 months under SexualMaturityAge_female_mo, and average first reproduction in captivity at 3.4 years under AgeAtFirstBreeding_yr: the paragraph's seven-source topic list (Bogart, Cooper, and Benirschke 1977; Boskoff 1977; Harcourt and Thornback 1990; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Klopfer and Boskoff 1979; Mittermeier et al. 1994; Pollock 1979) attributes no figure to any one source, so nowak_source is empty on all eight rows (the Semnopithecus topic-sentence precedent, named in the README); record longevity about 33 years as a MaxLongevity_yr point row, the specimen still living and a number of specimens at more than 25 years standing in the qualifier (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995). NOT extracted: the average daily movement of 436 meters (a daily movement, not a trait); the activity hours 1700 to 1900; the three pairs of mammae (an anatomical count); the mating months (June and July) and birth months (September and October); the 5-week climbing milestone; and the population figures (1,000-10,000 individuals per subspecies; 859 in captivity; the forecast decline of at least 80 percent for V. v. ruber) -- population sizes and a forecast, not densities. Two page-turn breaks: the crepuscular sentence mid-sentence at pp. 515-516 ('(Petter' / 'and Charles-Dominique 1979; ...'), the black-and-white caption between the fragments; and the closing paragraph mid-word at pp. 516-517 ('declining be-' / 'cause of human destruction ...'), the red caption between the fragments; the p. 515 caption stands before the heading at its printed position. Species key: the single species as_printed, with its distribution, the two subspecies and their distributions, and the status classifications as notes only; neither subspecies carries any figure. The snapshot was transcribed verbatim from the page images (transcriptions/Varecia_pp515-517.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

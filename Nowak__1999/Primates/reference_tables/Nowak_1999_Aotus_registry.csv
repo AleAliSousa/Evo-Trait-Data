@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Aotus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Aotus
+Item encoded,10.56021%2F9780801857898_Aotus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,"Aotus (douroucoulis, or night monkeys): genus account"
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 551-553)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as nine section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, the common name, the two-species-groups intro sentence and the gray-neck and red-neck species lists; taxonomy -- the competing-arrangements paragraph, ending mid-sentence at the page turn; plate_552; taxonomy_552; description -- the measurements paragraph; ecology -- the habitat, density and territory paragraph; ecology_553; reproduction -- the birth-season and captive-reproduction paragraph with the Jones longevity record; status) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 551-553. 15 statements: 14 genus-level, 1 species-level (trivirgatus). Genus-level: head-body 240-370 mm, tail 316-400 mm and weight about 0.6-1.0 kg, all uncited; density at an average of 25 individuals per sq km in Peru (Aquino and Encarnación 1986) and other estimates of 8-242 individuals per sq km (Aquino and Encarnación 1994) -- the groups-per-sq-km figures of the same sentences (8.75 groups; 2-70 groups) are NOT carried, groups not being individuals and no groups-per-area variable existing (the Hylobates precedent); territories averaging 9.2 ha in rainforests and 5 ha in dry forest as two average-flagged point rows (Wright 1994); family group size two to five (Aquino and Encarnación 1986, 1994; Izawa 1976); and the captive-reproduction set (Dixson 1994; Gozalo and Montoya 1990; Meritt 1977, the joint string on every row, with the captivity framing in every qualifier): estrous cycle about 16 days, gestation printed '133-41 days' EXPANDED to 133-141 (the compressed-form precedent of the Saguinus, Pan and Galagoides builds; the printed form stands in value_as_printed), average interbirth interval about 12.7 months under InterbirthInterval_mo (the same sentence's 'capable of giving birth every eight months' is a capability bound, carried in the qualifier only), almost always a single young, birth weight about 96 grams carried as 0.096 kg, and sexual maturity at about 3 years in both sexes under the pooled SexualMaturityAge_yr. Species-level: a captive A. trivirgatus still living at about 27 years under MaxLongevity_yr, one-sided with high NA (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995; the Galago still-living precedent) -- the table's only NA bound. NOT extracted: the reproductive-activity ages (a female more than 13 years and a male more than 11 years still reproductively active -- ages at continued breeding, not lifespans; a table check enforces the single longevity row); the dispersal age of about three years (Wright 1994 -- a dispersal milestone, not the maturity age, and not merged with it though the figures coincide); the average nightly foraging path of 708 meters (no day/night-range variable); the radiotracked individual's 72 percent of time in 800 sq meters; the elevation limit of about 3,200 meters; the count of perhaps 50 vocal sounds; and the birth seasons. One page-turn break: the taxonomy paragraph mid-sentence at pp. 551-552 ('In contrast, Groves (in Wilson and Reeder 1993),' / 'Hershkovitz (1977), and Schneider et al. (1993) considered ...'), the p. 552 caption between the fragments. Species key: the ten species as_printed in their two groups as printed, with the Ford 1994, Corbet and Hill 1991 and Brumback 1974 alternative arrangements, the Groves spellings nancymaae and azarai, and the status classifications as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Aotus_pp551-553.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

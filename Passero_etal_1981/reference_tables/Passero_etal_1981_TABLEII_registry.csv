@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Passero, S., Carli, G., & Battistini, N. (1981). Depression of cerebral glucose utilization during animal hypnosis in the rabbit. Neuroscience Letters, 21(3), 345-349. https://doi.org/10.1016/0304-3940(81)90228-7"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE II
+1st Author,Passero
+other author(s),etal
+year,1981
+Publication name,Passero_etal_1981
+DOI (or Alt),10.1016%2F0304-3940(81)90228-7
+Item name,Passero_etal_1981_TABLEII
+Item encoded,10.1016%2F0304-3940(81)90228-7_TABLEII
+DOI URL,https://doi.org/10.1016/0304-3940(81)90228-7
+Item full original title,TABLE II. Local cerebral glucose utilization (µmol/100 g/min)
+"Source format (table, figure, text; legibility notes)","Printed table in a journal. Hand transcription (HOWTO method 5) by an AI assistant (Claude) on 2026-11-02 from 300-dpi renders of PDF page 4 (900 dpi for the caudate-putamen row), typed as a verbatim printed-layout block into `Passero_etal_1981_extract_snapshot.R` (freezes, refuses to overwrite). The OCR layer, read afterwards, agreed on all 66 numbers; it garbles only the significance stars."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,", p. 348. Expected Item name Passero_etal_1981_TABLEII; expected Item encoded 10.1016%2F0304-3940(81)90228-7_TABLEII (public TSV already written under that derived name). Arms: control (n = 5), hypnosis (n = 5), mean ± S.E.; pct_decrease_hypnosis (printed % Decrease). Rows are printed group means per arm (long format), not species means."
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README, errata. validate_dataset_item(): all file invariants pass; registry_row pending this paste. Awaiting: human visual check; adoption of Passero_etal_1981_species_key_proposed.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks run in the build script: 21 pass, 1 mismatch, 0 not evaluable of 22. Snapshot frozen BEFORE any comparison with Kaufman 2004 / Karbowski 2007; no printed value changed."
+Flags possible,"Errata Passero_etal_1981-E001 (proposed). Compilation copies differ in arm/composite/dispersion handling: see README ""Compilation comparison"" and the restricted _compilation_check_glucose_primaries_5.csv."
+Flags active (skips),
+Topic,brain energetics; local cerebral glucose utilization
+Taxon,"Oryctolagus cuniculus (New Zealand White rabbits, n = 5 + 5)"
+Main Trait(s),"local/regional cerebral metabolic rate for glucose (CMRglc, µmol/100 g/min)"
+Other Trait(s),% decrease of CMRglc with animal hypnosis
+"Material type (e.g. histological, MRI)",quantitative [14C]2-deoxyglucose autoradiography
+Method,"Sokoloff deoxyglucose method; control (n = 5), hypnosis (n = 5), mean ± S.E.; pct_decrease_hypnosis (printed % Decrease)."
+Measure type,CMRglc.umol_100g_min (group mean ± dispersion per arm)
+Team,Passero / Carli / Battistini (Siena)
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Merge as primary CMRglc after registration; choose the arm explicitly (control/awake for baseline). Use this item, not the Kaufman/Karbowski copies, as the source of record."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-02 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hofman, MA (1985) Size and shape of the cerebral cortex in mammals. I. The cortical surface. Brain Behav Evol 27(1):28-40. https://doi.org/10.1159/000118718"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table I
+1st Author,Hofman
+other author(s),
+year,1985
+Publication name,Hofman__1985
+DOI (or Alt),10.1159%2F000118718
+Item name,Hofman__1985_TableI
+Item encoded,10.1159%2F000118718_TableI
+DOI URL,https://doi.org/10.1159/000118718
+Item full original title,Table I. Size comparisons of various brain structures in mammals
+"Source format (table, figure, text; legibility notes)",scanned print; transcribed snapshot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Secondary compilation from refs 1-12 (Stephan 1981, Frahm 1982 already in repo). 44 mammals. Outer surface unprinted for 12 index-1.00 rows. '>' index = lower bound."
+Progress stage,PREPARED (CSV built; owner registry paste / public TSV pending; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),Cortical surface area; cortical volume; cortical thickness; folding index
+Other Trait(s),Brain volume; prosencephalon volume
+"Material type (e.g. histological, MRI)","Brain (fixed/histological sections, literature)"
+Method,Compiled from literature
+Measure type,Species mean
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Elias & Schwartz 1969, 1971; Frahm et al. 1982; Haug 1970; Pirlot 1981; Pirlot & Kamiya 1982; Ridgway & Brownson 1979; Schlenska 1969, 1974; Stephan 1954, 1961; Stephan et al. 1981"
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Erythrocebus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Erythrocebus
+Item encoded,10.56021%2F9780801857898_Erythrocebus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,"Erythrocebus (patas monkey, or red guenon): genus account"
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 570-571)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as ten section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy -- the single-species paragraph (E. patas; Dandelot in Meester and Setzer 1977 and Lernould 1988 treated Erythrocebus as a subgenus of Cercopithecus, but Groves 1989, Hershkovitz 1977, Napier and Napier 1985, and Thorington and Groves 1970 are followed in recognising the genus); description -- the measurements and morphology paragraph; ecology -- the Hall habitat and behaviour paragraph; home_range -- the diet paragraph closing with the Hall and Chism and Rowell home-range statements; social -- the long group-size and social-structure paragraph; reproduction_570 -- the reproduction paragraph's first fragment, ending mid-sentence at the page turn ('... and that males'); plate_571 -- the p. 571 photo caption, printed between the fragments; reproduction_571 -- the p. 571 continuation, through the Jones longevity record and the pyrrhonotus lore; status -- the closing paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 570-571. 18 statements, ALL species-level under Erythrocebus patas and none genus-level (the account recognises the single species; the Allenopithecus single-species precedent): head-body 600-875 mm and tail 500-750 mm, uncited; the sex-specific weights as two pooled AdultBodyMass_kg rows with the sex leading each qualifier -- males about 7-13 kg, females about 4-7 kg (the vocabulary's sex-specific mass forms are gram forms and this account prints kilograms; the Alouatta precedent); home ranges -- one troop of 31 animals at 51.8 sq km (Hall 1967, 1968, the years from the account's framing citation for Hall's Uganda studies) and two groups at 23.4 and 32.0 sq km carried as one spanning row (Chism and Rowell 1988, the Saguinus value-set precedent); five group sizes -- Hall's range 9-31 and his average 15 as a separate point row, Struhsaker and Gartlan 1970's range 7-34 and their mean 21 as a separate point row (the Colobus printed-average precedent), and Harding and Olson 1986's group of 74 individuals during the mating-period male influx as a point row with its context in the qualifier (the account's doubted earlier reports of groups of as many as 200 stand in that qualifier only, never as a bound); the Loy 1981 captive set -- estrous cycle averaging about 33 days, estrus 13.5 days, gestation 167 days, and interbirth interval 384 days under the COINED InterbirthInterval_d (no day form exists among the Nowak item variables; the month and year forms would force a conversion that manufactures precision; the EarLen_mm / WeaningAge_yr coining precedent), the captive context in every qualifier; litter size 1 ('There is normally a single young', uncited); females first conceiving at 2.5 years under AgeAtFirstBreeding_yr (Rowell 1977b, captives); record longevity 23 years and 11 months under MaxLongevity_yr_mo (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995). NOT extracted: any male maturity figure -- males 'reach sexual maturity 1-2 years later' is a relative statement whose implied 3.5-4.5 years is arithmetic Nowak never prints, so no SexualMaturityAge row stands (the Colobus implied-total precedent; the statement stands in the female row's qualifier); any density -- the 110 patas in Hall's 311,200-ha. study area are a count over an area, not a stated density; the running speed of about 55 km/hr; the daily travel of 500 to 12,000 meters; the night spread over 250,000 sq meters; the vocalization audibility within 100 meters; the group-composition counts; the mating and birth season months; and the pyrrhonotus lore and crop-raiding matter. One page-turn break: the Rowell maturity sentence at pp. 570-571, the p. 571 caption between its fragments. Species key: the single species as_printed, with its distribution, the subgenus discussion, the pyrrhonotus note and the status matter as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Erythrocebus_pp570-571.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

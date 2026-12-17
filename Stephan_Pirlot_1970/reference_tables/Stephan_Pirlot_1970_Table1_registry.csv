@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Stephan, H., & Pirlot, P. (1970). Volumetric Comparisons of Brain Structures in Bats. Z Zool Syst Evol, 8(1), 200-236. https://doi.org/10.1111/j.1439-0469.1970.tb00876.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Stephan
+other author(s),Pirlot
+year,1970
+Publication name,Stephan_Pirlot_1970
+DOI (or Alt),10.1111%2Fj.1439-0469.1970.tb00876.x
+Item name,Stephan_Pirlot_1970_Table1
+Item encoded,10.1111%2Fj.1439-0469.1970.tb00876.x_Table1
+DOI URL,https://doi.org/10.1111/j.1439-0469.1970.tb00876.x
+Item full original title,Absolute volume of the various structures or complexes (in mm3)
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table caption, column definitions, species list and correction convention read directly from the PDF (pp. 202-205) on 2026-08-31; species list cross-checked against the Material and Methods listing of 18 species in 8 families."
+Flags possible,"Historical bat taxon concepts need curator decisions before merge (Chaerophon leucostigma, Vampyrops helleri, Cynopterus brachyotis / horsfieldii, Myotis nattereri) — the same class of decision already on HOLD for Baron et al. 1996. Check overlap with Baron et al. 1996 Tables 10/32 and with Pirlot & Stephan (1970) encephalization before wiring."
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),Brain structure volumes; total brain; body weight
+Other Trait(s),Brain structure volumes (mm3); total brain volume; body weight (g)
+"Material type (e.g. histological, MRI)",histological sections
+Method,Serial 10 um paraffin sections; volumes by planimetry of enlarged photographs of sections at equal intervals; comparison by allometry against basal Insectivores
+Measure type,volume
+Team,Stephan
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Add. The only raw comparative table in the paper: absolute mm3 volumes for 18 bat species, Stephan-compatible and not otherwise held. Tables 2-5 are all derived from it and go to SOURCE_DISPOSITION. Resolve the bat taxon concepts and the Baron 1996 overlap before wiring into __merging_volumes."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

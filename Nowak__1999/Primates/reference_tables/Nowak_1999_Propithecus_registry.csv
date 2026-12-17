@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Propithecus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Propithecus
+Item encoded,10.56021%2F9780801857898_Propithecus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Propithecus (sifakas): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 526-529)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as eighteen section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy -- the three-species paragraph (P. verreauxi, western and southern Madagascar; P. diadema, eastern Madagascar; P. tattersalli, extreme northeastern Madagascar); description -- the measurements sentence as its own paragraph; morphology -- the fur and head paragraph; ecology_526 -- the habitat paragraph's first fragment, ending mid-sentence at the page turn ('Sifakas inhabit deciduous and evergreen forests and are'); plate_527_verreauxi -- the p. 527 photo caption, printed at the top of p. 527 before the continuation; ecology -- the continuation from 'diurnal.' through the density sentence and the remainder-of-account sentence; ranging -- the Jolly activity paragraph and the Richard paragraph; home_ranges -- the Jolly 2.2-2.6 ha ranges and the diadema and tattersalli ranges; social -- the territorial and group paragraph, ending mid-word at the page turn ('under-'); plate_527_tattersalli -- the p. 527 caption between the social fragments; plate_528_verreauxi -- the p. 528 caption at the top of p. 528, before the continuation; social_528 -- the continuation from 'going ""roaming"" behavior'; reproduction -- the mating-season, gestation, birth, weaning, maturity and longevity paragraph; status -- the classifications with the Mittermeier et al. 1992 population estimates, and the threat paragraph; captivity -- the captivity paragraph's first fragment, ending mid-sentence with a semicolon; plate_528_diadema -- the p. 528 caption between the captivity fragments; captivity_529 -- the closing fragment on p. 529) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 526-529. 18 statements: 3 GENUS-level and 15 species-level (verreauxi 11, diadema 2, tattersalli 2). Genus-level: head-body 450-550 mm, tail 432-560 mm and weight 3-7 kg, uncited. Densities on the density sentence's joint citation (Harcourt and Thornback 1990; Mittermeier et al. 1994): diadema up to 20/sq km one-sided as printed (the table's only NA bound), verreauxi 50-500/sq km, tattersalli 60-70/sq km. Home ranges under HomeRange_ha: verreauxi group home range 6.75-8.50 ha (Richard 1977, 1978) and home ranges of only 2.2-2.6 ha (Jolly 1966) as two rows; diadema 20 ha. to more than 250 ha. carried as 20-250 with the printed 'to more than 250 ha.' standing in the qualifier (Harcourt and Thornback 1990); tattersalli 9-12 ha (Mittermeier et al. 1994); the printed full stops after 'ha' stand in value_as_printed. Group size 2-13 (Pollock 1979), the printed composition in the qualifier, under verreauxi -- the account states that the remainder, except as noted, deals with that species. Reproduction, all under verreauxi: gestation printed as TWO values ('Gestation periods of 130 and 141 days have been reported', Doyle 1979; Jolly 1966) carried as TWO GestationLen_d point rows, never a 130-141 range (the printed 'and' governs); a single young per birth and birth weight about 40 grams, both on the sentence's closing citation (Kolar in Grzimek 1990; Mittermeier et al. 1994), the weight printed in grams and carried as 0.04 kg, standing exactly as printed however low; weaning at 180 days under WeaningAge_d, unconverted (Doyle 1979); sexual maturity at 913 days converted to 30 months under the pooled SexualMaturityAge_mo (the vocabulary's day forms of the maturity variable are sex-specific and the account does not separate the sexes; 913 days = 30 months; the Eulemur precedent, Doyle 1979 likewise), the printed days standing in value_as_printed; record longevity a captive still living at 23 years and 4 months carried as a MaxLongevity_yr point at 23 + 4/12 = 23.333, 'still living' standing in the qualifier (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995). NOT extracted: the sleep height of about 13 meters and the leaps of about 10 meters; the daily distances moved (north 1,100 m wet season / 750 m dry; south 1,000 m / 550 m -- no daily-distance variable); the range circuits (the entire range visited about every 10-20 days; the troop's 7- to 10-day period); Jolly's exclusive core of 0.6-1.8 ha within each home range (no core-area variable) and Richard's 24-51 percent exclusive use; the activity hours (0800-0900; 0700-0900; 1300-1400); the mating season (January to March) and the estrus note ('only once a year and for a relatively short time' -- no numeral); the carrying milestones and full size at 21 months; and every subspecies population estimate of the status paragraph (1,000-10,000; 100-1,000; 2,000; more than 100,000; 8,000 -- census estimates, not trait figures), with the status classifications (endangered by the USDI; appendix 1 of the CITES; the IUCN classes by taxon). Three page-turn breaks: the habitat paragraph mid-sentence at pp. 526-527, the social paragraph mid-word at pp. 527-528 ('under-' / 'going'), and the captivity paragraph mid-sentence at pp. 528-529, the four photo captions standing between the fragments at their printed positions; the Avahi caption at the top of p. 526 precedes the heading and is not part of the account. Species key: the three species as_printed, with their distributions, the rows each carries, and the subspecies classifications and population estimates as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Propithecus_pp526-529.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

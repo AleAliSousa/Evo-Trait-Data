@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Spinelli, S., Chefer, S., Suomi, S. J., Higley, J. D., Barr, C. S., & Stein, E. (2009). Early-life stress induces long-term morphologic changes in primate brain. Archives of General Psychiatry, 66(6), 658–665. https://doi.org/10.1001/archgenpsychiatry.2009.52"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Spinelli
+other author(s),etal
+year,2009
+Publication name,Spinelli_etal_2009
+DOI (or Alt),10.1001%2Farchgenpsychiatry.2009.52
+Item name,Spinelli_etal_2009_Table2
+Item encoded,10.1001%2Farchgenpsychiatry.2009.52_Table2
+DOI URL,https://doi.org/10.1001/archgenpsychiatry.2009.52
+Item full original title,Table 2. Normalized and Absolute Volumes of Brain Areas Measured in MR and PR Groups
+"Source format (table, figure, text; legibility notes)",table; printed-layout transcription checked against source PDF
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Random assignment at birth; MR n=15, PR n=13. PR animals nursery/peer reared without mothers for first 6 months, then groups housed together. One mPFC trace unavailable; group of missing animal not specified, so subgroup effective n is unknown. PFL includes gray and white matter; mPFC and dmPFC nested within PFL, dmPFC nested within mPFC. CC and CBV are midsagittal areas, not volumes, despite the spanning mm3 header. Preserve printed percentage differences and test independently."
+Progress stage,Snapshot and CSV built; main-registry registration and human RA signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-20
+Snashot locked,yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.psychiatry.wisc.edu/courses/Nitschke/seminar/Spinelli%20S%2C%20Arch%20Gen%20Psych%2066%2C%202009.pdf
+Flags pre-addressed,All source arms and printed markers retained; primary and sensitivity contrasts separated downstream
+Flags possible,Published group summaries only; covariance and animal/litter IDs unavailable
+Flags active (skips),
+Topic,Early-life deprivation and regional brain anatomy
+Taxon,Macaca mulatta
+Main Trait(s),Brain region volume
+Other Trait(s),Source-normalized anatomy; areas where explicitly defined
+"Material type (e.g. histological, MRI)",MRI
+Method,Regional MRI volumetry; source-layout table transcription
+Measure type,group means and SEM
+Team,Spinelli_etal_2009
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Analyze experimental groups separately; no species-mean pooling
+Human visual check of snapshot,Pending human RA; AI PDF and script checks completed 2026-11-20
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Theropithecus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Theropithecus
+Item encoded,10.56021%2F9780801857898_Theropithecus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Theropithecus (gelada): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 593-594)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as twelve section blocks following the account's own structure and printed positions: heading -- the order/family/genus line with the author line and the common name; taxonomy -- the single-living-species paragraph (a single living species, T. gelada, named in the prose with no separate species list; Theropithecus sometimes considered a subgenus of Papio; the extinct Pliocene and Pleistocene species unnamed); description -- the measurements and morphology paragraph; skeleton -- the Jablonski skeletal-characters paragraph; ecology -- the gorge habitat, activity and diet paragraph, ending mid-sentence at the page turn ('Small groups may average as'); plate_593 -- the p. 593 photo caption, printed at the foot of p. 593 between the ecology fragments; plate_594 -- the p. 594 photo caption, printed at the top of p. 594 before the text resumes; ecology_594 -- the travel and density continuation; social -- the bands, home range and social-units paragraph; males -- the role-of-the-males paragraph; reproduction -- the birth peaks, interbirth interval, Hayssen figures, Mallinson gestations, adulthood ages and Jones longevity paragraph; status -- the Dunbar population estimate and closing status paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 593-594. 20 statements, ALL species-level under Theropithecus gelada and none genus-level (the Allenopithecus single-species precedent): head-body about 500-725 mm and tail about 700-800 mm including the tuft, both uncited; weights as two pooled AdultBodyMass_kg point rows with the sex leading each qualifier -- 20.5 kg for a male and 13.6 kg for a female (Napier and Napier 1967; printed in kilograms, carried under the pooled form because the vocabulary's sex-specific mass forms are gram forms, the Mandrillus precedent); population densities in two rows -- 75-80 per sq km in undisturbed areas (Dunbar 1977a, 1977b) and about 15-20 per sq km in areas disturbed by cultivation and topsoil erosion (Dunbar 1977b: the sentence prints no citation of its own but stands in the paragraph that opens with Dunbar's (1977b) population estimate, the basis stated in the row's qualifier, reader and README); group sizes in three rows, all uncited -- bands of about 30-350 ('bands' leading the qualifier; the reproductive units' composition, usually about three to six adult females and their young and usually a single adult male with about 25 percent having two or three, prints no unit total and rides in that qualifier, NOT a row; the 300-400 'large herds' of the travel sentence are bands at the same scale, not a separate row), temporary aggregations of as many as 670 as a one-sided row, low NA ('temporary aggregations' leading the qualifier), and all-male units averaging about eight as a point row; band home range about 1.5-2.0 sq km under HomeRange_km2, uncited ('bands' leading the qualifier); interbirth interval of 24 months under InterbirthInterval_mo as a point row (Dunbar and Dunbar 1975); estrous cycle 30-39 days, estrus 7-10 days under EstrusDuration_d, and lactation periods of 12-18 months under WeaningAge_mo (all Hayssen, Van Tienhoven, and Van Tienhoven 1993; the lactation stands under the weaning-age form with the printed word preserved in the qualifier -- no LactationLen variable exists in the Nowak vocabulary, and every earlier item carries a printed lactation duration under WeaningAge_mo: the Macaca / Colobus lactation precedent, followed in the Papio item for the same Hayssen listing and in the Lagothrix item); gestation under GestationLen_d as THREE point rows, 147, 171 and 192 days (Mallinson 1974; three printed values, never a range, the Propithecus precedent); adulthood, uncited, at 8 years for males under SexualMaturityAge_male_yr and 3.5 years for females under SexualMaturityAge_female_yr (the Gorilla-coined forms), 'considered adults' as printed in each qualifier; longevity as a MaxLongevity_yr one-sided row, low 30, high NA (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995) -- the San Antonio Zoo individual 'probably well over 30 years old' in December 1994, a floor for a still-living animal, not a completed lifespan (the Indri precedent). NO litter size is printed anywhere in the account and NO birth weight -- no such rows stand, and a table check enforces both absences. NOT extracted: the about 1,700 m and 4,400 m altitudes; the 2 km gorge-rim distance; the daily travel distances (as little as 600 meters a day; rarely more than 2 km per day); the 90-95 percent grass share of the diet; the about 25 vocalizations; the about 25 percent of reproductive units with two or three males (a share of units, in the band row's qualifier as part of the composition); the 300 km southern population's distance; the activity hours (0900-1000; 1600); and the about 600,000 total population estimate (Dunbar 1977b) -- all absence-checked in the reader. One page-turn break: the ecology paragraph mid-sentence at pp. 593-594, with the two photo captions at their printed positions (foot of p. 593; top of p. 594). Species key: the single living species as_printed, with its distribution, the taxonomic discussion and the status classification as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Theropithecus_pp593-594.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

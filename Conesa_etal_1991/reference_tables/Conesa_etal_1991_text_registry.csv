@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Conesa, J., Heffner, R. S., & Heffner, H. E. (1991). Hearing in large rodents: Groundhogs Marmota monax. Association for Research in Otolaryngology Abstracts, abstract 83, p. 24."
+sequence,
+DOI if different from article or doi Alt,ARO:1991:83
+Item number,Text
+1st Author,Conesa
+other author(s),etal
+year,1991
+Publication name,Conesa_etal_1991
+DOI (or Alt),ARO%3A1991%3A83
+Item name,Conesa_etal_1991_Text
+Item encoded,ARO%3A1991%3A83_Text
+DOI URL,
+Item full original title,Abstract 83 (printed p. 24): hearing in large rodents—groundhogs (Marmota monax); text-reported findings
+"Source format (table, figure, text; legibility notes)",Scanned meeting abstract; poor legibility; OCR unreliable
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Source PDF p. 2, printed p. 24, abstract 83: four groundhogs tested by conditioned avoidance with water reward. 1991 is Alexandra’s researched registry year; the scanned abstract itself does not print a year. ARO:1991:83 is a constructed local key, NOT a DOI. The paper PDF and constructed Conesa_etal_1991_text_snapshot.csv exist; no verified build script, analysis CSV, README, definitions or public TSV."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://alleninstitute.sharepoint.com/sites/MammalianM1/Shared%20Documents/General/Species/Evo-M1-Trait-Data/Conesa_etal_1991/conesa_etal_1991.pdf
+Flags pre-addressed,
+Flags possible,Abstract-only source; scan has poor legibility and unreliable OCR. Human visual comparison is needed before relying on extracted numbers. Reported 32 Hz–32 kHz responses are not the 60-dB SPL hearing range.
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Marmota monax
+Main Trait(s),Hearing-frequency limits and sensitivity
+Other Trait(s),Responses 32 Hz–32 kHz; 60-dB SPL hearing range 40 Hz–27.5 kHz; best hearing at 2 and 4 kHz.
+"Material type (e.g. histological, MRI)",Behavioural hearing responses to acoustic stimuli
+Method,Conditioned avoidance with water reward; four groundhogs tested
+Measure type,Frequency (Hz/kHz) and hearing level (dB SPL)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Build and validate from the existing text snapshot, preserving response versus 60-dB SPL distinctions; then add reproducible script, analysis CSV, README and definitions before any public TSV."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

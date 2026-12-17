@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, H. E. (1983). Hearing in large and small dogs: Absolute thresholds and size of the tympanic membrane. Behavioral Neuroscience, 97(2), 310-318. https://doi.org/10.1037/0735-7044.97.2.310"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Heffner
+other author(s),
+year,1983
+Publication name,Heffner__1983
+DOI (or Alt),10.1037%2F0735-7044.97.2.310
+Item name,Heffner__1983_Table1
+Item encoded,10.1037%2F0735-7044.97.2.310_Table1
+DOI URL,https://doi.org/10.1037/0735-7044.97.2.310
+Item full original title,"Table 1. Descriptions of the Five Dogs, With Actual and Predicted High-Frequency Hearing Cutoffs"
+"Source format (table, figure, text; legibility notes)","Table; printed p. 314 (PDF p. 5). Whole table built (no partial tables): for each of the five dogs (A Chihuahua, B Dachshund, C Poodle, D Pointer, E St. Bernard) the age in years, the maximum interaural time difference (maximum delta t, microseconds; footnote a: maximum interaural distance around the head divided by the speed of sound in air), and the high-frequency hearing cutoff in kHz, predicted (footnote c: from the relation between interaural distance and high-frequency hearing) and actual (footnote b: highest frequency audible at 60 dB SPL). One analysis row per dog per measure."
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"15 of 20 rows primary (age, maximum delta t, actual cutoff: the paper's own measurements on these dogs). The 5 predicted-cutoff rows are flagged data_role = 'derived statistic' (the author computed them from the cross-species interaural-distance relation; they are not measurements), carried because the table is built whole, following the Latimer__1938 difference-column precedent. One inconsistency inside the paper, kept as printed in each place: the Subjects text (printed p. 311) calls the Saint Bernard 2 years old; Table 1 prints 1. Dog D (Pointer) was tested only for its high-frequency limit and has no audiogram in Fig. 3, so its actual cutoff here is its only hearing datum in the paper. For dogs A, B, C and E the actual cutoffs are the author's own readings of the curves digitised in Heffner__1983_audiogram; the audiogram reader cross-checks the two (digitised crossings 45.6/41.1/47.9/46.6 vs printed 47/41/46/47 kHz)."
+Progress stage,"done, final"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,hearing
+Taxon,Canis lupus familiaris
+Main Trait(s),age; maximum interaural time difference; high-frequency hearing cutoff (predicted and actual)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,per individual dog
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),primary (15) / derived statistic (5)
+Source (if secondary),
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

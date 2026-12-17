@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hevner, R. F., Liu, S., & Wong-Riley, M. T. (1995). A metabolic map of cytochrome oxidase in the rat brain: histochemical, densitometric and biochemical studies. Neuroscience, 65(2), 313-342. https://doi.org/10.1016/0306-4522(94)00514-6"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Ordinal Laminar
+1st Author,Hevner
+other author(s),etal
+year,1995
+Publication name,Hevner_etal_1995
+DOI (or Alt),10.1016%2F0306-4522(94)00514-6
+Item name,Hevner_etal_1995_OrdinalLaminar
+Item encoded,10.1016%2F0306-4522(94)00514-6_OrdinalLaminar
+DOI URL,https://doi.org/10.1016/0306-4522(94)00514-6
+Item full original title,"Ordinal cytochrome-oxidase statements for rat cerebral cortex: laminar statements of Results 'Cerebral cortex' (p. 335), Fig. 29 legend (p. 332), Discussion pp. 339 and 341, plus the area-level ordinal statements of pp. 332-335 (highest / relatively dark / moderate / relatively low areas)."
+"Source format (table, figure, text; legibility notes)","Running text and figure legends in a scanned journal PDF (OCR layer). CONSTRUCTED snapshot: one row per printed qualitative laminar CO statement, with page, section, verbatim clause, our ordinal state coding and comparison target. ORDINAL READINGS OF THE AUTHORS' WORDS, NOT MEASUREMENTS."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Expected Item name Hevner_etal_1995_OrdinalLaminar; expected Item encoded 10.1016%2F0306-4522(94)00514-6_OrdinalLaminar. The paper does NOT describe CO layer by layer for individual areas (no Oc1, Par1, Te1, Fr1/2, cingulate, retrosplenial, insular, piriform or hippocampal-stratum laminar text); only the general 'III-IV darkest in most areas' rule, the entorhinal exception, barrel/septa, granular/dysgranular and lateral-entorhinal islands are printed and rowed."
+Progress stage,"Built 2026-11-18: snapshot script, frozen snapshot (25 statements), build R, analysis CSV (25 x 31), definitions, README, registry row. Awaiting registration + public TSV + human check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Area-level rows carry layer = 'all layers (area-level)' and are ranked across areas (rank_scope 'areas within species'), separate from laminar ranks. Primary auditory cortex has two area-level rows in tension (p. 332 vs p. 335), both kept."
+Flags possible,Ordinal only; no per-area laminar profile; cell-type 'pale' row is perikaryal (quantified in _Figure32).
+Flags active (skips),
+Topic,"brain energetics; cytochrome oxidase (oxidative metabolic capacity) by cortical layer, laminar compartment and area - ordinal"
+Taxon,"Rattus norvegicus (7 adult male Sprague-Dawley rats, 300-400 g, histochemistry; EXPERIMENTAL PROCEDURES p. 314)"
+Main Trait(s),laminar: layers III-IV darkest in most areas (e.g. limb sensorimotor); entorhinal layer II darkest and ventromedial layer V; barrels dark / septa pale; granular zones of layer IV > dysgranular; lateral entorhinal layer II islands dark / neuropil moderate. Area-level ordinal ranking of 11 cortical areas/structures
+Other Trait(s),cortical layers III and IV particularly high by CO and 2-DG (p. 341); CA1 pyramids and dentate granule cells pale (cell-type)
+"Material type (e.g. histological, MRI)",histological: cytochrome-oxidase histochemistry (and CO immunohistochemistry) on fixed sections
+Method,CO histochemistry (Wong-Riley 1979) read by eye by the authors; our coding: printed adjective -> ordinal state (1-7) -> dense rank within species x area x subfield x condition (1 = darkest). No densitometry of layers in the paper.
+Measure type,ordinal categorical state (darkest .. lightest) + derived state_score (1-7) + ordinal_rank; relative states keep comparison_target; no interval scale implied
+Team,Wong-Riley (Medical College of Wisconsin)
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use the area-level ranking as an ordinal companion to Hevner_etal_1995_Figure31 regional densitometry; for rat laminar depth profiles the paper gives only 'III-IV darkest' plus the entorhinal exception - look elsewhere for Oc1 layers.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-18 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

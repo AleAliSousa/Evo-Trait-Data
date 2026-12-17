@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Scandentia
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Scandentia
+Item encoded,10.56021%2F9780801857898_Scandentia
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Scandentia: order account
+"Source format (table, figure, text; legibility notes)","text (order account, vol. 1, pp. 244-249)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Order item: assembled Dec 14, 2026 under FILING_PLAN.md S2 (per-order filing grain, decided Dec 12, 2026), as amended Dec 14, 2026 (AddON-only filing: this row is added to __ReadMeAddON.xlsx only; no row is removed from __ReadMe.xlsx and no repo file or public TSV is deleted) from the 5 per-genus builds, which remain on disk as the audit layer; no re-extraction from the book. 35 datapoints, all data_role secondary (Nowak 1999 is a secondary compilation). Snapshot: scripted concatenation of the 5 genera's frozen snapshots in printed order (vol. 1, pp. 244-249), 28 sections, token-identical to the concatenation of the per-genus snapshots (2,996 tokens); the reader regenerates the item CSV byte-identically and its order-level table checks all pass. GroupSize to SocialGroupSize standardisation (DECIDED, S6.3): no row in this order carries either GroupSize form, so 0 rows were remapped; the assembled item carries 2 SocialGroupSize rows as built. Population-form check: all 35 rows carry the standardised population-form qualifier prefix (POPULATION_FORM_SPEC.md), 0 failures, no retrofit needed in this order. ASSEMBLY NOTES: all five builds stand in the standard 11-column item layout, the standard snapshot layout, the standard species-key format and the exemplar 10-column definitions format, so no variant handling fired at assembly (merged key 34 rows, notes verbatim; merged definitions file 55 de-duplicated rows covering all 5 genera); one Ptilocercus definitions row carried an unquoted comma in a Note/Source Note field in the source file and was reconstructed and properly quoted in the merge; Urogale and Ptilocercus share first page 248 and the tie is resolved as the accounts stand in the book (Urogale's heading in the lower half of the left column of p. 248, its account ending in the right column, where Ptilocercus's heading follows immediately); Urogale v2's item CSV carries the BOM + quoted-first-header-cell form named in FILING_PLAN.md S5.4 and reads were normalised on the BOM. SUPERSEDES: this item supersedes the order's one live per-genus item (Nowak__1999_Tupaia, __ReadMeAddON.xlsx row 87, moved there by the owner's Dec 14, 2026 registry update, commit 80ac6e8, from __ReadMe.xlsx), recorded as SUPERSEDED in _SOURCE_DISPOSITION_REGISTER.md in the same PR; the live item was built from a different edition's text. Under the Dec 14, 2026 amendment the superseded item's AddON row remains in place and its repo files and public TSV remain in place. The order item is assembled from the verified builds, never from the live item's data. Human visual check: Pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Karlsen, A. S., Korbo, S., Uylings, H. B. M., & Pakkenberg, B. (2014). A stereological study of the mediodorsal thalamic nucleus in Down syndrome. Neuroscience, 279, 253-259. https://doi.org/10.1016/j.neuroscience.2014.08.046"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Karlsen
+other author(s),etal
+year,2014
+Publication name,Karlsen_etal_2014
+DOI (or Alt),10.1016%2Fj.neuroscience.2014.08.046
+Item name,Karlsen_etal_2014_Table1
+Item encoded,10.1016%2Fj.neuroscience.2014.08.046_Table1
+DOI URL,https://doi.org/10.1016/j.neuroscience.2014.08.046
+Item full original title,Table 1. Clinical details of the individual subjects
+"Source format (table, figure, text; legibility notes)","table; born-digital PDF; values extracted from the text layer by script, every cell read against the page render"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,NOT YET REGISTERED (TSV skipped until pasted). Individual subjects (6 female controls = healthy control group; 4 female DS) + 2 printed Mean rows (row_type).
+Progress stage,"Built 2026-11-11 (AI assistant): frozen snapshot (xlsx 18 x 8), build R (clean run OK), CSV 12 rows, definitions, README, errata E001-E005. Awaiting: registry paste, TSV, human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks: printed Means vs individuals, 4 pass / 2 mismatch (DS height, DS hemisphere)."
+Flags possible,Errata Karlsen_etal_2014-E001/E002: DS Mean height 159.7 and hemisphere 252.5 copied from Karlsen & Pakkenberg 2011 (should be 155.0 and 278.75). E003-E005: DS PMDs disagree with K11 for the same brains (column appears shifted).
+Flags active (skips),none
+Topic,subject characteristics
+Taxon,Humans
+Main Trait(s),age; height; fixed hemisphere weight; post-mortem delay; cause of death; Braak score
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem human hemispheres
+Method,clinical/autopsy records
+Measure type,subject characteristics; Mass.g
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use individual rows; ignore the DS printed means. Cross-reference controls with Karlsen_Pakkenberg_2011 and Salvesen_etal_2015.
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) extracted from the PDF text layer by script and read every snapshot cell against 300-dpi page renders on 11112026.
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata

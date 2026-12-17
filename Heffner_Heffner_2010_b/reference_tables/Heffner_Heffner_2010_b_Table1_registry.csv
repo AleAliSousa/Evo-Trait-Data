@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R., & Heffner, H. (2010). Explaining high-frequency hearing. Anat Rec (Hoboken), 293, 2080-2. https://doi.org/10.1002/ar.21292"
+sequence,b
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Heffner
+other author(s),Heffner
+year,2010
+Publication name,Heffner_Heffner_2010_b
+DOI (or Alt),10.1002%2Far.21292
+Item name,Heffner_Heffner_2010_b_Table1
+Item encoded,10.1002%2Far.21292_Table1
+DOI URL,https://doi.org/10.1002/ar.21292
+Item full original title,"High-frequency hearing limit, functional interaural distance, and basilar membrane length for selected mammals"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"H corrected to match actual folder Heffner_Heffner_2010_b (was Heffner_Heffner_2010, a different, unrelated paper). Built 2026-09-27: transcribed full table (Tursiops truncatus 136 kHz / 75 us row confirmed)."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Mammals (incl. Tursiops truncatus; ~10 spp — count on extraction)
+Main Trait(s),high-frequency hearing limit; functional interaural distance; basilar membrane length
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral audiometry (compiled review)
+Method,literature compilation
+Measure type,kHz; µs; mm
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),sources cited in table footnotes
+recommendation,extract first — direct source of values already used in SensoryData
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

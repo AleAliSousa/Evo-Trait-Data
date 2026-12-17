@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Branstetter, B. K., St Leger, J., Acton, D., Stewart, J., Houser, D., Finneran, J. J., & Jenkins, K. (2017). Killer whale (Orcinus orca) behavioral audiograms. J Acoust Soc Am, 141, 2387. https://doi.org/10.1121/1.4979116"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table IV
+1st Author,Branstetter
+other author(s),etal
+year,2017
+Publication name,Branstetter_etal_2017
+DOI (or Alt),10.1121%2F1.4979116
+Item name,Branstetter_etal_2017_TableIV
+Item encoded,10.1121%2F1.4979116_TableIV
+DOI URL,https://doi.org/10.1121/1.4979116
+Item full original title,Species average mass and metrics derived from species composite audiograms (four odontocetes)
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Built 2026-09-27: transcribed O. orca row (low 0.6 kHz / high 114 kHz / best sensitivity 49 dB / best frequency 34 kHz).
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing
+Taxon,"Odontoceti (4 spp: O. orca, T. truncatus, D. leucas, P. phocoena)"
+Main Trait(s),hearing range limits; best frequency; best sensitivity; body mass
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,composite behavioral audiograms (compiled)
+Measure type,frequency (kHz); threshold (dB re 1 µPa); mass (kg)
+Team,Branstetter/Finneran
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Table III lists the source audiograms
+recommendation,extract first — direct source of values already used in SensoryData
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

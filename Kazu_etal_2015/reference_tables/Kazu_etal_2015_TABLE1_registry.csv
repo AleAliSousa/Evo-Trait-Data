@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kazu, R. S., Maldonado, J., Mota, B., Manger, P. R., & Herculano-Houzel, S. (2015). Corrigendum: Cellular scaling rules for the brain of Artiodactyla include a highly folded cortex with few neurons [General Commentary]. Frontiers in Neuroanatomy, Volume 9 - 2015. https://doi.org/10.3389/fnana.2015.00039"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Kazu
+other author(s),etal
+year,2015
+Publication name,Kazu_etal_2015
+DOI (or Alt),10.3389%2Ffnana.2015.00039
+Item name,Kazu_etal_2015_TABLE1
+Item encoded,10.3389%2Ffnana.2015.00039_TABLE1
+DOI URL,https://doi.org/10.3389/fnana.2015.00039
+Item full original title,TABLE1 | Cellular composition of Artiodactyla brains.
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Artiodactyla
+Main Trait(s),"cellular composition of artiodactyl brains, by sub-structure (corrected)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,isotropic fractionator
+Measure type,cell count
+Team,HH
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"SUPERSEDES Kazu_etal_2014_Table1 - use this one. The corrigendum moved the hippocampus out of rest-of-brain into cerebral cortex (4 species) and added it for Damaliscus; 71 of the 184 cells present in both printings changed (39%). Full diff in Kazu_etal_2015/comparison/Kazu_etal_2015_TABLE1_vs_Kazu_2014_report.csv. The 2014 check that N_BR = N_CXT+N_CB+N_RoB failed by -0.4% to -22% now closes to +/-0.27% (printed rounding). LIVE in cellcounts_compiled.R since 2026-08-06: HH-team work, so sec 8.2.H's team rule (priority by date then n species) de-duplicates it automatically - no manual column filtering. Kazu 2015 ties HH 2015 on date, so HH takes the 80 shared species x variable pairs and Kazu fills 87 sub-structure + 21 whole-structure gaps; 0 of the 80 overlaps differ by more than 2%."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

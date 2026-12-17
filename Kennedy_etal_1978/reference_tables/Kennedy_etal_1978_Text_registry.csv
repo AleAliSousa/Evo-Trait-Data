@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kennedy, C., Sakurada, O., Shinohara, M., Jehle, J., & Sokoloff, L. (1978). Local cerebral glucose utilization in the normal conscious macaque monkey. Annals of Neurology, 4(4), 293-301. https://doi.org/10.1002/ana.410040402"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,Kennedy
+other author(s),etal
+year,1978
+Publication name,Kennedy_etal_1978
+DOI (or Alt),10.1002%2Fana.410040402
+Item name,Kennedy_etal_1978_Text
+Item encoded,10.1002%2Fana.410040402_Text
+DOI URL,https://doi.org/10.1002/ana.410040402
+Item full original title,Values printed in the DISCUSSION (p. 298) and the legends of Fig 2 (p. 299) and Fig 3 (p. 300).
+"Source format (table, figure, text; legibility notes)","Constructed snapshot from printed text (one row per printed value, sentence quoted). Hand transcription (HOWTO method 5) by an AI assistant (Claude) on 2026-11-02 from 300/500-dpi renders of PDF pages 5-8, typed as a verbatim printed-layout block into `Kennedy_etal_1978_extract_snapshot.R` (freezes, refuses to overwrite a differing copy). The OCR text layer is garbled (figure labels interleaved, ""pmoles"" for µmoles) and was not used."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Values printed in the DISCUSSION (p. 298) and the legends of Fig 2 (p. 299) and Fig 3 (p. 300). Expected Item name Kennedy_etal_1978_data_from_text; expected Item encoded 10.1002%2Fana.410040402_data_from_text (public TSV already written under that derived name). Arms: see value_status Rows are printed group means per arm (long format), not species means."
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, build R, analysis CSV, public TSV (derived code), definitions, README, errata. validate_dataset_item(): all file invariants pass; registry_row pending this paste. Awaiting: human visual check; adoption of Kennedy_etal_1978_species_key_proposed.csv."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks run in the build script: 3 pass, 1 mismatch, 0 not evaluable of 4. Snapshot frozen BEFORE any comparison with Kaufman 2004 / Karbowski 2007; no printed value changed."
+Flags possible,"Errata Kennedy_etal_1978-E001 (proposed). Compilation copies differ in arm/composite/dispersion handling: see README ""Compilation comparison"" and the restricted _compilation_check_glucose_primaries_5.csv."
+Flags active (skips),
+Topic,brain energetics; local cerebral glucose utilization
+Taxon,Macaca mulatta; one cited human value (Homo sapiens)
+Main Trait(s),"local/regional cerebral metabolic rate for glucose (CMRglc, µmol/100 g/min)"
+Other Trait(s),cited CMRO2 (cc O2/100 g/min)
+"Material type (e.g. histological, MRI)",quantitative [14C]2-deoxyglucose autoradiography
+Method,Sokoloff deoxyglucose method; see value_status
+Measure type,CMRglc.umol_100g_min (group mean ± dispersion per arm)
+Team,Kennedy / Sokoloff (NIMH Laboratory of Cerebral Metabolism)
+Collection,not applicable (experimental study)
+Data role (primary/secondary/both),both
+Source (if secondary),"Text rows 1, 2, 5 cite Schmidt, Kety & Pennes 1945 (ref 20); rows 3, 6 cite Sokoloff 1976 (ref 22); flagged data_role = secondary per row."
+recommendation,"Merge as primary CMRglc after registration; choose the arm explicitly (control/awake for baseline). Use this item, not the Kaufman/Karbowski copies, as the source of record."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-02 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gautier, J. P. (1988). Interspecific affinities among guenons as deduced from vocalisations. In A. Gautier-Hion, F. Bourlière, J. P. Gautier, & J. Kingdon (Eds.), A Primate Radiation: Evolutionary Biology of the African Guenons (pp. 194–226). Cambridge University Press."
+sequence,
+DOI if different from article or doi Alt,ISBN:9780521335232
+Item number,Table12.1
+1st Author,Gautier
+other author(s),
+year,1988
+Publication name,Gautier__1988
+DOI (or Alt),ISBN%3A9780521335232
+Item name,Gautier__1988_Table12.1
+Item encoded,ISBN%3A9780521335232_Table12.1
+DOI URL,
+Item full original title,Table 12.1. List of species whose vocal repertoires have been studied
+"Source format (table, figure, text; legibility notes)",Scanned table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,taxon/subspecies evidence inventory
+Progress stage,Built; source browser wired; owner registration and human visual check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),User-supplied book chapter
+Flags pre-addressed,"Printed uncertainty, source names and observation level retained"
+Flags possible,Book bibliography not included in scan
+Flags active (skips),
+Topic,Guenon vocal characters
+Taxon,Primates
+Main Trait(s),Table 12.1. List of species whose vocal repertoires have been studied
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published compilation / observations
+Method,"Codex transcription from rendered scan, 2026-10-23; reproducible R reader"
+Measure type,taxon/subspecies evidence inventory
+Team,Gautier__1988
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),Published chapter and cited studies; see item references and README
+recommendation,Retain source-specific provenance. Do not treat selected vocal characters as total repertoire size.
+Human visual check of snapshot,Pending owner/RA visual check
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

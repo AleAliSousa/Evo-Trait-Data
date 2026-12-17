@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Karbowski, J. (2007). Global and regional brain metabolic scaling and its functional consequences. BMC Biol, 5, 18. https://doi.org/10.1186/1741-7007-5-18"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Karbowski
+other author(s),
+year,2007
+Publication name,Karbowski__2007
+DOI (or Alt),10.1186%2F1741-7007-5-18
+Item name,Karbowski__2007_Table1
+Item encoded,10.1186%2F1741-7007-5-18_Table1
+DOI URL,https://doi.org/10.1186/1741-7007-5-18
+Item full original title,Table 1: Specific scaling exponents of the regional cerebral glucose utilization rate CMRglc against brain volume
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,Built 2026-10-31. Main-paper Table 1 (printed p.4): 23 fitted regression rows x 16 cols. Per-row source provenance derived at build time from the sibling supplementary builds S3-S23 and resolved to 48 verbatim citations in reference_tables/Karbowski__2007_Table1_references.csv. Table check: printed Species (n) reproduces the distinct-species count of the mapped supplementary table for all 23 rows (0 mismatch). Human visual curation of the printed cells pending.
+Progress stage,built; human visual check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,brain metabolism; allometry
+Taxon,Mammals
+Main Trait(s),brain metabolic scaling
+Other Trait(s),95% CI; correlation R2; p-value; number of species per fit
+"Material type (e.g. histological, MRI)",compiled in vivo CMRglc values (2-deoxyglucose / FDG) from other laboratories
+Method,OLS regression of log regional CMRglc on log brain volume
+Measure type,metabolic scaling
+Team,Karbowski
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Compiled CMRglc from refs 5 and 65-93 of the paper (see reference_tables/Karbowski__2007_Table1_references.csv); brain volumes from Hofman 1988 [41] and Stephan et al 1981 [100], or from the source"
+recommendation,Fitted statistics only - do not merge as measurements; use the primary reports named in source_refs.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"MacLeod, C. E., Zilles, K., Schleicher, A., Rilling, J. K., & Gibson, K. R. (2003). Expansion of the neocerebellum in Hominoidea. J Hum Evol, 44(4), 401-429. https://doi.org/10.1016/s0047-2484(03)00028-9"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,MacLeod
+other author(s),etal
+year,2003
+Publication name,MacLeod_etal_2003
+DOI (or Alt),10.1016%2Fs0047-2484(03)00028-9
+Item name,MacLeod_etal_2003_Table1
+Item encoded,10.1016%2Fs0047-2484(03)00028-9_Table1
+DOI URL,https://doi.org/10.1016/s0047-2484(03)00028-9
+Item full original title,Table 1 Volumetric data from the Yerkes sample
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),cerebellum / neocerebellum volume
+Other Trait(s),
+"Material type (e.g. histological, MRI)",MRI
+Method,volumetry
+Measure type,volume
+Team,Rilling
+Collection,Rilling-Semendeferi MRIs
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

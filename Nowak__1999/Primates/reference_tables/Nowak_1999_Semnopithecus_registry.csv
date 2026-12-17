@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Semnopithecus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Semnopithecus
+Item encoded,10.56021%2F9780801857898_Semnopithecus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Semnopithecus (Hanuman langur): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 600-602)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as twelve section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and the common name; taxonomy -- the single-species paragraph (a single species, S. entellus, introduced in the prose with no separate species list; the taxonomic discussion, including Brandon-Jones's (1984) unaccepted recognition of S. hypoleucos as distinct); description -- the Brandon-Jones measurements paragraph; habitat -- the environments paragraph, ending mid-sentence at the page turn ('leaves'); habitat_601 -- the diet continuation on p. 601; density_home_range -- the densities and home ranges paragraph; social -- the social structure paragraph; dominance -- the leading-male paragraph; reproduction -- the birth-season and reproduction paragraph, ending mid-sentence at the page turn ('in the Himalayas'); plate_601 -- the p. 601 photo caption, printed between the reproduction fragments; reproduction_602 -- the p. 602 continuation, opening with the litter sentence's citation and carrying the birth weight, weaning, adulthood and longevity; status -- the closing paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 600-602. 23 statements, ALL species-level under Semnopithecus entellus and none genus-level (the Allenopithecus single-species precedent): head-body 410-780 mm, tail 690-1,080 mm, weight 5.4-23.6 kg (Brandon-Jones 1984); population density up to 904 per sq km as a one-sided row, low NA (Roonwal and Mohnot 1977); the more usual densities as TWO habitat point rows -- about 3 per sq km in grass and cropland and 130 per sq km in forest (Oppenheimer 1977; the sentence prints the span as a range across the two habitats; the Trachypithecus pileatus split-density precedent, the habitat leading each qualifier); home ranges in four rows -- about 0.05-13.00 sq km for mixed-sex groups and 7-22 sq km for all-male groups, both uncited (the sentences print no citation; the social paragraph's opening topic string is not a framing attribution), 2-12 sq km in the Himalayas and 17-18 ha in Sri Lanka under HomeRange_ha (Bennett and Davies 1994), group type or region leading each qualifier; group sizes in three rows, all uncited -- heterosexual groups 5-125 with the printed caveat (the larger figures may involve temporary aggregations of several social units) in the qualifier, the more normal 13-37 as a second row, additional-male groups 2-32 with their composition in the qualifier; estrous cycle about 24 days as a point row (Winkler, Loch, and Vogel 1984); estrus 5-7 days under EstrusDuration_d (Hayssen, Van Tienhoven, and Van Tienhoven 1993); interbirth interval about 15-24 months under InterbirthInterval_mo and gestation about 190-210 days (both Roonwal and Mohnot 1977); litter size 1 with 'twins are said to occur frequently in the Himalayas' in the qualifier (Roonwal and Mohnot 1977 -- the citation stands at the top of p. 602, closing the sentence across the page turn, the p. 601 caption between the fragments; the row stands on p. 601, where its words stand); birth weight 500 grams under NeonateBodyMass_kg at 0.5 (Hayssen, Van Tienhoven, and Van Tienhoven 1993; printed in grams, carried in kg); weaning completed at about 10-12 months under WeaningAge_mo, uncited; adulthood at 3-4 years for females and 6-7 years for males, uncited, under SexualMaturityAge_female_yr and SexualMaturityAge_male_yr (the Gorilla-coined forms), 'adulthood' as printed leading each qualifier; longevity as a MaxLongevity_yr one-sided row, low 25, high NA (Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995) -- a captive specimen still alive after 25 years, 'still alive' in the qualifier, a floor not a completed lifespan (the Indri precedent). NOT extracted: the more-than-4,000 m elevation; the 3-5 m and 13 m leaps; the several-kilometre daily foraging; the 10-year male tenure; the estrus within two weeks after a takeover; the cycle resumption within 8 days of infant loss; all birth-season months; the roughly 2:1 female-to-male ratio; and the 233,800 India population estimate (Southwick and Lindburg 1986) -- all absence-checked in the reader. Two page-turn breaks: the habitat paragraph mid-sentence at pp. 600-601 ('leaves' / 'make up most of its diet, ...') and the litter sentence at pp. 601-602, with the p. 601 caption between the reproduction fragments. Species key: the single species as_printed, with its distribution, the taxonomic discussion (including the unaccepted hypoleucos split) and the status classification as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Semnopithecus_pp600-602.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

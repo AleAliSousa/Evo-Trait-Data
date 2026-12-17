@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Olivares, R., Montiel, J., & Aboitiz, F. (2001). Species differences and similarities in the fine structure of the mammalian corpus callosum. Brain, Behavior and Evolution, 57(2), 98–105. https://doi.org/10.1159/000047229"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Olivares
+other author(s),etal
+year,2001
+Publication name,Olivares_etal_2001
+DOI (or Alt),10.1159%2F000047229
+Item name,Olivares_etal_2001_Table2
+Item encoded,10.1159%2F000047229_Table2
+DOI URL,https://doi.org/10.1159/000047229
+Item full original title,Table 2. Summary of data from previous studies regarding callosal fiber composition in different species
+"Source format (table, figure, text; legibility notes)","table; publisher PDF (Karger), printed p. 103; transcribed from the rendered page image (300 dpi)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate O01 (companion item). Whole table snapshotted and built: 79 analysis rows, ALL SECONDARY -- the table summarises 15 earlier studies (1967-1999); every row's provenance names the summarised study, and counting belongs at those originals (none is an item in this dataset yet; checked 2026-12-09). Diameter and median ranges are built as range-minimum/range-maximum row pairs; '>' cells as lower-bound rows; postnatal-day tags (P60, P150, P527) carried as the rows' age class. Entries naming their species on one line only (La Mantia and Rakic; Aboitiz et al.; Miller et al.) and the Innocenti et al. region header line are read as documented in the item README and species key."
+Progress stage,"Built 2026-12-09 (Buddy): manual snapshot from page images, R reader run on the VM, in-reader table checks pass (79 rows, all secondary; text cross-checks on the rat and cat % unmyelinated extremes reproduce); public TSV withheld pending this registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Secondary summary table built whole rather than omitted, with per-row provenance to the summarised study, so the values cannot be mistaken for this paper's own measurements; the summarised originals are not dataset items, so nothing is double-counted."
+Flags possible,"The table prints 'Schüz and Pressl [1996]' for the author spelled 'Preissl' in the text and reference list; kept as printed. The La Mantia and Rakic body row prints its % unmyelinated range descending ('10.9-5.5'), presumably a misprint for 5.5-10.9; the snapshot keeps the printed order and the built rows carry the pair as range minimum/maximum by value. Species for three entries rest on the summarised studies' identities (see species key match levels)."
+Flags active (skips),
+Topic,corpus callosum (white matter)
+Taxon,Felis catus; Rattus norvegicus; Oryctolagus cuniculus; Macaca mulatta; Macaca nemestrina; Mus musculus; Homo sapiens
+Main Trait(s),"callosal axon diameter (range, median, average; µm) and percentage of unmyelinated fibers, as summarised from 15 earlier studies"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",brain tissue (as reported by the summarised studies)
+Method,electron microscopy (as reported by the summarised studies; internal axon diameters)
+Measure type,diameter range / median / average (µm); percentage of unmyelinated fibers (%)
+Team,Aboitiz
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Fleischauer and Wartenberg (1967); Naito et al. (1971); Seggie and Berry (1972); Waxman and Swadlow (1976); Swadlow et al. (1980); Remahl and Hildebrand (1982); Koppel and Innocenti (1983); Looney and Elberger (1986); Berbel and Innocenti (1988); Gravel et al. (1990); La Mantia and Rakic (1990); Jerison (1991) and Schüz and Preissl (1996); Aboitiz et al. (1992); Innocenti et al. (1995); Miller et al. (1999) -- all as cited in Olivares et al. (2001), Table 2"
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

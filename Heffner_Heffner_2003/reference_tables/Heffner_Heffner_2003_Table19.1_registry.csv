@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, H. E., & Heffner, R. S. (2003). Audition. In Handbook of Research Methods in Experimental Psychology (Chapter 19, pp. 413–440). ISBN 9780631226499."
+sequence,
+DOI if different from article or doi Alt,ISBN:9780631226499
+Item number,Table 19.1
+1st Author,Heffner
+other author(s),Heffner
+year,2003
+Publication name,Heffner_Heffner_2003
+DOI (or Alt),ISBN%3A9780631226499
+Item name,Heffner_Heffner_2003_Table19.1
+Item encoded,ISBN%3A9780631226499_Table19.1
+DOI URL,
+Item full original title,Table 19.1 Sound localization acuity and use of binaural cues in mammals
+"Source format (table, figure, text; legibility notes)",printed table; flat snapshot
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Secondary compilation, 37 printed common-name taxon summaries. Extracted from PDF text layer and AI-verified visually on printed p.422/PDF p.11, 2026-10-10. Cover (PDF p.1) confirms ISBN 9780631226499. Exact Harbor seal/African pigmy hedgehog/Black-tailed Prairie dog/Merriam’s kangaroo rat spellings retained. No per-row citations or guessed binomials. Clean R, owner registration and public TSV pending."
+Progress stage,BUILT (Python parity QA; R/registration/TSV pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://alleninstitute.sharepoint.com/sites/MammalianM1/Shared%20Documents/General/Species/Evo-M1-Trait-Data/Heffner_Heffner_2003/HeffnerHeffner2003.pdf
+Flags pre-addressed,"Original degree signs, em dashes and */** markers retained; click and upper-octave caveats explicit."
+Flags possible,Broad common names require collection-scoped taxonomy review; no sample size or uncertainty given; per-row primary-source provenance unresolved.
+Flags active (skips),Secondary compilation: exclude from primary merges. Public export withheld until registry-authorised Item encoded exists.
+Topic,audition; sound localization
+Taxon,Mammalia (37 printed common-name rows)
+Main Trait(s),midline sound-localization acuity; use of binaural phase and intensity cues
+Other Trait(s),localization stimulus; upper-octave intensity-cue restriction
+"Material type (e.g. histological, MRI)",published behavioral auditory compilation
+Method,minimum audible angle; reported binaural cue use; broadband-noise localization except ** clicks
+Measure type,angular threshold (degrees); binary reported cue ability
+Team,Heffner
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Earlier mammalian behavioral sound-localization studies reviewed in the chapter; Table 19.1 has no row-specific source keys.
+recommendation,"Retain as secondary provenance; owner paste proposed row and run _tools/file_list.R, verify J Item name/K Item encoded/L TSV match, then clean R build and full validation. Do not merge as primary."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

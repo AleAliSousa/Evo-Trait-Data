@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Dermoptera
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Dermoptera
+Item encoded,10.56021%2F9780801857898_Dermoptera
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Dermoptera: order account
+"Source format (table, figure, text; legibility notes)","text (order account, vol. 1, pp. 250-252)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Order item: assembled Dec 14, 2026 under FILING_PLAN.md S2 (per-order filing grain, decided Dec 12, 2026), as amended Dec 14, 2026 (AddON-only filing: this row is added to __ReadMeAddON.xlsx only; no row is removed from __ReadMe.xlsx and no repo file or public TSV is deleted) from the 1 per-genus build, which remains on disk as the audit layer; no re-extraction from the book. 11 datapoints, all data_role secondary (Nowak 1999 is a secondary compilation). Snapshot: scripted concatenation of the genus's frozen snapshot, 9 sections, token-identical to the per-genus snapshot (1,579 tokens); the reader regenerates the item CSV byte-identically and its order-level table checks all pass. GroupSize to SocialGroupSize standardisation (DECIDED, S6.3): no row in this order carries either GroupSize form, and no SocialGroupSize row stands either, so 0 rows were remapped. Population-form check: all 11 rows carry the standardised population-form qualifier prefix (POPULATION_FORM_SPEC.md), 0 failures, no retrofit needed in this order; population form wild on all 11 rows under Rule W(ii), captivity unspecified on 7 rows, free-ranging on 3 (the C. volans rows resting on Wischusen's field study, Rule R5) and captive on 1 (the pet longevity, Rule R8). ASSEMBLY NOTES: the Cynocephalus v2 build stands in the standard 11-column item layout, so no by-name projection was needed (unlike the Manis build in the Pholidota filing); its item CSV begins with a UTF-8 BOM and a quoted first header cell (FILING_PLAN.md S5.4 names this build as one of the two with that cosmetic feature), normalised on read; the snapshot (standard section/locator/section_text), species key (standard format, 8 rows) and definitions (exemplar 10-column format, 11 rows) required no variant handling; scope: 8 genus-scope rows and 3 species-scope rows (all C. volans; no figure is stated for C. variegatus alone). The account's two conflicting gestation figures stand as two GestationLen_d rows distinguished by scope and source (genus scope, about 60 days, unattributed in print; C. volans scope, approximately 150 days, Wischusen 1990), NOT reconciled, with CONFLICT flagged in both qualifiers. Galeopterus has no build and no account in the book (the printed account treats C. variegatus inside Cynocephalus; Van Valen's Galeopterus placement is reported, not followed), so the order item is the single Cynocephalus build, exactly as FILING_PLAN.md S1 counts the order (1 genus, 11 rows); the item answers the master checklist's Tier 4 screening-only Galeopterus scaffold row, and Galeopterus, Galeopithecus and Galeopithecidae are keyed not_used in the proposed species key. SUPERSEDES: nothing -- this order has no live per-genus items (verified live census, FILING_PLAN.md S0/S1, and a column-J census of the AddON base on Dec 14, 2026), so the item is a pure first registration of the current build and no SUPERSEDED entry is recorded for it in _SOURCE_DISPOSITION_REGISTER.md; the Cynocephalus v2 build's own note that it replaces a live Dec 2026 Cynocephalus item (PR #164) is one of the unreliable worklist PR attributions (S6.4), and the verified census governs. Human visual check: Pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Galagoides
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Galagoides
+Item encoded,10.56021%2F9780801857898_Galagoides
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Galagoides (dwarf galagos): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 503-505)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as six section blocks following the account's own paragraph structure: heading -- the order/family line, the genus heading, the common name, the two-subgenus / four-species list and the systematics paragraph breaking off mid-sentence at the foot of p. 503; the p. 504 plate caption at its printed position; description; the p. 505 plate caption at its printed position; reproduction; status) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 503-505. 34 statements, ALL species-level (no genus-level figures are printed): measurements for all four species (Nash, Bearder, and Olson 1989; weights printed in grams, carried in kg); densities for alleni 15-20 and demidoff 50-117 /sq km (Charles-Dominique 1977) and zanzibaricus printed '170-80/sq km', carried as 170-180 (Harcourt and Nash 1986); sex-specific home ranges for alleni (females 3.9-16.6 ha, males 17-50 ha) and demidoff (females 0.6-1.4 ha, males 0.5-2.7 ha) under the sex-specific _ha forms (Charles-Dominique and Bearder 1979), and the zanzibaricus group home range 1.6-2.8 ha; zanzibaricus reproduction (gestation 120 days; usually a single young, occasionally two in the qualifier; females breed twice a year under LittersPerYear; first birth at about 12 months under AgeAtFirstBreeding_yr, carried in years; longevity 16 years 6 months as MaxLongevity_yr_mo 16.5, Jones pers. comm. 1995); alleni gestation about 133 days and wild longevity at least eight years one-sided; demidoff gestation printed '111-14 days', carried as 111-114, birth weight about 5-10 grams in kg, and usually one pregnancy per female per year under LittersPerYear; the joint weaning (about 6 weeks, WeaningAge_wk) and maturity (8-10 months, SexualMaturityAge_mo) sentence carried under EACH of alleni and demidoff. COMPRESSED FORMS: the account's own unambiguous compressed exemplar (demidoff '111-14' = 111-114) establishes its compressed style, and the three other compressed figures are expanded by that same convention (thomasi head-body '123-66' as 123-166; zanzibaricus head-body '120-90' as 120-190; zanzibaricus density '170-80' as 170-180), printed forms preserved and expansions stated in the qualifiers and enforced by table checks; the Microcebus / Galago verbatim-with-NA-bounds treatment was not followed because those accounts print no unambiguous compressed exemplar of their own. NOT extracted: the male social-category average weights (75 / 56 / 61 grams -- category averages within demidoff, not species datapoints); the zanzibaricus nightly movement of 1.5-2.0 km and the demidoff leaps of 1.5-2 meters (no day/night-range variable); the heights above ground (1-2 m; 5-40 m); the sleeping-site associations; the birth and mating seasons; and the young-following age of about a month (a milestone, not a weaning age). Species key: all four species as_printed in their two printed subgenera, with the alternative treatments (alleni in Galago; granti in zanzibaricus; thomasi not separated from demidoff by Groves; the demidovii spelling) as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Galagoides_pp503-505.md); human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

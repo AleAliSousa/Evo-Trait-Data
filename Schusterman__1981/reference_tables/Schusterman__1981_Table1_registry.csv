@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Schusterman, R. J. (1981). Behavioral capabilities of seals and sea lions: A review of their hearing, visual, learning and diving skills. The Psychological Record, 31, 125-143. https://doi.org/10.1007/BF03394729"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Schusterman
+other author(s),
+year,1981
+Publication name,Schusterman__1981
+DOI (or Alt),10.1007%2FBF03394729
+Item name,Schusterman__1981_Table1
+Item encoded,10.1007%2FBF03394729_Table1
+DOI URL,https://doi.org/10.1007/BF03394729
+Item full original title,"Compiled underwater-audiogram summary for 6 pinniped species, each row citing a primary source (review/compilation, not new data)"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Registry row added 2026-09-27. N.B.: this source is a REVIEW/COMPILATION -- every row cites a previously published primary study (see README for full citation table), not new Schusterman data. Built same day; public TSV uploaded."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

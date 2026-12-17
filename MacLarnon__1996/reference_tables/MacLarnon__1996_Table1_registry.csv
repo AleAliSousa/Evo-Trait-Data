@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"MacLarnon, A. (1996). The scaling of gross dimensions of the spinal cord in primates and other species. J Hum Evol, 30(1), 71-87. https://doi.org/10.1006/jhev.1996.0005"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,MacLarnon
+other author(s),
+year,1996
+Publication name,MacLarnon__1996
+DOI (or Alt),10.1006%2Fjhev.1996.0005
+Item name,MacLarnon__1996_Table1
+Item encoded,10.1006%2Fjhev.1996.0005_Table1
+DOI URL,https://doi.org/10.1006/jhev.1996.0005
+Item full original title,Table 1 Data
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),spinal cord dimensions
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,spinal cord morphometry (volume)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

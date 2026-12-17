@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Microcebus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Microcebus
+Item encoded,10.56021%2F9780801857898_Microcebus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Microcebus (mouse lemurs): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 505-507)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as six section blocks following the account's own paragraph structure: heading -- the order/family line, the genus heading, the common name, the three-species list and the first fragment of the systematics paragraph; the p. 506 photo caption at its printed position between the fragments of the sentence split across the pp. 505-506 page turn; description; ecology; reproduction; status, split across the pp. 506-507 page turn) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 505-507. 20 statements: 19 species-level, 1 genus-level. JOINT ATTRIBUTION: the measurement set 'In M. murinus and M. rufus head and body length is usually 125-50 mm, tail length is about the same, and weight is 39-98 grams' names both species for the same figures and is carried under EACH of murinus and rufus (the Muntiacus joint-sentence precedent), not at genus scope; the Hladik, Charles-Dominique, and Petter (1980) home range 'not to exceed 2 ha. in dry forest' is likewise carried under each. AS-PRINTED HEAD-BODY LENGTH: printed '125-50 mm', in descending order, and kept verbatim in the dataset with NO numeric bounds -- it is not reordered or corrected (the Tragulus precedent). Weights are printed in GRAMS and carried in kg with the printed gram values preserved (joint set 0.039-0.098 kg; myoxinus 0.024-0.038 kg; newborn 0.005 kg). Myoxinus total length 178-219 mm stands under TotalLen_mm (the Bubalus form), not as a head-body length. Densities per sq km as printed: murinus about 300-400 (Petter 1978) and 1,300-2,600 (Pollock 1979); rufus up to 262 (Pollock 1979, upper bound only). Genus-level: female sleeping-nest group size usually two to nine (Martin 1973; Pollock 1979). Murinus reproduction (the account states reproduction is well known only for murinus; citation string Doyle 1979; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Van Horn and Eaton 1979): estrous cycle about 45-55 days; gestation averaging 60 (54-68) days carried as one row at 54-68 with the average in the qualifier; litter size normally two or three; weaning after 25 days under WeaningAge_d; sexual maturity at 10-29 months (females) and 7-19 months (males) under the sex-specific month forms; captive longevity reportedly 15 years and 5 months (Marvin L. Jones, pers. comm., 1995) under MaxLongevity_yr_mo. NOT extracted: the tail 'about the same' (no figure; no TailLen row fabricated); Martin's (1973) home range 'not more than 50 meters in diameter' (a diameter, not an area; NOT converted to hectares); the estrus length of 1-5 days (a duration, not the cycle); the breeding-season months; and the torpor narrative. Species key: all three species as_printed, with the note that M. coquereli is here assigned to the separate genus Mirza but has been retained in Microcebus by Groves (in Wilson and Reeder 1993) and some other authorities. The snapshot was transcribed verbatim from the page images (transcriptions/Microcebus_pp505-507.md) and matches it token-for-token; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

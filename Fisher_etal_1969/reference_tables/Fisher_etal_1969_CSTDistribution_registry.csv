@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Fisher, A. M., Harting, J. K., Martin, G. F., & Stuber, M. I. (1969). The origin, course and termination of corticospinal fibers in the armadillo (Dasypus novemcinctus mexicanus). Journal of the Neurological Sciences, 8, 347–361. https://doi.org/10.1016/0022-510x(69)90117-8"
+sequence,
+DOI if different from article or doi Alt,
+Item number,CSTDistribution
+1st Author,Fisher
+other author(s),etal
+year,1969
+Publication name,Fisher_etal_1969
+DOI (or Alt),10.1016%2F0022-510x(69)90117-8
+Item name,Fisher_etal_1969_CSTDistribution
+Item encoded,10.1016%2F0022-510x(69)90117-8_CSTDistribution
+DOI URL,https://doi.org/10.1016/0022-510x(69)90117-8
+Item full original title,Corticospinal origins and spinal terminations
+"Source format (table, figure, text; legibility notes)","Text, results passages with printed observations"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Qualitative author-reported findings. Nine operated armadillos were selected, including three rostral and four caudal lesions. Interpretations of stained profiles and cortical labels are disputed in Dom et al. (1971). No individual-level quantitative depth is inferred."
+Progress stage,Built; source-page transcription checked by assistant
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-02
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Corticospinal tract distribution
+Taxon,nine-banded armadillo
+Main Trait(s),Corticospinal tract distribution
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Cortical lesions and histological tracing of degenerating fibers
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

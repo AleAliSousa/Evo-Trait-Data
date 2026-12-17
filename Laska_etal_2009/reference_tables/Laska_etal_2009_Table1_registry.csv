@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Laska, M., Rivas Bautista, R. M., & Hernandez Salazar, L. T. (2009). Gustatory responsiveness to six bitter tastants in three species of nonhuman primates. Journal of Chemical Ecology, 35, 560–571. https://doi.org/10.1007/s10886-009-9630-8"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Laska
+other author(s),etal
+year,2009
+Publication name,Laska_etal_2009
+DOI (or Alt),10.1007%2Fs10886-009-9630-8
+Item name,Laska_etal_2009_Table1
+Item encoded,10.1007%2Fs10886-009-9630-8_Table1
+DOI URL,https://doi.org/10.1007/s10886-009-9630-8
+Item full original title,Table1
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Primary rows only; the cited comparative rows are retained in Table1_comparative_source.txt and excluded to avoid replication. All six compounds dissolved in 30 mM sucrose, compared with 30 mM sucrose. Two-minute two-bottle tests. These are avoidance, not detection thresholds."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,evidence
+Taxon,Mammalia
+Main Trait(s),Quinine_HCl_avoidance.mM; Caffeine_avoidance.mM; Naringin_avoidance.mM; Salicin_avoidance.mM; Sucrose_octaacetate_avoidance.mM; Denatonium_benzoate_avoidance.mM
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Two-bottle tests; bitter compounds in sucrose solution
+Measure type,Behavioural gustatory response (retain endpoint and compound)
+Team,Laska_etal_2009
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

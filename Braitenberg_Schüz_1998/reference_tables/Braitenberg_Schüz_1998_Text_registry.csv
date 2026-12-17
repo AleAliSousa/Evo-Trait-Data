@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Braitenberg, V., & Schüz, A. (1998). Cortex: Statistics and geometry of neuronal connectivity (2nd ed.). Springer. https://doi.org/10.1007/978-3-662-03733-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,Braitenberg
+other author(s),Schüz
+year,1998
+Publication name,Braitenberg_Schüz_1998
+DOI (or Alt),10.1007%2F978-3-662-03733-1
+Item name,Braitenberg_Schüz_1998_Text
+Item encoded,10.1007%2F978-3-662-03733-1_Text
+DOI URL,https://doi.org/10.1007/978-3-662-03733-1
+Item full original title,"Text. Mouse cortex and neocortex volume per hemisphere (p. 27), average cortical thickness (p. 169) and neurons per mm² of cortical surface (pp. 25/27): the book statements behind Zhang & Sejnowski 2000 ref. 30"
+"Source format (table, figure, text; legibility notes)","text in book (pp. 25, 27, 169); 600-dpi page scans, clearly legible; OCR text layer has errors, so values were confirmed on the rendered pages"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Built 2026-10-22 by Microsoft Copilot (AI): constructed snapshot (5 printed statements) + context table, R script, CSV first via Python parity, then R run 2026-10-22 (public TSV written; CSV identical to the Python build), README, definitions, references, Zhang crosswalk. Zhang's G = 112 mm³ = 2 × 56 mm³ (neocortex, one hemisphere, p. 27); Zhang's 0.8–0.9 mm thickness = p. 169; Zhang's W = 13 mm³ is NOT printed in this book (full text and index searched). Context revised after the R run: the 87 and 56 mm³ volumes are read as grey matter (inferred; p. 27 multiplies them by the stereological neuron density); re-run R."
+Progress stage,BUILT (R run 2026-10-22; public TSV written; re-run R after the same-day context revision; human visual check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"Loci found 2026-10-22: p. 27 (PDF 36) volumes; p. 169 (PDF 166) thickness; pp. 25/27 (PDF 34/36) neurons per mm². Values confirmed on rendered pages, not only the OCR layer."
+Flags possible,"W = 13 mm³, attributed by Zhang & Sejnowski 2000 to ref. 30, has no printed source in this edition (origin unresolved). Volumes are per hemisphere (never double silently). 0.8–0.9 mm is the authors' shrinkage-corrected estimate; 0.65 mm is on paraffin sections. The 10⁵ per mm² statement summarises Schüz & Palm 1989 (secondary)."
+Flags active (skips),
+Topic,comparative brain volumes; cortical thickness
+Taxon,Mus musculus (mouse)
+Main Trait(s),cortex and neocortex volume (one hemisphere); average cortical thickness
+Other Trait(s),neurons per mm² of cortical surface (order of magnitude)
+"Material type (e.g. histological, MRI)",histological sections
+Method,
+Measure type,volume (mm³); thickness (mm); neurons per mm²
+Team,Braitenberg/Schüz
+Collection,
+Data role (primary/secondary/both),"primary (volumes, thickness); secondary (neurons per mm², from Schüz & Palm 1989); per-record roles in the item context table"
+Source (if secondary),
+recommendation,"Re-run R to carry the revised context into the CSV and public TSV, then human visual check of the snapshot against pp. 25, 27 and 169."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

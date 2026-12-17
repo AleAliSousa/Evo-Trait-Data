@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Qi, H.-X., Reed, J. L., Liao, C.-C., & Kaas, J. H. (2023). Regressive changes in sizes of somatosensory cuneate nucleus after sensory loss in primates. Proceedings of the National Academy of Sciences, 120(11), e2222076120. https://doi.org/10.1073/pnas.2222076120"
+sequence,
+DOI if different from article or doi Alt,
+Item number,RawAreasSQM
+1st Author,Qi
+other author(s),etal
+year,2023
+Publication name,Qi_etal_2023
+DOI (or Alt),10.1073%2Fpnas.2222076120
+Item name,Qi_etal_2023_RawAreasSQM
+Item encoded,10.1073%2Fpnas.2222076120_RawAreasSQM
+DOI URL,https://doi.org/10.1073/pnas.2222076120
+Item full original title,CuN_Area_Measure_SQM_RawData.xlsx (Vanderbilt deposited per-section area workbook)
+"Source format (table, figure, text; legibility notes)",table; born-digital deposited workbook; multiple worksheet raters/revisions
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,85 owl/squirrel monkey and galago cases; original worksheet and cell retained for each area; no rater or revision pooling.
+Progress stage,"Built: digital source, R, CSV, TSV, definitions; 2026-11-25"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-25
+Snashot locked,Yes
+Snapshot filename (only if not <Item name>_snapshot),CuN_Area_Measure_SQM_RawData.xlsx
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),https://ir.vanderbilt.edu/bitstreams/fd320af5-6f85-421f-b449-7adaa00be33c/download
+Flags pre-addressed,"Panel order, worksheet variant, source cell and interpolated/skipped flags retained."
+Flags possible,Multiple worksheets per animal; some printed side labels conflict with panel order; unresolved side flagged.
+Flags active (skips),
+Topic,Cuneate and rotunda section area
+Taxon,Aotus; Saimiri; galagos
+Main Trait(s),"absolute section area (mm2) of cuneate and, for macaques, pars rotunda"
+Other Trait(s),rater/revision identity; source section and obex position where printed
+"Material type (e.g. histological, MRI)",postmortem histology
+Method,CO-stained serial sections; Fiji/ImageJ areal tracing
+Measure type,Section × side/region panel × worksheet version
+Team,Qi / Kaas
+Collection,Vanderbilt / Kaas laboratory
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use one chosen worksheet version per case for inference; do not treat raters or revisions as independent animals. SI tables give published case summaries.
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,Qi 2023 deposited section areas
+Series role,rater and revision measurements
+"role other than data (metadata, internal check, cross-check)",

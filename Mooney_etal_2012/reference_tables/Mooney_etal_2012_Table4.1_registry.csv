@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mooney, T. A., Yamato, M., & Branstetter, B. K. (2012). Hearing in Cetaceans: From Natural History to Experimental Biology. Advances in Marine Biology, 63, 197–246. https://doi.org/10.1016/B978-0-12-394282-1.00004-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4.1
+1st Author,Mooney
+other author(s),etal
+year,2012
+Publication name,Mooney_etal_2012
+DOI (or Alt),10.1016%2FB978-0-12-394282-1.00004-1
+Item name,Mooney_etal_2012_Table4.1
+Item encoded,10.1016%2FB978-0-12-394282-1.00004-1_Table4.1
+DOI URL,https://doi.org/10.1016/B978-0-12-394282-1.00004-1
+Item full original title,Table 4.1. Odontocete audiograms chronologically from initial tests on the species
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"~20 odontocete taxa: n, hearing range (kHz), best sensitivity range (kHz), method (behaviour vs physiology/AEP), reference. Footnotes: a varied by sex/age; b same animal as preceding study; c upper limit not established."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,S. coeruleoalba and G. melas rows appear to have range/best columns swapped as printed – verify against original refs; repeat tests on same animal
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Odontoceti
+Main Trait(s),audiogram (hearing range; frequency range of best sensitivity)
+Other Trait(s),sample size; method
+"Material type (e.g. histological, MRI)",behavioral audiometry; auditory evoked potential (AEP)
+Method,psychoacoustic / electrophysiological testing (compiled review)
+Measure type,frequency (kHz)
+Team,Mooney
+Collection,compiled from 20 primary studies (see item README/definitions)
+Data role (primary/secondary/both),secondary
+Source (if secondary),compiled from 20 primary studies (see item README/definitions)
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

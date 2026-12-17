@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Heffner, R. S., & Heffner, H. E. (1990). Hearing in domestic pigs (Sus scrofa) and goats (Capra hircus). Hearing Research, 48(3), 231-240. https://doi.org/10.1016/0378-5955(90)90063-U"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table I
+1st Author,Heffner
+other author(s),Heffner
+year,1990
+Publication name,Heffner_Heffner_1990
+DOI (or Alt),10.1016%2F0378-5955(90)90063-U
+Item name,Heffner_Heffner_1990_TableI
+Item encoded,10.1016%2F0378-5955(90)90063-U_TableI
+DOI URL,https://doi.org/10.1016/0378-5955(90)90063-U
+Item full original title,Table I. Auditory characteristics of hoofed mammals compared with the mammalian average
+"Source format (table, figure, text; legibility notes)",table; publisher PDF via ResearchGate (PDF p. 6 = printed p. 235); transcribed from the rendered page image at 600 dpi; whole table (8 printed rows x 4 measures)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Whole-table build (no partial tables): 32 analysis rows. Pig and goat rows are PRIMARY (this study; the primary source for the summary values held second-hand via Heffner_Heffner_1992_a Table 1). Horse, cattle and sheep rows are SECONDARY, compiled from earlier work - the paper names no per-species source for Table I; its Fig. 3 caption attributes the hoofed-mammal audiograms collectively to Heffner & Heffner (1983a) and Wollack (1963). The hoofed-mammal mean row is flagged 'derived statistic'; the terrestrial-mammal mean and SD rows are secondary summary statistics over more than 40 species (text, p. 235). Verified in-reader: the hoofed means for both limits are GEOMETRIC means of the five species values (55.3 -> 55 Hz; 37.5 -> 37.5 kHz) and the threshold mean is arithmetic (-2.4 dB); the best-frequency hoofed mean (4.8 kHz) reproduces neither way (arithmetic 5.8, geometric 4.2) and is carried as printed. The terrestrial SD row is printed in octaves for the frequency columns and dB for the threshold column; units held per cell. Pig/goat rows match the text/abstract values exactly and cross-check against the Figures 1-2 digitisation (internal check 8/8)."
+Progress stage,"Built 2026-12-09 (Buddy): manual snapshot from the page image, R reader run on the VM, in-reader checks pass with the one documented warning (best-frequency hoofed mean, carried as printed) and cross-item internal check 8/8; public TSV withheld pending this registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Best-frequency hoofed-mammal mean (4.8 kHz) does not recompute from the printed species values (arithmetic 5.8, geometric 4.2 kHz); carried as printed as the authors' statistic - the reader warns on it so the anomaly stays visible."
+Flags possible,"Secondary species rows (horse, cattle, sheep) may duplicate values held via the original sources if those are later built; provenance is flagged per row so any later primary build can supersede them."
+Flags active (skips),
+Topic,hearing; auditory characteristics
+Taxon,Equus caballus; Sus scrofa; Bos taurus; Capra hircus; Ovis aries
+Main Trait(s),low- and high-frequency hearing limits at 60 dB; best frequency; lowest threshold
+Other Trait(s),"hoofed-mammal and terrestrial-mammal mean limits, best frequency and lowest threshold; terrestrial standard deviations"
+"Material type (e.g. histological, MRI)",live animals (behavioural audiometry) for the pig/goat rows; compiled summary for the rest
+Method,"species summary values from the average audiograms (this study for pig/goat; earlier work for horse/cattle/sheep); limits are the 60 dB limits (text, p. 235)"
+Measure type,species summary values as printed
+Team,Heffner
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),"Horse, cattle and sheep rows compiled from earlier work (collectively attributed in the Fig. 3 caption to Heffner & Heffner 1983a and Wollack 1963); terrestrial-mammal rows computed by the authors from more than 40 species"
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

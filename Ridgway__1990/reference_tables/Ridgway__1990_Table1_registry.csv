@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ridgway, S. (1990). The Central Nervous System of the Bottlenose Dolphin. https://doi.org/10.1016/B978-0-12-440280-5.50008-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Ridgway
+other author(s),
+year,1990
+Publication name,Ridgway__1990
+DOI (or Alt),10.1016%2FB978-0-12-440280-5.50008-1
+Item name,Ridgway__1990_Table1
+Item encoded,10.1016%2FB978-0-12-440280-5.50008-1_Table1
+DOI URL,https://doi.org/10.1016/B978-0-12-440280-5.50008-1
+Item full original title,Brain and body size of adult bottlenose dolphins
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Built 2026-09-26: transcribed from a 150 dpi render of PDF p.72 (source has no text layer, scanned photocopy). 29 individuals across 3 geographic groups + printed Mean/S.D. rows; group means re-verified against the 29 individual rows within rounding. Snapshot/CSV/R/README/definitions all landed; public TSV uploaded to __Public/comparative-data."
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,Source paper and target table identified
+Flags possible,"Verify taxonomy, specimen metadata, units, and structure ontology before merge"
+Flags active (skips),
+Topic,comparative brain volumes
+Taxon,Cetacea
+Main Trait(s),Body length; body mass; whole brain mass
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Compilation of published and unpublished adult dolphin measurements
+Measure type,brain mass (kg); body mass (kg); body length (cm)
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,"Useful for whole-brain data only, not a direct source of Stephan-style regional volumes. Stephan-compatible brain structure volumes"
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

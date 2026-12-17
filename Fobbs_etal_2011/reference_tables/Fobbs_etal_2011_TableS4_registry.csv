@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Fobbs, A. J., Jr., & Johnson, J. I. (2011). Brain collections at the National Museum of Health and Medicine. Ann N Y Acad Sci, 1225 Suppl 1(S1), E20-29. https://doi.org/10.1111/j.1749-6632.2011.06036.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S4
+1st Author,Fobbs
+other author(s),etal
+year,2011
+Publication name,Fobbs_etal_2011
+DOI (or Alt),10.1111%2Fj.1749-6632.2011.06036.x
+Item name,Fobbs_etal_2011_TableS4
+Item encoded,10.1111%2Fj.1749-6632.2011.06036.x_TableS4
+DOI URL,https://doi.org/10.1111/j.1749-6632.2011.06036.x
+Item full original title,Table S4: List of specimens in the Meyer Phipps Johns Hopkins Collection.
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

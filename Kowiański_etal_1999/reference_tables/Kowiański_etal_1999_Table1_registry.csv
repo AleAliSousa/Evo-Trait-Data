@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kowiański, P., Dziewiątkowski, J., Kowiańska, J., & Moryś, J. (1999). Comparative anatomy of the claustrum in selected species: A morphometric analysis. Brain, Behavior and Evolution, 53(1), 44–54. https://doi.org/10.1159/000006581"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Kowiański
+other author(s),etal
+year,1999
+Publication name,Kowiański_etal_1999
+DOI (or Alt),10.1159%2F000006581
+Item name,Kowiański_etal_1999_Table1
+Item encoded,10.1159%2F000006581_Table1
+DOI URL,https://doi.org/10.1159/000006581
+Item full original title,"Volumes of the cerebral hemisphere, cortices and claustrum in selected species of mammals"
+"Source format (table, figure, text; legibility notes)",Transcribed published table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Published mean ± SEM. Optical disector density; total neuron number calculated as volume × numerical density. Methods p.46 explicitly says values are from FIXED brains and were NOT transformed to fresh-brain values. Hemisphere basis retained, without doubling."
+Progress stage,BUILT; WIRED LOCALLY; validation passed; hosted app not published in this batch
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Missingness, intervals, repeated subjects and secondary provenance retained"
+Flags possible,See item README and value/source provenance
+Flags active (skips),
+Topic,anatomy
+Taxon,Mammalia
+Main Trait(s),Hemisphere_Vol.mm3; Cortex_Vol.mm3; Isocortex_Vol.mm3; Allocortex_Vol.mm3; Claustrum_Vol.mm3; Claustrum_dorsal_Vol.mm3; Claustrum_ventral_Vol.mm3; Claustrum_hemisphere.pct
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Comparative histology and stereology
+Measure type,Volume / morphology (verify table units)
+Team,Kowianski_etal_1999
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use source-aware domain merges. Reused compilation values and secondary covariates are not counted as independent primary datasets. Full batch coverage and intentional exclusions: ____TODO/Nick_Fran_sources_2026-10-24/build_status.csv. Human snapshot review status is recorded separately.
+Human visual check of snapshot,Pending human sign-off; assistant source inspection 2026-10-25
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

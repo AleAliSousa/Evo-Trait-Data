@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Smaers, J. B., Gómez-Robles, A., Parks, A. N., & Sherwood, C. C. (2017). Exceptional Evolutionary Expansion of Prefrontal Cortex in Great Apes and Humans. Curr Biol, 27(5), 714-720. https://doi.org/10.1016/j.cub.2017.01.020"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1 part 1
+1st Author,Smaers
+other author(s),etal
+year,2017
+Publication name,Smaers_etal_2017
+DOI (or Alt),10.1016%2Fj.cub.2017.01.020
+Item name,Smaers_etal_2017_TableS1part1
+Item encoded,10.1016%2Fj.cub.2017.01.020_TableS1part1
+DOI URL,https://doi.org/10.1016/j.cub.2017.01.020
+Item full original title,Exceptional expansion of prefrontal cortex (Table 1)
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,part 1 volumes
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,"COMPILATION / MIX of primary and secondary data (confirmed by value-match). primary_visual = de Sousa 2010 [S6] = Frahm 1984 area striata (SECONDARY). prefrontal + frontal_motor = Smaers 2010/2011 [S1,S2] (Smaers own primary; frontal_motor not publicly verifiable). other_association = derived (neocortex minus frontal minus primary-visual). other brain = Stephan 1981 [S7]. All from the same C and O Vogt specimens. Do NOT re-merge primary_visual (it is Frahm 1984). See __merging_volumes/crosspub_Smaers2017_FINDINGS.md and primary_source_checks/."
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),prefrontal cortex size
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,Smaers (compilation)
+Collection,"Stephan Collection and Zilles Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

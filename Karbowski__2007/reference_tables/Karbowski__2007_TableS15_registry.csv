@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Karbowski, J. (2007). Global and regional brain metabolic scaling and its functional consequences. BMC Biol, 5, 18. https://doi.org/10.1186/1741-7007-5-18"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S15
+1st Author,Karbowski
+other author(s),
+year,2007
+Publication name,Karbowski__2007
+DOI (or Alt),10.1186%2F1741-7007-5-18
+Item name,Karbowski__2007_TableS15
+Item encoded,10.1186%2F1741-7007-5-18_TableS15
+DOI URL,https://doi.org/10.1186/1741-7007-5-18
+Item full original title,Table S15. Hypothalamus glucose utilization rate in mammals.
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),brain glucose metabolism
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,metabolic rate
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

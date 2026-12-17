@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"González-Pardo, H., Arias, J. L., Vallejo, G., & Conejo, N. M. (2019). Influence of environmental enrichment on the volume of brain regions sensitive to early life stress by maternal separation in rats. Psicothema, 31(1), 46–52. https://doi.org/10.7334/psicothema2018.290"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,GonzálezPardo
+other author(s),etal
+year,2019
+Publication name,GonzálezPardo_etal_2019
+DOI (or Alt),10.7334%2Fpsicothema2018.290
+Item name,GonzálezPardo_etal_2019_Table2
+Item encoded,10.7334%2Fpsicothema2018.290_Table2
+DOI URL,https://doi.org/10.7334/psicothema2018.290
+Item full original title,Table 2. Mean estimated volume (mm³) of the selected ROI in the right (RH) or left hemisphere (LH) by MRI volumetry of the experimental groups
+"Source format (table, figure, text; legibility notes)",table; printed-layout transcription checked against source PDF
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Daily maternal separation 4 h on P2–21. Enrichment P21–60; all groups then standard same-treatment housing until P90. MRI n=5 male rats per group, not cohort n=10. Table labels PFC; methods say medial PFC. Methods mention VOIs corrected for total brain volume; retain reported mm3 without assuming raw unadjusted bilateral volume. Tables 1 and 2 disagree in several means; preserve both and analyze separately."
+Progress stage,Snapshot and CSV built; main-registry registration and human RA signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-20
+Snashot locked,yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.psicothema.com/pdf/4513.pdf
+Flags pre-addressed,All source arms and printed markers retained; primary and sensitivity contrasts separated downstream
+Flags possible,Published group summaries only; covariance and animal/litter IDs unavailable
+Flags active (skips),
+Topic,Early-life deprivation and regional brain anatomy
+Taxon,Rattus norvegicus
+Main Trait(s),Brain region volume
+Other Trait(s),Source-normalized anatomy; areas where explicitly defined
+"Material type (e.g. histological, MRI)",MRI
+Method,Regional MRI volumetry; source-layout table transcription
+Measure type,group means and SEM
+Team,GonzalezPardo_etal_2019
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Analyze experimental groups separately; no species-mean pooling
+Human visual check of snapshot,Pending human RA; AI PDF and script checks completed 2026-11-20
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

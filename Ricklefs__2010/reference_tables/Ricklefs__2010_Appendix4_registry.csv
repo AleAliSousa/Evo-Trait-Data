@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ricklefs, R. E. (2010). Life-history connections to rates of aging in terrestrial vertebrates. Proceedings of the National Academy of Sciences, 107(22), 10314–10319. https://doi.org/10.1073/pnas.1005862107"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Appendix 4
+1st Author,Ricklefs
+other author(s),
+year,2010
+Publication name,Ricklefs__2010
+DOI (or Alt),10.1073%2Fpnas.1005862107
+Item name,Ricklefs__2010_Appendix4
+Item encoded,10.1073%2Fpnas.1005862107_Appendix4
+DOI URL,https://doi.org/10.1073/pnas.1005862107
+Item full original title,"SI Appendix 4. Parameters of Weibull functions fitted to survivorship (rate of actuarial aging, omega)"
+"Source format (table, figure, text; legibility notes)","journal supplement (born-digital text layer), SI pp. 5-17"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Snapshot from SI word boxes (Ricklefs__2010_SIAppendices_extract_snapshot.R); 487 rows = text-layer line count. omega = a^(1/(b+1)) reproduced for 457/461 rows; 3 wild Note-a rows have omega 12.0x (a likely per-month age) and 1 printed a = 0.00 -- errata E005-E008. 4 placement errata (E001-E004). Not in AnAge/Amniote/PanTHERIA.
+Progress stage,BUILT (R run 2026-10-23; public TSV written; RA side-by-side check pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC2890449/
+Flags pre-addressed,
+Flags possible,Many misspelt binomials in mammals (taxonomy_check.csv); bird orders follow Sibley-Ahlquist
+Flags active (skips),
+Topic,aging / mortality
+Taxon,"terrestrial vertebrates: 230 mammal, 206 bird, 51 reptile/amphibian population rows"
+Main Trait(s),"rate of actuarial aging (omega); initial mortality m0; Weibull a, b"
+Other Trait(s),number of deaths; oldest age at death
+"Material type (e.g. histological, MRI)",zoo records (ISIS) and wild population studies
+Method,Weibull mortality model fitted to ages at death (zoo); literature fits (wild)
+Measure type,rate (per year); parameter; count; time (years)
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),"wild rows: Ricklefs 1998, Lynch & Fagan 2009, Loison et al. 1999; zoo rows: ISIS data analysed by the author"
+recommendation,"Unique ageing-rate table; one row per population fit, pool before species use"
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

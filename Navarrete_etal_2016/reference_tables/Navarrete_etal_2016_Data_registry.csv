@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Navarrete, A. F., Reader, S. M., Street, S. E., Whalen, A., & Laland, K. N. (2016). The coevolution of innovation and technical intelligence in primates. Philos Trans R Soc Lond B Biol Sci, 371(1690). https://doi.org/10.1098/rstb.2015.0186"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Data
+1st Author,Navarrete
+other author(s),etal
+year,2016
+Publication name,Navarrete_etal_2016
+DOI (or Alt),10.1098%2Frstb.2015.0186
+Item name,Navarrete_etal_2016_Data
+Item encoded,10.1098%2Frstb.2015.0186_Data
+DOI URL,https://doi.org/10.1098/rstb.2015.0186
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),ESMNavarreteReaderStreetWhalenLaland_dataset.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://doi.org/10.5061/dryad.dk10k
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

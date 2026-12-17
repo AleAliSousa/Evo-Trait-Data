@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Hystrix
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Hystrix
+Item encoded,10.56021%2F9780801857898_Hystrix
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Hystrix (Old World porcupines): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, pp. 1645-1649)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (eight section blocks following the account's own paragraph structure: heading with the three-subgenus, eight-species list; the three subgenus paragraphs; ecology; reproduction; the cristata-in-Europe status discussion; the closing status paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 2, pp. 1645-1649, and ends on p. 1649 where Petromus begins. Eight species in three subgenera AS PRINTED: Thecurus (pumila, sumatrae, crassispinis), Acanthion (brachyura, javanica), Hystrix (indica, cristata, africaeaustralis); the account notes Thecurus often has been treated as a distinct genus. 23 statements (14 genus-level, 9 species-level). The account's measurements are given PER SUBGENUS, not per species (Thecurus head-body 420-665 mm, tail 25-190 mm, weight 3.8-5.4 kg; Acanthion 455-735 mm, 60-115 mm, about 8 kg; subgenus Hystrix 600-930 mm, 80-170 mm, about 10-30 kg) and are carried at GENUS scope with the subgenus and its member species named in the qualifier (the Sus pooled-set precedent); they are NOT fanned out to species. Cristata mammae (two or three pairs, Weir 1974b) are converted from the printed pairs to TeatNumber counts 4-6. The africaeaustralis birth weight (a mean 351 grams, Van Aarde 1985, 1987b) is converted from the printed grams to NeonateBodyMass_kg with the gram wording preserved. The wild longevity (some individuals probably survive 12-15 years) is carried as a MaxLongevity_yr range flagged in its qualifier as a hedged survival range, not an individual record; the captive records (pumila 9 years 6 months, brachyura 27 years 3 months; Jones 1982) stand as MaxLongevity_yr_mo decimal years. Not extracted: the 350 mm quills, the elevational range to 3,500 meters, the 15 km nightly movement, the burrow dimensions, and 'attain full size at about 1 year'. The snapshot was transcribed verbatim from the page images (transcriptions/Hystrix_pp1645-1649.md); human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

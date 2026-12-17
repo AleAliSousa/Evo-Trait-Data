@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Slomianka, L., & West, M. J. (1989). Comparative quantitative study of the hippocampal region of two closely related species of wild mice: Interspecific and intraspecific variations in volumes of hippocampal components. Journal of Comparative Neurology, 280, 544–552. https://doi.org/10.1002/cne.902800405"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Slomianka
+other author(s),West
+year,1989
+Publication name,Slomianka_West_1989
+DOI (or Alt),10.1002%2Fcne.902800405
+Item name,Slomianka_West_1989_Table1
+Item encoded,10.1002%2Fcne.902800405_Table1
+DOI URL,https://doi.org/10.1002/cne.902800405
+Item full original title,Table 1. Volumes (mm³) of structures and ratios of volumes of the two group comparisons
+"Source format (table, figure, text; legibility notes)",table; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"See item README for unit, sample, hemisphere and provenance constraints."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),Left hemisphere; preserve geographic groups and overlapping components
+Topic,Hippocampal component volumes
+Taxon,Apodemus
+Main Trait(s),Hippocampal component volumes
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Timm-stained serial sections; volumetry
+Measure type,
+Team,West/Slomianka
+Collection,West
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared PDF table on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

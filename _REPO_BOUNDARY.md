@@ -81,7 +81,7 @@ unpublished spreadsheet does not.
 | analysis CSV | public | `<Paper>/<Paper>_<Item>.csv` |
 | DOI-coded public TSV | public | `__Public/comparative-data/<encoded>_<item>.tsv` |
 | `definitions.csv`, source README | public | `<Paper>/` |
-| registry row (citation → item → filename) | public | `__ReadMe.xlsx` `Sheet1` |
+| registry record (citation → item → filename; one file per item since step 52) | public | `<item directory>/reference_tables/<stem>_registry.csv`. `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are generated views written by `_tools/registry/assemble_registry.py`, never edited by hand (`_tools/registry/README.md`) |
 | the compiled table and its outputs | public | `__compiled/` (the `__merging_<domain>/` folders no longer exist) |
 | decision to skip, supersede, or exclude a source | public | `_SOURCE_DISPOSITION_REGISTER.md` |
 | species / specimen / taxonomy keys | public | `_keys/` |
@@ -358,6 +358,8 @@ relative path, with tier `T4_verbatim_text` in its `MANIFEST.csv`.
   tokens), R11 (no Nowak transcription or Literature Cited file is tracked or addable); `--private DIR` also verifies the private copies.
 - `__ReadMe.xlsx` (the `Hayssen_etal_1993_*` rows) and `__ReadMeAddON.xlsx` (the `Nowak_1999_*` rows) hold item names and file types,
   not the text; their rows point to the register above (the workbooks themselves are not edited by this step).
+  Since step 52 (17 December 2026) these rows are kept as per-item registry records with the same cells, and the two
+  workbooks are generated from them (`_tools/registry/README.md`).
 - `EVOM1_SOURCES`: R reads `~/.Renviron`; Python scripts read only the shell environment (export it in `~/.zshrc` too). Neither is
   needed while `Evo-Trait-Data-sources` sits beside this repository.
 

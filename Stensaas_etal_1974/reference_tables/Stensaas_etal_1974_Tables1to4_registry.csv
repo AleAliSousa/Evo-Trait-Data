@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Stensaas, S. S., Eddington, D. K., & Dobelle, W. H. (1974). The topography and variability of the primary visual cortex in man. Journal of Neurosurgery, 40, 747–755. https://doi.org/10.3171/jns.1974.40.6.0747"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Tables1to4
+1st Author,Stensaas
+other author(s),etal
+year,1974
+Publication name,Stensaas_etal_1974
+DOI (or Alt),10.3171%2Fjns.1974.40.6.0747
+Item name,Stensaas_etal_1974_Tables1to4
+Item encoded,10.3171%2Fjns.1974.40.6.0747_Tables1to4
+DOI URL,https://doi.org/10.3171/jns.1974.40.6.0747
+Item full original title,
+"Source format (table, figure, text; legibility notes)",printed Tables 1–4; 52-hemisphere aggregate V1 area summaries and cited comparisons
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"2026-11-26: new PDF inspected. Tables 1–4 transcribed as 21 source rows, with Table 1 cited comparisons marked secondary. Published minima disagree: Table 1 prints 15.23 cm2; Tables 2/4 print 1284 mm2. The 52 individual hemisphere records are not tabulated. Do not merge secondary comparison rows as primary data."
+Progress stage,BUILT — Tables 1–4 aggregate area summaries; case-level records unavailable
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Preserved conflicting source minima and table-specific percentages
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,"Review source and define a data item, or file this paper in source disposition if no build is warranted."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

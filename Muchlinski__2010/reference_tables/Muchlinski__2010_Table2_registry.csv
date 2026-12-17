@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Muchlinski, M. N. (2010). A comparative analysis of vibrissa count and infraorbital foramen area in primates and other mammals. Journal of Human Evolution, 58(6), 447–473. https://doi.org/10.1016/j.jhevol.2010.01.012"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Muchlinski
+other author(s),
+year,2010
+Publication name,Muchlinski__2010
+DOI (or Alt),10.1016%2Fj.jhevol.2010.01.012
+Item name,Muchlinski__2010_Table2
+Item encoded,10.1016%2Fj.jhevol.2010.01.012_Table2
+DOI URL,https://doi.org/10.1016/j.jhevol.2010.01.012
+Item full original title,Table 2. Macro- and micro-vibrissa counts for 238 mammal species
+"Source format (table, figure, text; legibility notes)","table; publisher PDF (Elsevier), printed pp. 460–464; transcribed from rendered page images (220 dpi)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate M02. 1819 analysis rows (237 printed species rows x up to 8 printed statistics: macro-vibrissa count mean/min/max/SD and micro-vibrissa count mean/min/max/SD), all primary: vibrissae counted for this study on fluid-preserved cadavers (the printed n values sum to 637; the caption's 238 species and the Methods' 634 cadavers do not match the table as printed, which carries 237 species rows -- see the item README). Counts are unilateral (one side of the face). New somatosensory axis (touch periphery); term definitions proposed in the item's reference_tables. Table 3 (Wilcoxon rank-sum results) not built: derived statistics only."
+Progress stage,"Built 2026-12-09 (Buddy): manual snapshot from page images, R reader run on the VM; in-reader checks pass with the documented warnings (Cebus apella micro-vibrissa mean outside its printed range; 13 printed SDs above the mathematical maximum for the printed n and range; widespread implied-middle inconsistencies in the printed mean/min/max triples, worst Lagothrix lagotricha -- all kept as printed). validate_dataset_item() gives the expected pre-registration profile (FAIL only on tsv; registry_row SKIP -- not yet registered). Public TSV withheld until registration."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-09
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Anomalies pre-addressed, all values kept as printed: (1) the caption/Methods counts (238 species, 634 cadavers) do not match the table as printed (237 species rows, printed n summing to 637) -- the build follows the table; (2) Cebus apella's micro-vibrissa mean (32) falls outside its printed range (19-26); (3) Lagothrix lagotricha's macro and micro statistics are arithmetically impossible (the implied third value, 54, lies outside the printed range), one of 24 macro and 27 micro rows failing the implied-middle test; (4) 13 printed SDs exceed the maximum possible for the printed n and range (worst Jaculus jaculus micro-vibrissae, SD 4.93 over range 53-54); (5) dashed cells (Ursus arctos and Isoodon obesulus macro-vibrissae) mean no data could be collected and are built as absent, while printed zeros (hominid macro-vibrissae) are real values and are built; (6) Table 2 prints Cynocephalus volan, Galeopterus variegates and the family heading Dasypodidae (for Dasyuridae) -- kept as printed in the snapshot and harmonised in the species column / proposed species key."
+Flags possible,
+Flags active (skips),
+Topic,vibrissa counts; somatosensory / touch periphery
+Taxon,"237 mammal species from 25 orders, as printed in Table 2"
+Main Trait(s),"macro-vibrissa count (one side of face): species mean, minimum, maximum, SD; micro-vibrissa count (one side of face): species mean, minimum, maximum, SD"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",fluid-preserved cadavers (adults and sub-adults pooled)
+Method,macro- and micro-vibrissae counted under a dissection microscope on one side of the face; a rete ridge collar counted as a surrogate where the vibrissa had fallen out
+Measure type,species statistics (mean/min/max/SD over the printed n specimens)
+Team,Muchlinski
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Register, then re-run the reader to release the public TSV."
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

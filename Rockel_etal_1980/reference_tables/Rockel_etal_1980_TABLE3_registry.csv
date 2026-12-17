@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Rockel, A. J., Hiorns, R. W., & Powell, T. P. S. (1980). The basic uniformity in structure of the neocortex. Brain, 103(2), 221–244. https://doi.org/10.1093/brain/103.2.221"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 3
+1st Author,Rockel
+other author(s),etal
+year,1980
+Publication name,Rockel_etal_1980
+DOI (or Alt),10.1093%2Fbrain%2F103.2.221
+Item name,Rockel_etal_1980_TABLE3
+Item encoded,10.1093%2Fbrain%2F103.2.221_TABLE3
+DOI URL,https://doi.org/10.1093/brain/103.2.221
+Item full original title,TABLE 3. COMPARISON OF CELL COUNTS (neurons per 30-um strip by cortical area and species)
+"Source format (table, figure, text; legibility notes)","Printed table; rendered p.226 is legible. OCR damages decimals/letters; AI page-based check, not human visual curation."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Table 3 only: Mouse, Rat, Cat, Monkey, Man; six areas plus three dependent mean-of-means values and two missing aggregate positions. Biological n=2 except Monkey=3; pooled within-animal SD. No Tupaia row; no Table 2 double counting; Macaca mulatta is Table 2 source context only. R NOT RUN; Python preview and source/static checks only."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table 3 manually transcribed and AI checked against rendered p.226 on 2026-10-10; labels, all mean/SD strings, aggregate dashes and footnote retained; not human review. Independent source/schema/static review passed; R NOT RUN. Existing article DOI already correct; no DOI correction. AI is not human visual curation."
+Flags possible,"Disputed by Haug 1987 (B04) and replicated by Carlo & Stevens 2013 (B02): keep each as its own team. Collection-specific taxonomy/anatomy, fixation/staining, profile classification and method-comparable routing need owner review."
+Flags active (skips),HOLD: historical neuronal-cell-body/nucleolar PROFILE counts per 30-um x 25-um full-depth prism. Not unbiased total counts or volumetric/surface density; no conversion or inferred shrinkage correction. All merge gates closed; aggregates dependent and Table 2 Monkey pairs duplicated. R execution/validation and owner release pending.
+Topic,historical cortical neuronal-profile counts
+Taxon,Mouse; Rat; Cat; Monkey; Man (printed Table 3 labels; collection-specific accepted-name mapping pending)
+Main Trait(s),"Motor, Somato-sensory, Frontal, Temporal, Parietal, Visual: full-depth neuronal-cell-body/nucleolar profile-count means and pooled within-animal SD in original per-prism unit; dependent author mean-of-means retained separately"
+Other Trait(s),"None additionally extracted here; cortical thickness discussed elsewhere, not a Table 3 measurement."
+"Material type (e.g. histological, MRI)",Thionine-stained paraffin histological sections; nominal 25-um thickness
+Method,"Historical light-microscopic neuronal-cell-body/nucleolar profile counts in nominal 30-um-width x 25-um-section full-depth traverses; possible glial inclusion, fixation/staining and obliquity effects; not unbiased stereology"
+Measure type,"Historical profile count per full-depth prism; mean and within-animal pooled-variance SD; separate method class, not modern neuron counts or density"
+Team,Rockel/Powell
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Retain this method-specific Table 3 item for source provenance; do not promote into modern unbiased-neuron, volumetric-density or surface-density merges. Human visual source samples both hemispheres; other laterality unstated. No hemisphere multiplication or correction from separate-brain 18% shrinkage. Collection-key/anatomy/owner route and actual R execution/validation/public release remain pending; no stage change proposed. Copy only owner-approved nonblank descriptive values; NEVER paste this blank-containing rectangle over an existing registry row. Progress stage and Human visual curation remain blank."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

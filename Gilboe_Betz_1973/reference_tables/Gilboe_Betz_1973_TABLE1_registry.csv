@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Gilboe, D. D., & Betz, A. L. (1973). Oxygen uptake in the isolated canine brain. American Journal of Physiology, 224(3), 588-595. https://doi.org/10.1152/ajplegacy.1973.224.3.588"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Gilboe
+other author(s),Betz
+year,1973
+Publication name,Gilboe_Betz_1973
+DOI (or Alt),10.1152%2Fajplegacy.1973.224.3.588
+Item name,Gilboe_Betz_1973_TABLE1
+Item encoded,10.1152%2Fajplegacy.1973.224.3.588_TABLE1
+DOI URL,https://doi.org/10.1152/ajplegacy.1973.224.3.588
+Item full original title,TABLE 1. Conditions during perfusion of isolated brain
+"Source format (table, figure, text; legibility notes)","Printed table in a scanned journal; OCR text layer, partly garbled (± as zt/&); values read from 300/500-dpi renders"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, R build, analysis CSV (26 rows), public TSV, definitions, errata, species-key proposal. Table checks 0 pass / 0 mismatch / 0 not evaluable."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Transcribed blind from page images (OCR text layer not used for values); every row re-read against fresh crops after the arithmetic checks.
+Flags possible,none found
+Flags active (skips),
+Topic,brain energetics; cerebral metabolic rate; cerebral blood flow
+Taxon,Canis lupus familiaris
+Main Trait(s),CMRO2; CBF
+Other Trait(s),"arterial gases, blood pressure, brain weight, RQ (as printed)"
+"Material type (e.g. histological, MRI)",isolated perfused canine brain
+Method,isolated brain perfused from a disc oxygenator; A-V O2 x flow
+Measure type,CMRO2.ml_100g_min; CBF.ml_100g_min
+Team,Gilboe
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Primary source for auditing the Kaufman/Karbowski/Mink compilations; merge the arm explicitly (see README), never the cited rows."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) transcribed and checked 2026-11-02 (row-across re-read against page crops; table checks).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

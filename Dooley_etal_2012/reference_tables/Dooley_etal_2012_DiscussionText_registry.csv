@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Dooley, J. C., Nguyen, H., Seelke, A. M. H., & Krubitzer, L. (2012). Visual acuity in the short-tailed opossum (Monodelphis domestica). Neuroscience, 223, 124–130. https://doi.org/10.1016/j.neuroscience.2012.07.065"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Discussion Text
+1st Author,Dooley
+other author(s),etal
+year,2012
+Publication name,Dooley_etal_2012
+DOI (or Alt),10.1016%2Fj.neuroscience.2012.07.065
+Item name,Dooley_etal_2012_DiscussionText
+Item encoded,10.1016%2Fj.neuroscience.2012.07.065_DiscussionText
+DOI URL,https://doi.org/10.1016/j.neuroscience.2012.07.065
+Item full original title,Discussion text. Visual acuity of other marsupials and rodent models compared with Monodelphis domestica
+"Source format (table, figure, text; legibility notes)",text
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Numbat 5.2, wallaby 4.8, quoll 2.6, fat-tailed dunnart 2.36 cpd (behavioural); Didelphis marsupialis aurita 2.4 (RGC density) & 1.25 (VEP); mouse 0.39, rat 0.54 (OPT). Same values as Fig. 5 – figure not used."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,values compiled from cited sources; method differs by species
+Flags active (skips),
+Topic,sensory vision
+Taxon,Marsupials; Rodents
+Main Trait(s),visual acuity (cycles/degree)
+Other Trait(s),diel activity pattern
+"Material type (e.g. histological, MRI)",
+Method,"literature compilation (behaviour, RGC density, VEP, OPT)"
+Measure type,acuity (cycles/degree)
+Team,Krubitzer
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Arrese et al. (1999, 2000); Hemmi & Mark (1998); Harman (1986); Silveira et al. (1982); Douglas et al. (2005)"
+recommendation,Record method per value; prefer original sources.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

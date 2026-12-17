@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Peruffo, A., Corain, L., Bombardi, C., Centelleghe, C., Grisan, E., Graic, J.-M., Bontempi, P., Grandis, A., & Cozzi, B. (2019). The motor cortex of the sheep: Laminar organization, projections and diffusion tensor imaging of the intracranial pyramidal and extrapyramidal tracts. Brain Structure and Function, 224, 1933–1946. https://doi.org/10.1007/s00429-019-01885-x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Peruffo
+other author(s),etal
+year,2019
+Publication name,Peruffo_etal_2019
+DOI (or Alt),10.1007%2Fs00429-019-01885-x
+Item name,Peruffo_etal_2019_Table2
+Item encoded,10.1007%2Fs00429-019-01885-x_Table2
+DOI URL,https://doi.org/10.1007/s00429-019-01885-x
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),https://link.springer.com/content/pdf/10.1007/s00429-019-01885-x.pdf
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,cortical layers
+Taxon,Ovis aries
+Main Trait(s),M1 cortical-layer thickness
+Other Trait(s),
+"Material type (e.g. histological, MRI)",individuals plus printed species mean
+Method,
+Measure type,absolute and proportional cortical-layer thickness
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

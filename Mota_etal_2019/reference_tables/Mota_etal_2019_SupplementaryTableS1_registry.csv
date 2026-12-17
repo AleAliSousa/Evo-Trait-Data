@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mota, B., Dos Santos, S. E., Ventura-Antunes, L., Jardim-Messeder, D., Neves, K., Kazu, R. S., Noctor, S., Lambert, K., Bertelsen, M. F., Manger, P. R., Sherwood, C. C., Kaas, J. H., & Herculano-Houzel, S. (2019). White matter volume and white/gray matter ratio in mammalian species as a consequence of the universal scaling of cortical folding. Proc Natl Acad Sci U S A, 116(30), 15253-15261. https://doi.org/10.1073/pnas.1716956116"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table S1
+1st Author,Mota
+other author(s),etal
+year,2019
+Publication name,Mota_etal_2019
+DOI (or Alt),10.1073%2Fpnas.1716956116
+Item name,Mota_etal_2019_SupplementaryTableS1
+Item encoded,10.1073%2Fpnas.1716956116_SupplementaryTableS1
+DOI URL,https://doi.org/10.1073/pnas.1716956116
+Item full original title,Supplementary Table S1. Morphometrical and cell number data used in this study (“our dataset”).
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),white matter & folding
+Other Trait(s),total and exposed cortical surface area
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,white matter volume / folding
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

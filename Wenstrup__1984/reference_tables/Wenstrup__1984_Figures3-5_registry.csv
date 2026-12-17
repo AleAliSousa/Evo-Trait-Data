@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wenstrup, J. J. (1984). Auditory-Sensitivity in the Fish-Catching Bat, Noctilio-Leporinus. J Comp Physiol, 155, 91-101. https://doi.org/10.1007/Bf00610934"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figures 3-5
+1st Author,Wenstrup
+other author(s),
+year,1984
+Publication name,Wenstrup__1984
+DOI (or Alt),10.1007%2FBf00610934
+Item name,Wenstrup__1984_Figures3-5
+Item encoded,10.1007%2FBf00610934_Figures3-5
+DOI URL,https://doi.org/10.1007/Bf00610934
+Item full original title,"Behavioral audiograms for fish-catching bats NL7, NL9 and NL21"
+"Source format (table, figure, text; legibility notes)",figure
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Built 2026-09-27: despite item name, built from Results text (p.96) not by digitizing the figures -- text states low-freq limit avg 7 kHz, high-freq limit 101/115 kHz (NL9/NL21), CF-region sensitivity range -1 to +4 dB SPL. TSV upload pending (connector timeout, retry later)."
+Progress stage,BUILT (TSV upload pending)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,sensory hearing
+Taxon,Noctilio leporinus (3 individuals)
+Main Trait(s),audiogram thresholds
+Other Trait(s),
+"Material type (e.g. histological, MRI)",behavioral (conditioned suppression/avoidance)
+Method,behavioral audiometry (operant)
+Measure type,threshold (dB SPL) by frequency (kHz)
+Team,Wenstrup
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,extract first — direct source of values already used in SensoryData
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

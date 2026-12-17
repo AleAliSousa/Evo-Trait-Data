@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Olkowicz, S., Kocourek, M., Lucan, R. K., Portes, M., Fitch, W. T., Herculano-Houzel, S., & Nemec, P. (2016). Birds have primate-like numbers of neurons in the forebrain. Proc Natl Acad Sci U S A, 113(26), 7255-7260. https://doi.org/10.1073/pnas.1517131113"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Dataset S1
+1st Author,Olkowicz
+other author(s),etal
+year,2016
+Publication name,Olkowicz_etal_2016
+DOI (or Alt),10.1073%2Fpnas.1517131113
+Item name,Olkowicz_etal_2016_DatasetS1
+Item encoded,10.1073%2Fpnas.1517131113_DatasetS1
+DOI URL,https://doi.org/10.1073/pnas.1517131113
+Item full original title,Dataset S1. Complete region-level neuron and non-neuron counts and densities
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),none - digital-native (pnas.1517131113.sd01.source.zip; contained XLSX MD5 0b0454f3d3da43e405fb5d444f9a0e4f)
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

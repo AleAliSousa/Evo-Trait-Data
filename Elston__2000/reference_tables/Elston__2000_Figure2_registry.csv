@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Elston, G. N. (2000). Pyramidal cells of the frontal lobe: all the more spinous to think with. J Neurosci, 20(18), RC95. https://doi.org/10.1523/JNEUROSCI.20-18-j0002.2000"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 2
+1st Author,Elston
+other author(s),
+year,2000
+Publication name,Elston__2000
+DOI (or Alt),10.1523%2FJNEUROSCI.20-18-j0002.2000
+Item name,Elston__2000_Figure2
+Item encoded,10.1523%2FJNEUROSCI.20-18-j0002.2000_Figure2
+DOI URL,https://doi.org/10.1523/JNEUROSCI.20-18-j0002.2000
+Item full original title,
+"Source format (table, figure, text; legibility notes)",table/figure
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,overlapping publication lineage; retain specimen and source-level provenance
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology
+Taxon,Primates
+Main Trait(s),dendritic morphology; spine measures; sample metadata
+Other Trait(s),Figure-derived regional macaque morphology; text also reports estimated total spines
+"Material type (e.g. histological, MRI)",
+Method,"Golgi or intracellular Lucifer Yellow morphology, as specified in source"
+Measure type,cell morphology / metadata
+Team,
+Collection,
+Data role (primary/secondary/both),primary for PFC; comparator values from earlier studies
+Source (if secondary),
+recommendation,"Add figure-level item, not a table. Provenance-map V1/7a/TE."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

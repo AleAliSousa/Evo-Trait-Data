@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Elia, M. (1997). Tissue distribution and energetics in weight loss and undernutrition. In J. M. Kinney & H. N. Tucker (Eds.), Physiology, stress, and malnutrition: Functional correlates, nutritional intervention (pp. 383-411). Lippincott-Raven. ISBN 978-0-397-58763-6"
+sequence,
+DOI if different from article or doi Alt,ISBN:9780397587636
+Item number,TABLE 8
+1st Author,Elia
+other author(s),
+year,1997
+Publication name,Elia__1997
+DOI (or Alt),ISBN%3A9780397587636
+Item name,Elia__1997_TABLE8
+Item encoded,ISBN%3A9780397587636_TABLE8
+DOI URL,
+Item full original title,"TABLE 8. Energy expenditure of the whole body, FFM brain, and FFM (FFM - brain) other than brain of a normal child and a marasmic child before nutritional therapy and at peak hypermetabolism during recovery, p. 401."
+"Source format (table, figure, text; legibility notes)","Printed table in a British Library photocopy of a book chapter (pp. 383-411); landscape scan; OCR layer garbled in the table. Hand-transcribed from 110- and 300-dpi renders into a verbatim printed-layout block in Elia__1997_extract_snapshot.R (freezes the snapshot, refuses to overwrite)."
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,"Built 2026-11-03: extract script, frozen snapshot (.csv), R, analysis CSV (6 rows x 36 cols), public TSV, definitions, errata, README. Awaiting: owner registry paste; human visual check; species key adoption."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-03
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks re-run: 50 pass, 1 mismatch of 51: the second peak-hypermetabolism line prints ""270 (+30%)"" for the brain rate but 270/225 = +20% (errata Elia__1997-E001). Printed value kept."
+Flags possible,"MODEL table: the brain rate (225 kcal/kg/day normal; 180-270 marasmic) is the author's assumption, not a measurement. Weight columns print no unit (kg inferred). Weight superscripts read as +, ++, +++ (fat 20 / 10 / 12.5%). CMRO2_derived uses 4.9 kcal/L O2 (not printed)."
+Flags active (skips),
+Topic,brain share of energy expenditure in a normal and a marasmic child; model calculation
+Taxon,"Homo sapiens (model child, 12 months)"
+Main Trait(s),assumed brain metabolic rate (kcal/kg/day); brain share of whole-body energy expenditure (derived)
+Other Trait(s),"body, FFM, brain weights (kg); whole-body kcal/day and kcal/kg/day; FFM-minus-brain energy"
+"Material type (e.g. histological, MRI)",model calculation from scenario weights; no new material
+Method,Calculation: brain kcal/day = assumed brain kcal/kg/day x brain kg; FFM-brain = body - brain; % changes vs the normal child; FFM assumed to carry all body metabolism.
+Measure type,"MR.kcal_day; MR.kcal_kg_day; Mass.kg; Mass.mg (brain); pct.change; CMRO2_derived.umol_100g_min (derived, assumed)"
+Team,Elia
+Collection,not applicable (literature compilation; no specimen collection)
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Author's model; the table prints no per-row citation (the text cites refs 65-67 for measured starvation brain O2, in TABLE 7, not built)."
+recommendation,Do not merge or treat as a measured CMRO2. Use only as an illustration of the assumed 225 kcal/kg/day brain rate.
+Human visual check of snapshot,"Pending human RA. AI assistant (Claude) transcribed 2026-11-03 from page renders and re-ran the table's arithmetic (table_checks); the OCR layer of the scan is unusable, so there was no second reading from it."
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

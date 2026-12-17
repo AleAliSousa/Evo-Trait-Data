@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Feix, T., Kivell, T. L., Pouydebat, E., & Dollar, A. M. (2015). Estimating thumb–index finger precision grip and manipulation potential in extant and fossil primates. Journal of the Royal Society Interface, 12(106), 20150176. https://doi.org/10.1098/rsif.2015.0176"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table 2
+1st Author,Feix
+other author(s),etal
+year,2015
+Publication name,Feix_etal_2015
+DOI (or Alt),10.1098%2Frsif.2015.0176
+Item name,Feix_etal_2015_SupplementaryTable2
+Item encoded,10.1098%2Frsif.2015.0176_SupplementaryTable2
+DOI URL,https://doi.org/10.1098/rsif.2015.0176
+Item full original title,Supplementary Table 2. Raw segment length measurement data for selected species.
+"Source format (table, figure, text; legibility notes)",table; author PDF supplement; text-layer capture with source-order review
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,144 raw specimen-length rows in mm. A. afarensis composite keys span PDF lines and are joined in snapshot. Supplementary Table 1 modeled output is now a separate built item.
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-23
+Snashot locked,script-locked
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.eng.yale.edu/grablab/pubs/Feix_Interface2015.pdf
+Flags pre-addressed,Fossil H/P variants and historical source taxonomy retained.
+Flags possible,Do not count composite variants as independent specimens or pool with secondary Liu/Baker datasets.
+Flags active (skips),
+Topic,Hand morphology and dexterity
+Taxon,Primates and fossil hominins
+Main Trait(s),Thumb and index-finger segment lengths
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Associated hand skeletons
+Method,Osteometric measurement
+Measure type,Length (mm)
+Team,Feix
+Collection,General
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,P1 J01 raw segment data; modeled Supplementary Table 1 built separately.
+Human visual check of snapshot,Pending human RA; AI checked author PDF supplement 2026-11-23
+Data series,seven bone segments
+Series role,raw specimen measurements
+"role other than data (metadata, internal check, cross-check)",

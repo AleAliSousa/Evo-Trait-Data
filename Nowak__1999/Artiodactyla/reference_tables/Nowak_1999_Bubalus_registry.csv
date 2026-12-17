@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Bubalus
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Bubalus
+Item encoded,10.56021%2F9780801857898_Bubalus
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,"Nowak (1999) Genus BUBALUS Hamilton-Smith, 1827 (Asian Water Buffalo, Tamaraw, and Anoas), pp. 1147-1151"
+"Source format (table, figure, text; legibility notes)","text; read in the Internet Archive BookReader from a borrowed copy of the 1999 6th edition, volume 2 (item walkersmammalsof0002nowa_d2q4), December 2026; transcribed from the PAGE IMAGES only because this scan's text layer splits the rn glyph pair and is not trusted for names or figures; hand transcription (HOWTO method 5) by an AI assistant (Buddy) on 2026-12-07, frozen as Nowak_1999_Bubalus_snapshot.csv"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (5 printed pages) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. PanTHERIA cites Nowak 1999 per-datapoint for two Bubalus species (32 datapoints: B. bubalis 16, B. mindorensis 16). Anoa morphology, gestation and litter size are stated at subgenus level only; B. mindorensis length (about 2,200 mm) is a total length, not head-body; B. quarlesi horn length is printed 146-99 mm (evident misprint, kept as printed with NA bounds); B. arnee and B. mephistopheles are discussed names only, with no species rows."
+Progress stage,Partial - Draft
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

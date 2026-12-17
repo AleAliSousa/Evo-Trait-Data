@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Barger, N. L. (2012). Social behavior from a comparative neuroanatomical perspective: The amygdala in human evolution [Doctoral dissertation, University of California, San Diego]. Mixed-source limbic volume tables; primary journal and Stephan data take precedence."
+sequence,
+DOI if different from article or doi Alt,UCSD2012Barger
+Item number,Table 4.2
+1st Author,Barger
+other author(s),
+year,2012
+Publication name,Barger__2012
+DOI (or Alt),UCSD2012Barger
+Item name,Barger__2012_Table4.2
+Item encoded,UCSD2012Barger_Table4.2
+DOI URL,
+Item full original title,Table 4.2. Subcortical limbic structures available in both datasets (continued)
+"Source format (table, figure, text; legibility notes)",table; all 23 source rows; PDF grid and rendered-page check
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"23 unnamed taxon rows continuing Table 4.1. Printed reference codes S87/S81: secondary Stephan data; source spellings retained, including typos. No identified specimens."
+Progress stage,"Built complete: snapshot, R, CSV, public TSV, definitions; reference only; 2026-11-26"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,Yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"All 23 rows, source order and spelling preserved; missing cells retained; Macaca mulatta total 0.996 is printed despite component sum 0.997."
+Flags possible,Several source taxon spellings differ from accepted names; original Stephan tables take priority for measurements and nomenclature.
+Flags active (skips),REFERENCE ONLY: do not merge dissertation volumes as independent measurements; use original peer-reviewed journal/Stephan sources.
+Topic,Comparative limbic volumes; mixed-source provenance
+Taxon,"23 anthropoid taxa as printed, from Papio through Callicebus"
+Main Trait(s),Amygdala; corticobasolateral and centromedial divisions; hippocampus; schizocortex; hippocampal formation volumes
+Other Trait(s),Specimen or taxon as printed; source reference code
+"Material type (e.g. histological, MRI)",postmortem histology; compiled earlier tables
+Method,Dissertation table transcription; values in cc; source code retained
+Measure type,23 unnamed taxon rows; volumes in cc; reference only
+Team,Barger / Semendeferi; Stephan source data
+Collection,Stephan et al. 1981/1987 source series
+Data role (primary/secondary/both),secondary
+Source (if secondary),Barger et al. 2007/2014; Stephan et al. 1981/1987; other codes as printed in Table 4.1
+recommendation,Use as a complete reference and identity/provenance index. Prefer the original published studies for measurements; preserve source taxon labels and do not count repeated specimens.
+Human visual check of snapshot,AI checked 23 rows against rendered PDF p. 195 on 2026-11-26; human signoff pending
+Data series,"Barger 2012 dissertation Table 4.2 continuation, Stephan-derived"
+Series role,secondary source coverage and transcription audit
+"role other than data (metadata, internal check, cross-check)","data, metadata"

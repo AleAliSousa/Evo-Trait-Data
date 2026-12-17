@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Glezer, I. I., Hof, P. R., Leranth, C., & Morgane, P. J. (1993). Calcium-binding protein-containing neuronal populations in mammalian visual cortex: A comparative study in whales, insectivores, bats, rodents, and primates. Cerebral Cortex, 3(3), 249–272. https://doi.org/10.1093/cercor/3.3.249"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Glezer
+other author(s),etal
+year,1993
+Publication name,Glezer_etal_1993
+DOI (or Alt),10.1093%2Fcercor%2F3.3.249
+Item name,Glezer_etal_1993_Table2
+Item encoded,10.1093%2Fcercor%2F3.3.249_Table2
+DOI URL,https://doi.org/10.1093/cercor/3.3.249
+Item full original title,"Numerical density of calbindin-positive perikarya in primary visual cortex of cetaceans, primates, rodents, bats, and hedgehogs"
+"Source format (table, figure, text; legibility notes)",table; scanned exact PDF; manual transcription checked against rendered pages
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"PDF pp. 8–9. Mean ± SEM density per mm³ and percent of total neurons. Grouped by mammalian order, not species. Printed dashes ambiguous (no positive cells or layer absent)."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Not species-level; printed dash is ambiguous.
+Flags active (skips),
+Topic,Visual cortex interneuron types
+Taxon,Cetaceans; Primates; Rodents; Bats; Hedgehogs (group summaries)
+Main Trait(s),V1 calbindin-positive neuron density and percent by cortical layer
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Histological primary visual cortex
+Method,Immunohistochemistry and numerical counts
+Measure type,Mean ± SEM per mm³; percentage
+Team,Glezer et al.
+Collection,General
+Data role (primary/secondary/both),primary taxonomic-group summary
+Source (if secondary),
+recommendation,Use for order-level/layer comparison only; not species-level merge.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,calbindin
+Series role,taxonomic group × cortical layer
+"role other than data (metadata, internal check, cross-check)",

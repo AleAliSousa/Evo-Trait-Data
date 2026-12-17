@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hertz, L., & Clausen, T. (1963). Effects of potassium and sodium on respiration: Their specificity to slices from certain brain regions. Biochemical Journal, 89(3), 526–533. https://doi.org/10.1042/bj0890526"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Hertz
+other author(s),Clausen
+year,1963
+Publication name,Hertz_Clausen_1963
+DOI (or Alt),10.1042%2Fbj0890526
+Item name,Hertz_Clausen_1963_Table1
+Item encoded,10.1042%2Fbj0890526_Table1
+DOI URL,https://doi.org/10.1042/bj0890526
+Item full original title,Rates of oxygen uptake by slices from different regions in the calf central nervous system
+"Source format (table, figure, text; legibility notes)",table; scanned; manually transcribed
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,14 calf CNS rows; with/without KCl; n counts tissue samples; printed stimulation is corrected/extrapolated
+Progress stage,Analysis CSV built; registry/public TSV and human visual signoff pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-26
+Snashot locked,manual snapshot; do not regenerate silently
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Source only says calf; accepted species/Order unresolved; possible Mink 1981 duplication
+Flags active (skips),Do not merge into in-vivo metabolic pool
+Topic,Brain oxygen uptake
+Taxon,calf
+Main Trait(s),Oxygen uptake; potassium stimulation
+Other Trait(s),
+"Material type (e.g. histological, MRI)",ex vivo brain slices
+Method,Warburg-style incubation/oxygen uptake
+Measure type,regional tissue sample means
+Team,Hertz & Clausen 1963
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Retain as source-specific item; review caveats before downstream merge
+Human visual check of snapshot,Pending human RA; Codex source and script checks 2026-11-26
+Data series,No added KCl; with added KCl; stimulation
+Series role,assay conditions
+"role other than data (metadata, internal check, cross-check)",

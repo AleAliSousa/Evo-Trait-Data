@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Campi, K. L., & Krubitzer, L. (2010). Comparative studies of diurnal and nocturnal rodents: Differences in lifestyle result in alterations in cortical field size and number. Journal of Comparative Neurology, 518(22), 4491–4512. https://doi.org/10.1002/cne.22466"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Campi
+other author(s),Krubitzer
+year,2010
+Publication name,Campi_Krubitzer_2010
+DOI (or Alt),10.1002%2Fcne.22466
+Item name,Campi_Krubitzer_2010_Table3
+Item encoded,10.1002%2Fcne.22466_Table3
+DOI URL,https://doi.org/10.1002/cne.22466
+Item full original title,TABLE 3. Cortical Area Percentages by Hemisphere and Case
+"Source format (table, figure, text; legibility notes)","table; born-digital text layer (Wiley PDF, printed p. 4498, PDF p. 8); cells placed by printed column position, OCR re-read identical (49/49 value rows); the '+' of 'A1 + AAF' reads as '1' in the text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Primary-data candidate I04. Percentage of the dorsolateral cortex occupied by areas 17, 18/18a, 19 (OT; squirrels only), TP, M1, S1, S2/PV, A1 + AAF (A1 + R in squirrels) and TA in each of 41 flattened hemispheres (12 of 6 laboratory Norway rats, 12 of 6 wild-caught Norway rats, 9 of 5 California ground squirrels, 8 of 4 Eastern gray squirrels) + printed group Mean and SEM; 379 analysis rows. Percent of dorsolateral cortex, not absolute area: keep as its own measure. Owner's journal PDF 'Campi-2010-Comparative studies.pdf' (repo root, 4 Dec 2026); open copy PMC3432265."
+Progress stage,"Built 2026-12-04 (Python parity; R run 2026-12-05, outputs byte-identical): manual snapshot, R reader, analysis CSV, checks, public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-04
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"R run 2026-12-05: outputs byte-identical to the Python mirror. All 34 printed group Means and SEMs reproduce from the hemisphere values; hemisphere and animal counts match the Methods; non-missing counts match the Table 4 df; 12 of 13 Table 4 F values recomputed within 0.25%. 06–134 LM 19 (OT) printed 0.00 read as not measured (flagged correction): the printed mean 4.81, SEM 0.44 and Table 4 df (1,7) all leave it out. Table checks 68/68; internal check 104/115."
+Flags possible,Results text vs Table 3 (table kept): wild-rat TP quoted 1.8% (table 1.65); lab-rat auditory cortex 7.2 ± 0.72% (table 8.03 ± 0.29) and Table 4 auditory F 18.079 (recomputed 18.90); 17+18 SEMs (4) and 3 of 4 sensory/motor SEMs differ; sensory/motor aggregates said to include 19 and 3a but equal the sums without them. Lab and wild rats are one species: do not pool without a decision.
+Flags active (skips),
+Topic,"cortical field size (visual, somatosensory, motor and auditory areas, relative to dorsolateral cortex)"
+Taxon,Rattus norvegicus (laboratory Long Evans; wild-caught); Spermophilus beecheyi; Sciurus carolinensis
+Main Trait(s),"size of areas 17 (V1), 18, 19 (OT), TP, M1, S1, S2/PV, A1+AAF(R) and TA as % of dorsolateral cortex"
+Other Trait(s),per hemisphere (left/right) and group mean ± SEM
+"Material type (e.g. histological, MRI)","histological (flattened cortex, tangential 40-um sections; myelin and cytochrome oxidase)"
+Method,myeloarchitecture; camera-lucida reconstruction of all sections; areal measurement in Adobe Illustrator
+Measure type,relative cortical area (%)
+Team,Krubitzer
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

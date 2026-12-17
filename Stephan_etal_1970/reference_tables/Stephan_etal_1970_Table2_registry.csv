@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Stephan, H., Bauchot, R., & Andy, O. J. (1970). Data on the size of the brain and of the various brain parts in insectivores and primates. In C. R. Noback & W. Montagna (Eds.), The Primate Brain (pp. 289-296). Appleton-Century-Crofts"
+sequence,
+DOI if different from article or doi Alt,ISBN:0390672505
+Item number,TABLE 2
+1st Author,Stephan
+other author(s),etal
+year,1970
+Publication name,Stephan_etal_1970
+DOI (or Alt),ISBN%3A0390672505
+Item name,Stephan_etal_1970_TABLE2
+Item encoded,ISBN%3A0390672505_TABLE2
+DOI URL,
+Item full original title,TABLE 2 Data on body and brain weight (in g and mg) and volume of the fundemental brain sections (in mm3) in Prosimians
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological sections
+Method,volumetry
+Measure type,volume
+Team,
+Collection,"Stephan Collection, held in the Vogt Archive, Cécile and Oskar Vogt Institute of Brain Research, Düsseldorf"
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

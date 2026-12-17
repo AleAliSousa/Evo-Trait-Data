@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Ateles
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Ateles
+Item encoded,10.56021%2F9780801857898_Ateles
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Ateles (spider monkeys): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 540-541)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as seven section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, the common name, and the photo caption; taxonomy -- the six-species list paragraph (six allopatric species recognised following Groves 1989 and in Wilson and Reeder 1993, with Cabrera 1957, Eisenberg 1989, and E. R. Hall 1981), the printed species list, and the paragraph on the single-species arrangement (Hernandez-Camacho and Cooper 1976 and Hershkovitz 1972 would make all six intergrading subspecies of A. paniscus) and the additional named Cuban form A. anthropomorphus (MacPhee and Rivero 1996); description -- the measurements and pelage paragraphs; ecology -- the diet, agility, and population density and home range paragraphs; social -- the social structure and group size paragraph; reproduction -- the breeding paragraph with the reproduction set and the two longevity records; status -- the closing hunting and conservation paragraph) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 540-541 (it begins at the foot of p. 540, after the end of the Lagothrix account; the following genus is BRACHYTELES). 18 statements: 15 genus-level and 3 species-level. Genus-level: head-body 382-635 mm and tail 508-890 mm, uncited; weight 4.5-12.0 kg (Hershkovitz 1972; Klein and Klein 1977; Mittermeier and Coimbra-Filho 1977) with the clause 'the smaller specimens are of A. geoffroyi' in the qualifier, NOT a species row; population density 1-35 per sq km and home range 1-4 sq km (Eisenberg 1989; Wolfheim 1983); group size as the usual range 2-30 under the full eight-author citation string (Freese 1976; Hall and Dalquest 1963; Hernandez-Camacho and Cooper 1976; Izawa 1976; Leopold 1959; Mittermeier and Coimbra-Filho 1977; Napier and Napier 1967; Vessey, Mortenson, and Muckenhirn 1978), with 'aggregations of up to 100 individuals' in the qualifier only (the account's own gloss: the higher figures probably represent sightings when groups are united); and the reproduction set, all under the joint string Eisenberg 1977; Hayssen, Van Tienhoven, and Van Tienhoven 1993; Symington 1988 -- estrous cycle 24-27 days; estrus 2 days under EstrusDuration_d (the Colobus precedent); gestation 200-232 days; litter size 1 ('normal litter size'); birth weight 300-500 grams carried as 0.3-0.5 kg; interbirth interval as a point row at 34.5 months ('averages about'; the Aotus average precedent); lactation carried as the weaning-age figure under WeaningAge_d (the Callithrix / Colobus lactation precedents, the printed word 'lactation' in the qualifier) with the lower end carried exactly (10 weeks = 70 days) and the upper end OPEN -- 'more than 2 years' closes no bound and has no exact day or month form, so the high bound is NA and the printed upper end stands in the qualifier (the Macaca qualifier precedent; the Otolemur one-sided lactation precedent; no conversion the account does not print is invented); sexual maturity under the SEX-SPECIFIC month forms (males 60 months from the printed 'about 5 years', females 48 from 'about 4 years'; the account separates the sexes and the vocabulary's sex-specific maturity forms are the month and day forms -- the Microcebus precedent; the years-to-months conversion follows the Macaca precedent; the printed years stand in value_as_printed). Species-level: paniscus group home ranges of 150-250 ha in Peru under HomeRange_ha (Symington 1988); geoffroyi captive longevity 48 years as a point under MaxLongevity_yr; chamek longevity one-sided at 40 (low 40, high NA -- 'was still living at about 40 years', a still-living record; the Aotus trivirgatus precedent); both longevity records under Marvin L. Jones, Zoological Society of San Diego, pers. comm., 1995. SPELLING SPLIT KEPT AS PRINTED: the species list prints 'A. fusciceps' but the Cuban-form sentence and the IUCN sentences print 'A. fuscipes'; both stand in the snapshot, the species key carries the recognised-list spelling with the variant recorded, and no figure attaches to either. A. anthropomorphus (extinct Cuban form) has no figures and stands in the species key as a note only. NOT extracted: the daily movement distances (500 to 5,000 meters per day, Van Roosmalen 1985 -- audit-only, the Cercopithecus precedent); the range-overlap share (10-15 percent) and the female core-area share (20-33 percent of the group range); the Klein and Klein (1977) network and subgroup averages (three networks of 20 adults; subgroups averaging about 3.5) and Durham's (1971) elevation-specific average group sizes (18.5, 11, 7, 4.5) -- study-specific averages, not stated ranges, with a table check enforcing the single group-size row; the dropped-branch weight (nearly 5 kg); the 90 percent habitat reduction; and the status classifications and counts (CITES appendices 1 and 2; the IUCN categories and the fewer-than-2,500 / fewer-than-250 counts). The snapshot was transcribed verbatim from the page images (transcriptions/Ateles_pp540-541.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

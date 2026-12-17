@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Collins, C. E., Airey, D. C., Young, N. A., Leitch, D. B., & Kaas, J. H. (2010). Neuron densities vary across and within cortical areas in primates. Proc Natl Acad Sci U S A, 107(36), 15927-15932. https://doi.org/10.1073/pnas.1010356107"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Dataset S1
+1st Author,Collins
+other author(s),etal
+year,2010
+Publication name,Collins_etal_2010
+DOI (or Alt),10.1073%2Fpnas.1010356107
+Item name,Collins_etal_2010_DatasetS1
+Item encoded,10.1073%2Fpnas.1010356107_DatasetS1
+DOI URL,https://doi.org/10.1073/pnas.1010356107
+Item full original title,
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Primates
+Main Trait(s),"cortical area surface area, neuron density"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,cortical surface area
+Team,Kaas
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

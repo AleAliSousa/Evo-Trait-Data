@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Korbo, L. (1999). Glial cell loss in the hippocampus of alcoholics. Alcoholism: Clinical and Experimental Research, 23(1), 164-168. https://doi.org/10.1111/j.1530-0277.1999.tb04039.x"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,Korbo
+other author(s),
+year,1999
+Publication name,Korbo__1999
+DOI (or Alt),10.1111%2Fj.1530-0277.1999.tb04039.x
+Item name,Korbo__1999_Text
+Item encoded,10.1111%2Fj.1530-0277.1999.tb04039.x_Text
+DOI URL,https://doi.org/10.1111/j.1530-0277.1999.tb04039.x
+Item full original title,Glial cell numbers reported in the Results text (pp. 165-166)
+"Source format (table, figure, text; legibility notes)",running text (Results); scanned page; transcribed from page images (constructed data-from-text snapshot)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,New item 2026-11-11 (AI assistant). 10 printed records + 3 derived rows (control subtype numbers = 256 million x printed %). Healthy control = 'control group'.
+Progress stage,"Built 2026-11-11: snapshot, R, CSV, definitions, README; public TSV pending registration"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-11 (manual transcription into frozen CSV)
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Percentages 56 + 32 + 12 = 100 (pass)
+Flags possible,D01-D03 derived; glia/neuron 11.5 is a regional average excl. granule layer
+Flags active (skips),
+Topic,brain cell numbers and densities (design-based stereology)
+Taxon,Humans
+Main Trait(s),total glial cells in hippocampus; astrocyte/oligodendrocyte/microglia shares
+Other Trait(s),relative glial loss in alcoholics
+"Material type (e.g. histological, MRI)","histological (post-mortem; glycolmethacrylate, modified Giemsa)"
+Method,stereology (optical fractionator)
+Measure type,cell count; percentage
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use T01-T04 (printed) for control values; derived rows flagged
+Human visual check of snapshot,Pending human RA; AI transcribed and checked against page images 2026-11-11
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

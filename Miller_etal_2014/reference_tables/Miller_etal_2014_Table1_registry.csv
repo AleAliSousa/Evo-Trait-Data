@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Miller, D. J., Balaram, P., Young, N. A., & Kaas, J. H. (2014). Three counting methods agree on cell and neuron number in chimpanzee primary visual cortex. Frontiers in Neuroanatomy, 8, Article 36. https://doi.org/10.3389/fnana.2014.00036"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table1
+1st Author,Miller
+other author(s),etal
+year,2014
+Publication name,Miller_etal_2014
+DOI (or Alt),10.3389%2Ffnana.2014.00036
+Item name,Miller_etal_2014_Table1
+Item encoded,10.3389%2Ffnana.2014.00036_Table1
+DOI URL,https://doi.org/10.3389/fnana.2014.00036
+Item full original title,Table 1 | Adult chimpanzee visual cortex total cell and neuron estimates based on three quantification techniques.
+"Source format (table, figure, text; legibility notes)",table; PDF text transcription and rowwise source check
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,18 method/parameter rows from one 53-year-old female chimpanzee; Flat right V1 and Slice left V1.
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-11-25"
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-25
+Snashot locked,Yes
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Single-animal repeated methods and hemispheres retained; same as dissertation Table 1.
+Flags possible,Collins 2016 V1 measures same animal; estimates may differ by method and region delineation.
+Flags active (skips),
+Topic,V1 cellular composition and specimen provenance
+Taxon,Pan troglodytes
+Main Trait(s),"V1 total cells, neurons, volume and density by quantification method"
+Other Trait(s),neuron percentage; sample count
+"Material type (e.g. histological, MRI)",postmortem histology; flattened and serial sections
+Method,Neubauer chamber; flow cytometry; optical fractionator; ImageJ; Cavalieri
+Measure type,Method-specific estimate from one biological specimen
+Team,Miller / Kaas
+Collection,Kaas laboratory / Vanderbilt
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Use method-specific V1 measurements; never treat 18 rows as 18 animals or duplicate the dissertation Table 1.
+Human visual check of snapshot,AI checked all rows against PDF on 2026-11-25; human signoff pending
+Data series,Miller_etal_2014 V1 methods
+Series role,repeated method estimates
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Changizi, M. A., & Shimojo, S. (2005). Parcellation and area-area connectivity as a function of neocortex size. Brain Behavior and Evolution, 66(2), 88-98. https://doi.org/10.1159/000085942"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Changizi
+other author(s),Shimojo
+year,2005
+Publication name,Changizi_Shimojo_2005
+DOI (or Alt),10.1159%2F000085942
+Item name,Changizi_Shimojo_2005_Table4
+Item encoded,10.1159%2F000085942_Table4
+DOI URL,https://doi.org/10.1159/000085942
+Item full original title,"Table 4. Number of area connections per area for a variety of areas from a variety of animals, with citations shown"
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,Mammals
+Main Trait(s),area-area connections per cortical area
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,cortical connectivity (connections per area)
+Team,Changizi
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),
+recommendation,"38 rows / 11 animals. 3 rows print 'not shown here' -> NA with area_not_shown flagged. Table 4 prints 'TD' twice in the tree-shrew block; the second is almost certainly TI (Lyon et al. 1998) - kept verbatim, flagged. The opossum here is Kahn et al. 2000 (Monodelphis domestica), NOT the Didelphis of Table 1."
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

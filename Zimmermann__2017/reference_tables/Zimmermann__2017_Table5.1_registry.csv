@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Zimmermann, E. (2017). Evolutionary origins of primate vocal communication: Diversity, flexibility, and complexity of vocalizations in basal primates. In Primate hearing and communication (pp. 109-140). Springer, Cham. https://doi.org/10.1007/978-3-319-59478-1_5"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 5.1
+1st Author,Zimmermann
+other author(s),
+year,2017
+Publication name,Zimmermann__2017
+DOI (or Alt),10.1007%2F978-3-319-59478-1_5
+Item name,Zimmermann__2017_Table5.1
+Item encoded,10.1007%2F978-3-319-59478-1_5_Table5.1
+DOI URL,https://doi.org/10.1007/978-3-319-59478-1_5
+Item full original title,Table 5.1. Vocal repertoire
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",csv
+N.B.,"22 analysis rows; species. Rotated three-page table visually inspected. Use numbered references and footnotes; some unpublished data are cited. Repertoire is number of call types, acoustic space in Hz."
+Progress stage,Built; source browser wired; owner registry insertion pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Raw labels and qualifiers retained; CSV/TSV and definitions checked
+Flags possible,"Historical taxonomy, source reuse and table-specific caveats: see item README"
+Flags active (skips),
+Topic,ManyPrimates source expansion
+Taxon,Primates
+Main Trait(s),vocal repertoire size; acoustic frequency range; body mass; foraging unit size; activity; sociality; habitat; locomotion
+Other Trait(s),
+"Material type (e.g. histological, MRI)",Published dataset/table/figure/text
+Method,Source transcription / structured extraction; see README
+Measure type,species
+Team,Zimmermann__2017
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Item-scoped references and source notes
+recommendation,Keep compilations and detailed populations distinct; no automatic independent pooling
+Human visual check of snapshot,Pending owner/RA visual check; machine source inspection 2026-10-21
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

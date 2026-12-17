@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Hevner, R. F., Liu, S., & Wong-Riley, M. T. (1995). A metabolic map of cytochrome oxidase in the rat brain: histochemical, densitometric and biochemical studies. Neuroscience, 65(2), 313-342. https://doi.org/10.1016/0306-4522(94)00514-6"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 32
+1st Author,Hevner
+other author(s),etal
+year,1995
+Publication name,Hevner_etal_1995
+DOI (or Alt),10.1016%2F0306-4522(94)00514-6
+Item name,Hevner_etal_1995_Figure32
+Item encoded,10.1016%2F0306-4522(94)00514-6_Figure32
+DOI URL,https://doi.org/10.1016/0306-4522(94)00514-6
+Item full original title,"Fig. 32. Optical density (OD) of CO histochemical staining in different neuron types in the rat brain (n = 5 rats). The optical density was determined densitometrically through a 2 µm aperture. Significant differences (P < 0.05, one-factor ANOVA with least significant difference test) were found on all pairwise comparisons between cell types, except for the following: [11 pairs listed]. p. 338."
+"Source format (table, figure, text; legibility notes)","Figure (horizontal bar chart, 11 bars, mean + S.E.M. caps) in a scanned journal page; no printed table. Constructed snapshot: bars digitised programmatically by Hevner_etal_1995_Figure32_snapshot.R from a 600-dpi pdftools render (frame, inner x ticks 0.1-0.6, bar right edge, cap centre; 1 px = 0.00043 OD), cross-checked against an independent pypdfium2 digitisation (within 1 px). CA3 (0.495 ± 0.017) and CA1 (0.357 ± 0.005) are also printed in the text (p. 337) and carried as anchors. Legible: sharp bars at 600 dpi."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Expected Item name Hevner_etal_1995_Figure32; expected Item encoded 10.1016%2F0306-4522(94)00514-6_Figure32 (public TSV to be written by the build once registered). DOI: CrossRef resolves this article to 10.1016/0306-4522(94)00514-6; the PII printed on p. 313 (0306-4522(94)00514-1) returns 404 at CrossRef (checked 2026-11-18); owner to confirm the DOI in the citation before pasting. No laminar quantitative values exist in the paper (cortical layers described ordinally only; see README).
+Progress stage,"Built 2026-11-18: snapshot script (programmatic digitisation), frozen snapshot, build R, analysis CSV, definitions, README, registry row (this). validate_dataset_item(): csv / readme / definitions / frozen_source pass; registry_row and public TSV pending this paste. Awaiting: human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks run in the build script: 6 pass, 1 mismatch, 0 not evaluable of 7 (CA3/CA1 anchors pass; '78 % higher' gives 76.7 % from the bars, marginal; descending order and 'nearly two-fold' range pass)."
+Flags possible,Perikaryal optical densities (2 µm aperture) are not comparable in absolute value with the 625 µm regional ODs of Fig. 31C. Cell types map to parent structures/layers (curator mapping in `structure`). The legend's non-significant pairs were not encoded.
+Flags active (skips),
+Topic,brain energetics; cytochrome oxidase (oxidative metabolic capacity) distribution
+Taxon,"Rattus norvegicus (printed: adult albino rats; male Sprague-Dawley 300-400 g for histochemistry, n = 7; male and female Sprague-Dawley and Munich-Wistar 220-440 g for biochemistry, n = 14)"
+Main Trait(s),"optical density of CO histochemical staining in neuronal perikarya, 11 neuron types (2 µm aperture, a.u.)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",histological (CO histochemistry with cellular optical densitometry)
+Method,"Zeiss Zonax MPM 03 photometer, x25 objective, 2 µm aperture, background-subtracted; perikarya in 5 sections per animal; mean ± S.E.M. across n = 5 rats"
+Measure type,OD.au (group mean ± S.E.M. per neuron type; digitised)
+Team,"Wong-Riley (Medical College of Wisconsin, Cellular Biology and Anatomy)"
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Register, then run the build to write the public TSV. Cell-type-level oxidative-capacity proxy (e.g. CA3 vs CA1 pyramids, Purkinje vs granule cells); prefer the text-printed CA3/CA1 values."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-18 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

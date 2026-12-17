@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Schniter, E., & Penaherrera-Aguirre, M. (2026). Evolution of primate vocal repertoires: vocal systems as embodied capital for mediating within-group conflict. Primates. https://doi.org/10.1007/s10329-026-01271-2"
+sequence,
+DOI if different from article or doi Alt,
+Item number,data
+1st Author,Schniter
+other author(s),PenaherreraAguirre
+year,2026
+Publication name,Schniter_PenaherreraAguirre_2026
+DOI (or Alt),10.1007%2Fs10329-026-01271-2
+Item name,Schniter_PenaherreraAguirre_2026_data
+Item encoded,10.1007%2Fs10329-026-01271-2_data
+DOI URL,https://doi.org/10.1007/s10329-026-01271-2
+Item full original title,data
+"Source format (table, figure, text; legibility notes)",
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,
+Progress stage,Built
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,
+Taxon,
+Main Trait(s),vocal repertoire size
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,behavioural (vocal repertoire)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

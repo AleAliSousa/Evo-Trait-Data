@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Wong-Riley, M. T. T., Hevner, R. F., Cutlan, R., Earnest, M., Egan, R., Frost, J., & Nguyen, T. (1993). Cytochrome oxidase in the human visual cortex: Distribution in the developing and the adult brain. Visual Neuroscience, 10(1), 41-58. https://doi.org/10.1017/S0952523800003217"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Text
+1st Author,WongRiley
+other author(s),etal
+year,1993
+Publication name,WongRiley_etal_1993
+DOI (or Alt),10.1017%2FS0952523800003217
+Item name,WongRiley_etal_1993_Text
+Item encoded,10.1017%2FS0952523800003217_Text
+DOI URL,https://doi.org/10.1017/S0952523800003217
+Item full original title,"Values printed in running text: MATERIALS AND METHODS (p. 42), RESULTS (pp. 42, 44, 45, 47, 49) and DISCUSSION 'Supragranular puffs' (p. 56). The paper prints no table and no densitometric plot."
+"Source format (table, figure, text; legibility notes)","Running text in a scanned journal PDF (Cambridge UP, OCR layer). CONSTRUCTED snapshot, one row per printed value lexeme with page, section and the quoted sentence; hand transcription (HOWTO method 5) by an AI assistant (Claude) on 2026-11-18 from 220-dpi renders of PDF pages 2, 4, 5, 7, 9, 16, typed as a verbatim printed-text block into WongRiley_etal_1993_Text_snapshot.R (freezes, refuses to overwrite a differing copy). OCR layer garbles Greek sublayer subscripts, the micro sign and one digit group ('1.'4-1.7', read 1.4-1.7); not used for values. All 18 pages inspected as images: Figs. 7 and 10 are stippled schematics without axes; no figure is digitisable."
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Expected Item name WongRiley_etal_1993_Text; expected Item encoded 10.1017%2FS0952523800003217_Text (public TSV to be written under that derived name by the build once registered). 84 printed values: demographics/methods (24 adults 29-84 y, 1 fetus 26 wk, 2 newborns, 1 infant 24 d, 1 infant 4 mo; postmortem delay 6-24 h), laminar thicknesses (fetal, birth, 4-month, adult V1), puff dimensions/spacing/density, V2 globular-zone and stripe dimensions, and the only quantitative CO values: IVcα vs IVcβ optical-density percent differences (newborn 7 %, 4-month 10 %, adult 5-14 % across cases; all P < 0.01). Laminar CO for the other layers is ordinal only (README roadmap). 9 cited comparison values (macaque, squirrel monkey, Horton & Hedley-Whyte human density) flagged data_role = secondary row by row."
+Progress stage,"Built 2026-11-18: snapshot script, frozen snapshot, build R, analysis CSV (84 x 37), definitions, README, table checks (13 pass), species-key rows, registry row (this). validate_dataset_item(): csv / readme / definitions / frozen_source pass; registry_row and public TSV pending this paste. Awaiting: human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-18
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks in the build script: 13 pass, 0 mismatch, 0 not evaluable (adult laminar thicknesses sum to 2.03-2.47 vs printed 2.1-2.5; 4-month IVcα + IVcβ = 0.50 vs IVc 0.51; 5 Discussion restatements equal their Results values; 4 printed means lie inside their printed ranges). Ranges kept as one row (value_low / value_high); range_midpoint and OD ratios are flagged DERIVED."
+Flags possible,"CO quantified only as percent differences between IVcα and IVcβ (no absolute OD, no dispersion, per-case range for adults); n densitometered per age group not stated beyond the specimen counts. Macaque species for cited values not printed (keyed genus-level). Constructed ORDINAL laminar table (V1 / V2 / extrastriate) is a possible future item, not built."
+Flags active (skips),
+Topic,brain energetics; cytochrome oxidase (oxidative metabolic capacity) by cortical layer and visual area
+Taxon,"Homo sapiens (printed: human / man; 24 adults 29-84 y + 5 developmental specimens); cited comparison values: Macaca sp., Saimiri sciureus"
+Main Trait(s),"cytochrome-oxidase optical-density difference IVcα vs IVcβ (%; derived ratio); laminar thickness (mm) of V1 layers I, II/III, IVb, IVcα, IVcβ, V, VI; CO puff diameter, spacing and density in V1; V2 globular-zone diameter and stripe spacing"
+Other Trait(s),cortical thickness by age; fetal cortical-plate zones (Nissl); specimen demographics and postmortem delay
+"Material type (e.g. histological, MRI)",histological: cytochrome-oxidase histochemistry and CO immunohistochemistry on postmortem human occipital cortex; Nissl
+Method,"CO histochemistry (Wong-Riley 1979) with Zeiss Zonax MPM 03 microdensitometry (50-µm spot, >= 50 readings per sublayer, each the mean of 15 measurements; Student's t-test, P <= 0.01); see value_status for method / demographic / new / restatement / cited"
+Measure type,"CO_OD.pct_difference and CO_OD.ratio (group difference, no dispersion); Thickness.mm and Length.mm (printed single values or ranges); Density.puffs_per_mm2"
+Team,Wong-Riley (Medical College of Wisconsin)
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),both
+Source (if secondary),Rows with data_role = secondary cite Carroll & Wong-Riley 1984; Wong-Riley & Carroll 1984b; Horton 1984; Wong-Riley et al. 1988; Purves & LaMantia 1990; Schein & de Monasterio 1987; Horton & Hedley-Whyte 1984 (see cited_ref)
+recommendation,"Use adult_flag = TRUE rows for the adult human V1 laminar frame: IVcα/IVcβ CO ratio 0.86-0.95 (text row 61) paired with the adult laminar thicknesses; treat the rest of the laminar CO profile as ordinal (README). Pair with receptor strata, GLI and BigBrain layer densities by layer label, not by depth. Do not merge the secondary (cited) rows as this paper's data."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) read and checked on 2026-11-18 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

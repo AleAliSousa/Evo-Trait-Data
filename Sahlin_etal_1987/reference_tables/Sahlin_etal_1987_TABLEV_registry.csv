@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sahlin, C., Brismar, J., Delgado, T., Owman, C., Salford, L. G., & Svendgaard, N.-A. (1987). Cerebrovascular and metabolic changes during the delayed vasospasm following experimental subarachnoid hemorrhage in baboons, and treatment with a calcium antagonist. Brain Research, 403(2), 313-332. https://doi.org/10.1016/0006-8993(87)90069-2"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE V
+1st Author,Sahlin
+other author(s),etal
+year,1987
+Publication name,Sahlin_etal_1987
+DOI (or Alt),10.1016%2F0006-8993(87)90069-2
+Item name,Sahlin_etal_1987_TABLEV
+Item encoded,10.1016%2F0006-8993(87)90069-2_TABLEV
+DOI URL,https://doi.org/10.1016/0006-8993(87)90069-2
+Item full original title,TABLE V — Hypercapnic response of CBF and CMRO2 before and one week after cisternal blood injection
+"Source format (table, figure, text; legibility notes)",Printed table in a scanned journal; usable OCR text layer (used only to locate passages; values read from 300/500-dpi renders)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,
+Progress stage,"Built 2026-11-02: extract script, frozen snapshot, R build, analysis CSV (8 rows), public TSV, definitions, errata, species-key proposal. Table checks 0 pass / 0 mismatch / 0 not evaluable."
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-02
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,Transcribed blind from page images (OCR text layer not used for values); every row re-read against fresh crops after the arithmetic checks.
+Flags possible,none found
+Flags active (skips),
+Topic,brain energetics; cerebral metabolic rate; cerebral blood flow
+Taxon,Papio cynocephalus (baboon)
+Main Trait(s),CMRO2; CBF
+Other Trait(s),"arterial gases, blood pressure, brain weight, RQ (as printed)"
+"Material type (e.g. histological, MRI)","in vivo physiology (anesthetized baboons, experimental SAH model)"
+Method,intra-arterial 133Xe clearance CBF; CMRO2 = CBF x A-V O2 (sagittal sinus)
+Measure type,CMRO2.ml_100g_min; CBF.ml_100g_min
+Team,Sahlin
+Collection,not applicable (experimental physiology)
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,"Primary source for auditing the Kaufman/Karbowski/Mink compilations; merge the arm explicitly (see README), never the cited rows."
+Human visual check of snapshot,Pending human RA. AI assistant (Claude) transcribed and checked 2026-11-02 (row-across re-read against page crops; table checks).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Tubulidentata
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Tubulidentata
+Item encoded,10.56021%2F9780801857898_Tubulidentata
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Tubulidentata: order account
+"Source format (table, figure, text; legibility notes)","text (order account, vol. 2, pp. 1048-1049)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Order item: assembled Dec 14, 2026 under FILING_PLAN.md S2 (per-order filing grain, decided Dec 12, 2026), as amended Dec 14, 2026 (AddON-only filing: this row is added to __ReadMeAddON.xlsx only; no row is removed from __ReadMe.xlsx and no repo file or public TSV is deleted) from the order's single per-genus build, which remains on disk as the audit layer; no re-extraction from the book. 11 datapoints, all data_role secondary (Nowak 1999 is a secondary compilation). Snapshot: scripted concatenation of the genus's frozen snapshot, 12 sections, token-identical to the per-genus snapshot (1,679 tokens); the reader regenerates the item CSV byte-identically and its order-level table checks all pass. GroupSize to SocialGroupSize standardisation (DECIDED, S6.3): applied at assembly -- no row is remapped in this order: the build carries no GroupSize or GroupSize_max row, and no SocialGroupSize row either ('Orycteropus is generally solitary' prints no count), so zero SocialGroupSize rows stand after assembly; the per-genus build keeps its as-built form in any case. Population-form check: all 11 rows carry the standardised population-form qualifier prefix (POPULATION_FORM_SPEC.md), 0 failures, no retrofit needed in this order; population form wild on all 11 rows (Rule W(ii) -- the account's single species has no domestic or feral form in this account); captivity free-ranging on 1 row (the home-range row, a field statement of a named wild population, South Africa, Rule R5) and unspecified on 10 rows (the compiled figures state no conditions and the account's captive material carries no extracted figure). ASSEMBLY NOTES: the build stands in the standard 11-column item layout in the standard order, so no by-name projection fired -- nothing was dropped or renamed and no value, qualifier or citation was altered; the snapshot stands in the standard (section, locator, section_text) layout; species key merged at 1 row in the standard four-column format (the build's key carries its note unquoted, so the note's commas were rejoined from the parse overflow exactly); definitions: the build's definitions file stands in the exemplar 10-column format, so its 11 rows enter the merged definitions in full (four rows carry unquoted commas inside the Note and were rejoined exactly by the recovery parse; the qualifier row's overflow sits in its Source Note, its Note field being empty, and was rejoined into the Source Note; the Source Notes are the short form 'Nowak 1999 p. 1048' / 'p. 1049', carried as printed); scope: all 11 rows at species scope and none at genus scope, as built -- the account is MONOTYPIC ('the single living genus and species Orycteropus afer') with all statements genus-phrased, so every row stands at species scope under the single species (the Phenacomys / Mystromys / Lorentzimys / Kerodon handling); the only other species-group name in the account, the fossil genus Palaeorycteropus, attaches to no figure and stands in the snapshot only. No (species, variable, value, unit) tuple is duplicated across genera, and none repeats within the genus; the two AdultBodyMass_kg rows are distinct statements (the full adult range 40-100 kg and the usual range for most individuals, about 50 to 70 kg). Counts reconcile exactly with the Dec 12, 2026 tally (1 genus, 11 rows), agreeing with FILING_PLAN.md S1; no tally adjustment arises in this order. Printed order is the single genus (Orycteropus, heading p. 1048; the account stands on pp. 1048-1049, vol. 2); no same-page sequence arises. OPEN FLAGS carried from the build: the monotypic species-scope headline call (above); placement CLEAN Tier 2 (the master checklist, the 527-genus worklist and the capture inventory all agree with the printed heading; the checklist's account-pages field is blank, so an annotation limited to filling pp. 1048-1049 is owed at filing; no family discrepancy); the transcription history (a first pass with invented paragraphs was rejected and the account re-read verification-grade from the page images on 2026-12-09; the page image governs over the OCR layer; the frozen snapshot is token-compared against the filed transcription, sequence-identical at 1,679 tokens); the thousands separator preserved in value_as_printed ('1,000-1,580 mm', bounds 1000-1580); the two mass rows and the absence of a sexed row ('Males are slightly larger than females' prints no sexed figure); the teats printed in positional pairs ('one pair of inguinal and one pair of abdominal mammae') normalised to 4 individual teats under the pairs rule (the Sus precedent), the printed form preserved in value_as_printed; the home range as a stated average carried as a point on HomeRange_km2 (the Pogonomys handling; home ranges, not territories, so no TerritorySize_ha row); pooled sexual maturity (no sex-specific figure printed anywhere in the account; the same sentence's 'adult size is reached at about 12 months' is not a target variable, the Kerodon precedent, and carries no row); sentence-level citation discipline (three rows cited -- home range to Skinner and Smithers 1990, gestation to Hayssen, Van Tienhoven, and Van Tienhoven 1993, maturity to Shoshani, Goldman, and Thewissen 1988 -- and eight uncited, the neonate-mass row not given the preceding sentence's Skinner and Smithers citation; Dorst and Dandelot 1969 opens the reproduction paragraph as a place-attachment statement, not a figure source, the paragraph-level alternative not taken and flagged in the README for merge; Meester 1977, Kingdon 1971, Smithers 1971, Smithers 1983 and Rahm in Grzimek 1990 stand on no row); and the deliberate absences (no longevity row -- no maximum longevity is stated and the 'male sired 18 offspring by age 24' anecdote is an individual record; no LittersPerYear row -- the captive female's 11 young in 16 years is one individual's output, no rate derived; no weaning row; no independence row -- the 2-week burrow departure and 6-month self-digging are milestones; no density row -- the '60 entrances in 300 by 100 meters' record counts burrow entrances, not animals; no SocialGroupSize row -- 'generally solitary' prints no count; no activity row; the ear length, nostril hairs, tongue extension, dental formula, burrow lengths and nightly movements are not target variables; no NA bounds and no misprint handling arose). SUPERSEDES: nothing -- this order has no live per-genus items (verified live census, FILING_PLAN.md S0/S1, and a column-J census of the AddON base on Dec 14, 2026, the candidate genus name Orycteropus checked), so the item is a pure first registration of the current build and no SUPERSEDED entry is recorded for it in _SOURCE_DISPOSITION_REGISTER.md. Human visual check: Pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

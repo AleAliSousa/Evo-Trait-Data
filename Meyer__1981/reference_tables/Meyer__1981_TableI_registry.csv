@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Meyer, J. (1981). A quantitative comparison of the parts of the brains of two Australian marsupials and some eutherian mammals. Brain, Behavior and Evolution, 18, 60–71. https://doi.org/10.1159/000121776"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TableI
+1st Author,Meyer
+other author(s),
+year,1981
+Publication name,Meyer__1981
+DOI (or Alt),10.1159%2F000121776
+Item name,Meyer__1981_TableI
+Item encoded,10.1159%2F000121776_TableI
+DOI URL,https://doi.org/10.1159/000121776
+Item full original title,Table I. Brain and body weights (mean ± SE)
+"Source format (table, figure, text; legibility notes)",table; faithful transcription
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"See item README for unit, sample, hemisphere and provenance constraints."
+Progress stage,"Built: snapshot, R, CSV, TSV, definitions; 2026-10-26"
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Brain and body mass
+Taxon,Mammalia
+Main Trait(s),Brain and body mass
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,Fixed brain weighing; body weighing/estimation
+Measure type,
+Team,Meyer
+Collection,Meyer
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI compared PDF table on 2026-10-26
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

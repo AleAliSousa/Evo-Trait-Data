@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pettigrew, J. D., Manger, P. R., & Fine, S. L. B. (1998). The sensory world of the platypus. Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences, 353(1372), 1199–1210. https://doi.org/10.1098/rstb.1998.0276"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Pettigrew
+other author(s),etal
+year,1998
+Publication name,Pettigrew_etal_1998
+DOI (or Alt),10.1098%2Frstb.1998.0276
+Item name,Pettigrew_etal_1998_Table1
+Item encoded,10.1098%2Frstb.1998.0276_Table1
+DOI URL,https://doi.org/10.1098/rstb.1998.0276
+Item full original title,Table 1. Cortical magnification factors at different recording sites on cortex
+"Source format (table, figure, text; legibility notes)",table
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Platypus only: recording-site separation (mm), receptive field separation (deg, approx.), magnification (mm/deg) for Vr and Vc."
+Progress stage,
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,single species; approximate values
+Flags active (skips),
+Topic,sensory vision
+Taxon,Ornithorhynchus anatinus
+Main Trait(s),cortical magnification factor (mm/deg)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,electrophysiological mapping
+Measure type,mm; deg
+Team,Pettigrew
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,Optional.
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

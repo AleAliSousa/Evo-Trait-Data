@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Clipperton-Allen, A. E., Cohen, O. S., Aceti, M., Zucca, A., Levy, J., Ellegood, J., Lerch, J. P., & Page, D. T. (2019). Pten haploinsufficiency disrupts scaling across brain areas during development in mice. Translational Psychiatry, 9, 329. https://doi.org/10.1038/s41398-019-0656-6"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S2
+1st Author,ClippertonAllen
+other author(s),etal
+year,2019
+Publication name,ClippertonAllen_etal_2019
+DOI (or Alt),10.1038%2Fs41398-019-0656-6
+Item name,ClippertonAllen_etal_2019_TableS2
+Item encoded,10.1038%2Fs41398-019-0656-6_TableS2
+DOI URL,https://doi.org/10.1038/s41398-019-0656-6
+Item full original title,Statistical analyses for all results
+"Source format (table, figure, text; legibility notes)",table; born-digital publisher supplement
+"Source filetype (pdf, xlsx, csv…)",xlsx
+N.B.,"Statistical and effect-size strings preserved verbatim; inferential results, not raw trait measurements."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),2026-11-24
+Snashot locked,manual; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",xlsx
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Pten brain development
+Taxon,Mus musculus
+Main Trait(s),"Statistical tests of brain volume, body mass, and cell culture outcomes"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",MRI and cell culture
+Method,t tests; ANOVAs; post hoc tests
+Measure type,Test statistics; p values; effect sizes
+Team,Clipperton-Allen et al.
+Collection,General
+Data role (primary/secondary/both),primary inferential statistics
+Source (if secondary),
+recommendation,Use for interpretation; do not merge statistical rows as trait observations.
+Human visual check of snapshot,Pending human RA; AI source check 2026-11-24
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

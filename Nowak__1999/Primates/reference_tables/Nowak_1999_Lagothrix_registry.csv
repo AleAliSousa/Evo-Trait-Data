@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Lagothrix
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Lagothrix
+Item encoded,10.56021%2F9780801857898_Lagothrix
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Lagothrix (woolly monkeys): genus account
+"Source format (table, figure, text; legibility notes)","text (genus account, vol. 1, pp. 538-540)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Text item: frozen snapshot of the genus account (held as eight section blocks following the account's own structure and printed positions: heading -- the order/family/genus line and author line, and the common name; taxonomy -- the two-species paragraph (Fooden 1963: L. lagotricha and L. flavicauda), with the printed note that the first species' name is sometimes spelled L. lagothricha, the variant standing as printed and recorded in the species key; description -- the measurements paragraph, ending mid-word at the page turn ('In some individu-'); plate_539 -- the p. 539 photo caption, printed between the fragments; description_539 -- the continuation of the pelage paragraph ('als the color of the head ...') and the anatomy paragraph; ecology -- the habitat, diet, density, home range and group size paragraph; reproduction -- the breeding paragraph and the Jones longevity record; status -- the flavicauda classification sentence on p. 539 and the closing status paragraph at the top of p. 540) with pattern-extracted quantitative statements, each with the authority Nowak cites; all rows data_role secondary. The account is in VOLUME 1, pp. 538-540; the following genus is ATELES. 19 statements: 4 genus-level and 15 species-level (13 lagotricha, 2 flavicauda). Genus-level: head-body about 508-686 mm, tail about 600-720 mm and weight 5.5-10.8 kg, all uncited ('Captives may be much heavier' stands in the weight row's qualifier only, printing no figure); population density 12-46/sq km (Neville et al. 1976; the sentence names no species, the Peru context in the qualifier). Lagotricha: home ranges as two rows (Izawa 1976; Nishimura and Izawa 1975) -- 'at least 4 sq km' for four groups as a one-sided HomeRange_km2 row (low 4, high NA), and the one group of 42-43 individuals' nomadic range of 11 sq km as a point row with the group's size in its qualifier; group sizes as two rows -- the upper Amazon overall range 20-70 with 'there usually being 30-40' in the range row's qualifier, not as its own row, and groups of 4-6 in Colombia (Hernandez-Camacho and Cooper 1976); the reproduction set under the joint citation string (Eisenberg 1977; Hayssen, Van Tienhoven, and Van Tienhoven 1993) -- estrous cycle 12-49 days, estrus 3-4 days, gestation about 225 days as a point row, litter size 1 ('normal litter size'), birth weight 140 grams carried as 0.14 kg, lactation 9-12 months under WeaningAge_mo with the printed word 'lactation' in the qualifier, and maturity under the sex-specific YEAR forms coined in the Gorilla item (SexualMaturityAge_female_yr 6-8; SexualMaturityAge_male_yr one-sided, low 5 and high NA, 'more than 5 years' verbatim in value_as_printed); record longevity 24 years and 9 months in captivity under MaxLongevity_yr_mo as 24 + 9/12 (Jones 1982). Flavicauda: group size 4-35 and its average of 13 as a separate point row (Mittermeier et al. 1977); flavicauda carries no other figures. NOT extracted: the 3,000-meter elevation ceiling; the nomadic group's movement of about 1 km per day; both 'fewer than 250' population counts (the flavicauda total and the lugens subspecies total); the U.S. $80 pet price; the estimate that at least 10 females are sacrificed for every live young that reaches the market; the discovery and rediscovery history (1802; 1925; 1926; 1974); and the status classifications (CITES appendices 1 and 2; the IUCN categories). One page-turn break: the measurements paragraph mid-word at pp. 538-539 ('In some individu-' / 'als the color of the head ...'), the p. 539 caption between the fragments. The Brachyteles plate and caption at the top of p. 538 belong to the preceding account and are not in the snapshot. Species key: the two species as_printed, with their distributions, the lagothricha spelling note on the lagotricha row, and the status classifications as notes only. The snapshot was transcribed verbatim from the page images (transcriptions/Lagothrix_pp538-540.md) and is token-identical to it; human visual check pending."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

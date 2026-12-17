@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Jang, Y. J. (2026). Dendritic caliber scales with brain mass across mammals. Brain Struct Funct, 232(1). https://doi.org/10.1007/s00429-026-03243-0"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Table S3
+1st Author,Jang
+other author(s),
+year,2026
+Publication name,Jang__2026
+DOI (or Alt),10.1007%2Fs00429-026-03243-0
+Item name,Jang__2026_SupplementaryTableS3
+Item encoded,10.1007%2Fs00429-026-03243-0_SupplementaryTableS3
+DOI URL,https://doi.org/10.1007/s00429-026-03243-0
+Item full original title,"Supplementary Table S3. Imaging protocol, source publication, cortical region, and cortical depth of the analyzed reconstructions by species."
+"Source format (table, figure, text; legibility notes)","table over 2 pages (two header tiers, wrapped cells); born-digital PDF with a clean text layer; values read from PDF word boxes"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"ESM 1 pp. 3-4. Printed cells kept as text; region, depth and objective counts added as columns. Elephant (40× dry) only in the dataset without the 60× criterion. Region labels (frontal, occipital...) are NeuroMorpho.Org lobe labels, not areas."
+Progress stage,"Built 2026-12-03 (Python parity; R NOT RUN): snapshot script, frozen snapshot, R reader, analysis CSV, public TSV, definitions, references, README. Awaiting: R run, human visual check."
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-03
+Snashot locked,Frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"R NOT RUN: snapshot and CSV/TSV written by a Python parity of the R scripts (2026-12-03). Snapshot reader tested with exact, truncated and rounded PDF word positions (same snapshot). AI comparison with page renders is not human visual curation."
+Flags possible,"Table checks 131 pass, 3 not evaluable (elephant dash cells), 0 mismatches: every (n) cell sums to its Neurons cell; caption totals 1,733 neurons/25 species and 3,041/26 reproduced. Cross-item: Table S2 reproduces every region and depth count."
+Flags active (skips),
+Topic,cortical pyramidal-neuron morphology; sampling metadata
+Taxon,"Mammalia: 26 species (25 + Loxodonta africana, secondary dataset only)"
+Main Trait(s),"analysed neurons by source publication, cortical region, cortical depth and objective (counts)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",rapid Golgi-stained neocortical pyramidal neurons; 3-D reconstructions from NeuroMorpho.Org (Jacobs laboratory archive)
+Method,counts of archived reconstructions per species
+Measure type,count
+Team,Jang
+Collection,
+Data role (primary/secondary/both),info
+Source (if secondary),
+recommendation,Use as sampling metadata for Jang__2026_SupplementaryTableS1 (which region and depth each species mean rests on); not trait data.
+Human visual check of snapshot,Pending human RA. AI assistant (Copilot) compared the snapshot with page renders on 2026-12-03 (see README).
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",metadata
