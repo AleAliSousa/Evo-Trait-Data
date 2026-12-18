@@ -1,0 +1,2 @@
+path,class,redacted_columns,n_cells_redacted,bytes_private,sha256_private,bytes_public,sha256_public,private_path,partial_rule,n_cells_partial
+Chaplin_etal_2013/Chaplin_etal_2013_ResultsText_snapshot.xlsx,QUOTES_SHORTENED,,,15450,d6f5813a8f7a2eb5470514e2f1d2fc4608f1dbea5a65d028bd9225577c0f20c8,13666,8e78bf0ccf3afea7a3c0950b122c214e9bb6217f567a7986d0094e5d2b2b26a8,Chaplin_etal_2013/Chaplin_etal_2013_ResultsText_snapshot.xlsx,workbook cells whose quotes exceed 25 words: same rule as the CSV cells,3

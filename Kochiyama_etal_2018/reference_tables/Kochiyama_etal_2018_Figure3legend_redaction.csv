@@ -1,0 +1,2 @@
+path,class,redacted_columns,n_cells_redacted,bytes_private,sha256_private,bytes_public,sha256_public,private_path,partial_rule,n_cells_partial
+Kochiyama_etal_2018/Kochiyama_etal_2018_Figure3legend_snapshot.csv,UNREVIEWED_TEXT_REDACTED,,,661,3ffe084bb1efc394517e2cc1b87d521c334960da2f2cf179c3172417cafe2863,306,8f1fa7d22c27be037a3ff3f18476766f21b0dc0bfbaa958b263fe440920c9174,Kochiyama_etal_2018/Kochiyama_etal_2018_Figure3legend_snapshot.csv,cells of 100+ characters in the column region caption / abbreviation key (verbatim),1

@@ -1,0 +1,2 @@
+path,class,redacted_columns,n_cells_redacted,bytes_private,sha256_private,bytes_public,sha256_public,private_path,partial_rule,n_cells_partial
+Neves_etal_2014/Neves_etal_2014_Table1.README.md,QUOTES_SHORTENED,,,6352,d3720685cd27cb425968a0b7e4683cbc5fac2033daad421fc4f7d68996dab0f7,6045,e1edb88d7a671f5eff4f843b7cb4e1b4adb2211f870d80e5acb8399b8062ad9c,Neves_etal_2014/Neves_etal_2014_Table1.README.md,"cells/lines whose quotes of 10+ words exceed 25 words: first 25 quote words kept, rest cut, pointer + page appended",1

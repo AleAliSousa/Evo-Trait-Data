@@ -1,0 +1,2 @@
+path,class,redacted_columns,n_cells_redacted,bytes_private,sha256_private,bytes_public,sha256_public,private_path,partial_rule,n_cells_partial
+Wiafe__2019/build_group_sizes.py,R_EMBEDDED_TEXT,,4,4000,961ff3a2791b56fae1eda5e0896c5c86c4b0333d45743f89079197d7e1d80799,3561,e1fb6faeaff3de18d22ed44ab207a2ac4e084628a3864892bc593a4af0bb4ee3,Wiafe__2019/build_group_sizes.py,,
