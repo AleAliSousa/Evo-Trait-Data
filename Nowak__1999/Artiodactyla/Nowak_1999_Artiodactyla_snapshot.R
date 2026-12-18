@@ -3,7 +3,7 @@
 # Snapshot for item Nowak_1999_Artiodactyla: the ARTIODACTYLA order text
 # of Nowak, R. M. (1999) Walker's Mammals of the World, 6th edition, Johns
 # Hopkins University Press (vol. 2, printed pp. 1054-1238), assembled from
-# the 85 per-genus frozen snapshots in printed order, each genus's
+# the 86 per-genus frozen snapshots in printed order, each genus's
 # sections kept intact under its own locators.
 # ASSEMBLY (per-order filing, FILING_PLAN.md SS2 steps 3-4): this item is
 # assembled from the verified per-genus builds, which stay on disk as the
@@ -30,14 +30,21 @@
 # column "text"; Tragelaphus uses "source_locator"; Sigmoceros has no
 # locator column at all, so its sections carry an empty locator.
 
+# REVISION (2026-12-17): the one remaining genus build of the
+# order (Odocoileus, 32 rows, built 2026-12-17) is folded in at
+# its printed place between Elaphurus and Blastocerus by this
+# re-assembly. The item now covers 86 genera and 1,719 rows.
+# The original filing of this item (85 genera, 1,687 rows) is
+# PR #3.
+
 .args <- commandArgs(trailingOnly = FALSE)
 .file <- sub("^--file=", "", .args[grepl("^--file=", .args)])
 item_dir <- if (length(.file) == 1L) dirname(normalizePath(.file)) else getwd()
 build_root <- normalizePath(file.path(item_dir, "..", "..", ".."))
 genus_dir <- function(folder) file.path(build_root, folder, "root", "Nowak__1999", "Artiodactyla")
 
-genera  <- c("Sus", "Potamochoerus", "Hylochoerus", "Phacochoerus", "Babyrousa", "Catagonus", "Pecari", "Tayassu", "Hippopotamus", "Hexaprotodon", "Lama", "Vicugna", "Camelus", "Hyemoschus", "Moschiola", "Tragulus", "Okapia", "Giraffa", "Moschus", "Hydropotes", "Elaphodus", "Muntiacus", "Megamuntiacus", "Dama", "Axis", "Cervus", "Elaphurus", "Blastocerus", "Ozotoceros", "Hippocamelus", "Mazama", "Pudu", "Alces", "Rangifer", "Capreolus", "Antilocapra", "Tragelaphus", "Taurotragus", "Boselaphus", "Tetracerus", "Bubalus", "Syncerus", "Bos", "Bison", "Cephalophus", "Sylvicapra", "Kobus", "Redunca", "Pelea", "Hippotragus", "Oryx", "Addax", "Damaliscus", "Alcelaphus", "Sigmoceros", "Connochaetes", "Oreotragus", "Ourebia", "Raphicerus", "Neotragus", "Madoqua", "Antilope", "Dorcatragus", "Aepyceros", "Ammodorcas", "Litocranius", "Gazella", "Antidorcas", "Procapra", "Pseudonovibos", "Pantholops", "Saiga", "Pseudoryx", "Capricornis", "Naemorhedus", "Oreamnos", "Rupicapra", "Myotragus", "Budorcas", "Ovibos", "Hemitragus", "Capra", "Pseudois", "Ammotragus", "Ovis")
-folders <- c("sus", "potamochoerus", "hylochoerus", "phacochoerus", "babyrousa", "catagonus", "pecari", "tayassu", "hippopotamus", "hexaprotodon", "lama", "vicugna", "camelus", "hyemoschus", "moschiola", "tragulus", "okapia", "giraffa", "moschus", "hydropotes", "elaphodus", "muntiacus", "megamuntiacus", "dama", "axis", "cervus", "elaphurus", "blastocerus", "ozotoceros", "hippocamelus", "mazama", "pudu", "alces", "rangifer", "capreolus", "antilocapra", "tragelaphus", "taurotragus", "boselaphus", "tetracerus", "bubalus", "syncerus", "bos", "bison", "cephalophus", "sylvicapra", "kobus", "redunca", "pelea", "hippotragus", "oryx", "addax", "damaliscus", "alcelaphus", "sigmoceros", "connochaetes", "oreotragus", "ourebia", "raphicerus", "neotragus", "madoqua", "antilope", "dorcatragus", "aepyceros", "ammodorcas", "litocranius", "gazella", "antidorcas", "procapra", "pseudonovibos", "pantholops", "saiga", "pseudoryx", "capricornis", "naemorhedus", "oreamnos", "rupicapra", "myotragus", "budorcas", "ovibos", "hemitragus", "capra", "pseudois", "ammotragus", "ovis")
+genera  <- c("Sus", "Potamochoerus", "Hylochoerus", "Phacochoerus", "Babyrousa", "Catagonus", "Pecari", "Tayassu", "Hippopotamus", "Hexaprotodon", "Lama", "Vicugna", "Camelus", "Hyemoschus", "Moschiola", "Tragulus", "Okapia", "Giraffa", "Moschus", "Hydropotes", "Elaphodus", "Muntiacus", "Megamuntiacus", "Dama", "Axis", "Cervus", "Elaphurus", "Odocoileus", "Blastocerus", "Ozotoceros", "Hippocamelus", "Mazama", "Pudu", "Alces", "Rangifer", "Capreolus", "Antilocapra", "Tragelaphus", "Taurotragus", "Boselaphus", "Tetracerus", "Bubalus", "Syncerus", "Bos", "Bison", "Cephalophus", "Sylvicapra", "Kobus", "Redunca", "Pelea", "Hippotragus", "Oryx", "Addax", "Damaliscus", "Alcelaphus", "Sigmoceros", "Connochaetes", "Oreotragus", "Ourebia", "Raphicerus", "Neotragus", "Madoqua", "Antilope", "Dorcatragus", "Aepyceros", "Ammodorcas", "Litocranius", "Gazella", "Antidorcas", "Procapra", "Pseudonovibos", "Pantholops", "Saiga", "Pseudoryx", "Capricornis", "Naemorhedus", "Oreamnos", "Rupicapra", "Myotragus", "Budorcas", "Ovibos", "Hemitragus", "Capra", "Pseudois", "Ammotragus", "Ovis")
+folders <- c("sus", "potamochoerus", "hylochoerus", "phacochoerus", "babyrousa", "catagonus", "pecari", "tayassu", "hippopotamus", "hexaprotodon", "lama", "vicugna", "camelus", "hyemoschus", "moschiola", "tragulus", "okapia", "giraffa", "moschus", "hydropotes", "elaphodus", "muntiacus", "megamuntiacus", "dama", "axis", "cervus", "elaphurus", "odocoileus", "blastocerus", "ozotoceros", "hippocamelus", "mazama", "pudu", "alces", "rangifer", "capreolus", "antilocapra", "tragelaphus", "taurotragus", "boselaphus", "tetracerus", "bubalus", "syncerus", "bos", "bison", "cephalophus", "sylvicapra", "kobus", "redunca", "pelea", "hippotragus", "oryx", "addax", "damaliscus", "alcelaphus", "sigmoceros", "connochaetes", "oreotragus", "ourebia", "raphicerus", "neotragus", "madoqua", "antilope", "dorcatragus", "aepyceros", "ammodorcas", "litocranius", "gazella", "antidorcas", "procapra", "pseudonovibos", "pantholops", "saiga", "pseudoryx", "capricornis", "naemorhedus", "oreamnos", "rupicapra", "myotragus", "budorcas", "ovibos", "hemitragus", "capra", "pseudois", "ammotragus", "ovis")
 
 # Repo writing convention: LF endings, character fields quoted, numeric
 # fields and NA unquoted, UTF-8 BOM.

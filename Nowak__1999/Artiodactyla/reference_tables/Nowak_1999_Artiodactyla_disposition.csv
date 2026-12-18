@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_2
+position,
+added,2026-12-17
+form,table row
+source item,Nowak__1999_Artiodactyla
+level,item
+disposition,"`SUPERSEDED` — the item as originally filed (1,687 rows from 85 genera) is superseded by its 2026-12-17 revision (1,719 rows from 86 genera)"
+reason / replacement,"The order's one remaining genus build, Odocoileus, built on 2026-12-17 from its banked page-image transcription, was folded into the item at its printed place; the revised item Nowak__1999_Artiodactyla (1,719 rows, 86 genera; snapshot 740 sections) replaces the originally filed item"
+evidence,Nowak__1999/Artiodactyla/Nowak_1999_Artiodactyla.README.md

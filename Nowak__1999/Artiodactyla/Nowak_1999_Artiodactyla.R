@@ -1,7 +1,7 @@
 # Nowak_1999_Artiodactyla.R
 #
 # Reader for item Nowak_1999_Artiodactyla (Nowak 1999, ARTIODACTYLA,
-# vol. 2, printed pp. 1054-1238; 85 genera, 1687 rows expected).
+# vol. 2, printed pp. 1054-1238; 86 genera, 1719 rows expected).
 # ASSEMBLY (per-order filing, FILING_PLAN.md SS2 steps 3-4): this item is
 # assembled from the verified per-genus builds, which stay on disk as the
 # audit layer. It does not re-extract from the book: the per-genus readers
@@ -25,15 +25,22 @@
 # results and stop the run on a hard mismatch; nothing is written but
 # the built item CSV.
 
+# REVISION (2026-12-17): the one remaining genus build of the
+# order (Odocoileus, 32 rows, built 2026-12-17) is folded in at
+# its printed place between Elaphurus and Blastocerus by this
+# re-assembly. The item now covers 86 genera and 1,719 rows.
+# The original filing of this item (85 genera, 1,687 rows) is
+# PR #3.
+
 .args <- commandArgs(trailingOnly = FALSE)
 .file <- sub("^--file=", "", .args[grepl("^--file=", .args)])
 item_dir <- if (length(.file) == 1L) dirname(normalizePath(.file)) else getwd()
 build_root <- normalizePath(file.path(item_dir, "..", "..", ".."))
 genus_dir <- function(folder) file.path(build_root, folder, "root", "Nowak__1999", "Artiodactyla")
 
-genera   <- c("Sus", "Potamochoerus", "Hylochoerus", "Phacochoerus", "Babyrousa", "Catagonus", "Pecari", "Tayassu", "Hippopotamus", "Hexaprotodon", "Lama", "Vicugna", "Camelus", "Hyemoschus", "Moschiola", "Tragulus", "Okapia", "Giraffa", "Moschus", "Hydropotes", "Elaphodus", "Muntiacus", "Megamuntiacus", "Dama", "Axis", "Cervus", "Elaphurus", "Blastocerus", "Ozotoceros", "Hippocamelus", "Mazama", "Pudu", "Alces", "Rangifer", "Capreolus", "Antilocapra", "Tragelaphus", "Taurotragus", "Boselaphus", "Tetracerus", "Bubalus", "Syncerus", "Bos", "Bison", "Cephalophus", "Sylvicapra", "Kobus", "Redunca", "Pelea", "Hippotragus", "Oryx", "Addax", "Damaliscus", "Alcelaphus", "Sigmoceros", "Connochaetes", "Oreotragus", "Ourebia", "Raphicerus", "Neotragus", "Madoqua", "Antilope", "Dorcatragus", "Aepyceros", "Ammodorcas", "Litocranius", "Gazella", "Antidorcas", "Procapra", "Pseudonovibos", "Pantholops", "Saiga", "Pseudoryx", "Capricornis", "Naemorhedus", "Oreamnos", "Rupicapra", "Myotragus", "Budorcas", "Ovibos", "Hemitragus", "Capra", "Pseudois", "Ammotragus", "Ovis")
-folders  <- c("sus", "potamochoerus", "hylochoerus", "phacochoerus", "babyrousa", "catagonus", "pecari", "tayassu", "hippopotamus", "hexaprotodon", "lama", "vicugna", "camelus", "hyemoschus", "moschiola", "tragulus", "okapia", "giraffa", "moschus", "hydropotes", "elaphodus", "muntiacus", "megamuntiacus", "dama", "axis", "cervus", "elaphurus", "blastocerus", "ozotoceros", "hippocamelus", "mazama", "pudu", "alces", "rangifer", "capreolus", "antilocapra", "tragelaphus", "taurotragus", "boselaphus", "tetracerus", "bubalus", "syncerus", "bos", "bison", "cephalophus", "sylvicapra", "kobus", "redunca", "pelea", "hippotragus", "oryx", "addax", "damaliscus", "alcelaphus", "sigmoceros", "connochaetes", "oreotragus", "ourebia", "raphicerus", "neotragus", "madoqua", "antilope", "dorcatragus", "aepyceros", "ammodorcas", "litocranius", "gazella", "antidorcas", "procapra", "pseudonovibos", "pantholops", "saiga", "pseudoryx", "capricornis", "naemorhedus", "oreamnos", "rupicapra", "myotragus", "budorcas", "ovibos", "hemitragus", "capra", "pseudois", "ammotragus", "ovis")
-expected <- c(37L, 15L, 12L, 19L, 14L, 10L, 15L, 12L, 19L, 14L, 23L, 17L, 18L, 15L, 8L, 11L, 16L, 19L, 18L, 13L, 8L, 19L, 5L, 17L, 24L, 123L, 11L, 8L, 12L, 9L, 16L, 11L, 16L, 23L, 21L, 19L, 102L, 25L, 18L, 10L, 31L, 20L, 51L, 20L, 20L, 10L, 32L, 17L, 12L, 31L, 34L, 14L, 20L, 18L, 13L, 16L, 16L, 12L, 13L, 21L, 19L, 21L, 5L, 20L, 6L, 12L, 22L, 16L, 14L, 2L, 12L, 17L, 6L, 13L, 12L, 21L, 13L, 2L, 14L, 21L, 19L, 94L, 15L, 12L, 36L)
+genera   <- c("Sus", "Potamochoerus", "Hylochoerus", "Phacochoerus", "Babyrousa", "Catagonus", "Pecari", "Tayassu", "Hippopotamus", "Hexaprotodon", "Lama", "Vicugna", "Camelus", "Hyemoschus", "Moschiola", "Tragulus", "Okapia", "Giraffa", "Moschus", "Hydropotes", "Elaphodus", "Muntiacus", "Megamuntiacus", "Dama", "Axis", "Cervus", "Elaphurus", "Odocoileus", "Blastocerus", "Ozotoceros", "Hippocamelus", "Mazama", "Pudu", "Alces", "Rangifer", "Capreolus", "Antilocapra", "Tragelaphus", "Taurotragus", "Boselaphus", "Tetracerus", "Bubalus", "Syncerus", "Bos", "Bison", "Cephalophus", "Sylvicapra", "Kobus", "Redunca", "Pelea", "Hippotragus", "Oryx", "Addax", "Damaliscus", "Alcelaphus", "Sigmoceros", "Connochaetes", "Oreotragus", "Ourebia", "Raphicerus", "Neotragus", "Madoqua", "Antilope", "Dorcatragus", "Aepyceros", "Ammodorcas", "Litocranius", "Gazella", "Antidorcas", "Procapra", "Pseudonovibos", "Pantholops", "Saiga", "Pseudoryx", "Capricornis", "Naemorhedus", "Oreamnos", "Rupicapra", "Myotragus", "Budorcas", "Ovibos", "Hemitragus", "Capra", "Pseudois", "Ammotragus", "Ovis")
+folders  <- c("sus", "potamochoerus", "hylochoerus", "phacochoerus", "babyrousa", "catagonus", "pecari", "tayassu", "hippopotamus", "hexaprotodon", "lama", "vicugna", "camelus", "hyemoschus", "moschiola", "tragulus", "okapia", "giraffa", "moschus", "hydropotes", "elaphodus", "muntiacus", "megamuntiacus", "dama", "axis", "cervus", "elaphurus", "odocoileus", "blastocerus", "ozotoceros", "hippocamelus", "mazama", "pudu", "alces", "rangifer", "capreolus", "antilocapra", "tragelaphus", "taurotragus", "boselaphus", "tetracerus", "bubalus", "syncerus", "bos", "bison", "cephalophus", "sylvicapra", "kobus", "redunca", "pelea", "hippotragus", "oryx", "addax", "damaliscus", "alcelaphus", "sigmoceros", "connochaetes", "oreotragus", "ourebia", "raphicerus", "neotragus", "madoqua", "antilope", "dorcatragus", "aepyceros", "ammodorcas", "litocranius", "gazella", "antidorcas", "procapra", "pseudonovibos", "pantholops", "saiga", "pseudoryx", "capricornis", "naemorhedus", "oreamnos", "rupicapra", "myotragus", "budorcas", "ovibos", "hemitragus", "capra", "pseudois", "ammotragus", "ovis")
+expected <- c(37L, 15L, 12L, 19L, 14L, 10L, 15L, 12L, 19L, 14L, 23L, 17L, 18L, 15L, 8L, 11L, 16L, 19L, 18L, 13L, 8L, 19L, 5L, 17L, 24L, 123L, 11L, 32L, 8L, 12L, 9L, 16L, 11L, 16L, 23L, 21L, 19L, 102L, 25L, 18L, 10L, 31L, 20L, 51L, 20L, 20L, 10L, 32L, 17L, 12L, 31L, 34L, 14L, 20L, 18L, 13L, 16L, 16L, 12L, 13L, 21L, 19L, 21L, 5L, 20L, 6L, 12L, 22L, 16L, 14L, 2L, 12L, 17L, 6L, 13L, 12L, 21L, 13L, 2L, 14L, 21L, 19L, 94L, 15L, 12L, 36L)
 names(expected) <- genera
 
 # Repo writing convention: LF endings, character fields quoted, numeric
@@ -84,7 +91,7 @@ names(counts) <- genera
 cat("check 1: per-genus row counts vs the Dec 12, 2026 disk recount\n")
 bad <- genera[counts != expected]
 if (length(bad)) stop("row-count mismatch in: ", paste(bad, collapse = ", "))
-cat("  PASS - all 85 genera match; total ", sum(counts), " rows\n", sep = "")
+cat("  PASS - all 86 genera match; total ", sum(counts), " rows\n", sep = "")
 
 item <- do.call(rbind, parts)
 rownames(item) <- NULL
