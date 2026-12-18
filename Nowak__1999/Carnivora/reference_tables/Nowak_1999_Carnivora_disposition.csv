@@ -3,10 +3,10 @@ record_version,1
 record_kind,decision
 block,item_or_merge_level_decisions__decision_2
 position,
-added,2026-12-17
+added,2026-12-18
 form,table row
 source item,Nowak__1999_Carnivora
 level,item
-disposition,"`SUPERSEDED` — the item as originally filed (2,318 rows from 90 genera) is superseded by its 2026-12-17 revision (2,514 rows from 109 genera)"
-reason / replacement,"The order’s 19 remaining genus builds, built on 2026-12-17 from their banked page-image transcriptions, were folded into the item at their printed places; the revised item Nowak__1999_Carnivora (2,514 rows, 109 genera; snapshot 803 sections) replaces the originally filed item"
+disposition,"`SUPERSEDED` — the item as revised on 2026-12-17 (2,514 rows from 109 genera) is superseded by its 2026-12-18 revision (2,552 rows from 115 genera)"
+reason / replacement,"The six genus accounts the completeness audit of 2026-12-17 found missing from the order's coverage of the book (Bdeogale, Rhynchogale, Poiana, Macrogalidia, Lyncodon, Nasuella), captured from the page images on 2026-12-18 and built the same day, were folded into the item at their printed places; the revised item Nowak__1999_Carnivora (2,552 rows, 115 genera; snapshot 835 sections) replaces the 2026-12-17 revised item"
 evidence,Nowak__1999/Carnivora/Nowak_1999_Carnivora.README.md

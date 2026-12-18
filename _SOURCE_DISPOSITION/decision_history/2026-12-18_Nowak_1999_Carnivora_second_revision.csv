@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,
+added,2026-12-18
+form,paragraph
+blank_line_before,yes
+date,2026-12-18
+label,Nowak 1999 Carnivora second revision
+text,"2026-12-18 (Nowak 1999 Carnivora second revision): The order item `Nowak__1999_Carnivora` (originally registered 2026-12-14 and revised on 2026-12-17 to 2,514 rows from 109 genera) was revised again to fold in the six genus accounts the completeness audit of 2026-12-17 found missing from the order's coverage of the book (Bdeogale 8 rows, Rhynchogale 8, Poiana 6, Macrogalidia 9, Lyncodon 2, Nasuella 5 — 38 rows in total), captured from the archive.org page images on 2026-12-18, transcribed verbatim, banked and built the same day. The item was re-assembled by scripted insertion into the 2026-12-17 revised item at the genera's printed places: 2,552 rows, 115 genera; snapshot 835 sections (164,879 tokens = the 2026-12-17 revision's 162,871 plus the six builds' 2,008, token-identical to the per-genus snapshots, the 803 sections of the 2026-12-17 revision standing unchanged inside it in order); species key 416 rows; definitions 1,231 de-duplicated rows from the 111 exemplar-format genera. The decided GroupSize to SocialGroupSize standardisation (§6.3) does not fire in the six new builds (no GroupSize rows; their five social statements stand on SocialGroupSize as built), so the item's remapped count stands at 11 rows in 7 genera and its SocialGroupSize rows rise to 82. The snapshot's step-48 redacted twin was regenerated for the revised snapshot, so the item's row in the redaction register CHANGES (n_cells_redacted 803 → 835; new byte counts and hashes for both the private original and the public twin; the revised unredacted original is lodged in Evo-Trait-Data-sources at the same path, superseding the 2026-12-17 lodging, with the word ""revision"" in the sources commit message). Judgement calls in the new builds are recorded in their READMEs (headline: the Rhynchogale head-and-body misprint ""440–85 mm"" carried as printed with value_high NA for RA confirmation; Bdeogale's three unmerged SocialGroupSize statements; Poiana's hedged LittersPerYear row; and the PanTHERIA B. nigripes head-body figure of 611.37 mm against Nowak's hedged ""375 to at least 600 mm"", recorded as a cross-check note with no row changed)."
