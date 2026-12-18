@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_2
+position,
+added,2026-12-17
+form,table row
+source item,Nowak__1999_Carnivora
+level,item
+disposition,"`SUPERSEDED` — the item as originally filed (2,318 rows from 90 genera) is superseded by its 2026-12-17 revision (2,514 rows from 109 genera)"
+reason / replacement,"The order’s 19 remaining genus builds, built on 2026-12-17 from their banked page-image transcriptions, were folded into the item at their printed places; the revised item Nowak__1999_Carnivora (2,514 rows, 109 genera; snapshot 803 sections) replaces the originally filed item"
+evidence,Nowak__1999/Carnivora/Nowak_1999_Carnivora.README.md
