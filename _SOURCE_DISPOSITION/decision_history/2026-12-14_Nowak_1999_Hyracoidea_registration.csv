@@ -5,7 +5,7 @@ block,decision_history__history_paragraph_1
 position,32
 added,
 form,paragraph
-blank_line_before,no
+blank_line_before,yes
 date,2026-12-14
 label,Nowak 1999 Hyracoidea registration
 text,"Under the amended AddON-only mechanism, the order item `Nowak__1999_Hyracoidea` (`__ReadMeAddON.xlsx` row 108; 46 rows assembled from the 3 verified per-genus builds) was registered, under the Dec 12, 2026 per-order filing decision. The order has no live per-genus items (verified live census, FILING_PLAN.md §0/§1; column-J census of the AddON base, Dec 14, 2026), so nothing was superseded and no SUPERSEDED entry is recorded for this order; the filing is a pure first registration of the current builds. The decided GroupSize to SocialGroupSize standardisation (§6.3) was applied at assembly: no row was remapped — no build carries a GroupSize or GroupSize_max row, every group-size row already standing on SocialGroupSize as built; 4 rows stand on SocialGroupSize. Counts reconcile exactly with tally-reconciliation-2026-12-12.csv (3 genera, 46 rows), agreeing with FILING_PLAN.md §1; no tally adjustment arises in this order. Printed order follows first page (Procavia p. 1043, Heterohyrax p. 1044, Dendrohyrax p. 1046); no same-page sequence arises. Open flags from the builds are carried into the order item's README unresolved: the Dendrohyrax genus gestation/litter scope call (the two rows stand at genus scope, with the dorsalis-continuation reading recorded as a merge alternative) and its transcription caution; the Procavia compressed gestation ""202–45 days"" standing at NA/NA with the 202–245 reading recorded for merge only; and the Heterohyrax p. 1045/1046 page pin and Hoeck account-basis merge alternative. PR #24."

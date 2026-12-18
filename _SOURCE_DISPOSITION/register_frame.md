@@ -52,7 +52,6 @@ This register does **not** duplicate the data catalog:
 | source | current disposition | why | preferred source / action | reconsider only if | evidence |
 |---|---|---|---|---|---|
 <!-- disposition records: additional_whole_source_decisions__decision_1 -->
-
 <!-- disposition records: additional_whole_source_decisions__decision_2 -->
 
 ### Item-only decisions from the 36-row review (2026-11-26)
@@ -72,12 +71,12 @@ This register does **not** duplicate the data catalog:
 These do not exclude the whole paper. They prevent a particular table, derived result, duplicate,
 or incompatible measure from entering a compilation.
 
+Specimen-level duplicate decisions do **not** belong in this table. Record them in
+`_keys/specimen_crosswalk/` and the specimen notes, where one animal can be followed across papers.
+
 | source item | level | disposition | reason / replacement | evidence |
 |---|---|---|---|---|
 <!-- disposition records: item_or_merge_level_decisions__decision_1 -->
-
-Specimen-level duplicate decisions do **not** belong in this table. Record them in
-`_keys/specimen_crosswalk/` and the specimen notes, where one animal can be followed across papers.
 <!-- disposition records: item_or_merge_level_decisions__decision_2 -->
 
 

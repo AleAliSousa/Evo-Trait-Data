@@ -5,7 +5,7 @@ block,decision_history__history_paragraph_1
 position,30
 added,
 form,paragraph
-blank_line_before,no
+blank_line_before,yes
 date,2026-12-14
 label,Nowak 1999 Proboscidea registration
 text,"Under the amended AddON-only mechanism, the order item `Nowak__1999_Proboscidea` (`__ReadMeAddON.xlsx` row 106; 74 rows assembled from the 2 verified per-genus builds) was registered, under the Dec 12, 2026 per-order filing decision. The order has no live per-genus items (verified live census, FILING_PLAN.md §0/§1; column-J census of the AddON base, Dec 14, 2026), so nothing was superseded and no SUPERSEDED entry is recorded for this order; the filing is a pure first registration of the current builds. The decided GroupSize to SocialGroupSize standardisation (§6.3) was applied at assembly: one row was remapped (the Loxodonta 'clan' of associated herds, about 50–200, carried on GroupSize in the build); 9 rows stand on SocialGroupSize after the remap. Counts reconcile exactly with tally-reconciliation-2026-12-12.csv (2 genera, 74 rows), agreeing with FILING_PLAN.md §1; no tally adjustment arises in this order. Printed order follows first page (Elephas p. 994, Loxodonta p. 998); no same-page sequence arises. The Loxodonta build's standing continuation flag is carried into the order item's README unresolved: the first capture pass's continuation of the status passage was unreliable and was replaced by a strict re-read of pp. 1002–1004 (Dec 9, 2026), and one short stretch between the ivory paragraph (bottom of p. 1002) and the verified ending was not reliably captured and stands in neither snapshot block; no figure is affected (no extracted row comes from pp. 1001–1004), and the capture is owed to the human RA. PR #22."
