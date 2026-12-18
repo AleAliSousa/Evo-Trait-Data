@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,
+added,2026-12-17
+form,paragraph
+blank_line_before,yes
+date,2026-12-17
+label,Nowak 1999 Artiodactyla revision
+text,"The order item `Nowak__1999_Artiodactyla` (originally registered 2026-12-14 with 1,687 rows from 85 genera) was revised to fold in the order's one remaining genus build (Odocoileus), built on 2026-12-17 from its banked page-image transcription (32 rows). The item was re-assembled by scripted insertion into the filed item at the genus's printed place (between Elaphurus, p. 1113, and Blastocerus, p. 1118; the account stands on pp. 1114–1118): 1,719 rows, 86 genera; snapshot 740 sections (107,765 tokens = the filed 105,470 plus the folded build's 2,295, token-identical to the per-genus snapshots, the filed 723 sections standing unchanged inside it in order); species key 610 rows; definitions 724 de-duplicated rows from the 66 exemplar-format genera. The decided GroupSize to SocialGroupSize standardisation (§6.3) is unchanged (9 remapped rows, Giraffa, Axis, Cervus, Rangifer, Bubalus, Oryx, Antidorcas, Saiga and Capra; the Odocoileus build carries no GroupSize form), and the item's SocialGroupSize rows stand at 163. The snapshot's step-48 redacted twin was regenerated for the revised snapshot, so the item's redaction piece (Nowak__1999/Artiodactyla/reference_tables/Nowak_1999_Artiodactyla_redaction.csv) is rewritten (n_cells_redacted 723 → 740; new byte counts and hashes for both the private original and the public twin; the revised unredacted original is lodged in Evo-Trait-Data-sources at the same path, superseding the original lodging). Counts reconcile with tally-reconciliation-2026-12-12.csv as extended by the Odocoileus build (86 genera, 1,719 rows); the tally itself is extended, not corrected. Judgement calls in the new build are recorded in its README (headlines: the pregnant female's estimated age of 19–23 years stands on MaxLongevity_yr for O. virginianus as the species' printed age extreme, a single-specimen estimated basis flagged for the human pass; the semicaptive 22-year O. hemionus record stands on the pooled MaxLongevity_yr with the printed word preserved in the qualifier; the social-unit composition stands on no row, no total being derived from parts)."
