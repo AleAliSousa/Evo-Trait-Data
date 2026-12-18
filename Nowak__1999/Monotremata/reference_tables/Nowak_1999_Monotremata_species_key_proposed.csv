@@ -1,3 +1,9 @@
 species_as_printed,species_harmonised,match_level,note
 Tachyglossus aculeatus,Tachyglossus aculeatus,as_printed,"PanTHERIA-cited species (20 datapoints). Five subspecies are recognised in print (T. a. aculeatus, setosus, acanthion, lawesii, multiaculeatus); no subspecies-level figures are given."
 Zaglossus bruijni,Zaglossus bruijnii,spelling_variant,Printed as Z. bruijni (single i in the species epithet as set here); PanTHERIA-cited species (17 datapoints) under Z. bruijnii. The account treats the genus as a single species.
+Ornithorhynchus anatinus,Ornithorhynchus anatinus,species,"The account's single living species, named in the taxonomy paragraph (p. 13: ""The single living genus and species, Ornithorhynchus anatinus""); all 13 built rows stand under the full binomial."
+O. anatinus,Ornithorhynchus anatinus,species,Abbreviated form as printed in the plate captions (pp. 14-15); no row stands under the abbreviation -- all rows stand under the full binomial.
+Ornithorhynchus,Ornithorhynchus,genus,The genus as printed in the heading (p. 13). No genus-scope row stands: the monotypic account's statements stand at species scope under O. anatinus.
+Steropodon galmani,Steropodon galmani,not_used,Fossil genus and species named only in the fossil paragraph (p. 16: an early Cretaceous ornithorhynchidlike monotreme from New South Wales); no figure attaches to it in this account and no row stands under it.
+Monotrematum sudamericanum,Monotrematum sudamericanum,not_used,Fossil genus and species named only in the fossil paragraph (p. 16: an early Paleocene form from southern Argentina); no figure attaches to it in this account and no row stands under it.
+Obdurodon,Obdurodon,not_used,"Fossil genus named only in the fossil paragraph (p. 16: an Oligocene or Miocene genus, with O. insignis and O. dicksoni, assigned to the family Ornithorhynchidae); no figure attaches to it in this account and no row stands under it."
