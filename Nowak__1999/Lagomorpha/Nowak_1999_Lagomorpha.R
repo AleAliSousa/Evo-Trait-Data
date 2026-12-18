@@ -1,7 +1,7 @@
 # Nowak_1999_Lagomorpha.R
 #
 # Reader for item Nowak_1999_Lagomorpha (Nowak 1999,
-# LAGOMORPHA, vol. 2, printed pp. 1717-1738; 11 genera, 192 rows expected).
+# LAGOMORPHA, vol. 2, printed pp. 1717-1738; 13 genera, 202 rows expected).
 # ASSEMBLY (per-order filing, FILING_PLAN.md SS2 steps 3-4): this item is
 # assembled from the verified per-genus builds, which stay on disk as the
 # audit layer. It does not re-extract from the book: the per-genus readers
@@ -15,10 +15,14 @@
 # after Pronolagus ends) before Romerolagus (foot of the right column,
 # immediately after Nesolagus); on p. 1726 Brachylagus (foot of the
 # left column) before Sylvilagus (foot of the right column, immediately
-# after Brachylagus ends). Caprolagus and Poelagus stand in the printed
-# sequence between Oryctolagus and Lepus but have no builds (master
-# checklist: pending, Tier 2); they are outstanding build work and are
-# not part of this item.
+# after Brachylagus ends). Caprolagus and Poelagus, which stand in the printed
+# sequence between Oryctolagus and Lepus, were built on
+# 2026-12-17 (5 rows each; master checklist Tier 2) and are folded
+# in by this REVISION re-assembly (2026-12-17). The item now
+# covers all 13 genera of the order with accounts in the book.
+# The original filing of this item (11 genera, 192 rows) is
+# PR #19 (2026-12-16); this revised script assembles the
+# 13-genus item for the revision filing.
 #
 # Assembly normalisations (values, qualifiers and citations untouched):
 # all 11 builds stand in the standard 11-column layout, so no by-name
@@ -27,8 +31,9 @@
 # order carries the GroupSize form (Oryctolagus) and is remapped, so
 # SocialGroupSize stands at 2 rows (Romerolagus as built, Oryctolagus
 # remapped); the per-genus audit builds keep their as-built form in
-# any case. No tally adjustment arises in this order: the 11 builds
-# reconcile exactly with the Dec 12, 2026 tally (192 rows).
+# any case. No tally adjustment arises in this order: the 11 original
+# builds reconcile exactly with the Dec 12, 2026 tally (192 rows),
+# and the two 2026-12-17 builds add 5 rows each (202 rows).
 # Table checks are in-memory only (programme rule): they print their
 # results and stop the run on a hard mismatch; nothing is written but
 # the built item CSV.
@@ -39,9 +44,9 @@ item_dir <- if (length(.file) == 1L) dirname(normalizePath(.file)) else getwd()
 build_root <- normalizePath(file.path(item_dir, "..", "..", ".."))
 genus_dir <- function(folder) file.path(build_root, folder, "root", "Nowak__1999", "Lagomorpha")
 
-genera   <- c("Ochotona", "Prolagus", "Pentalagus", "Bunolagus", "Pronolagus", "Nesolagus", "Romerolagus", "Brachylagus", "Sylvilagus", "Oryctolagus", "Lepus")
-folders  <- c("ochotona", "prolagus", "pentalagus", "bunolagus", "pronolagus", "nesolagus", "romerolagus", "brachylagus", "sylvilagus", "oryctolagus", "lepus")
-expected <- c(41L, 1L, 6L, 9L, 6L, 2L, 10L, 8L, 44L, 20L, 45L)
+genera   <- c("Ochotona", "Prolagus", "Pentalagus", "Bunolagus", "Pronolagus", "Nesolagus", "Romerolagus", "Brachylagus", "Sylvilagus", "Oryctolagus", "Poelagus", "Caprolagus", "Lepus")
+folders  <- c("ochotona", "prolagus", "pentalagus", "bunolagus", "pronolagus", "nesolagus", "romerolagus", "brachylagus", "sylvilagus", "oryctolagus", "poelagus", "caprolagus", "lepus")
+expected <- c(41L, 1L, 6L, 9L, 6L, 2L, 10L, 8L, 44L, 20L, 5L, 5L, 45L)
 names(expected) <- genera
 
 # Repo writing convention: LF endings, character fields quoted, numeric
@@ -93,7 +98,7 @@ names(counts) <- genera
 cat("check 1: per-genus row counts vs the verified build counts\n")
 bad <- genera[counts != expected]
 if (length(bad)) stop("row-count mismatch in: ", paste(bad, collapse = ", "))
-cat("  PASS - all 11 genera match; total ", sum(counts), " rows\n", sep = "")
+cat("  PASS - all 13 genera match; total ", sum(counts), " rows\n", sep = "")
 
 item <- do.call(rbind, parts)
 rownames(item) <- NULL
