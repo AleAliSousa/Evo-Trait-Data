@@ -1,35 +1,41 @@
-# Nowak_1999_Xenarthra — order item
+# Nowak_1999_Xenarthra — order item (REVISED 2026-12-17)
 
 Item: Nowak, R. M. (1999) *Walker's Mammals of the World*, 6th edition,
 Johns Hopkins University Press — XENARTHRA, vol. 1, printed
 pp. 149–168. DOI 10.56021/9780801857898. All rows data_role = secondary.
 
-**Status: assembled for filing on Dec 14, 2026 under FILING_PLAN.md §2
-(per-order filing grain, decided Dec 12, 2026), as amended Dec 14, 2026:
-filing is AddON-only, so this item is registered by a new row in
-`__ReadMeAddON.xlsx` (row 105). All order PRs are held until step 49
-(the verbatim-text move) is done; this item is staged locally only.
-Human visual check: Pending human RA.**
+**Status: REVISED on Dec 17, 2026. This set supersedes the item as
+filed on Dec 16, 2026 (12 genera, 123 rows; `__ReadMeAddON.xlsx`
+row 105) by folding in the one remaining genus build, Tolypeutes
+(built 2026-12-17, 12 rows). The revised item covers 13 genera:
+135 rows, 73 snapshot sections. The revision is staged locally
+only; no PR has been opened for it. The registry row is unchanged
+(`__ReadMeAddON.xlsx` row 105); its N.B. is updated to the revised
+counts in the staged workbook. Human visual check: Pending human RA.**
 
-**No live item is superseded by this filing.** The order has no live
-per-genus registry items: the verified live census of Dec 12, 2026
-(FILING_PLAN.md §0/§1) records none for Xenarthra, and a column-J
-census of the AddON base on Dec 14, 2026 confirms that no
-Xenarthra-genus row (all twelve built genus names checked) and no
-`Nowak__1999_Xenarthra` row stands in `__ReadMeAddON.xlsx`. This item
-is a pure first registration of the current builds; no SUPERSEDED
-entry is recorded for this order.
+**No live item is superseded by this filing or by the revision.** The
+order has no live per-genus registry items: the verified live census
+of Dec 12, 2026 (FILING_PLAN.md §0/§1) records none for Xenarthra, and
+a column-J census of the AddON base on Dec 14, 2026 confirms that no
+Xenarthra-genus row (all twelve originally built genus names checked)
+and no `Nowak__1999_Xenarthra` row other than this item's stands in
+`__ReadMeAddON.xlsx`. Tolypeutes was never registered as a per-genus
+item, so nothing is superseded by folding it in; the revision is
+recorded as a new decision-history entry (2026-12-17) in
+`_SOURCE_DISPOSITION_REGISTER.md`, referencing the original filing.
 
 **Decisions applied.** The decided `GroupSize` → `SocialGroupSize`
-standardisation (§6.3) was checked during concatenation: **no row in
-this order carries the `GroupSize` form, so nothing is remapped**;
-no `GroupSize`, `GroupSize_max`, `SocialGroupSize` or
-`SocialGroupSize_max` row stands. The per-genus audit builds keep
-their as-built forms in any case.
+standardisation (§6.3) was applied during concatenation: **as filed,
+no row in this order carried the `GroupSize` form and nothing was
+remapped; the Tolypeutes build carries one `GroupSize` row
+(*T. matacus*, up to 12 individuals in a cold-season nest), which is
+remapped at assembly, so `SocialGroupSize` stands at 1 row**; no
+`GroupSize`, `GroupSize_max` or `SocialGroupSize_max` row stands.
+The per-genus audit builds keep their as-built forms in any case.
 
 ## Assembly
 
-Scripted concatenation of the 12 genera's current builds (no genus
+Scripted concatenation of the 13 genera's current builds (no genus
 in this order is versioned) in the book's printed order — by first
 printed page from the snapshot heading locators, with the one
 same-page sequence resolved as a documented judgement call:
@@ -42,58 +48,68 @@ same-page sequence resolved as a documented judgement call:
   Zaedyus's own account is written looking back at it ("Zaedyus
   resembles Euphractus externally, but … Zaedyus appears to be more
   closely related to Chaetophractus than to Euphractus").
+- **Tolypeutes (pp. 163–165)** stands between Cabassous (p. 162)
+  and Dasypus (p. 164) at its printed place; its account ends on
+  p. 165, before the Dasypus account. No judgement call was needed
+  for its placement.
 
 The assembler and checks live in `Nowak_1999_Xenarthra_snapshot.R`
 and `Nowak_1999_Xenarthra.R` beside this README (re-runnable); the
-per-genus builds remain the audit layer.
+per-genus builds remain the audit layer. The revision assembly is
+additionally recorded, with its verification output, in the revision
+staging notes (`order-items/xenarthra-revision/REVISION_NOTES.md`
+in the build workspace).
 
-## Verification (all run Dec 14, 2026, and passing)
+## Verification (original filing run Dec 14, 2026; revision run Dec 17, 2026)
 
-- **Row total:** 123 built rows = the sum of the 12 genera's verified
+- **Row total:** 135 built rows = the sum of the 13 genera's verified
   counts, matched genus by genus, not just in aggregate (reader
-  check 1). The total reconciles **exactly** with the Dec 12, 2026
-  tally (12 genera, 123 rows), and FILING_PLAN.md §1 agrees; no
-  tally adjustment arises in this order.
-- **Population-form check:** every one of the 123 rows' qualifiers
+  check 1). The 12 original genera reconcile **exactly** with the
+  Dec 12, 2026 tally (123 rows), and FILING_PLAN.md §1 agrees; the
+  2026-12-17 Tolypeutes build adds 12 rows. No tally adjustment
+  arises in this order; the tally is extended by the new build, not
+  corrected.
+- **Population-form check:** every one of the 135 rows' qualifiers
   begins with the `population form:` segment — **0 failures in all
-  12 genera**, so no genus in this order needs the §5.2 retrofit.
-  Population form: wild 114, unspecified 9; captivity: unspecified
-  91, free-ranging 18, captive 14.
+  13 genera**, so no genus in this order needs the §5.2 retrofit.
+  Population form: wild 126, unspecified 9; captivity: unspecified
+  99, free-ranging 20, captive 16.
 - **Duplicate scan:** no (species_as_printed, variable, value_low,
   value_high, unit) tuple is duplicated across genera (reader
-  check 3), and none repeats within a genus.
-- **Snapshot:** 66 sections; the merged snapshot's section texts are
-  token-identical to the concatenation of the 12 frozen per-genus
-  snapshots (8,613 tokens, sequence-identical). The snapshot script
-  re-run reports "unchanged", and the reader regenerates the item
-  CSV byte-identically (md5 e10c1dcb0cd68a6746fe2b13467604ee across
-  the assembler's output and the reader run).
-- **Scope:** 94 rows at species scope and 29 at genus scope, as
-  built. All 123 rows data_role = secondary.
+  check 3), Tolypeutes included, and none repeats within a genus.
+- **Snapshot:** 73 sections; the merged snapshot's section texts are
+  token-identical to the concatenation of the 13 frozen per-genus
+  snapshots (9,548 tokens, sequence-identical). The filed item's 66
+  sections stand unchanged inside it, in order; the 7 new Tolypeutes
+  sections (935 tokens) are inserted between the Cabassous and
+  Dasypus blocks. The snapshot's step-48 redacted twin was
+  regenerated for the revision (73 tokens audited, 73/73 passed).
+- **Scope:** 97 rows at species scope and 38 at genus scope, as
+  built. All 135 rows data_role = secondary.
 
 ## Assembly findings
 
-1. **No item-column variant fired.** All 12 builds stand in the
+1. **No item-column variant fired.** All 13 builds stand in the
    standard 11-column item layout, so the assembler's by-name
    projection (the Manis case in the Pholidota filing) did not fire
    and no columns were dropped or renamed.
-2. **No snapshot-column variant fired.** All 12 builds carry the
+2. **No snapshot-column variant fired.** All 13 builds carry the
    standard (section, locator, section_text) snapshot layout.
-3. **Species keys:** all 12 keys stand in the standard four-column
+3. **Species keys:** all 13 keys stand in the standard four-column
    format (species_as_printed, species_harmonised, match_level,
-   note); the merged key holds 56 rows. No key row needed the
+   note); the merged key holds 59 rows. No key row needed the
    unquoted-comma recovery.
-4. **Definitions:** all 12 genera carry definitions in the exemplar
-   10-column format; the merged definitions file holds 132
-   de-duplicated rows from all 12. Two rows needed the
+4. **Definitions:** all 13 genera carry definitions in the exemplar
+   10-column format; the merged definitions file holds 143
+   de-duplicated rows from all 13. Two rows needed the
    unquoted-comma recovery parse (Myrmecophaga 1, Cyclopes 1) and
    were repaired exactly.
-5. **BOM:** all 12 snapshot CSVs carry a UTF-8 BOM, as do 5 of the
-   12 item CSVs (Cabassous, Chlamyphorus, Cyclopes, Euphractus,
-   Zaedyus); the species keys and definitions files carry none.
-   Reads normalised on the BOM; outputs follow the repo convention
-   (BOM on the item CSV, snapshot and public TSV; none on the key
-   and definitions).
+5. **BOM:** all 13 snapshot CSVs carry a UTF-8 BOM, as do 6 of the
+   13 item CSVs (Cabassous, Chlamyphorus, Cyclopes, Euphractus,
+   Tolypeutes, Zaedyus); the species keys and definitions files
+   carry none. Reads normalised on the BOM; outputs follow the repo
+   convention (BOM on the item CSV, snapshot and public TSV; none on
+   the key and definitions).
 
 ## Open flags carried from the builds (not resolved by this assembly)
 
@@ -140,15 +156,30 @@ per-genus builds remain the audit layer.
   Colombia, and southern Argentina"), although the third locality
   sits oddly for the species; it is snapshot text and no figure
   depends on it.
+- **Tolypeutes — the 120-day figure is not a gestation (new in the
+  revision).** The account's only gestation-adjacent statement is
+  that a pair produced a young 120 days after being placed
+  together: a cohabitation-to-birth interval, not a gestation
+  length, so **no `GestationLen` row stands** for the genus (the
+  build records the absence as deliberate; AnAge's 120-day
+  *T. matacus* gestation appears to rest on this very statement).
+- **Tolypeutes — the longevity row is a tenure, not an age (new in
+  the revision).** The genus-scope `MaxLongevityCaptive_yr` row
+  (NA/17) is the time one individual lived *after arrival* at the
+  San Antonio Zoo, not a stated age at death; no total age is
+  derived. The genus-scope placement (the sentence names no
+  species) and the eye-opening weeks-to-days conversion (21–28 d)
+  are recorded in the build's README for the human pass.
 
 ## Judgement calls carried from the per-genus builds (not re-litigated)
 
 Each genus's own README (in its build folder, the audit layer)
 records its judgement calls, merge-alignment divergences and
 human-check lists in full; assembly carries them into this item
-unchanged. The only order-level call made at assembly is the
-same-page sequence (Assembly, above); the §6.3 remap was checked
-and did not fire (Decisions applied, above).
+unchanged. The order-level calls made or confirmed at assembly are
+the same-page sequence (Assembly, above) and the §6.3 remap
+(Decisions applied, above — one row remapped, Tolypeutes, new in
+the revision).
 
 ## Provenance (genus — build folder — first page — rows)
 
@@ -164,22 +195,24 @@ and did not fire (Decisions applied, above).
 | Zaedyus | zaedyus | p. 160 | 9 |
 | Priodontes | priodontes | p. 161 | 12 |
 | Cabassous | cabassous | p. 162 | 7 |
+| Tolypeutes | tolypeutes | p. 163 | 12 |
 | Dasypus | dasypus | p. 164 | 17 |
 | Chlamyphorus | chlamyphorus | p. 166 | 5 |
-| **Total** | **12 genera** |  | **123** |
+| **Total** | **13 genera** |  | **135** |
 
 ## Files
 
-- `Nowak_1999_Xenarthra.csv` — the item table (123 rows).
-- `Nowak_1999_Xenarthra_snapshot.csv` — the merged snapshot
-  (66 sections).
+- `Nowak_1999_Xenarthra.csv` — the item table (135 rows).
+- `Nowak_1999_Xenarthra_snapshot.csv` — the merged snapshot in its
+  step-48 redacted-twin form (73 sections); the unredacted original
+  is lodged with the revision set under `_sources_bound/`.
 - `Nowak_1999_Xenarthra.R` — the order reader (regenerates the
   item table from the per-genus builds; in-memory checks 1–3).
 - `Nowak_1999_Xenarthra_snapshot.R` — the order snapshot script.
-- `reference_tables/Nowak_1999_Xenarthra_definitions.csv` — 132
-  merged definitions rows (all 12 genera).
+- `reference_tables/Nowak_1999_Xenarthra_definitions.csv` — 143
+  merged definitions rows (all 13 genera).
 - `reference_tables/Nowak_1999_Xenarthra_species_key_proposed.csv`
-  — the merged species key (56 rows).
+  — the merged species key (59 rows).
 - Public TSV: `__Public/comparative-data/10.56021%2F9780801857898_Xenarthra.tsv`
   — a tab-delimited rendering of the identical table (parsed tables
   verified identical).

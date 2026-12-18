@@ -3,7 +3,7 @@
 # Snapshot for item Nowak_1999_Xenarthra: the XENARTHRA
 # order text of Nowak, R. M. (1999) Walker's Mammals of the World, 6th
 # edition, Johns Hopkins University Press (vol. 1, printed pp. 149-166),
-# assembled from the 12 per-genus frozen snapshots, each genus's sections
+# assembled from the 13 per-genus frozen snapshots, each genus's sections
 # kept intact under its own locators.
 # ASSEMBLY (per-order filing, FILING_PLAN.md SS2 steps 3-4): this item is
 # assembled from the verified per-genus builds, which stay on disk as the
@@ -22,15 +22,18 @@
 # resembles Euphractus externally...").
 #
 # Assembly normalisations (values, qualifiers and citations untouched):
-# all 12 builds stand in the standard 11-column layout, so no by-name
+# all 13 builds stand in the standard 11-column layout, so no by-name
 # projection fires. DECIDED standardisation (FILING_PLAN.md SS6.3):
-# GroupSize -> SocialGroupSize during concatenation -- no row in this
-# order carries the GroupSize form (nor does any row carry
-# SocialGroupSize), so nothing is remapped; the per-genus audit builds
-# keep their as-built form in any case. No tally adjustment arises in
-# this order: the 12 builds reconcile exactly with the Dec 12, 2026
-# tally (123 rows).
-# All 12 builds carry the standard (section, locator,
+# GroupSize -> SocialGroupSize during concatenation -- as filed, no
+# row in this order carried the GroupSize form and nothing was
+# remapped; the REVISION of 2026-12-17 folds in Tolypeutes (built
+# 2026-12-17), whose build carries one GroupSize row (T. matacus,
+# up to 12 individuals), remapped here, so SocialGroupSize stands
+# at 1 row; the per-genus audit builds keep their as-built form in
+# any case. No tally adjustment arises in this order: the 12
+# original builds reconcile exactly with the Dec 12, 2026 tally
+# (123 rows), and the Tolypeutes build adds 12 rows (135 rows).
+# All 13 builds carry the standard (section, locator,
 # section_text) snapshot layout.
 
 .args <- commandArgs(trailingOnly = FALSE)
@@ -39,8 +42,8 @@ item_dir <- if (length(.file) == 1L) dirname(normalizePath(.file)) else getwd()
 build_root <- normalizePath(file.path(item_dir, "..", "..", ".."))
 genus_dir <- function(folder) file.path(build_root, folder, "root", "Nowak__1999", "Xenarthra")
 
-genera  <- c("Choloepus", "Bradypus", "Myrmecophaga", "Tamandua", "Cyclopes", "Chaetophractus", "Euphractus", "Zaedyus", "Priodontes", "Cabassous", "Dasypus", "Chlamyphorus")
-folders <- c("choloepus", "bradypus", "myrmecophaga", "tamandua", "cyclopes", "chaetophractus", "euphractus", "zaedyus", "priodontes", "cabassous", "dasypus", "chlamyphorus")
+genera  <- c("Choloepus", "Bradypus", "Myrmecophaga", "Tamandua", "Cyclopes", "Chaetophractus", "Euphractus", "Zaedyus", "Priodontes", "Cabassous", "Tolypeutes", "Dasypus", "Chlamyphorus")
+folders <- c("choloepus", "bradypus", "myrmecophaga", "tamandua", "cyclopes", "chaetophractus", "euphractus", "zaedyus", "priodontes", "cabassous", "tolypeutes", "dasypus", "chlamyphorus")
 
 # Repo writing convention: LF endings, character fields quoted, numeric
 # fields and NA unquoted, UTF-8 BOM.
