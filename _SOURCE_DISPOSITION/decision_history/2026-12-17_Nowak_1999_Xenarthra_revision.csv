@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,
+added,2026-12-17
+form,paragraph
+blank_line_before,yes
+date,2026-12-17
+label,Nowak 1999 Xenarthra revision
+text,"The order item `Nowak__1999_Xenarthra` (originally registered 2026-12-14 and filed on 2026-12-16 with 123 rows from 12 genera) was revised to fold in the order's one remaining genus build, Tolypeutes (among the 244 genera found by the programme-wide gap audit of 2026-12-17 to have banked transcriptions but no build), built on 2026-12-17 from its banked page-image transcription (pp. 163–165; 12 rows: 9 at genus scope, 3 at species scope under *Tolypeutes matacus*). The item was re-assembled by scripted concatenation in printed order, Tolypeutes inserted between Cabassous and Dasypus at its printed place (p. 163): 135 rows, 13 genera; snapshot 73 sections (9,548 tokens, token-identical to the per-genus snapshots, the filed 66 sections standing unchanged inside it in order); species key 59 rows; definitions 143 de-duplicated rows from all 13 exemplar-format genera. The decided GroupSize to SocialGroupSize standardisation (§6.3), which fired zero times in the original filing, fires once in the revision: the Tolypeutes build's GroupSize row (*T. matacus*, up to 12 individuals in a cold-season nest aggregation) is remapped at assembly, so SocialGroupSize stands at 1 row; the build keeps its as-built form. The snapshot's step-48 redacted twin was regenerated for the revised snapshot, so the item's row in `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` CHANGES (n_cells_redacted 66 → 73; new byte counts and hashes for both the private original and the public twin; the revised unredacted original is lodged in Evo-Trait-Data-sources at the same path, superseding the original lodging). Counts reconcile with tally-reconciliation-2026-12-12.csv as extended by the Tolypeutes build (13 genera, 135 rows); the tally itself is extended, not corrected. Judgement calls in the new build are recorded in its README (headline: no GestationLen row — the printed 120-day figure is a cohabitation-to-birth interval, not a gestation; the captive-longevity row is a post-arrival zoo tenure at genus scope, one-sided NA/17)."
