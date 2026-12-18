@@ -1,17 +1,24 @@
-# Nowak__1999_Rodentia
+# Nowak__1999_Rodentia (REVISED 2026-12-17)
 
 Order item for **Rodentia** in Nowak, R. M. (1999) *Walker's Mammals of
 the World*, 6th edition, Johns Hopkins University Press (source DOI
 10.56021/9780801857898). Assembled 2026-12-14 from the 385 verified
 per-genus builds of the Evo Trait extraction programme, in the printed
-order of the accounts (pp. 1245–1712, volume 2). Filed as the order's
-single Evo Trait table under the consolidation decision of 2026-12-12
-(one item per order), as amended 2026-12-14 (AddON-only filing). All
-rows are `data_role` **secondary**, pending human RA.
+order of the accounts (pp. 1245–1712, volume 2), and REVISED
+2026-12-17 to fold in the order's 82 remaining genus builds (the
+Dec 17, 2026 gap-audit wave: 611 rows, including the nil returns
+Megaoryzomys and Tyrrhenicola), each standing at its printed place.
+The revised item covers 467 genera. Filed as the order's single Evo
+Trait table under the consolidation decision of 2026-12-12 (one item
+per order), as amended 2026-12-14. The revision is staged locally
+only; no PR has been opened for it. Registration is by record file
+under the owner's step 52 brief (the generated registry workbooks
+are read-only views); see REVISION_NOTES.md in the staging folder.
+All rows are `data_role` **secondary**, pending human RA.
 
-**Contents:** 3,410 statement rows over 385 genera; a merged snapshot
-of 2,334 account sections in printed order; a merged species key
-(2,721 rows); merged variable definitions (3,906 rows; see the
+**Contents:** 4,021 statement rows over 467 genera; a merged snapshot
+of 2,803 account sections in printed order; a merged species key
+(3,132 rows); merged variable definitions (4,808 rows; see the
 definitions note below).
 
 ## Reconciliation against the tally
@@ -28,8 +35,26 @@ tally's 51 at 959 plus Hystrix's 23). Hystrix is a rodent, is named in
 the plan (§0/§3) as one of Rodentia's four live per-genus items, and
 is assembled here; the tally governs.
 
-Thirteen genera are nil returns (full account transcribed, no target
-figure stated): Juscelinomys, Dendroprionomys, Rhagamys, Spelaeomys, Coryphomys, Canariomys, Heteropsomys, Brotomys, Boromys, Hexolobodon, Rhizoplagiodontia, Isolobodon, Elasmodontomys. They contribute their snapshot
+**Revision (2026-12-17).** The gap audit of Dec 17, 2026 found 82
+Rodentia genera with banked page-image transcriptions that had never
+been built; the builds were made the same day (611 rows; per-genus
+record in each build's README and in the programme ledger) and are
+folded in here by scripted insertion into the filed item at each
+genus's printed place (the placement evidence, including every
+same-page tie resolution, is summarised in REVISION_NOTES.md). The
+revision is a pure insertion: removing the 611 new rows (and the 469
+new snapshot sections, 411 new species-key rows and 902 new
+definitions rows) from the revised files reproduces the filed files
+row-for-row, in order, verified programmatically for the item CSV,
+snapshot, species key, definitions and TSV. The tally is extended,
+not corrected: 467 genera, 4,021 rows. All 82 new builds stand in the
+standard layouts; the filed assembly's two projections are applied
+to their rows (the species key gains the leading genus column; each
+definitions `Code` is prefixed `Genus::`). No new genus supersedes
+a live per-genus item — none of the 82 was ever registered singly.
+
+Fifteen genera are nil returns (full account transcribed, no target
+figure stated): Megaoryzomys, Juscelinomys, Tyrrhenicola, Dendroprionomys, Rhagamys, Spelaeomys, Coryphomys, Canariomys, Heteropsomys, Brotomys, Boromys, Hexolobodon, Rhizoplagiodontia, Isolobodon, Elasmodontomys. They contribute their snapshot
 sections and nil-return statements and no item rows.
 
 ## Printed order and the first-page ties
@@ -59,7 +84,7 @@ reproducible: order-items/rodentia/work/resolve_order.py.
 ## Population form
 
 Every row carries the standardised qualifier prefix (`population
-form:` / `captivity:`) — 3,410 of 3,410, asserted at assembly. One
+form:` / `captivity:`) — 4,021 of 4,021, asserted at assembly. One
 build predated the labelling: **Hystrix** (23 rows) was retrofitted
 before assembly under POPULATION_FORM_SPEC.md §9.1, through its own
 reader, with the keyed table held at `hystrix/
@@ -82,13 +107,21 @@ Hystrix build's README ("Population form").
 
 ## Colony-count standardisation (§6.3)
 
-Three rows carried on `GroupSize` were rewritten to the standard
+Seven rows carried on `GroupSize` were rewritten to the standard
 `SocialGroupSize` form in the assembled item only (the builds keep
 the as-built form): Glaucomys — *Glaucomys volans*, "2–25", p. 1298;
 Lagidium — *Lagidium peruanum*, "4–75", p. 1661; Dolichotis —
-*Dolichotis patagonum*, "about 70", p. 1670. A further 44 rows
+*Dolichotis patagonum*, "about 70", p. 1670; and in the 2026-12-17
+revision Salpingotulus — *Salpingotulus michaelis*, "as many as six
+adults", p. 1335; Peromyscus — *Peromyscus maniculatus*, "as
+many as 13 individuals", p. 1362; Rhabdomys — *Rhabdomys pumilio*,
+"12–30 individuals", p. 1596; Idiurus — *Idiurus zenkeri*, "fewer
+than 12 to more than 100", p. 1619. A further 46 rows
 already stand on SocialGroupSize forms in their builds and are
-carried unchanged (47 SocialGroupSize rows in the item in total).
+carried unchanged (44 from the filed genera and, in the revision,
+Millardia — *Millardia meltada*, "2–6 individuals" — and Uranomys —
+*Uranomys ruddi*, "two adults"), 53 SocialGroupSize rows in the item
+in total.
 
 ## Variant builds projected at assembly
 
@@ -142,33 +175,32 @@ its own row, never merged, and the qualifiers distinguish them.
 
 ## Files
 
-- `Nowak_1999_Rodentia.csv` — the item table (3,410 rows).
+- `Nowak_1999_Rodentia.csv` — the item table (4,021 rows).
 - `Nowak_1999_Rodentia.R` — reader: reassembles the table from the
   per-genus builds (paths relative to the build tree), runs the
   count, population-form and cross-genus duplicate checks, and
   verifies the regeneration against the filed table.
 - `Nowak_1999_Rodentia_snapshot.csv` — the merged snapshot
-  (2,334 sections).
+  (2,803 sections).
 - `Nowak_1999_Rodentia_snapshot.R` — snapshot script: rebuilds the
   merged snapshot from the builds and verifies it section-for-section
   and token-for-token per genus.
 - `reference_tables/Nowak_1999_Rodentia_species_key_proposed.csv` — merged
-  species key (2,721 rows, genus column added).
+  species key (3,132 rows, genus column added).
 - `reference_tables/Nowak_1999_Rodentia_definitions.csv` —
-  merged variable definitions (3,906 rows; see the definitions note).
+  merged variable definitions (4,808 rows; see the definitions note).
 - Public TSV: `__Public/comparative-data/10.56021%2F9780801857898_Rodentia.tsv`
   (tab-delimited rendering of the item table, BOM, unquoted fields —
   the builds' own convention).
 
 ## Superseded per-genus items
 
-This item supersedes the four live per-genus Rodentia items, whose
-registrations stand in `__ReadMeAddON.xlsx` where the owner moved
-them on 2026-12-14: Hypogeomys (row 54), Hystrix (row 55) and
-Pogonomys (row 76), all built from the correct edition; and Xenuromys
-(row 89), built from a different edition's text. Their files and
-public TSVs remain in place; the disposition register carries the
-SUPERSEDED entries.
+This item supersedes the four live per-genus Rodentia items
+(Nowak__1999_Hypogeomys, Nowak__1999_Hystrix and Nowak__1999_Pogonomys,
+all built from the correct edition; and Nowak__1999_Xenuromys, built
+from a different edition's text). Their files and public TSVs remain
+in place; the disposition register carries the SUPERSEDED entries.
+The 2026-12-17 revision supersedes no further per-genus item.
 
 ## Provenance by genus
 
@@ -240,9 +272,12 @@ SUPERSEDED entries.
 | Microdipodops | `microdipodops/root/Nowak__1999/Rodentia/Nowak_1999_Microdipodops.csv` | 9 | 1324 |
 | Dipodomys | `dipodomys/root/Nowak__1999/Rodentia/Nowak_1999_Dipodomys.csv` | 37 | 1325 |
 | Sicista | `sicista/root/Nowak__1999/Rodentia/Nowak_1999_Sicista.csv` | 8 | 1329 |
+| Zapus | `zapus/root/Nowak__1999/Rodentia/Nowak_1999_Zapus.csv` | 23 | 1331 |
 | Eozapus | `eozapus/root/Nowak__1999/Rodentia/Nowak_1999_Eozapus.csv` | 2 | 1332 |
 | Napaeozapus | `napaeozapus/root/Nowak__1999/Rodentia/Nowak_1999_Napaeozapus.csv` | 15 | 1333 |
 | Cardiocranius | `cardiocranius/root/Nowak__1999/Rodentia/Nowak_1999_Cardiocranius.csv` | 3 | 1333 |
+| Salpingotus | `salpingotus/root/Nowak__1999/Rodentia/Nowak_1999_Salpingotus.csv` | 4 | 1334 |
+| Salpingotulus | `salpingotulus/root/Nowak__1999/Rodentia/Nowak_1999_Salpingotulus.csv` | 5 | 1335 |
 | Paradipus | `paradipus/root/Nowak__1999/Rodentia/Nowak_1999_Paradipus.csv` | 2 | 1335 |
 | Euchoreutes | `euchoreutes/root/Nowak__1999/Rodentia/Nowak_1999_Euchoreutes.csv` | 3 | 1336 |
 | Dipus | `dipus/root/Nowak__1999/Rodentia/Nowak_1999_Dipus.csv` | 13 | 1337 |
@@ -252,13 +287,17 @@ SUPERSEDED entries.
 | Allactaga | `allactaga/root/Nowak__1999/Rodentia/Nowak_1999_Allactaga.csv` | 19 | 1341 |
 | Allactodipus | `allactodipus/root/Nowak__1999/Rodentia/Nowak_1999_Allactodipus.csv` | 4 | 1342 |
 | Alactagulus | `alactagulus/root/Nowak__1999/Rodentia/Nowak_1999_Alactagulus.csv` | 6 | 1343 |
+| Pygeretmus | `pygeretmus/root/Nowak__1999/Rodentia/Nowak_1999_Pygeretmus.csv` | 5 | 1343 |
 | Nyctomys | `nyctomys/root/Nowak__1999/Rodentia/Nowak_1999_Nyctomys.csv` | 9 | 1346 |
 | Otonyctomys | `otonyctomys/root/Nowak__1999/Rodentia/Nowak_1999_Otonyctomys.csv` | 5 | 1347 |
+| Tylomys | `tylomys/root/Nowak__1999/Rodentia/Nowak_1999_Tylomys.csv` | 8 | 1348 |
 | Ototylomys | `ototylomys/root/Nowak__1999/Rodentia/Nowak_1999_Ototylomys.csv` | 11 | 1348 |
 | Nelsonia | `nelsonia/root/Nowak__1999/Rodentia/Nowak_1999_Nelsonia.csv` | 2 | 1350 |
 | Neotoma | `neotoma/root/Nowak__1999/Rodentia/Nowak_1999_Neotoma.csv` | 24 | 1350 |
 | Hodomys | `hodomys/root/Nowak__1999/Rodentia/Nowak_1999_Hodomys.csv` | 3 | 1353 |
+| Xenomys | `xenomys/root/Nowak__1999/Rodentia/Nowak_1999_Xenomys.csv` | 2 | 1353 |
 | Ochrotomys | `ochrotomys/root/Nowak__1999/Rodentia/Nowak_1999_Ochrotomys.csv` | 17 | 1354 |
+| Scotinomys | `scotinomys/root/Nowak__1999/Rodentia/Nowak_1999_Scotinomys.csv` | 17 | 1355 |
 | Baiomys | `baiomys/root/Nowak__1999/Rodentia/Nowak_1999_Baiomys.csv` | 16 | 1355 |
 | Megadontomys | `megadontomys/root/Nowak__1999/Rodentia/Nowak_1999_Megadontomys.csv` | 3 | 1356 |
 | Isthmomys | `isthmomys/root/Nowak__1999/Rodentia/Nowak_1999_Isthmomys.csv` | 2 | 1357 |
@@ -267,6 +306,7 @@ SUPERSEDED entries.
 | Neotomodon | `neotomodon/root/Nowak__1999/Rodentia/Nowak_1999_Neotomodon.csv` | 10 | 1358 |
 | Podomys | `podomys/root/Nowak__1999/Rodentia/Nowak_1999_Podomys.csv` | 9 | 1359 |
 | Habromys | `habromys/root/Nowak__1999/Rodentia/Nowak_1999_Habromys.csv` | 2 | 1360 |
+| Peromyscus | `peromyscus/root/Nowak__1999/Rodentia/Nowak_1999_Peromyscus.csv` | 40 | 1360 |
 | Reithrodontomys | `reithrodontomys/root/Nowak__1999/Rodentia/Nowak_1999_Reithrodontomys.csv` | 20 | 1364 |
 | Oryzomys | `oryzomys/root/Nowak__1999/Rodentia/Nowak_1999_Oryzomys.csv` | 21 | 1366 |
 | Oligoryzomys | `oligoryzomys/root/Nowak__1999/Rodentia/Nowak_1999_Oligoryzomys.csv` | 6 | 1368 |
@@ -278,22 +318,40 @@ SUPERSEDED entries.
 | Megalomys | `megalomys/root/Nowak__1999/Rodentia/Nowak_1999_Megalomys.csv` | 2 | 1371 |
 | Neacomys | `neacomys/root/Nowak__1999/Rodentia/Nowak_1999_Neacomys.csv` | 2 | 1372 |
 | Scolomys | `scolomys/root/Nowak__1999/Rodentia/Nowak_1999_Scolomys.csv` | 7 | 1373 |
+| Nectomys | `nectomys/root/Nowak__1999/Rodentia/Nowak_1999_Nectomys.csv` | 7 | 1374 |
 | Amphinectomys | `amphinectomys/root/Nowak__1999/Rodentia/Nowak_1999_Amphinectomys.csv` | 3 | 1375 |
+| Pseudoryzomys | `pseudoryzomys/root/Nowak__1999/Rodentia/Nowak_1999_Pseudoryzomys.csv` | 3 | 1375 |
+| Zygodontomys | `zygodontomys/root/Nowak__1999/Rodentia/Nowak_1999_Zygodontomys.csv` | 12 | 1376 |
 | Lundomys | `lundomys/root/Nowak__1999/Rodentia/Nowak_1999_Lundomys.csv` | 4 | 1376 |
 | Holochilus | `holochilus/root/Nowak__1999/Rodentia/Nowak_1999_Holochilus.csv` | 13 | 1377 |
 | Chilomys | `chilomys/root/Nowak__1999/Rodentia/Nowak_1999_Chilomys.csv` | 2 | 1378 |
+| Rhagomys | `rhagomys/root/Nowak__1999/Rodentia/Nowak_1999_Rhagomys.csv` | 3 | 1379 |
+| Microakodontomys | `microakodontomys/root/Nowak__1999/Rodentia/Nowak_1999_Microakodontomys.csv` | 2 | 1379 |
 | Abrawayaomys | `abrawayaomys/root/Nowak__1999/Rodentia/Nowak_1999_Abrawayaomys.csv` | 6 | 1380 |
+| Rhipidomys | `rhipidomys/root/Nowak__1999/Rodentia/Nowak_1999_Rhipidomys.csv` | 5 | 1380 |
+| Thomasomys | `thomasomys/root/Nowak__1999/Rodentia/Nowak_1999_Thomasomys.csv` | 7 | 1382 |
 | Delomys | `delomys/root/Nowak__1999/Rodentia/Nowak_1999_Delomys.csv` | 6 | 1383 |
+| Wilfredomys | `wilfredomys/root/Nowak__1999/Rodentia/Nowak_1999_Wilfredomys.csv` | 3 | 1384 |
 | Aepeomys | `aepeomys/root/Nowak__1999/Rodentia/Nowak_1999_Aepeomys.csv` | 6 | 1384 |
+| Megaoryzomys | `megaoryzomys/root/Nowak__1999/Rodentia/Nowak_1999_Megaoryzomys.csv` | 0 | 1384 |
+| Phaenomys | `phaenomys/root/Nowak__1999/Rodentia/Nowak_1999_Phaenomys.csv` | 3 | 1384 |
+| Wiedomys | `wiedomys/root/Nowak__1999/Rodentia/Nowak_1999_Wiedomys.csv` | 4 | 1385 |
 | Akodon | `akodon/root/Nowak__1999/Rodentia/Akodon__Meyen_1833/reader/Nowak1999_Akodon.csv` | 14 | 1386 |
+| Microxus | `microxus/root/Nowak__1999/Rodentia/Nowak_1999_Microxus.csv` | 6 | 1387 |
 | Bolomys | `bolomys/root/Nowak__1999/Rodentia/Nowak_1999_Bolomys.csv` | 9 | 1388 |
+| Thalpomys | `thalpomys/root/Nowak__1999/Rodentia/Nowak_1999_Thalpomys.csv` | 4 | 1390 |
 | Abrothrix | `abrothrix/root/Nowak__1999/Rodentia/Nowak_1999_Abrothrix.csv` | 7 | 1390 |
 | Chroeomys | `chroeomys/root/Nowak__1999/Rodentia/Nowak_1999_Chroeomys.csv` | 7 | 1391 |
+| Podoxymys | `podoxymys/root/Nowak__1999/Rodentia/Nowak_1999_Podoxymys.csv` | 2 | 1391 |
 | Lenoxus | `lenoxus/root/Nowak__1999/Rodentia/Nowak_1999_Lenoxus.csv` | 2 | 1392 |
+| Oxymycterus | `oxymycterus/root/Nowak__1999/Rodentia/Nowak_1999_Oxymycterus.csv` | 11 | 1393 |
 | Juscelinomys | `juscelinomys/root/Nowak__1999/Rodentia/Nowak_1999_Juscelinomys.csv` | 0 | 1392 |
 | Blarinomys | `blarinomys/root/Nowak__1999/Rodentia/Nowak_1999_Blarinomys.csv` | 2 | 1394 |
+| Notiomys | `notiomys/root/Nowak__1999/Rodentia/Nowak_1999_Notiomys.csv` | 3 | 1395 |
+| Pearsonomys | `pearsonomys/root/Nowak__1999/Rodentia/Nowak_1999_Pearsonomys.csv` | 3 | 1395 |
 | Geoxus | `geoxus/root/Nowak__1999/Rodentia/Nowak_1999_Geoxus.csv` | 6 | 1396 |
 | Chelemys | `chelemys/root/Nowak__1999/Rodentia/Nowak_1999_Chelemys.csv` | 4 | 1397 |
+| Scapteromys | `scapteromys/root/Nowak__1999/Rodentia/Nowak_1999_Scapteromys.csv` | 5 | 1398 |
 | Kunsia | `kunsia/root/Nowak__1999/Rodentia/Nowak_1999_Kunsia.csv` | 2 | 1398 |
 | Bibimys | `bibimys/root/Nowak__1999/Rodentia/Nowak_1999_Bibimys.csv` | 3 | 1399 |
 | Punomys | `punomys/root/Nowak__1999/Rodentia/Nowak_1999_Punomys.csv` | 4 | 1400 |
@@ -326,6 +384,7 @@ SUPERSEDED entries.
 | Allocricetulus | `allocricetulus/root/Nowak__1999/Rodentia/Nowak_1999_Allocricetulus.csv` | 2 | 1421 |
 | Cricetulus | `cricetulus/root/Nowak__1999/Rodentia/Nowak_1999_Cricetulus.csv` | 8 | 1421 |
 | Tscherskia | `tscherskia/root/Nowak__1999/Rodentia/Nowak_1999_Tscherskia.csv` | 2 | 1422 |
+| Cansumys | `cansumys/root/Nowak__1999/Rodentia/Nowak_1999_Cansumys.csv` | 2 | 1423 |
 | Mesocricetus | `mesocricetus/root/Nowak__1999/Rodentia/Nowak_1999_Mesocricetus.csv` | 21 | 1423 |
 | Mystromys | `mystromys/root/Nowak__1999/Rodentia/Nowak_1999_Mystromys.csv` | 9 | 1425 |
 | Spalax | `spalax/root/Nowak__1999/Rodentia/Nowak_1999_Spalax.csv` | 7 | 1426 |
@@ -362,14 +421,22 @@ SUPERSEDED entries.
 | Psammomys | `psammomys/root/Nowak__1999/Rodentia/Nowak_1999_Psammomys.csv` | 11 | 1458 |
 | Rhombomys | `rhombomys/root/Nowak__1999/Rodentia/Nowak_1999_Rhombomys.csv` | 12 | 1458 |
 | Clethrionomys | `clethrionomys/root/Nowak__1999/Rodentia/Nowak_1999_Clethrionomys.csv` | 22 | 1459 |
+| Phaulomys | `phaulomys/root/Nowak__1999/Rodentia/Nowak_1999_Phaulomys.csv` | 11 | 1461 |
 | Eothenomys | `eothenomys/root/Nowak__1999/Rodentia/Nowak_1999_Eothenomys.csv` | 5 | 1462 |
 | Alticola | `alticola/root/Nowak__1999/Rodentia/Nowak_1999_Alticola.csv` | 11 | 1462 |
 | Hyperacrius | `hyperacrius/root/Nowak__1999/Rodentia/Nowak_1999_Hyperacrius.csv` | 7 | 1463 |
+| Dinaromys | `dinaromys/root/Nowak__1999/Rodentia/Nowak_1999_Dinaromys.csv` | 6 | 1464 |
 | Arborimus | `arborimus/root/Nowak__1999/Rodentia/Nowak_1999_Arborimus.csv` | 12 | 1465 |
 | Phenacomys | `phenacomys/root/Nowak__1999/Rodentia/Nowak_1999_Phenacomys.csv` | 13 | 1466 |
 | Arvicola | `arvicola/root/Nowak__1999/Rodentia/Nowak_1999_Arvicola.csv` | 16 | 1467 |
+| Volemys | `volemys/root/Nowak__1999/Rodentia/Nowak_1999_Volemys.csv` | 2 | 1468 |
+| Proedromys | `proedromys/root/Nowak__1999/Rodentia/Nowak_1999_Proedromys.csv` | 3 | 1468 |
+| Lasiopodomys | `lasiopodomys/root/Nowak__1999/Rodentia/Nowak_1999_Lasiopodomys.csv` | 5 | 1468 |
+| Chionomys | `chionomys/root/Nowak__1999/Rodentia/Nowak_1999_Chionomys.csv` | 10 | 1469 |
 | Blanfordimys | `blanfordimys/root/Nowak__1999/Rodentia/Nowak_1999_Blanfordimys.csv` | 4 | 1469 |
 | Microtus | `microtus/root/Nowak__1999/Rodentia/Nowak_1999_Microtus.csv` | 55 | 1470 |
+| Tyrrhenicola | `tyrrhenicola/root/Nowak__1999/Rodentia/Nowak_1999_Tyrrhenicola.csv` | 0 | 1474 |
+| Lemmiscus | `lemmiscus/root/Nowak__1999/Rodentia/Nowak_1999_Lemmiscus.csv` | 14 | 1475 |
 | Lagurus | `lagurus/root/Nowak__1999/Rodentia/Nowak_1999_Lagurus.csv` | 9 | 1475 |
 | Eolagurus | `eolagurus/root/Nowak__1999/Rodentia/Nowak_1999_Eolagurus.csv` | 5 | 1476 |
 | Neofiber | `neofiber/root/Nowak__1999/Rodentia/Nowak_1999_Neofiber.csv` | 14 | 1477 |
@@ -380,6 +447,7 @@ SUPERSEDED entries.
 | Synaptomys | `synaptomys/root/Nowak__1999/Rodentia/Nowak_1999_Synaptomys.csv` | 17 | 1483 |
 | Prometheomys | `prometheomys/root/Nowak__1999/Rodentia/Nowak_1999_Prometheomys.csv` | 8 | 1484 |
 | Ellobius | `ellobius/root/Nowak__1999/Rodentia/Nowak_1999_Ellobius.csv` | 7 | 1485 |
+| Dendromus | `dendromus/root/Nowak__1999/Rodentia/Nowak_1999_Dendromus.csv` | 9 | 1485 |
 | Megadendromus | `megadendromus/root/Nowak__1999/Rodentia/Nowak_1999_Megadendromus.csv` | 6 | 1488 |
 | Malacothrix | `malacothrix/root/Nowak__1999/Rodentia/Nowak_1999_Malacothrix.csv` | 9 | 1488 |
 | Dendroprionomys | `dendroprionomys/root/Nowak__1999/Rodentia/Nowak_1999_Dendroprionomys.csv` | 0 | 1488 |
@@ -460,17 +528,60 @@ SUPERSEDED entries.
 | Zyzomys | `zyzomys/root/Nowak__1999/Rodentia/Nowak_1999_Zyzomys.csv` | 20 | 1556 |
 | Pseudomys | `pseudomys/root/Nowak__1999/Rodentia/Nowak_1999_Pseudomys.csv` | 30 | 1558 |
 | Mastacomys | `mastacomys/root/Nowak__1999/Rodentia/Nowak_1999_Mastacomys.csv` | 8 | 1561 |
+| Leggadina | `leggadina/root/Nowak__1999/Rodentia/Nowak_1999_Leggadina.csv` | 7 | 1562 |
 | Notomys | `notomys/root/Nowak__1999/Rodentia/Nowak_1999_Notomys.csv` | 21 | 1563 |
+| Golunda | `golunda/root/Nowak__1999/Rodentia/Nowak_1999_Golunda.csv` | 5 | 1564 |
+| Hadromys | `hadromys/root/Nowak__1999/Rodentia/Nowak_1999_Hadromys.csv` | 4 | 1565 |
 | Bandicota | `bandicota/root/Nowak__1999/Rodentia/Nowak_1999_Bandicota.csv` | 19 | 1566 |
+| Nesokia | `nesokia/root/Nowak__1999/Rodentia/Nowak_1999_Nesokia.csv` | 7 | 1567 |
+| Erythronesokia | `erythronesokia/root/Nowak__1999/Rodentia/Nowak_1999_Erythronesokia.csv` | 3 | 1568 |
+| Millardia | `millardia/root/Nowak__1999/Rodentia/Nowak_1999_Millardia.csv` | 19 | 1568 |
+| Cremnomys | `cremnomys/root/Nowak__1999/Rodentia/Nowak_1999_Cremnomys.csv` | 9 | 1569 |
+| Srilankamys | `srilankamys/root/Nowak__1999/Rodentia/Nowak_1999_Srilankamys.csv` | 3 | 1570 |
+| Dacnomys | `dacnomys/root/Nowak__1999/Rodentia/Nowak_1999_Dacnomys.csv` | 3 | 1570 |
+| Diomys | `diomys/root/Nowak__1999/Rodentia/Nowak_1999_Diomys.csv` | 4 | 1570 |
 | Chiromyscus | `chiromyscus/root/Nowak__1999/Rodentia/Nowak_1999_Chiromyscus.csv` | 3 | 1571 |
+| Niviventer | `niviventer/root/Nowak__1999/Rodentia/Nowak_1999_Niviventer.csv` | 8 | 1571 |
+| Maxomys | `maxomys/root/Nowak__1999/Rodentia/Nowak_1999_Maxomys.csv` | 13 | 1573 |
+| Leopoldamys | `leopoldamys/root/Nowak__1999/Rodentia/Nowak_1999_Leopoldamys.csv` | 7 | 1574 |
 | Berylmys | `berylmys/root/Nowak__1999/Rodentia/Nowak_1999_Berylmys.csv` | 9 | 1575 |
+| Mastomys | `mastomys/root/Nowak__1999/Rodentia/Nowak_1999_Mastomys.csv` | 16 | 1576 |
+| Myomys | `myomys/root/Nowak__1999/Rodentia/Nowak_1999_Myomys.csv` | 10 | 1577 |
+| Praomys | `praomys/root/Nowak__1999/Rodentia/Nowak_1999_Praomys.csv` | 16 | 1578 |
+| Hylomyscus | `hylomyscus/root/Nowak__1999/Rodentia/Nowak_1999_Hylomyscus.csv` | 12 | 1579 |
+| Heimyscus | `heimyscus/root/Nowak__1999/Rodentia/Nowak_1999_Heimyscus.csv` | 5 | 1579 |
+| Malacomys | `malacomys/root/Nowak__1999/Rodentia/Nowak_1999_Malacomys.csv` | 7 | 1580 |
+| Thallomys | `thallomys/root/Nowak__1999/Rodentia/Nowak_1999_Thallomys.csv` | 11 | 1581 |
+| Thamnomys | `thamnomys/root/Nowak__1999/Rodentia/Nowak_1999_Thamnomys.csv` | 5 | 1582 |
+| Grammomys | `grammomys/root/Nowak__1999/Rodentia/Nowak_1999_Grammomys.csv` | 13 | 1583 |
+| Stenocephalemys | `stenocephalemys/root/Nowak__1999/Rodentia/Nowak_1999_Stenocephalemys.csv` | 4 | 1584 |
+| Oenomys | `oenomys/root/Nowak__1999/Rodentia/Nowak_1999_Oenomys.csv` | 9 | 1585 |
+| Lamottemys | `lamottemys/root/Nowak__1999/Rodentia/Nowak_1999_Lamottemys.csv` | 2 | 1586 |
+| Lophuromys | `lophuromys/root/Nowak__1999/Rodentia/Nowak_1999_Lophuromys.csv` | 15 | 1586 |
+| Zelotomys | `zelotomys/root/Nowak__1999/Rodentia/Nowak_1999_Zelotomys.csv` | 7 | 1588 |
 | Colomys | `colomys/root/Nowak__1999/Rodentia/Nowak_1999_Colomys.csv` | 4 | 1589 |
+| Nilopegamys | `nilopegamys/root/Nowak__1999/Rodentia/Nowak_1999_Nilopegamys.csv` | 3 | 1589 |
 | Acomys | `acomys/root/Nowak__1999/Rodentia/Nowak_1999_Acomys.csv` | 11 | 1590 |
+| Uranomys | `uranomys/root/Nowak__1999/Rodentia/Nowak_1999_Uranomys.csv` | 7 | 1592 |
+| Malpaisomys | `malpaisomys/root/Nowak__1999/Rodentia/Nowak_1999_Malpaisomys.csv` | 3 | 1593 |
+| Hybomys | `hybomys/root/Nowak__1999/Rodentia/Nowak_1999_Hybomys.csv` | 10 | 1593 |
+| Typomys | `typomys/root/Nowak__1999/Rodentia/Nowak_1999_Typomys.csv` | 4 | 1594 |
+| Dephomys | `dephomys/root/Nowak__1999/Rodentia/Nowak_1999_Dephomys.csv` | 4 | 1595 |
+| Rhabdomys | `rhabdomys/root/Nowak__1999/Rodentia/Nowak_1999_Rhabdomys.csv` | 18 | 1595 |
+| Lemniscomys | `lemniscomys/root/Nowak__1999/Rodentia/Nowak_1999_Lemniscomys.csv` | 14 | 1596 |
+| Pelomys | `pelomys/root/Nowak__1999/Rodentia/Nowak_1999_Pelomys.csv` | 7 | 1597 |
+| Desmomys | `desmomys/root/Nowak__1999/Rodentia/Nowak_1999_Desmomys.csv` | 2 | 1598 |
+| Mylomys | `mylomys/root/Nowak__1999/Rodentia/Nowak_1999_Mylomys.csv` | 4 | 1599 |
+| Stochomys | `stochomys/root/Nowak__1999/Rodentia/Nowak_1999_Stochomys.csv` | 6 | 1599 |
 | Aethomys | `aethomys/root/Nowak__1999/Rodentia/Nowak_1999_Aethomys.csv` | 14 | 1600 |
 | Canariomys | `canariomys/root/Nowak__1999/Rodentia/Nowak_1999_Canariomys.csv` | 0 | 1601 |
+| Dasymys | `dasymys/root/Nowak__1999/Rodentia/Nowak_1999_Dasymys.csv` | 9 | 1602 |
 | Arvicanthis | `arvicanthis/root/Nowak__1999/Rodentia/Nowak_1999_Arvicanthis.csv` | 19 | 1603 |
+| Mus | `mus/root/Nowak__1999/Rodentia/Nowak_1999_Mus.csv` | 31 | 1604 |
+| Muriculus | `muriculus/root/Nowak__1999/Rodentia/Nowak_1999_Muriculus.csv` | 2 | 1608 |
 | Leptomys | `leptomys/root/Nowak__1999/Rodentia/Nowak_1999_Leptomys.csv` | 4 | 1608 |
 | Paraleptomys | `paraleptomys/root/Nowak__1999/Rodentia/Nowak_1999_Paraleptomys.csv` | 3 | 1609 |
+| Xeromys | `xeromys/root/Nowak__1999/Rodentia/Nowak_1999_Xeromys.csv` | 4 | 1609 |
 | Hydromys | `hydromys/root/Nowak__1999/Rodentia/Nowak_1999_Hydromys.csv` | 14 | 1611 |
 | Pseudohydromys | `pseudohydromys/root/Nowak__1999/Rodentia/Nowak_1999_Pseudohydromys.csv` | 4 | 1612 |
 | Microhydromys | `microhydromys/root/Nowak__1999/Rodentia/Nowak_1999_Microhydromys.csv` | 4 | 1613 |
@@ -478,6 +589,8 @@ SUPERSEDED entries.
 | Parahydromys | `parahydromys/root/Nowak__1999/Rodentia/Nowak_1999_Parahydromys.csv` | 5 | 1613 |
 | Crossomys | `crossomys/root/Nowak__1999/Rodentia/Nowak_1999_Crossomys.csv` | 4 | 1614 |
 | Mayeromys | `mayeromys/root/Nowak__1999/Rodentia/Nowak_1999_Mayeromys.csv` | 3 | 1616 |
+| Idiurus | `idiurus/root/Nowak__1999/Rodentia/Nowak_1999_Idiurus.csv` | 6 | 1618 |
+| Zenkerella | `zenkerella/root/Nowak__1999/Rodentia/Nowak_1999_Zenkerella.csv` | 2 | 1619 |
 | Anomalurus | `anomalurus/root/Nowak__1999/Rodentia/Nowak_1999_Anomalurus.csv` | 7 | 1619 |
 | Pedetes | `pedetes/root/Nowak__1999/Rodentia/Nowak_1999_Pedetes.csv` | 15 | 1620 |
 | Pectinator | `pectinator/root/Nowak__1999/Rodentia/Nowak_1999_Pectinator.csv` | 9 | 1622 |
@@ -503,6 +616,7 @@ SUPERSEDED entries.
 | Hystrix | `hystrix/root/Nowak_1999/Rodentia/Nowak_1999_Hystrix.csv` | 23 | 1645 |
 | Petromus | `petromus/root/Nowak__1999/Rodentia/Nowak_1999_Petromus.csv` | 8 | 1649 |
 | Thryonomys | `thryonomys/root/Nowak__1999/Rodentia/Nowak_1999_Thryonomys.csv` | 14 | 1650 |
+| Echinoprocta | `echinoprocta/root/Nowak__1999/Rodentia/Nowak_1999_Echinoprocta.csv` | 2 | 1652 |
 | Coendou | `coendou/root/Nowak__1999/Rodentia/Nowak_1999_Coendou.csv` | 16 | 1652 |
 | Sphiggurus | `sphiggurus/root/Nowak__1999/Rodentia/Nowak_1999_Sphiggurus.csv` | 4 | 1655 |
 | Erethizon | `erethizon/root/Nowak__1999/Rodentia/Nowak_1999_Erethizon.csv` | 18 | 1656 |
