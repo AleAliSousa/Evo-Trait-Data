@@ -1,4 +1,4 @@
-# Nowak_1999_Carnivora — order item (REVISED 2026-12-17)
+# Nowak_1999_Carnivora — order item (REVISED 2026-12-18)
 
 Item: Nowak, R. M. (1999) *Walker's Mammals of the World*, 6th edition,
 Johns Hopkins University Press — CARNIVORA, vol. 1, printed
@@ -6,17 +6,21 @@ pp. 636–836, and vol. 2, printed pp. 844–895 (the order straddles the
 volume break between Acinonyx and Arctocephalus). DOI
 10.56021/9780801857898. All rows data_role = secondary.
 
-**Status: REVISED on Dec 17, 2026. This set supersedes the item as
-filed in PR #12 (90 genera, 2,318 rows) by folding in the order's 19
-remaining genus builds (built 2026-12-17: Callorhinus, Cynogale,
-Lontra, Lutrogale, Parahyaena, Pteronura, Tremarctos, Bassaricyon,
-Meles, Mydaus, Melogale, Mephitis, Conepatus, Diplogale, Salanoia,
-Crossarchus, Liberiictis, Helogale, Dologale). The revised item
-covers 109 genera: 2,514 rows, 803 snapshot sections. The revision
-is staged locally only; no PR has been opened for it. The registry
-row is unchanged (`__ReadMeAddON.xlsx` row 98); its N.B. is updated
-to the revised counts in the staged workbook. Human visual check:
-Pending human RA.**
+**Status: REVISED again on Dec 18, 2026. This set supersedes the
+item as revised on Dec 17, 2026 (109 genera, 2,514 rows) by
+folding in the six genus accounts the completeness audit of
+Dec 17, 2026 found missing from the order's coverage of the book
+(Bdeogale, Rhynchogale, Poiana, Macrogalidia, Lyncodon,
+Nasuella — captured from the archive.org page images on
+Dec 18, 2026 and built the same day; 38 rows). The item now
+covers 115 genera: 2,552 rows, 835 snapshot sections. The
+Dec 17, 2026 revision itself folded in the order's 19 remaining
+banked genus builds over the original filing (90 genera,
+2,318 rows). This revision is staged locally only; no PR has
+been opened for it. Registration is by the item's registry
+record file (step 52); of that record only the N.B. changes, to
+the counts in this README. Human visual check: Pending human
+RA.**
 
 **No live item is superseded by this filing.** The order has no live
 per-genus registry items: the verified live census of Dec 12, 2026
@@ -29,6 +33,11 @@ The 19 genera folded in by the 2026-12-17 revision were likewise
 never registered as per-genus items, so the revision supersedes
 nothing either; it is recorded as a new decision-history entry
 (2026-12-17) referencing the original filing (PR #12).
+The six genera folded in by the 2026-12-18 revision were likewise
+never registered as per-genus items; that revision is recorded
+by a new disposition record and decision-history entry
+(2026-12-18) noting that it supersedes the item's 2026-12-17
+revised state.
 
 **Felis — the flagship item, at its completion build.** Felis enters
 this item at its **v2 completion build** (folder `felis-v2/`, built
@@ -47,15 +56,18 @@ standardisation (§6.3) was applied during concatenation: **11 rows in
 7 genera** carried the `GroupSize` form and were remapped — the 6
 filed rows in 5 pinniped genera (Zalophus 1, Phocarctos 1, Lobodon 1,
 Mirounga 1, Phoca 2) plus 5 rows in the 2026-12-17 builds folded in
-by the revision (Callorhinus 4, Pteronura 1) — bringing
-the item's `SocialGroupSize` rows to 77; no `GroupSize` or
-`GroupSize_max` row remains, and no `SocialGroupSize_max` row stands.
+by that revision (Callorhinus 4, Pteronura 1). The six builds
+folded in by the 2026-12-18 revision carry no `GroupSize` rows,
+so the remap does not fire for them; their five social statements
+stand on `SocialGroupSize` as built, bringing the item's
+`SocialGroupSize` rows to 82; no `GroupSize` or `GroupSize_max`
+row remains, and no `SocialGroupSize_max` row stands.
 The per-genus audit builds keep their as-built forms; the remap is
 logged per genus in the assembly record.
 
 ## Assembly
 
-Scripted concatenation of the 109 genera's current builds (highest
+Scripted concatenation of the 115 genera's current builds (highest
 `-vN` folder per genus; only Felis is versioned in this order, at
 `felis-v2/`) in the book's printed order. The 2026-12-17 revision
 assembles by scripted insertion into the filed item, the 19 new
@@ -66,7 +78,13 @@ Spilogale; Lutrogale, Lontra and Pteronura after Lutra; Diplogale
 after Hemigalus; Cynogale after Chrotogale; Salanoia after
 Mungotictis; Crossarchus, Liberiictis, Helogale and Dologale after
 Mungos; Parahyaena after Proteles; Callorhinus after Acinonyx, at
-the volume break before Arctocephalus — by first printed page from
+the volume break before Arctocephalus. The 2026-12-18 revision
+likewise assembles by scripted insertion into the 2026-12-17
+revised item, the six new genera standing at their printed
+places: Nasuella after Nasua; Lyncodon after Galictis; Poiana
+after Genetta; Macrogalidia after Paguma; Bdeogale after
+Dologale, with Rhynchogale immediately after Bdeogale, before
+Ichneumia — by first printed page from
 the snapshot heading locators, with the five same-page sequences
 resolved from the builds' own layout records: Lycalopex before
 Pseudalopex (p. 648 — the Lycalopex account stands in the right-hand
@@ -84,24 +102,25 @@ alphabetical order is used). The assembler and checks live in
 this README (re-runnable); the per-genus builds remain the audit
 layer.
 
-## Verification (all run Dec 14, 2026, and passing)
+## Verification (filed set run Dec 14, 2026; revisions re-verified at their assemblies, Dec 17 and Dec 18, 2026 — all passing)
 
-- **Row total:** 2,514 built rows = the sum of the 109 genera's
+- **Row total:** 2,552 built rows = the sum of the 115 genera's
   verified counts, matched genus by genus, not just in aggregate
   (reader check 1): the filed 2,318 (the tally-reconciliation sum
   for the order, 2,302, plus the documented Felis v2 adjustment,
-  +16) plus the 19 genus builds of 2026-12-17 (+196). The revision
-  is a pure insertion: removing the 196 new rows from the revised
-  item reproduces the filed item row-for-row, in order (verified
-  programmatically for the item CSV, snapshot, species key,
-  definitions and TSV).
-- **Population-form check:** every one of the 2,514 rows' qualifiers
-  begins with the `population form:` segment — **0 failures in all 109
+  +16) plus the 19 genus builds of 2026-12-17 (+196) plus the six
+  genus builds of 2026-12-18 (+38). Each revision is a pure
+  insertion: removing the 38 newest rows from this item
+  reproduces the 2026-12-17 revised item row-for-row, in order
+  (verified programmatically for the item CSV, snapshot, species
+  key, definitions and TSV).
+- **Population-form check:** every one of the 2,552 rows' qualifiers
+  begins with the `population form:` segment — **0 failures in all 115
   genera**, so no genus in this order needs the §5.2 retrofit.
-  Population form: wild 2,391, domestic 37, feral 23, unspecified 63
+  Population form: wild 2,429, domestic 37, feral 23, unspecified 63
   (the domestic and feral rows stand in Canis — domestic 18, feral
   15 — Felis — domestic 18, feral 8 — and Mustela — domestic 1);
-  captivity: free-ranging 393, captive 217, unspecified 1,904.
+  captivity: free-ranging 403, captive 219, unspecified 1,930.
 - **Duplicate scan:** no (species_as_printed, variable, value_low,
   value_high, unit) tuple is duplicated across genera (reader
   check 3). Four tuples repeat *within* a genus but are distinct
@@ -110,15 +129,15 @@ layer.
   two statements standing without numeric bounds as printed),
   *Genetta* TailLen_mm 390–530 mm, *Mustela vison* LitterSize_mean
   4, and *Panthera onca* EstrusDuration_d 6–17 days.
-- **Snapshot:** 803 sections; the merged snapshot's section texts are
-  token-identical to the concatenation of the 109 frozen per-genus
-  snapshots (162,871 tokens = the filed 147,401 plus the 19 new
-  builds' 15,470, sequence-identical). The revised snapshot's
-  step-48 redacted twin stands in the public position in this set;
-  the unredacted revised snapshot is staged under `_sources_bound/`
-  (see REVISION_NOTES.md).
-- **Scope:** 2,290 rows at species scope, 224 at genus scope, as
-  built. All 2,514 rows data_role = secondary.
+- **Snapshot:** 835 sections; the merged snapshot's section texts are
+  token-identical to the concatenation of the 115 frozen per-genus
+  snapshots (164,879 tokens = the 2026-12-17 revision's 162,871
+  plus the six new builds' 2,008, sequence-identical). The revised
+  snapshot's step-48 redacted twin stands in the public position
+  in this set; the unredacted revised snapshot is staged under
+  `_sources_bound/` (see REVISION_NOTES.md).
+- **Scope:** 2,322 rows at species scope, 230 at genus scope, as
+  built. All 2,552 rows data_role = secondary.
 
 ## Assembly findings
 
@@ -139,12 +158,15 @@ layer.
    canonical_name / note — the kind column, carrying species/genus
    rank, is not carried into the standard key; its content is
    recoverable from the printed form and the note). The merged key
-   holds 394 rows (the 19 genera folded in by the revision all carry
-   standard-format keys).
-4. **Definitions:** 105 of the 109 genera carry definitions in the
-   exemplar 10-column format; the merged definitions file holds 1,165
-   de-duplicated rows from those 105 (the 19 genera folded in by the
-   revision all carry exemplar-format definitions). The other 4 genera's definitions
+   holds 416 rows (the 19 genera folded in by the 2026-12-17
+   revision and the six folded in by the 2026-12-18 revision all
+   carry standard-format keys).
+4. **Definitions:** 111 of the 115 genera carry definitions in the
+   exemplar 10-column format; the merged definitions file holds 1,231
+   de-duplicated rows from those 111 (the 19 genera folded in by
+   the 2026-12-17 revision and the six folded in by the
+   2026-12-18 revision all carry exemplar-format definitions).
+   The other 4 genera's definitions
    files use other schemas and are excluded from the merge, remaining
    in the audit layer (conversions owed there): Mustela, Atilax,
    Lobodon and Erignathus. Definitions rows in 14 genera (Canis 10,
@@ -183,6 +205,26 @@ layer.
    stand unmerged with post-implantation figures, as built. All
    other judgement calls of the 19 builds are recorded in their
    own READMEs.
+7. **Revision flags carried open (2026-12-18 builds).** The
+   Rhynchogale head-and-body misprint ("440–85 mm" as printed,
+   verified at enlarged size) is carried as printed with the low
+   bound 440 and value_high NA, for RA confirmation of the
+   presumed 440–485 mm reading (the Lontra handling). Bdeogale's
+   three SocialGroupSize statements stand unmerged (Rosevear's
+   genus-level solitary = 1 and the uncited pairs = 2 are
+   separate printed statements from separate passages, plus
+   Taylor's species-scope solitary = 1 for B. crassicauda), and
+   its cross-checks record one noted tension (PanTHERIA's
+   B. nigripes head-body length, 611.37 mm, against the printed
+   pooled "375 to at least 600 mm" — the printed "at least" hedge
+   covers the excess; no row changed). Poiana's LittersPerYear
+   row carries Nowak's hedged "there may be two litters per
+   year" as a potential rate (the Helogale precedent).
+   Macrogalidia's "probably solitary" stands on SocialGroupSize 1
+   (the Dactylopsila precedent). Nasuella's female specimen
+   provenance is not separately stated in the account and is
+   flagged in the build. All other judgement calls of the six
+   builds are recorded in their own READMEs.
 
 ## Judgement calls carried from the per-genus builds (not re-litigated)
 
@@ -227,6 +269,7 @@ Lutra-lineage precedent) rather than on `ActivityCycle` rows.
 | Bassariscus | bassariscus | p. 696 | 11 |
 | Procyon | procyon | p. 698 | 21 |
 | Nasua | nasua | p. 700 | 17 |
+| Nasuella | nasuella | p. 701 | 5 |
 | Potos | potos | p. 702 | 17 |
 | Bassaricyon | bassaricyon | p. 703 | 11 |
 | Mustela | mustela | p. 705 | 184 |
@@ -234,6 +277,7 @@ Lutra-lineage precedent) rather than on `ActivityCycle` rows.
 | Martes | martes | p. 716 | 98 |
 | Eira | eira | p. 720 | 15 |
 | Galictis | galictis | p. 721 | 10 |
+| Lyncodon | lyncodon | p. 722 | 2 |
 | Ictonyx | ictonyx | p. 723 | 13 |
 | Poecilogale | poecilogale | p. 724 | 13 |
 | Gulo | gulo | p. 726 | 20 |
@@ -255,12 +299,14 @@ Lutra-lineage precedent) rather than on `ActivityCycle` rows.
 | Viverra | viverra | p. 749 | 10 |
 | Civettictis | civettictis | p. 750 | 4 |
 | Genetta | genetta | p. 751 | 16 |
+| Poiana | poiana | p. 755 | 6 |
 | Viverricula | viverricula | p. 751 | 8 |
 | Prionodon | prionodon | p. 756 | 7 |
 | Nandinia | nandinia | p. 756 | 11 |
 | Arctogalidia | arctogalidia | p. 757 | 9 |
 | Paradoxurus | paradoxurus | p. 758 | 14 |
 | Paguma | paguma | p. 759 | 9 |
+| Macrogalidia | macrogalidia | p. 760 | 9 |
 | Arctictis | arctictis | p. 761 | 14 |
 | Hemigalus | hemigalus | p. 762 | 8 |
 | Diplogale | diplogale | p. 763 | 2 |
@@ -279,6 +325,8 @@ Lutra-lineage precedent) rather than on `ActivityCycle` rows.
 | Liberiictis | liberiictis | p. 776 | 7 |
 | Helogale | helogale | p. 777 | 18 |
 | Dologale | dologale | p. 778 | 4 |
+| Bdeogale | bdeogale | p. 779 | 8 |
+| Rhynchogale | rhynchogale | p. 780 | 8 |
 | Ichneumia | ichneumia | p. 780 | 11 |
 | Atilax | atilax | p. 781 | 11 |
 | Cynictis | cynictis | p. 782 | 18 |
@@ -313,4 +361,4 @@ Lutra-lineage precedent) rather than on `ActivityCycle` rows.
 | Cystophora | cystophora | p. 882 | 13 |
 | Halichoerus | halichoerus | p. 884 | 18 |
 | Phoca | phoca | p. 886 | 86 |
-| **Total** | **109 genera** |  | **2514** |
+| **Total** | **115 genera** |  | **2552** |

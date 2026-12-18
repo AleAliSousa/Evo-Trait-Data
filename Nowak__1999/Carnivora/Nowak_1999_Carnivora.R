@@ -2,14 +2,14 @@
 #
 # Reader for item Nowak_1999_Carnivora (Nowak 1999,
 # CARNIVORA, vol. 1, printed pp. 636-836, and vol. 2, printed
-# pp. 844-895; 109 genera, 2,514 rows expected).
+# pp. 844-895; 115 genera, 2,552 rows expected).
 # ASSEMBLY (per-order filing, FILING_PLAN.md SS2 steps 3-4): this item is
 # assembled from the verified per-genus builds, which stay on disk as the
 # audit layer. It does not re-extract from the book: the per-genus readers
 # remain the extraction record, and this script concatenates their outputs
 # in the book's printed order and re-checks them at order level.
 #
-# Printed order: the 109 genus builds in the order their accounts stand in
+# Printed order: the 115 genus builds in the order their accounts stand in
 # the book (vol. 1, printed pp. 636-836, and vol. 2, printed pp. 844-895;
 # the order straddles the volume break between Acinonyx and
 # Arctocephalus). Five genera share a first page with the next genus;
@@ -20,13 +20,16 @@
 # disk record discriminates the two accounts, both spanning pp. 783-784).
 #
 # Assembly normalisations (values, qualifiers and citations untouched):
-# all 109 builds stand in the standard 11-column layout, so no by-name
+# all 115 builds stand in the standard 11-column layout, so no by-name
 # projection fires. DECIDED standardisation (FILING_PLAN.md SS6.3):
 # GroupSize -> SocialGroupSize during concatenation -- 11 rows in 7
 # genera (the 6 filed rows in 5 pinniped genera: Zalophus 1,
 # Phocarctos 1, Lobodon 1, Mirounga 1, Phoca 2; plus 5 rows in the
-# 2026-12-17 builds folded in by the REVISION: Callorhinus 4,
-# Pteronura 1); the per-genus audit builds keep their as-built form. Felis
+# 2026-12-17 builds folded in by the 2026-12-17 REVISION:
+# Callorhinus 4, Pteronura 1); the six 2026-12-18 builds folded in
+# by the second REVISION carry no GroupSize rows, so the remap
+# does not fire for them; the per-genus audit builds keep their
+# as-built form. Felis
 # enters at its v2 completion build (348 rows; felis-v2/), per the
 # FILING_PLAN.md SS0 adjustment to the Dec 12, 2026 tally (332).
 # Table checks are in-memory only (programme rule): they print their
@@ -41,6 +44,14 @@
 # folded in at their printed places by this re-assembly. The
 # item now covers 109 genera and 2,514 rows. The original
 # filing of this item (90 genera, 2,318 rows) is PR #12.
+#
+# REVISION (2026-12-18): the six genus accounts the
+# completeness audit of 2026-12-17 found missing from the
+# order's coverage of the book (Bdeogale, Rhynchogale, Poiana,
+# Macrogalidia, Lyncodon, Nasuella -- captured from the page
+# images on 2026-12-18 and built the same day; 38 rows) are
+# folded in at their printed places by this re-assembly. The
+# item now covers 115 genera and 2,552 rows.
 
 .args <- commandArgs(trailingOnly = FALSE)
 .file <- sub("^--file=", "", .args[grepl("^--file=", .args)])
@@ -48,9 +59,9 @@ item_dir <- if (length(.file) == 1L) dirname(normalizePath(.file)) else getwd()
 build_root <- normalizePath(file.path(item_dir, "..", "..", ".."))
 genus_dir <- function(folder) file.path(build_root, folder, "root", "Nowak__1999", "Carnivora")
 
-genera   <- c("Vulpes", "Fennecus", "Alopex", "Urocyon", "Lycalopex", "Pseudalopex", "Dusicyon", "Cerdocyon", "Nyctereutes", "Atelocynus", "Speothos", "Canis", "Chrysocyon", "Otocyon", "Cuon", "Lycaon", "Tremarctos", "Ursus", "Ailuropoda", "Ailurus", "Bassariscus", "Procyon", "Nasua", "Potos", "Bassaricyon", "Mustela", "Vormela", "Martes", "Eira", "Galictis", "Ictonyx", "Poecilogale", "Gulo", "Mellivora", "Meles", "Arctonyx", "Mydaus", "Taxidea", "Melogale", "Spilogale", "Mephitis", "Conepatus", "Lutra", "Lutrogale", "Lontra", "Pteronura", "Aonyx", "Enhydra", "Viverra", "Civettictis", "Genetta", "Viverricula", "Prionodon", "Nandinia", "Arctogalidia", "Paradoxurus", "Paguma", "Arctictis", "Hemigalus", "Diplogale", "Chrotogale", "Cynogale", "Fossa", "Eupleres", "Galidia", "Galidictis", "Mungotictis", "Salanoia", "Herpestes", "Galerella", "Mungos", "Crossarchus", "Liberiictis", "Helogale", "Dologale", "Ichneumia", "Atilax", "Cynictis", "Paracynictis", "Suricata", "Cryptoprocta", "Proteles", "Parahyaena", "Hyaena", "Crocuta", "Felis", "Otocolobus", "Profelis", "Neofelis", "Panthera", "Acinonyx", "Callorhinus", "Arctocephalus", "Zalophus", "Phocarctos", "Neophoca", "Otaria", "Eumetopias", "Odobenus", "Monachus", "Lobodon", "Hydrurga", "Leptonychotes", "Ommatophoca", "Mirounga", "Erignathus", "Cystophora", "Halichoerus", "Phoca")
-folders  <- c("vulpes", "fennecus", "alopex", "urocyon", "lycalopex", "pseudalopex", "dusicyon", "cerdocyon", "nyctereutes", "atelocynus", "speothos", "canis", "chrysocyon", "otocyon", "cuon", "lycaon", "tremarctos", "ursus", "ailuropoda", "ailurus", "bassariscus", "procyon", "nasua", "potos", "bassaricyon", "mustela", "vormela", "martes", "eira", "galictis", "ictonyx", "poecilogale", "gulo", "mellivora", "meles", "arctonyx", "mydaus", "taxidea", "melogale", "spilogale", "mephitis", "conepatus", "lutra", "lutrogale", "lontra", "pteronura", "aonyx", "enhydra", "viverra", "civettictis", "genetta", "viverricula", "prionodon", "nandinia", "arctogalidia", "paradoxurus", "paguma", "arctictis", "hemigalus", "diplogale", "chrotogale", "cynogale", "fossa", "eupleres", "galidia", "galidictis", "mungotictis", "salanoia", "herpestes", "galerella", "mungos", "crossarchus", "liberiictis", "helogale", "dologale", "ichneumia", "atilax", "cynictis", "paracynictis", "suricata", "cryptoprocta", "proteles", "parahyaena", "hyaena", "crocuta", "felis-v2", "otocolobus", "profelis", "neofelis", "panthera", "acinonyx", "callorhinus", "arctocephalus", "zalophus", "phocarctos", "neophoca", "otaria", "eumetopias", "odobenus", "monachus", "lobodon", "hydrurga", "leptonychotes", "ommatophoca", "mirounga", "erignathus", "cystophora", "halichoerus", "phoca")
-expected <- c(79L, 10L, 14L, 15L, 4L, 12L, 2L, 13L, 23L, 5L, 14L, 150L, 12L, 16L, 18L, 13L, 10L, 98L, 16L, 16L, 11L, 21L, 17L, 17L, 11L, 184L, 11L, 98L, 15L, 10L, 13L, 13L, 20L, 9L, 16L, 8L, 6L, 18L, 5L, 15L, 17L, 12L, 17L, 6L, 15L, 12L, 18L, 17L, 10L, 4L, 16L, 8L, 7L, 11L, 9L, 14L, 9L, 14L, 8L, 2L, 7L, 6L, 7L, 9L, 8L, 3L, 10L, 3L, 19L, 9L, 13L, 9L, 7L, 18L, 4L, 11L, 11L, 18L, 8L, 18L, 10L, 14L, 15L, 22L, 20L, 348L, 12L, 4L, 12L, 118L, 23L, 22L, 86L, 17L, 10L, 18L, 11L, 11L, 17L, 24L, 16L, 14L, 13L, 13L, 33L, 12L, 13L, 18L, 86L)
+genera   <- c("Vulpes", "Fennecus", "Alopex", "Urocyon", "Lycalopex", "Pseudalopex", "Dusicyon", "Cerdocyon", "Nyctereutes", "Atelocynus", "Speothos", "Canis", "Chrysocyon", "Otocyon", "Cuon", "Lycaon", "Tremarctos", "Ursus", "Ailuropoda", "Ailurus", "Bassariscus", "Procyon", "Nasua", "Nasuella", "Potos", "Bassaricyon", "Mustela", "Vormela", "Martes", "Eira", "Galictis", "Lyncodon", "Ictonyx", "Poecilogale", "Gulo", "Mellivora", "Meles", "Arctonyx", "Mydaus", "Taxidea", "Melogale", "Spilogale", "Mephitis", "Conepatus", "Lutra", "Lutrogale", "Lontra", "Pteronura", "Aonyx", "Enhydra", "Viverra", "Civettictis", "Genetta", "Poiana", "Viverricula", "Prionodon", "Nandinia", "Arctogalidia", "Paradoxurus", "Paguma", "Macrogalidia", "Arctictis", "Hemigalus", "Diplogale", "Chrotogale", "Cynogale", "Fossa", "Eupleres", "Galidia", "Galidictis", "Mungotictis", "Salanoia", "Herpestes", "Galerella", "Mungos", "Crossarchus", "Liberiictis", "Helogale", "Dologale", "Bdeogale", "Rhynchogale", "Ichneumia", "Atilax", "Cynictis", "Paracynictis", "Suricata", "Cryptoprocta", "Proteles", "Parahyaena", "Hyaena", "Crocuta", "Felis", "Otocolobus", "Profelis", "Neofelis", "Panthera", "Acinonyx", "Callorhinus", "Arctocephalus", "Zalophus", "Phocarctos", "Neophoca", "Otaria", "Eumetopias", "Odobenus", "Monachus", "Lobodon", "Hydrurga", "Leptonychotes", "Ommatophoca", "Mirounga", "Erignathus", "Cystophora", "Halichoerus", "Phoca")
+folders  <- c("vulpes", "fennecus", "alopex", "urocyon", "lycalopex", "pseudalopex", "dusicyon", "cerdocyon", "nyctereutes", "atelocynus", "speothos", "canis", "chrysocyon", "otocyon", "cuon", "lycaon", "tremarctos", "ursus", "ailuropoda", "ailurus", "bassariscus", "procyon", "nasua", "nasuella", "potos", "bassaricyon", "mustela", "vormela", "martes", "eira", "galictis", "lyncodon", "ictonyx", "poecilogale", "gulo", "mellivora", "meles", "arctonyx", "mydaus", "taxidea", "melogale", "spilogale", "mephitis", "conepatus", "lutra", "lutrogale", "lontra", "pteronura", "aonyx", "enhydra", "viverra", "civettictis", "genetta", "poiana", "viverricula", "prionodon", "nandinia", "arctogalidia", "paradoxurus", "paguma", "macrogalidia", "arctictis", "hemigalus", "diplogale", "chrotogale", "cynogale", "fossa", "eupleres", "galidia", "galidictis", "mungotictis", "salanoia", "herpestes", "galerella", "mungos", "crossarchus", "liberiictis", "helogale", "dologale", "bdeogale", "rhynchogale", "ichneumia", "atilax", "cynictis", "paracynictis", "suricata", "cryptoprocta", "proteles", "parahyaena", "hyaena", "crocuta", "felis-v2", "otocolobus", "profelis", "neofelis", "panthera", "acinonyx", "callorhinus", "arctocephalus", "zalophus", "phocarctos", "neophoca", "otaria", "eumetopias", "odobenus", "monachus", "lobodon", "hydrurga", "leptonychotes", "ommatophoca", "mirounga", "erignathus", "cystophora", "halichoerus", "phoca")
+expected <- c(79L, 10L, 14L, 15L, 4L, 12L, 2L, 13L, 23L, 5L, 14L, 150L, 12L, 16L, 18L, 13L, 10L, 98L, 16L, 16L, 11L, 21L, 17L, 5L, 17L, 11L, 184L, 11L, 98L, 15L, 10L, 2L, 13L, 13L, 20L, 9L, 16L, 8L, 6L, 18L, 5L, 15L, 17L, 12L, 17L, 6L, 15L, 12L, 18L, 17L, 10L, 4L, 16L, 6L, 8L, 7L, 11L, 9L, 14L, 9L, 9L, 14L, 8L, 2L, 7L, 6L, 7L, 9L, 8L, 3L, 10L, 3L, 19L, 9L, 13L, 9L, 7L, 18L, 4L, 8L, 8L, 11L, 11L, 18L, 8L, 18L, 10L, 14L, 15L, 22L, 20L, 348L, 12L, 4L, 12L, 118L, 23L, 22L, 86L, 17L, 10L, 18L, 11L, 11L, 17L, 24L, 16L, 14L, 13L, 13L, 33L, 12L, 13L, 18L, 86L)
 names(expected) <- genera
 
 # Repo writing convention: LF endings, character fields quoted, numeric
@@ -102,7 +113,7 @@ names(counts) <- genera
 cat("check 1: per-genus row counts vs the verified build counts\n")
 bad <- genera[counts != expected]
 if (length(bad)) stop("row-count mismatch in: ", paste(bad, collapse = ", "))
-cat("  PASS - all 109 genera match; total ", sum(counts), " rows\n", sep = "")
+cat("  PASS - all 115 genera match; total ", sum(counts), " rows\n", sep = "")
 
 item <- do.call(rbind, parts)
 rownames(item) <- NULL
