@@ -1,12 +1,19 @@
 # Nowak_1999_Monotremata
 
-Order MONOTREMATA account (family Tachyglossidae), Nowak (1999)
-*Walker's Mammals of the World*, 6th ed., printed pp. 10–12 (volume 1).
+Order MONOTREMATA account (families Tachyglossidae and
+Ornithorhynchidae), Nowak (1999) *Walker's Mammals of the World*,
+6th ed., printed pp. 10–16 (volume 1).
 
 ## Status
 
-Live item: registered in `__ReadMeAddON.xlsx` **row 94** (staged
-Dec 14, 2026; PR pending at staging). Per FILING_PLAN.md, the per-genus
+**REVISED Dec 17, 2026** — this is the revised item, staged locally
+in `order-items/monotremata-revision/`; nothing has been pushed and
+no PR has been opened. The original filing (2 genera, 37 rows) is
+PR #7, registered in `__ReadMeAddON.xlsx` **row 94** (staged
+Dec 14, 2026). This revision folds in the order's remaining genus,
+Ornithorhynchus (built Dec 17, 2026), after Zaglossus at the tail
+of the item; the AddON row is not re-registered — its N.B. is
+updated in place to the revised counts. Per FILING_PLAN.md, the per-genus
 builds remain on disk as the audit layer; their live registrations are
 recorded SUPERSEDED in `_SOURCE_DISPOSITION_REGISTER.md` (see below).
 Item status: **Pending human RA** — the per-genus snapshots were
@@ -37,85 +44,111 @@ per-genus items from `__ReadMe.xlsx` into `__ReadMeAddON.xlsx`.
   retrofit. It was applied in the per-genus readers (keyed tables
   `population_form_retrofit.csv` in each genus folder) before
   assembly; the rows arrive labelled and check 2 verifies the prefix
-  on all 37. Both accounts treat single wild species with no domestic
-  or feral form, so all 37 rows are `population form: wild` (Rule
+  on all 50. The Ornithorhynchus build (Dec 17, 2026) was born
+  retrofitted under the spec, so no keyed step stands in its folder.
+  All three accounts treat single wild species with no domestic or
+  feral form, so all 50 rows are `population form: wild` (Rule
   W(ii), evidence segment `species has no domestic form in this
-  account` on every row); captivity is `free-ranging` on 14 rows,
-  `captive` on 5 and `unspecified` on 18. The judgement calls
+  account` on every echidna row; the Ornithorhynchus rows carry the
+  equivalent Rule W(ii) statement in their own wording); captivity
+  is `free-ranging` on 19 rows, `captive` on 6 and `unspecified`
+  on 25. The judgement calls
   (Tachyglossus heat-stress `captive` on the account's "maintained";
   Zaglossus maximum-elevation `free-ranging` as a wild-occurrence
   statement; two bare trailing segments absorbed, zoo and fat-captive
   segments retained) are recorded in the per-genus READMEs'
   "Population form" sections.
 - **Colony counts** (§6.3): no `GroupSize` or `GroupSize_max` rows
-  exist in either build, and neither build carries `SocialGroupSize`
-  rows; the standardisation remap fired **0 times** in this order.
+  exist in any of the three builds, and no build carries
+  `SocialGroupSize` rows; the standardisation remap fired **0
+  times** in this order, as filed.
 
 ## Assembly
 
 Assembled Dec 14, 2026 by the monotremata pipeline
 (`order-items/monotremata/work/`), from the per-genus builds after
-their §5.3 folder normalisation (see "Assembly findings"):
+their §5.3 folder normalisation (see "Assembly findings"); revised
+Dec 17, 2026 by the revision pipeline
+(`order-items/monotremata-revision/work/`), folding in the
+Ornithorhynchus build of the same date:
 
 | Genus | Pages | Rows |
 |---|---|---|
 | Tachyglossus | 10–11 | 25 |
 | Zaglossus | 11–12 | 12 |
-| **Total** | | **37** |
+| Ornithorhynchus | 13–16 | 13 |
+| **Total** | | **50** |
 
-All 37 rows are species scope (both accounts are single-species:
-*Tachyglossus aculeatus*; *Zaglossus bruijni* as printed) and
-`data_role` `secondary`. Rows stand in the book's printed order:
-Tachyglossus (first page 10) before Zaglossus (first page 11).
+All 50 rows are species scope (all three accounts are
+single-species: *Tachyglossus aculeatus*; *Zaglossus bruijni* as
+printed; *Ornithorhynchus anatinus*) and `data_role` `secondary`.
+Rows stand in the book's printed order: Tachyglossus (first page
+10) before Zaglossus (first page 11) before Ornithorhynchus (first
+page 13).
 
 Assembly normalisations (values and citations untouched):
 
-- **Item layouts:** both builds already stand in the standard
+- **Item layouts:** all three builds already stand in the standard
   11-column layout; the assembler's by-name projection is a safeguard
   and fired on no genus here.
-- **Snapshot:** both builds carry the batch2-era page format
-  (`source_page`, `page_text`), one row per printed page — not the
-  standard section layout. The merged snapshot maps each page row to
-  one section (`account text, p. N`) under the genus account locator,
-  page text verbatim: **4 sections**, token-compared against the
-  per-genus snapshots (2,176 tokens, identical).
-- **Species key:** 2 rows, both in the standard format; no variant
+- **Snapshot:** the two echidna builds carry the batch2-era page
+  format (`source_page`, `page_text`), one row per printed page —
+  not the standard section layout. The merged snapshot maps each
+  page row to one section (`account text, p. N`) under the genus
+  account locator, page text verbatim. The Ornithorhynchus build
+  carries the standard section layout, and its 11 sections stand
+  unchanged under their own names: **15 sections**, token-compared
+  against the per-genus snapshots (4,006 tokens, identical).
+- **Species key:** 8 rows, all in the standard format; no variant
   mapping needed. (*Zaglossus bruijni* → *Z. bruijnii*,
-  `spelling_variant`.)
-- **Definitions:** 22 rows (11 + 11), both files in the exemplar
-  format; exact-row de-duplication removed none (the rows differ by
-  genus Source Note). The `qualifier` row carries the §1.4
-  population-form sentence in both genus variants.
+  `spelling_variant`.) The Ornithorhynchus key contributes 6 rows:
+  the species row, the abbreviated-form row for the plate captions,
+  the genus row, and three `not_used` rows for the fossil genera
+  named in the account (*Steropodon*, *Monotrematum*,
+  *Obdurodon*).
+- **Definitions:** 33 rows (11 + 11 + 11), all three files in the
+  exemplar format; exact-row de-duplication removed none (the rows
+  differ by genus Source Note). The `qualifier` row carries the §1.4
+  population-form sentence in all three genus variants.
 
 ## Verification
 
 - Reconciliation: the tally
   (`tally-reconciliation-2026-12-12.csv`) carries no rows for this
-  order — its two built genera stand outside the genus-folder tree
+  order — its built genera stand outside the genus-folder tree
   the tally counted (891 in-tree + Cebus + Tachyglossus + Zaglossus
-  = 894 all-in). Reconciliation here is against FILING_PLAN.md
-  §0/§1 and the builds' own records; see finding 2 below.
+  = 894 all-in at the tally's date; Ornithorhynchus, built
+  Dec 17, 2026, also stands outside that tree). Reconciliation
+  here is against FILING_PLAN.md §0/§1 and the builds' own
+  records; see finding 2 below.
 - Population-form check on every row (0 failures); duplicate scan
   across the genera (no tuple duplicated across genera, none repeated
   within a genus).
 - The order snapshot script regenerates the frozen snapshot and
   reports it **unchanged**; the order reader's in-memory checks 1–3
-  pass (per-genus counts 25/12; prefix on all 37 rows; no cross-genus
-  duplicates) and its regenerated item CSV is **byte-identical** to
-  the assembler's output.
+  pass (per-genus counts 25/12/13; prefix on all 50 rows; no
+  cross-genus duplicates) and its regenerated item CSV is
+  **byte-identical** to the assembler's output.
 - The public TSV is the tab-delimited rendering of the item table
   (same rows, same byte length), per the on-main precedent.
 
 ## Assembly findings
 
-1. **Ornithorhynchus has no build.** FILING_PLAN.md §0/§1 define this
-   item as Tachyglossus + Zaglossus only, and no Ornithorhynchus
-   build exists anywhere in the build tree: the master checklist
-   carries it as **pending**, Tier 3 — "genus absent from the
-   PanTHERIA/Ernest worklist (the platypus account carries no
-   PanTHERIA comparison; NOT verified against the book)". The order
-   item therefore covers the two built genera; the absence is a
-   coverage fact about the programme, not an assembly omission.
+1. **Ornithorhynchus built and folded in by this revision
+   (Dec 17, 2026).** At the original filing, FILING_PLAN.md §0/§1
+   defined this item as Tachyglossus + Zaglossus only, and no
+   Ornithorhynchus build existed anywhere in the build tree: the
+   master checklist carried it as **pending**, Tier 3 — "genus
+   absent from the PanTHERIA/Ernest worklist (the platypus account
+   carries no PanTHERIA comparison; NOT verified against the
+   book)". The genus was captured from the page images and built
+   on Dec 17, 2026 (13 rows; build folder `ornithorhynchus/`), and
+   this revision folds it in after Zaglossus. The capture verified
+   the checklist placement against the book: the printed heading
+   ("MONOTREMATA; Family ORNITHORHYNCHIDAE; Genus ORNITHORHYNCHUS /
+   Blumenbach, 1800") agrees with the checklist's Monotremata /
+   Ornithorhynchidae. The item now covers all three genera of the
+   order with accounts in the book.
 2. **The plan's row counts are stale.** FILING_PLAN.md §0/§1 print
    Tachyglossus 24 / Zaglossus 11 (35 total); the verified builds
    carry **25 / 12 (37 total)** — the build READMEs, the readers'
@@ -133,9 +166,13 @@ Assembly normalisations (values and citations untouched):
    the new location regenerate snapshot, item CSV and TSV
    byte-identically. The batch2 copies stand as the pre-normalisation
    record.
-4. **Snapshot format variant.** The page-format snapshots (finding
-   under "Assembly normalisations") are the only layout variant in
-   this order; the mapping is by construction and token-verified.
+4. **Snapshot format variant.** The echidna builds' page-format
+   snapshots (finding under "Assembly normalisations") are the
+   only layout variant among the original builds; the mapping is
+   by construction and token-verified. The Ornithorhynchus build
+   carries the standard section layout, so the revised snapshot
+   mixes the two forms: 4 mapped page sections, then the build's
+   11 named sections unchanged.
 
 ## Judgement calls carried from the builds
 
@@ -149,8 +186,26 @@ second gestation figure. For Zaglossus, the account's single-species
 treatment of *Z. bruijni* (the earlier three-species draft was a
 text-layer invention, superseded in full), the hunters'-report litter
 size kept as printed, and the absence of any gestation figure in the
-account. The population-form judgement calls are listed under
-"Decisions applied" above.
+account. For Ornithorhynchus, the calls recorded in its build
+README (Dec 17, 2026): the two coined variables
+`PopulationDensity_n_per_km` (1.3–2.1 adults or subadults per
+kilometre of stream, the printed unit; the built per-km2 and
+per-ha forms do not fit a linear density) and
+`HomeRangeLength_male_km` (2.9–7.0 km, home-range lengths as
+printed, no area derived; the no-row alternative recorded); the
+gestation/incubation split on the echidna precedent (the
+mating-to-laying interval on `GestationLen_d`, the incubation
+period on `Incubation_d`); `LitterSize` for the egg count, with
+"usually two" carried in the printed form and no `_mean` form;
+the lactation rule (the printed lactation duration carried under
+`WeaningAge_mo`); the report-frame citations (Grant and Griffiths
+1992 for the life-history paragraph; Gardner and Serena 1995;
+Serena 1994 for the density and home-range rows); captivity
+`free-ranging` on the two field studies' rows under Rule R5,
+with the `unspecified` alternative recorded; and the Dec 17, 2026
+correction of the density and home-range rows' source pages to
+p. 13 (first stamped 15 in error). The population-form judgement
+calls are listed under "Decisions applied" above.
 
 ## Provenance
 
@@ -158,3 +213,4 @@ account. The population-form judgement calls are listed under
 |---|---|---|---|
 | Tachyglossus | pp. 10–11 | 25 | `tachyglossus/` (normalised from `batch2/`, Dec 14, 2026) |
 | Zaglossus | pp. 11–12 | 12 | `zaglossus/` (normalised from `batch2/`, Dec 14, 2026) |
+| Ornithorhynchus | pp. 13–16 | 13 | `ornithorhynchus/` (built Dec 17, 2026) |
