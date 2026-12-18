@@ -34,7 +34,9 @@ tier. Source-native data files that an item reads as its frozen input stay in th
 
 Verbatim published text (book transcriptions, source-wording columns, figure crops) is held there as well. A file that must
 keep its rows here is a redacted twin (cells `sha256:<16 hex>`); `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` lists the
-twins and [repository boundary](_REPO_BOUNDARY.md) (section "Verbatim published text") states the rule.
+twins and [repository boundary](_REPO_BOUNDARY.md) (section "Verbatim published text") states the rule. The register is generated
+from per-item pieces (`<item directory>/reference_tables/<stem>_redaction.csv`) by `_tools/registry/assemble_redaction_register.py`;
+it is never edited by hand.
 
 Database building is planned in `_PROJECT_SCOPE_AND_DATASET_ROADMAP.md`; apps for searching and
 using the data are planned in `_APP_PLAN.md`.

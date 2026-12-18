@@ -6,7 +6,7 @@ re-adding the same paper.
 
 This register does **not** duplicate the data catalog:
 
-- `__ReadMe.xlsx` remains the citation, item, and public-filename registry.
+- The registry records (`<item>/reference_tables/<stem>_registry.csv`; `__ReadMe.xlsx` is their generated view) remain the citation, item, and public-filename registry.
 - `_PROJECT_SCOPE_AND_DATASET_ROADMAP.md` remains the project scope and active build roadmap.
 - Source-folder READMEs retain detailed evidence and extraction notes.
 - The publisher files of the folders named below (article and supplement PDFs) are held in the private
@@ -22,10 +22,10 @@ This register does **not** duplicate the data catalog:
 ## Maintenance rule
 
 1. Search this file before scaffolding, deleting, exporting, or wiring a source.
-2. Never delete an old decision. Update its current disposition and append a dated entry to
-   **Decision history**.
+2. Never delete an old decision. Change the disposition in its record and add a dated history note
+   (`_tools/registry/new_disposition_record.py`); this file is generated from the records.
 3. Distinguish the level of the decision: whole source, one item/table, one measure, or merge only.
-4. A whole-source `DOCUMENTED SKIP`, `SUPERSEDED`, or `OUT OF SCOPE` decision retained locally belongs under `_SOURCE_DISPOSITION/<Publication name>/` and must be listed here and on the `SOURCE_DISPOSITION` sheet of `__ReadMe.xlsx`. Keep active `PLANNED`/`HOLD` sources and papers with other built items in their normal paper folders; an item-only skip does not move the whole paper. Reconcile any legacy Sheet1 row separately after checking consumers.
+4. A whole-source `DOCUMENTED SKIP`, `SUPERSEDED`, or `OUT OF SCOPE` decision retained locally belongs under `_SOURCE_DISPOSITION/<Publication name>/` and must have a record here and a row in `_SOURCE_DISPOSITION/registry_source_disposition.csv` (the `SOURCE_DISPOSITION` sheet of `__ReadMe.xlsx` is generated from that table). Keep active `PLANNED`/`HOLD` sources and papers with other built items in their normal paper folders; an item-only skip does not move the whole paper. Reconcile any legacy Sheet1 row separately after checking consumers.
 5. `EXCLUDED` does not mean “erase the evidence.” It means retain enough citation and reasoning to
    keep the decision reproducible.
 

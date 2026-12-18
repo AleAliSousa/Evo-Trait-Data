@@ -45,7 +45,9 @@ What the public tree keeps instead, and how it is licensed:
    (for example clauses of a book inside a value column or a qualifier) and not to the withheld text.
 2. The redaction register `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` (one row per twin, with the sha256 of the private and the
    public file) and the Nowak index `Nowak__1999/VERBATIM_INDEX.csv` (one row per withheld page transcription) are part of the provenance of
-   the data. They hold paths, sizes and hashes, no source text.
+   the data. They hold paths, sizes and hashes, no source text. The register is generated from per-item pieces
+   (`<item directory>/reference_tables/<stem>_redaction.csv`) by `_tools/registry/assemble_redaction_register.py`; it is never
+   edited by hand.
 3. Extracted values with page references (for example the per-genus and per-order Nowak and Hayssen tables) are our extraction of facts from
    the book, with our own qualifiers and definitions; the licence statements above apply (our selection and notes yes, the original
    values and wording no).

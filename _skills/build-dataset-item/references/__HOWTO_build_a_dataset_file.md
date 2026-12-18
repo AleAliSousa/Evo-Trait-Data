@@ -249,6 +249,12 @@ assembler before a TSV is written. The legacy names listed in
 `_tools/registry/legacy_name_rule_exceptions.csv` wait for the new naming rule. Record
 format, tools and procedure: `_tools/registry/README.md`.
 
+Since step 52b two more files are generated views: `_SOURCE_DISPOSITION/verbatim_redaction_register.csv`
+(its rows are pieces beside the items, written with `_tools/registry/add_redaction_row.py`) and
+`_SOURCE_DISPOSITION_REGISTER.md` (its entries are records, written with
+`_tools/registry/new_disposition_record.py`, only when a disposition changes). A session commits
+pieces and records, never one of the five generated files; the steps are in `_tools/registry/README.md`.
+
 Sheet1 has one row per registered item. Use the current field names when
 writing a registry record. Keep the owner's `sequence`, DOI override, `Item
 number` and `Item full original title` when updating an existing item. The
@@ -585,6 +591,9 @@ applies this rubric.
 - [ ] **DOI/PMID TSV in `__Public/comparative-data/`**; `Item number` set in the item's registry record *(invariant)*
 - [ ] registry record written and the assembler run without a validation error; the record is in the commit, the
       generated `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are not
+- [ ] if the item has a redacted twin: its row is in a redaction piece (`_tools/registry/add_redaction_row.py`); if the item
+      changes a disposition: a decision record and a history note (`_tools/registry/new_disposition_record.py`); the generated
+      `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` and `_SOURCE_DISPOSITION_REGISTER.md` are not in the commit
 - [ ] printed species name preserved; rows added to `species_key.csv`
 - [ ] comparison = **0 value mismatches** *(when a curated source exists)*; `csv_only`/`snapshot_only` explained
 - [ ] `definitions.csv` complete (10 cols; canonical Structure + Measure; role/taxon)

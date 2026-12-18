@@ -35,6 +35,26 @@ copy first) and stops with `PRIVATE SOURCE NOT MOUNTED: <paper>/<file>` where th
 `_checks/check_no_publisher_files.py` (rules R9 to R11) fails when a twin was edited, a redacted cell holds text, or a transcription
 is tracked.
 
+Since step 52b the register `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` is a generated view. Its rows are held in small
+pieces beside the items (`<item directory>/reference_tables/<stem>_redaction.csv`, named like the item's registry record). Write the
+row of a new twin with `python3 _tools/registry/add_redaction_row.py`; never edit the register, and never commit it in a pull request.
+`python3 _tools/registry/assemble_redaction_register.py` builds the register from the pieces and stops, writing nothing, when a twin
+was edited, a row is malformed, or a file that holds a `sha256:<16 hex>` token has no row.
+
+`MANIFEST.csv` of `Evo-Trait-Data-sources` is a generated file too (step 52b). Only the owner's build writes it
+(`make_manifest.py --write`, then `make_manifest.py --check`). A session that adds a source file to that repository adds the file
+only: it does not edit `MANIFEST.csv`, and it does not run `--write`. Until the next build the file has no row;
+`make_manifest.py --check --allow-pending` accepts this state when a public register row names the file with the same size and SHA-256.
+
+Decisions to skip, supersede or exclude a source or an item are read in `_SOURCE_DISPOSITION_REGISTER.md` (generated since step 52b;
+search it before you add or remove a source). A new decision is one record written with
+`_tools/registry/new_disposition_record.py`; never edit the register itself. Write a history note only when a disposition changes.
+
+Five files are generated views: `__ReadMe.xlsx`, `__ReadMeAddON.xlsx`, `_checks/registry_snapshot.csv`,
+`_SOURCE_DISPOSITION/verbatim_redaction_register.csv` and `_SOURCE_DISPOSITION_REGISTER.md`. Only the owner commits them, on `main`,
+after the owner's build (`python3 _tools/registry/build_views.py`); a pull request never contains them. Records, pieces, tools and
+the steps for one new item: `_tools/registry/README.md`.
+
 The item reader builds the analysis CSV/TSV from the frozen evidence. Give
 each observation the identifiers, fields, units and definitions needed to
 interpret it, including its observation level and any stated uncertainty.

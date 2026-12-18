@@ -65,7 +65,9 @@ nothing the second time. Two here are not, and are in `run_all_scripts_v2.R`'s
 
 Since step 52 (17 December 2026) an item is registered by its record file,
 `<item directory>/reference_tables/<stem>_registry.csv`. `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and
-`_checks/registry_snapshot.csv` are generated views of the records and are never edited by hand. Record format,
+`_checks/registry_snapshot.csv` are generated views of the records and are never edited by hand. Since step 52b
+`_SOURCE_DISPOSITION/verbatim_redaction_register.csv` and `_SOURCE_DISPOSITION_REGISTER.md` are generated views as well:
+their rows and entries are small files beside the items. Record format,
 tools and the procedure for one new item: [`registry/README.md`](registry/README.md).
 
 | Script | Does |
@@ -73,6 +75,11 @@ tools and the procedure for one new item: [`registry/README.md`](registry/README
 | `registry/assemble_registry.py` | validates every record, then writes the two workbooks and the snapshot whole; `--check` writes nothing and exits non-zero if a generated view differs from the records or a record is invalid |
 | `registry/new_record.py` | writes the record of a new item from its citation, DOI, item number and descriptive fields; computes `Item name` and `Item encoded` by the naming rule |
 | `registry/apply_edits.py` | applies a list of edits (item, field, new value) to the records, all or nothing |
+| `registry/assemble_redaction_register.py` | step 52b: validates every redaction piece and every public twin, then writes the redaction register; `--check` writes nothing; `--private DIR` also verifies the private originals |
+| `registry/add_redaction_row.py` | step 52b: computes the register row of one new redacted twin from the public file and its unredacted original, and writes it into the piece of its item |
+| `registry/assemble_disposition_register.py` | step 52b: validates the frame and every disposition record, then writes `_SOURCE_DISPOSITION_REGISTER.md`; `--check` writes nothing |
+| `registry/new_disposition_record.py` | step 52b: writes one new decision record or one history note of the disposition register |
+| `registry/build_views.py` | step 52b: the owner's build in one command. It runs the three assemblers, their three `--check`s and `_checks/check_no_publisher_files.py`, stops at the first failure, and prints the `git add` and `git commit` lines for the views that changed. It never commits and never pushes. `--check` runs only the checks |
 
 `file_list.R` and `registry_apply.R` (table above) stop at a guard. Three scripts that this file names are not in
 the tree at the step 52 base commit: `restore_registry_rows.R`, `__update_remaining_builds_20260815.R` and
@@ -130,8 +137,10 @@ python3 _tools/registry/assemble_registry.py --check   # writes nothing; non-zer
 Rscript _checks/check_item_name_resolution.R           # item names against the TSVs on disk
 ```
 
-A session that adds an item commits the item's record and never the three generated views; the owner's build on
-`main` commits those. The owner changes a field in the record itself or through a list of edits
+A session that adds an item commits the item's record and never the three generated views. Only the owner commits
+those, on `main`, after the owner's build (`python3 _tools/registry/build_views.py`), with the two registers that are
+generated since step 52b.
+The owner changes a field in the record itself or through a list of edits
 (`registry/apply_edits.py`). Before step 52 only `file_list.R` wrote columns `E:M`, and a script that added a
 row wrote `A:D` plus the descriptive columns and then deferred to it; both ways of writing are closed.
 `check_item_name_resolution.R` exits 1 at the step 52 base commit because 50 public TSVs are claimed by no

@@ -2,8 +2,9 @@
 
 Since step 52 (17 December 2026) an item is registered by its own **record file**. The two registry workbooks and
 the text snapshot are **generated views** of the records. This file describes the record, the tools and the
-procedure for one new item. The tools are described as the step 52 design specifies them; the header of each
-script is the authority for its arguments.
+procedure for one new item. Since step 52b the redaction register and the source disposition register are generated
+views as well, and `MANIFEST.csv` of the sources repository is a generated file (sections below). The header of each
+tool is the authority for its arguments; `--help` prints it.
 
 ## What is what
 
@@ -15,9 +16,21 @@ script is the authority for its arguments.
 | `__ReadMeAddON.xlsx` | repository root | `assemble_registry.py` only |
 | `_checks/registry_snapshot.csv` | `_checks/` | `assemble_registry.py` only |
 | names that differ from the naming rule | `_tools/registry/legacy_name_rule_exceptions.csv` | the step 52 migration; the list may only shrink |
+| redaction piece of an item (step 52b) | `<item directory>/reference_tables/<stem>_redaction.csv` | the session that adds or changes a twin of that item, with `add_redaction_row.py` |
+| redaction piece of a folder (twins that fit no single item) | `<folder>/reference_tables/<folder name>_redaction.csv` | the same helper; it chooses this piece by itself |
+| redaction rows of twins outside paper folders | `_SOURCE_DISPOSITION/verbatim_redaction_other.csv` | the owner |
+| listed redaction exceptions | `_tools/registry/redaction_exceptions.csv` | the owner |
+| `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` | `_SOURCE_DISPOSITION/` | `assemble_redaction_register.py` only |
+| decision record of one item (step 52b) | `<item directory>/reference_tables/<stem>_disposition.csv` (beside the item's registry record, same stem) | the session or person who records the decision, with `new_disposition_record.py` |
+| decision record of a whole source | `<paper folder>/reference_tables/<Paper>_source_disposition.csv` | the owner |
+| decision record of an entry without a paper folder | `_SOURCE_DISPOSITION/decisions_without_folder/<key>_disposition.csv` or `<key>_source_disposition.csv` | the owner |
+| history note | `_SOURCE_DISPOSITION/decision_history/<date>_<label>.csv` | the session or person who changes a disposition |
+| frame of the disposition register (title, rules, vocabulary, section titles, table headers) | `_SOURCE_DISPOSITION/register_frame.md` | the owner, by hand |
+| `_SOURCE_DISPOSITION_REGISTER.md` | repository root | `assemble_disposition_register.py` only |
 
-**The three generated views are never edited by hand**: not in Excel, not by a script, not by a patch. A hand
-edit is lost at the next assembly, and `assemble_registry.py --check` reports it. The workbooks can be opened in
+**The five generated views are never edited by hand** (the two workbooks, `_checks/registry_snapshot.csv`, the redaction
+register and the disposition register): not in Excel, not in an editor, not by a script, not by a patch. A hand
+edit is lost at the next assembly, and the `--check` of the view's assembler reports it. The workbooks can be opened in
 Excel to read, filter and sort; do not save changes into them.
 
 ## The record
@@ -136,10 +149,13 @@ a guard that names these tools: they would write into a generated file.
    regenerates the three views, which now include the new item. If it stops, correct the record: nothing was written.
 4. Build the item. The item script looks up `Item encoded` in the generated workbook by `Item name` and writes the
    public TSV under that name.
-5. Commit the record with the item's files. **Do not commit the three generated views**: restore them before the
-   commit (`git restore -- __ReadMe.xlsx __ReadMeAddON.xlsx _checks/registry_snapshot.csv`), and do not use
-   `git add -A`. A pull request never contains them.
-6. The owner's build on `main` runs the assembler and commits the generated views.
+5. If the item has a redacted twin, or changes a disposition, do the steps of the two sections on the registers below.
+6. Commit the record with the item's files. **Do not commit a generated view**: restore the five before the
+   commit, and do not use `git add -A`. A pull request never contains them.
+
+       git restore -- __ReadMe.xlsx __ReadMeAddON.xlsx _checks/registry_snapshot.csv _SOURCE_DISPOSITION/verbatim_redaction_register.csv _SOURCE_DISPOSITION_REGISTER.md
+
+7. The owner's build on `main` (`build_views.py`, below) assembles the views; the owner commits them.
 
 Two sessions that add different items write different record files, so they do not edit the same file.
 
@@ -154,11 +170,158 @@ Then run the assembler. A change to the citation, `sequence`, the DOI override o
 `Item name` and `Item encoded` in the record, the item's files and the public TSV have to change with it, or the
 assembler stops.
 
+## The redaction register (step 52b)
+
+A redacted twin is a public file in which printed text was replaced by `sha256:<16 hex>` tokens. Its unredacted
+original is in the private repository `Evo-Trait-Data-sources` at the same relative path. Each twin has one row
+in the redaction register (11 columns: `path`, `class`, `redacted_columns`, `n_cells_redacted`, `bytes_private`,
+`sha256_private`, `bytes_public`, `sha256_public`, `private_path`, `partial_rule`, `n_cells_partial`).
+
+The rows are stored in pieces. A piece has the header line of the register and the rows of its twins, sorted by
+`path` (UTF-8, LF line ends, a final newline).
+
+| piece | holds the rows of |
+|---|---|
+| `<item directory>/reference_tables/<stem>_redaction.csv` | the files of that directory whose name starts with `<stem>` (the stem of the item's registry record), and the item's public TSV |
+| `<folder>/reference_tables/<folder name>_redaction.csv` | twins of that folder that fit no single item (for example the Hayssen family accounts) |
+| `_SOURCE_DISPOSITION/verbatim_redaction_other.csv` | twins that are in no paper folder; kept by the owner |
+
+`_tools/registry/redaction_exceptions.csv` (kept by the owner) lists the rows that the rule cannot place
+(`placement`) and files that hold a token and are not twins (`not_a_twin`).
+
+| tool | what it does |
+|---|---|
+| `assemble_redaction_register.py` | Reads every piece. Validates first: the form of each piece; each path once; the placement of each row; the size and SHA-256 of every public twin, computed from disk; the tokens in the redacted columns; that every file with a token has a row. On any problem it exits 1 and writes nothing. Otherwise it writes the register, sorted by `path`. |
+| `assemble_redaction_register.py --check` | Writes nothing. Exits 1 if the register differs from what the pieces give, or if validation fails. |
+| `assemble_redaction_register.py --private DIR` | Also verifies `bytes_private` and `sha256_private` against the files of the sources folder `DIR`. The owner's build uses it. |
+| `add_redaction_row.py` | Computes the row of ONE new twin from the public file and its unredacted original, and writes it into the right piece. It needs only that one original (`--private-file`), not the whole sources folder. It refuses when the facts cannot be computed. `--update` computes the row again after a twin was made again. |
+
+Steps for one new twin:
+
+1. Write the registry record of the item first (`new_record.py`): the piece is named after it.
+2. Put the unredacted original into `Evo-Trait-Data-sources` at the same relative path as the twin (the file only; see
+   the section on `MANIFEST.csv`).
+3. Write the row. Use the class that rows of the same kind have (a Nowak order snapshot: `NOWAK_SNAPSHOT_CSV`, column
+   `section_text`). The tool computes the sizes, the two SHA-256 values and the cell counts; do not type them.
+
+       python3 _tools/registry/add_redaction_row.py --path <twin> --class <CLASS> --redacted-columns "<column>" --private-file <the original>
+
+4. Run `python3 _tools/registry/assemble_redaction_register.py`, then `python3 _checks/check_no_publisher_files.py`
+   (it must print OK).
+5. Commit the piece with the item's files. Do not commit the register.
+
+Two sessions that add different items write different pieces, so they do not edit the same file. Two sessions
+that add twins to the same item, or shared files to the same folder, can still meet in one piece: do such work
+in one pull request at a time.
+
+The owner keeps `_SOURCE_DISPOSITION/verbatim_redaction_other.csv` and `_tools/registry/redaction_exceptions.csv`, and
+writes by hand the row of a twin whose facts the helper cannot compute (a `.md` or `.xlsx` twin): all 11 fields, the
+row in its place by `path`. To change a decision of an existing row (`class`, `redacted_columns`, `partial_rule`),
+the owner edits the row in its piece and runs the assembler. A document must not hold a real token (the letters
+sha256, a colon and 16 hexadecimal digits): the assembler would report it as a file with a token and no row.
+
+## The source disposition register (step 52b)
+
+`_SOURCE_DISPOSITION_REGISTER.md` is a generated view. It is written only by `assemble_disposition_register.py`, from
+one record file per entry and the frame `_SOURCE_DISPOSITION/register_frame.md`. Nobody edits the register by hand,
+by script or by patch. Search the register before you scaffold, delete, export or wire a source (rule 1 of the
+register); this has not changed.
+
+A record is a two-column file `field,value` (UTF-8, LF line ends, a final newline), like a registry record. The
+header of `assemble_disposition_register.py` lists the fields and every rule.
+`_SOURCE_DISPOSITION/registry_source_disposition.csv` is not part of this: it stays the owner's table. The assembler
+only prints which whole sources are in one place and not in the other.
+
+| tool | what it does |
+|---|---|
+| `assemble_disposition_register.py` | Validates the frame and every record, then writes the register. On any error it exits 1 and writes nothing. |
+| `assemble_disposition_register.py --check` | Writes nothing. Exits 1 if the register differs from what the records give, or if validation fails. |
+| `new_disposition_record.py` | Writes ONE new record: a decision (a row of one of the register's tables) or a history note. It refuses a pull request number and a workbook row number in any value. `--list-blocks` prints the blocks of the frame and their columns. `--dry-run` prints the record and writes nothing. |
+
+Most new items need nothing here. **A session writes a disposition record, and a history note, only when a
+disposition changes**: an item or a source is skipped, superseded, held, or kept out of a merge.
+
+1. For each item whose disposition changes, write one decision record. Example for an item that has a registry
+   record (the record becomes `<item directory>/reference_tables/<stem>_disposition.csv`):
+
+       python3 _tools/registry/new_disposition_record.py \
+           --block item_or_merge_level_decisions__decision_2 \
+           --beside <item directory>/reference_tables/<stem>_registry.csv \
+           --set "source item=<Item name>" --set "level=item" \
+           --set 'disposition=`SUPERSEDED` — <short status text>' \
+           --set "reason / replacement=<why, and what replaces it>" \
+           --set "evidence=<link or path>"
+
+   For an item without a registry record use `--paper-folder <folder> --stem <Paper>_<item>` in place of `--beside`.
+   Put a value that holds backticks in single quotes, as above: inside double quotes the shell would run the
+   backticked word as a command.
+2. Write one history note for the change (one note for the whole pull request is enough). A registration that
+   supersedes nothing gets no note; its details belong in the item's README.
+
+       python3 _tools/registry/new_disposition_record.py \
+           --block decision_history__history_paragraph_1 \
+           --date <YYYY-MM-DD> --label "<short label>" --text "<what changed and why>"
+
+3. Run `python3 _tools/registry/assemble_disposition_register.py` in your working copy to see the register with your
+   entries, then run it with `--check`.
+4. Commit the record files with the item's files. Do not commit `_SOURCE_DISPOSITION_REGISTER.md`.
+5. Do not write a pull request number or a workbook row number into a record. The tools refuse both: git links a
+   record to its pull request, and workbook rows move.
+
+The owner adds a whole-source decision with
+`new_disposition_record.py --block additional_whole_source_decisions__decision_2 --source-of <paper folder> --set ...`
+(for a source without a paper folder: `--without-folder <key> --whole-source`). To change an entry the owner edits the
+value in its record (keep the line, the quoting and the LF line ends), runs the assembler and adds a history note.
+A record of an old decision is never deleted (rule 2 of the register). To change a rule, a title or the vocabulary
+the owner edits the frame and runs the assembler; the marker lines `<!-- disposition records: ... -->` stay as they are.
+
+## `MANIFEST.csv` of the sources repository (step 52b)
+
+`MANIFEST.csv` of the private repository `Evo-Trait-Data-sources` is a generated file. Only the owner's build writes
+it. A session that lodges an unredacted original adds the file only, at the same relative path as the public twin, in
+a commit that holds only the new original or originals. It adds a file once and never changes or replaces a file that
+is already there. It does not touch `MANIFEST.csv`, `README.md` or `make_manifest.py` of that repository, never runs
+`make_manifest.py --write` and never uses `--allow-change`. A session that has both repositories on disk can run,
+before its pull request, in a public working copy whose redaction register holds the new row:
+
+    python3 <sources>/make_manifest.py --root <sources> --public <public> --check --allow-pending
+
+The last line must be `OK (N pending)`; the new original is one of the N. If it ends in `problem(s)`, stop and ask the
+owner. No document states a count of the manifest: `make_manifest.py --check` prints the counts.
+
+## The owner's build (`build_views.py`)
+
+"The owner's build" in this file and in the other documents means one command for the five views of this repository.
+The owner runs it on the branch `main`, after pull requests were merged:
+
+    python3 _tools/registry/build_views.py --sources <folder of Evo-Trait-Data-sources>
+
+It runs these steps in this order and stops at the first that fails, after that step's own message:
+
+1. `assemble_registry.py`, `assemble_redaction_register.py` (with `--private <sources folder>` when `--sources` is
+   given) and `assemble_disposition_register.py`: the five views are written.
+2. The three `--check`s of these tools.
+3. `_checks/check_no_publisher_files.py` (with `--private <sources folder>` when `--sources` is given).
+4. With `--sources`, when `make_manifest.py` of the sources folder has the option `--allow-pending`:
+   `make_manifest.py --root <sources folder> --public <this repository> --check --allow-pending`.
+
+Then it lists the generated views that differ from git and prints the `git add` and `git commit` lines for them.
+With `--sources` it also prints the two command lines that build `MANIFEST.csv` in the sources repository
+(`make_manifest.py --write`, then `make_manifest.py --check`); the owner runs these two there, and they are the owner's
+build of `MANIFEST.csv`. **`build_views.py` never commits, never pushes and never writes into the sources folder.** The
+owner commits the views on `main` after the build; no session and no pull request commits a generated view.
+
+`build_views.py --check` writes nothing and runs only the checks. In a git checkout the tool refuses to run on a
+branch other than `main`. A session that wants to see the views in its own working copy gives `--any-branch`; it
+restores the five generated files before its commit (the `git restore` line above) and never commits them.
+Between a merged pull request and the next build, `main` holds records whose rows are not in the views yet; the
+checks fail in that time, and the build ends it.
+
 ## What step 52 did not change
 
 - Item scripts still read `Item encoded` from `__ReadMe.xlsx` (`Sheet1`, matched on `Item name`). A later step
   moves them to a shared helper.
 - The existing `<Item>_registry_row.xlsx` files and `registry_changes_*.csv` lists are kept as records of earlier
   registrations. No new ones are needed.
-- `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` and `_SOURCE_DISPOSITION_REGISTER.md` are still edited as
-  before; they follow in a later step.
+- `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` and `_SOURCE_DISPOSITION_REGISTER.md` were still edited by hand
+  after step 52. Since step 52b both are generated views (sections above), and nobody edits them by hand.

@@ -101,7 +101,7 @@ unpublished spreadsheet does not.
 | `definitions.csv`, source README | public | `<Paper>/` |
 | registry record (citation → item → filename; one file per item since step 52) | public | `<item directory>/reference_tables/<stem>_registry.csv`. `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are generated views written by `_tools/registry/assemble_registry.py`, never edited by hand (`_tools/registry/README.md`) |
 | the compiled table and its outputs | public | `__compiled/` (the `__merging_<domain>/` folders no longer exist) |
-| decision to skip, supersede, or exclude a source | public | `_SOURCE_DISPOSITION_REGISTER.md` |
+| decision to skip, supersede, or exclude a source | public | `_SOURCE_DISPOSITION_REGISTER.md` (generated; the entries are the `*_disposition.csv` records and the notes in `_SOURCE_DISPOSITION/decision_history/`) |
 | species / specimen / taxonomy keys | public | `_keys/` |
 | **check, passive, of public files only** (reads this repository, writes only its own report; step 51c) | public | `_checks/` |
 | **check or comparison within one paper, every input public** (step 53) | public | beside the item in `<Paper>/`: the item reader's own `table_checks`, and `<Paper>/internal_checks/` for a check across items of the paper (build HOWTO §7a and §7b) |
@@ -385,14 +385,18 @@ Added 2026-12-15 (owner's decisions of 15 December 2026). Text printed in a publ
 the Nowak 1999 page transcriptions (`Nowak__1999/_capture_transcriptions/`) and Literature Cited pages
 (`Nowak__1999/_references/lit_cited_*`), the unredacted Nowak snapshots, the Hayssen `line_verbatim` lines, the other source-wording
 columns, the publisher figure crops and the publisher-style supplements. They are held in `Evo-Trait-Data-sources` at the same
-relative path, with tier `T4_verbatim_text` in its `MANIFEST.csv`.
+relative path, with tier `T4_verbatim_text` in its `MANIFEST.csv`. `MANIFEST.csv` is a generated file (step 52b). The owner's build
+writes it from the files of the sources repository and from the two public registers `_SOURCE_DISPOSITION/private_source_register.csv`
+and `_SOURCE_DISPOSITION/verbatim_redaction_register.csv`. Nobody edits it by hand.
 
 - Files that leave without a replacement (the transcriptions, the Literature Cited pages, the figure crops, the supplements) are
   listed in `_SOURCE_DISPOSITION/private_source_register.csv`; each Nowak page has one line in `Nowak__1999/VERBATIM_INDEX.csv`.
 - Files that must keep their rows and keys here stay as **redacted twins**: every redacted cell is `sha256:<16 hex>` (the Nowak
   snapshots add `|private:<path>#<key>`), page references, keys, values and every other column unchanged.
   `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` lists each twin with the sha256 of the private and the public file. A twin is
-  always generated from the private file; never edit one by hand.
+  always generated from the private file; never edit one by hand. Since step 52b the register is generated from per-item pieces
+  (`<item directory>/reference_tables/<stem>_redaction.csv`) by `_tools/registry/assemble_redaction_register.py`; it is never
+  edited by hand.
 - A script that needs the text calls `evom1_verbatim_file(paper, name)` (`_helpers/source_files.R`; Python `_helpers/sources_root.py`):
   the sources root first, and a redacted twin is never returned. Without the sources root it stops with
   `PRIVATE SOURCE NOT MOUNTED: <paper>/<name>` and the sweep logs it SKIPPED. The 78 Nowak genus readers read their snapshot this way.
@@ -410,7 +414,8 @@ relative path, with tier `T4_verbatim_text` in its `MANIFEST.csv`.
 
 - Section 7 above — what moved on 2026-08-19, and the git-history caveat
 - `_skills/build-dataset-item/references/__HOWTO_build_a_dataset_file.md` — the per-folder build procedure
-- `_SOURCE_DISPOSITION_REGISTER.md` — which sources are skipped, superseded, or excluded, and why
+- `_SOURCE_DISPOSITION_REGISTER.md` — which sources are skipped, superseded, or excluded, and why (generated; the entries are the
+  `*_disposition.csv` records and the notes in `_SOURCE_DISPOSITION/decision_history/`)
 - `_helpers/restricted_data.R` — the sanctioned read of the restricted repository; `_helpers/source_files.R` and
   `_helpers/sources_root.py` — the sanctioned read of the private source repository (section 8)
 - private `README__comparison_migration.md` — the migration record and the triage table

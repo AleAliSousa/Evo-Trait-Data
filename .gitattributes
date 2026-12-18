@@ -84,3 +84,16 @@
 /_tools/registry/legacy_name_rule_exceptions.csv text eol=lf
 /__ReadMe.xlsx binary
 /__ReadMeAddON.xlsx binary
+
+# step 52b: the redaction register is held in per-item pieces (plain text, LF line ends on every checkout).
+# _SOURCE_DISPOSITION/verbatim_redaction_register.csv is a generated view (_tools/registry/assemble_redaction_register.py).
+*_redaction.csv text eol=lf
+/_SOURCE_DISPOSITION/verbatim_redaction_other.csv text eol=lf
+/_SOURCE_DISPOSITION/verbatim_redaction_register.csv text eol=lf
+/_tools/registry/redaction_exceptions.csv text eol=lf
+
+# step 52b: the source disposition register is generated from per-entry records (plain text, LF line ends on every checkout).
+*_disposition.csv text eol=lf
+/_SOURCE_DISPOSITION/decision_history/*.csv text eol=lf
+/_SOURCE_DISPOSITION/register_frame.md text eol=lf
+/_SOURCE_DISPOSITION_REGISTER.md text eol=lf
