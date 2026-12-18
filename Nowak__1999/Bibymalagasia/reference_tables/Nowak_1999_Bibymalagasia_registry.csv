@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,addon
+Citation (APA 7th-Annotated),"Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Bibymalagasia
+1st Author,Nowak
+other author(s),
+year,1999
+Publication name,Nowak__1999
+DOI (or Alt),10.56021%2F9780801857898
+Item name,Nowak__1999_Bibymalagasia
+Item encoded,10.56021%2F9780801857898_Bibymalagasia
+DOI URL,https://doi.org/10.56021/9780801857898
+Item full original title,Bibymalagasia: order account
+"Source format (table, figure, text; legibility notes)","text (order account, vol. 2, p. 1050)"
+"Source filetype (pdf, xlsx, csv…)",
+N.B.,"Order item: assembled Dec 17, 2026 under FILING_PLAN.md S2 (per-order filing grain, decided Dec 12, 2026), as amended Dec 14, 2026 (AddON-only filing: this row is added to __ReadMeAddON.xlsx only; no row is removed from __ReadMe.xlsx and no repo file or public TSV is deleted) from the order's single per-genus build, which remains on disk as the audit layer; no re-extraction from the book. FIRST FILING: Bibymalagasia has no filed order item and no prior registry row -- this row is a new registration, not a revision. 2 datapoints, all data_role secondary (Nowak 1999 is a secondary compilation). Snapshot: the genus's frozen snapshot stands as the order snapshot, 7 sections, token-identical to the per-genus snapshot (798 tokens, sequence-identical to the filed page-image transcription); the reader regenerates the item table identically (2 rows) and its order-level table checks all pass. GroupSize to SocialGroupSize standardisation (DECIDED, S6.3): applied at assembly -- no row is remapped in this order: the build carries no GroupSize or GroupSize_max row and no SocialGroupSize row either, so zero SocialGroupSize rows stand after assembly; the per-genus build keeps its as-built form in any case. Population-form check: all 2 rows carry the standardised population-form qualifier prefix (POPULATION_FORM_SPEC.md), 0 failures, no retrofit needed in this order; population form wild on both rows and captivity unspecified on both (the genus is an extinct subfossil form known only from skeletal remains; no domestic or feral form is treated and no living population exists whose captivity could be labelled). ASSEMBLY NOTES: the build stands in the standard 11-column item layout, so no by-name projection fired; the snapshot stands in the standard (section, locator, section_text) layout; species key merged at 4 rows in the standard four-column format (the genus row, both listed species, and Orycteropus as not_used); definitions merged from the single genus in the exemplar 10-column format (11 de-duplicated rows); scope: both rows at species scope and none at genus scope, as built -- the account's only rows are the two estimated adult masses (Plesiorycteropus madagascariensis 9-18 kg; P. germainepetterae about 6-10 kg, both p. 1050, both cited to MacPhee (1994), the account's stated source). No (species, variable, value, unit) tuple is duplicated. The genus is absent from all three cross-check sources as held (PanTHERIA WR05, AnAge build 2009, Ernest 2003) -- three recorded nils, so no value check was possible. OPEN FLAGS carried from the build: the deliberate absence of the estimated skull length of about 100 mm (skull length is not among the extraction guide's 31 target variables and is not a head-body length; no HeadBodyLen row is built from it); the account prints no life-history figure of any kind, so this is not a nil return (two target values stand) but every other target variable is absent by the nature of the material; the extinction date, the 12-site collection record and the diet and behaviour suggestions stand on no row. SUPERSEDES: nothing -- this order has no live per-genus items and no filed order item, so the item is a pure first registration of the current build and no SUPERSEDED entry is recorded for it in _SOURCE_DISPOSITION_REGISTER.md. Human visual check: Pending human RA."
+Progress stage,Full
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,Yes
+Taxon,
+Main Trait(s),
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,
+Team,
+Collection,
+Data role (primary/secondary/both),
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
