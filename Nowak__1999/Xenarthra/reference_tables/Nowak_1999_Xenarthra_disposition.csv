@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_2
+position,
+added,2026-12-17
+form,table row
+source item,Nowak__1999_Xenarthra
+level,item
+disposition,`SUPERSEDED` — the item as originally filed (123 rows from 12 genera) is superseded by its 2026-12-17 revision (135 rows from 13 genera)
+reason / replacement,"The order's one remaining genus build, Tolypeutes, built on 2026-12-17 from its banked page-image transcription, was folded into the item at its printed place; the revised item Nowak__1999_Xenarthra (135 rows, 13 genera; snapshot 73 sections) replaces the originally filed item"
+evidence,Nowak__1999/Xenarthra/Nowak_1999_Xenarthra.README.md
