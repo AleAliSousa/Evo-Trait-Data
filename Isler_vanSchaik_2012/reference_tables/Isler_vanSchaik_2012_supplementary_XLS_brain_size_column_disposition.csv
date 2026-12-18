@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,3
+added,
+form,table row
+source item,Isler & van Schaik 2012 supplementary XLS brain-size column
+level,measure + measured-brain-mass merge
+disposition,`EXCLUDED FROM MERGE`; secondary compilation built
+reason / replacement,The 445-species column mixes g and cc without per-row type/source attribution. The now-held 2009a SOM confirms the mixed basis but has no species-to-source map. A restricted candidate search is available; per-cell primary/type evidence is still required.
+evidence,[`Isler supplementary-data README`](Isler_vanSchaik_2012/Isler_vanSchaik_2012_1-s2.0-S0047248412000577-mmc2.xls.README.md)

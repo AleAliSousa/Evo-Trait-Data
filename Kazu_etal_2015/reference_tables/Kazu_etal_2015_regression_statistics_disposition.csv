@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,7
+added,
+form,table row
+source item,Kazu et al. 2015 regression statistics
+level,item
+disposition,`DOCUMENTED SKIP`
+reason / replacement,Inferential statistics rather than species trait values; not registered or built. The corrected Table 1 is the data item.
+evidence,[`Kazu_etal_2015_TABLE1.README.md`](Kazu_etal_2015/Kazu_etal_2015_TABLE1.README.md)

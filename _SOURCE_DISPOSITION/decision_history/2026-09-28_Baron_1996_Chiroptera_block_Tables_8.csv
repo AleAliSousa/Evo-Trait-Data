@@ -1,0 +1,9 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_row_1
+position,1
+added,
+form,table row
+date,2026-09-28
+decision,"Baron 1996 Chiroptera block: Tables 8, 10 and 32 **WIRED** into `__merging_volumes` as Tier-2 team `Baron_Chiroptera`. Both HOLD gates implemented in code from the audit's own frozen crosswalk (7 MANUAL_REVIEW concepts dropped via `merge_eligible`; 25 printed rows averaged to 12 accepted names before tier resolution). Zero species overlap re-verified across all 252 accepted species. Expected delta +4,032 long rows / +252 species / 0 collisions. The other 8 volumetric tables moved to a laterality HOLD; the 5 surface-area tables routed to `__merging_cortical_areas`."

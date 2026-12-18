@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,1
+added,
+form,table row
+source item,Brain-mass compilation rows formerly emitted as `Brain_Mass_mass_or_volume`
+level,measure + app production
+disposition,`SEPARATE` measured/estimated traits; unresolved rows `HOLD`
+reason / replacement,"Guarded row decisions retain 501 measured-mass reports and 923 explicitly volume-derived mass estimates. Estimated masses remain in reported grams, with the original tissue-volume/endocranial basis preserved; no inverse conversion is needed. The remaining 1,444 unresolved or mixed-component records stay in review. Known nonadult/age-ambiguous records remain outside species pooling; no ambiguous fallback is approved."
+evidence,[`brain-mass policy and build`](_SOURCE_DISPOSITION/__merging_brain_mass_README_step28.md)

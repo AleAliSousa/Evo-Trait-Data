@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,whole_source_decisions__decision_1
+position,5
+added,
+form,table row
+source,"Navarrete et al. 2016, innovation and technical intelligence"
+current disposition,`BUILT`; not yet compiled
+why,"Earlier exclusion as “covered by Reader” was too broad. Its technical/non-technical subtype counts complement Reader, but derive from the same report records. The deposit contains integer counts—not pre-corrected rates—and no research-effort denominator."
+preferred source / action,Keep the registered `Data` item as distinct measures; never add its subtype counts to Reader totals or invent an effort-normalized field.
+reconsider only if,Reconsider only the exact included variables—not the source wholesale—if a downstream product cannot represent their dependency on Reader.
+evidence,"[`Navarrete_etal_2016_Data.README.md`](Navarrete_etal_2016/Navarrete_etal_2016_Data.README.md), [`PROJECT_SCOPE_AND_DATASET_ROADMAP.md`](_PROJECT_SCOPE_AND_DATASET_ROADMAP.md)"

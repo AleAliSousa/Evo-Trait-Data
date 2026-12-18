@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,11
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-12-12
+label,Nowak 1999 Diprotodontia consolidation
+text,"The five live per-genus Diprotodontia items (Nowak__1999_Dendrolagus, Nowak__1999_Macropus, Nowak__1999_Petaurus, Nowak__1999_Phalanger, Nowak__1999_Thylogale; `__ReadMe.xlsx` Sheet1 rows 979, 997, 1008, 1009, 1021 at removal — 981, 999, 1010, 1011, 1023 in the Dec 12, 2026 pull, the block having shifted up two rows in the Dec 13, 2026 restructure) were retired by removal and superseded by the order item `Nowak__1999_Diprotodontia` (`__ReadMeAddON.xlsx` row 29; 624 rows assembled from the 40 verified per-genus builds), under the Dec 12, 2026 per-order filing and consolidation decisions; four of the five live items (all but Macropus) were built from a different edition's text. First exercise of the removal mechanism (FILING_PLAN.md §6.1). PR #1."

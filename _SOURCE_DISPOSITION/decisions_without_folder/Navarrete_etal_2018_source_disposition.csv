@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,whole_source_decisions__decision_1
+position,3
+added,
+form,table row
+source,"Navarrete et al. 2018, *Primate Brain Anatomy: New Volumetric MRI Measurements…*"
+current disposition,`EXCLUDED`
+why,"Owner-flagged values, inter-observer concern, and an erratum that rewrites Table 1/specimen attribution."
+preferred source / action,Do not re-scaffold. Continue using the established histological teams for current volume merges.
+reconsider only if,"Owner explicitly lifts the exclusion; then use the erratum-corrected table, create a separate MRI team, and complete a specimen crosswalk first."
+evidence,[`PROJECT_SCOPE_AND_DATASET_ROADMAP.md`](_PROJECT_SCOPE_AND_DATASET_ROADMAP.md)

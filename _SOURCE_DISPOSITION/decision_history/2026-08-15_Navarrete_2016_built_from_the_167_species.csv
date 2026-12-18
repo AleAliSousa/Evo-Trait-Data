@@ -1,0 +1,9 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_row_1
+position,9
+added,
+form,table row
+date,2026-08-15
+decision,"Navarrete 2016 built from the 167-species Dryad CSV. Source inspection showed integer subtype counts and no effort denominator, so the output does not claim corrected rates."

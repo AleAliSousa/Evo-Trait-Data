@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,26
+added,
+form,table row
+source item,"Baron et al. 1996 Tables 8, 10 and 32"
+level,items + volume merge
+disposition,**`WIRED` 2026-09-28**
+reason / replacement,"Both gates are now implemented in `volumes_compiled.R` rather than pending. The audit's frozen crosswalk is read at merge time: `merge_eligible == FALSE` drops the 7 `MANUAL_REVIEW` concepts (no provisional taxonomy enters the merge), and a `group_by(Species)` mean discharges the within-source averaging requirement for the 25 printed rows that collapse to 12 accepted names — both *before* the value reaches tier resolution. Own Tier-2 team `Baron_Chiroptera`, not `Stephan_collection`: same coauthor group and methods, but Tier 1 is defined by the C&O Vogt specimens and these are different animals. Zero species overlap re-verified across all 252 accepted species, not just the two originally audited tables. Expected delta: **+4,032 long rows, +252 species, 16 variables all already in the merge's vocabulary, 0 colliding cells.**"
+evidence,[`Baron_etal_1996_overlap_taxonomy_audit.md`](Baron_etal_1996/Baron_etal_1996_overlap_taxonomy_audit.md)

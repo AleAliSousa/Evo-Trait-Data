@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,whole_source_decisions__decision_1
+position,2
+added,
+form,table row
+source,"Smaers & Soligo 2013, *Brain reorganization, not relative brain size…*"
+current disposition,`DOCUMENTED SKIP`
+why,"Supplements contain PCA scores, figures, and a sample description—not new raw structure volumes; underlying sources are already represented."
+preferred source / action,"Use Stephan 1981, Frahm 1982, Smaers 2011, or the other cited primary sources."
+reconsider only if,Raw per-species motor-cortex volumes become available from a citable primary deposit.
+evidence,[`Smaers_Soligo_2013_NOTE.md`](_SOURCE_DISPOSITION/Smaers_Soligo_2013/Smaers_Soligo_2013_NOTE.md)

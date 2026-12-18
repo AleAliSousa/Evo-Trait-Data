@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,12
+added,
+form,table row
+source item,Deaner et al. 2007 Table 1
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,Statistical relationships between global cognitive ability and brain/body measures. The taxon-level cognition values come from Deaner et al. 2006 and are not reproduced here.
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

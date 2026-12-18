@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,17
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-12-14
+label,Nowak 1999 Perissodactyla registration
+text,"Under the amended AddON-only mechanism, the order item `Nowak__1999_Perissodactyla` (`__ReadMeAddON.xlsx` row 95; 256 rows assembled from the 6 verified per-genus builds) was registered, under the Dec 12, 2026 per-order filing decision. The order has no live per-genus items (verified live census, FILING_PLAN.md §0/§1; column-J census of the AddON base, Dec 14, 2026), so nothing was superseded and no SUPERSEDED entry is recorded for this order; the filing is a pure first registration of the current builds. PR #8."

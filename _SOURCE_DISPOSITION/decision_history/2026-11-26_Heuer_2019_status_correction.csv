@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,1
+added,
+form,paragraph
+blank_line_before,no
+date,2026-11-26
+label,Heuer 2019 status correction
+text,The local 65-case `Heuer_etal_2019_Data.csv` and the paper README supersede the earlier missing-Zenodo-table hold. Table 1 and S1 are registered; the measurement `Data` item still needs its own reproducible registered build and public TSV. Its 3-D folding method remains separate from the Zilles GI merge.

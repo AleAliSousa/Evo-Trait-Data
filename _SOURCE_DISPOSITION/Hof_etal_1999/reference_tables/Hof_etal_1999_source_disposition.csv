@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_2
+position,1
+added,
+form,table row
+source,"Hof et al. 1999, *Cellular distribution of the calcium-binding proteins…* (C07)"
+current disposition,`DOCUMENTED SKIP`
+why,"Review article; its only table is a Hof-lab specimen inventory (N, fixation, notes for 51 species) — metadata, not trait data; its few numbers are narrative approximations attributed to cited primaries, and the candidates sheet itself said ""do not ingest values from it""."
+preferred source / action,"Use the cited primaries; the key one, Glezer et al. 1993, is already built (rows 411–413). Retain the source under `_SOURCE_DISPOSITION/Hof_etal_1999/`."
+reconsider only if,A cited primary not yet held (Glezer et al. 1998; Hof et al. 1995a/b; Nimchinsky et al. 1997) is wanted as its own candidate.
+evidence,`~/workspace/evom1-candidates-build/hof1999/DECISION_NEEDED.md`

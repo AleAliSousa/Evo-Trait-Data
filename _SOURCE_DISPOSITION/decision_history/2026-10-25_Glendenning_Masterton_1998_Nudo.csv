@@ -1,0 +1,9 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_row_1
+position,18
+added,
+form,table row
+date,2026-10-25
+decision,Glendenning & Masterton 1998 / Nudo 1995 FSU-lineage absolute weights and areas flagged as not validated (item-level; `__merging_brain_mass` not changed). Flag wording deliberately does not claim shrinkage: it is neither established nor excluded by Glendenning's text. Specimen `FSU-GREENMONKEY-1370G` registered with 4 crosswalk rows (match `probable`).

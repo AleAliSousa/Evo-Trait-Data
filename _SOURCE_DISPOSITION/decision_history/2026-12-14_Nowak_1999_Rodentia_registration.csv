@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,21
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-12-14
+label,Nowak 1999 Rodentia registration
+text,"Under the amended AddON-only mechanism, the order item `Nowak__1999_Rodentia` (`__ReadMeAddON.xlsx` row 99; 3,410 rows assembled from the 385 verified per-genus builds) was registered, under the Dec 12, 2026 per-order filing decision, and the order's four live per-genus items were superseded: Nowak__1999_Hypogeomys (AddON row 54), Nowak__1999_Hystrix (row 55) and Nowak__1999_Pogonomys (row 76), all correct-edition, and Nowak__1999_Xenuromys (row 89), built from a different edition's text; SUPERSEDED entries are recorded for each above, and their repo files and public TSVs remain in place. Hystrix enters through a population-form retrofit applied to its build before assembly (23 rows, keyed table at hystrix/population_form_retrofit.csv). Counts reconcile exactly with tally-reconciliation-2026-12-12.csv (385 genera, 3,410 rows); FILING_PLAN.md §1's Rodentia line (384 genera, 3,387 rows) reflects a folder-path classification that swept Hystrix, whose build stands in the single-underscore tree, into the Primates line. PR #13."

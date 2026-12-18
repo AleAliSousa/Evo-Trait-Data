@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,2
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-11-26
+label,Fu 2013 conflict resolved
+text,"Verified `Fu_etal_2013_Table1` is built and registered, with matching CSV and public TSV. Removed the stale unresolved-disposition entry; its significance-direction summary remains a distinct item, not raw cell counts."

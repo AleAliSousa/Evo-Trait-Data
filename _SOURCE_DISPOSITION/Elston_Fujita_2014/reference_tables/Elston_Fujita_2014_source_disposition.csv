@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,4
+added,
+form,table row
+source,Elston & Fujita 2014
+current disposition,`DOCUMENTED SKIP`
+why,Review figures reproduce earlier plotted data and no new numerical table is printed.
+preferred source / action,Use cited primary studies for dendritic and spine measurements.
+reconsider only if,A separable primary measurement is identified and the scope or source decision is explicitly revised.
+evidence,[`Elston_Fujita_2014_NOTE.md`](_SOURCE_DISPOSITION/Elston_Fujita_2014/Elston_Fujita_2014_NOTE.md)

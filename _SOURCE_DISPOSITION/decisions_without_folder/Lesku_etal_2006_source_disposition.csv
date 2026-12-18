@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,whole_source_decisions__decision_1
+position,4
+added,
+form,table row
+source,"Lesku et al. 2006, mammalian sleep architecture"
+current disposition,`SUPERSEDED` / not built
+why,"Closely related older compilation; Capellini 2008 is the curated, corrected re-compilation selected for this role."
+preferred source / action,Use built Capellini et al. 2008 and resolve shared ancestry rather than averaging sources.
+reconsider only if,"Lesku contains a required variable or primary record absent from Capellini, with dependencies explicitly resolved."
+evidence,[`PROJECT_SCOPE_AND_DATASET_ROADMAP.md`](_PROJECT_SCOPE_AND_DATASET_ROADMAP.md)

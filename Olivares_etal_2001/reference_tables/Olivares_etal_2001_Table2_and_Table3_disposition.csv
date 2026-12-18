@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_2
+position,4
+added,
+form,table row
+source item,"Olivares et al. 2001, `Olivares_etal_2001_Table2` and `…_Table3`"
+level,item + merge
+disposition,`EXCLUDED FROM MERGE`; reclassify as secondary compilation
+reason / replacement,Table 2 is the paper's own summary of previous studies and Table 3 re-presents Innocenti et al. 1995 data (93 of the paper's 105 rows). Table 1 (12 primary rows) is unaffected and stays a normal primary item.
+evidence,Registry titles at rows 1508–1509; build tally

@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,20
+added,
+form,table row
+source,"Castrillon et al. 2023, energetic-cost architecture"
+current disposition,`DOCUMENTED SKIP` (Evo Trait item)
+why,Held deposit contains processed human ROI and atlas comparison products; its folder review proposes no selected Evo Trait item.
+preferred source / action,"Retain as an external comparison source. If needed later, register a specifically named ROI product as secondary."
+reconsider only if,A downstream analysis identifies a particular ROI matrix and its source/provenance requirements.
+evidence,[`README.md`](_SOURCE_DISPOSITION/Castrillon_etal_2023/Castrillon_etal_2023.README.md)

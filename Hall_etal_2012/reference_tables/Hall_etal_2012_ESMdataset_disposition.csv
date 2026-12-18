@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_2
+position,3
+added,
+form,table row
+source item,"Hall et al. 2012, `Hall_etal_2012_ESMdataset`"
+level,item + merge
+disposition,`EXCLUDED FROM MERGE` (as primary evidence); reclassify data role to secondary compilation
+reason / replacement,"All 840 rows are compiled from the literature, not measured by the paper; 228 rows duplicate-check against Ross & Kirk 2007 / Veilleux & Kirk 2014, both already built. Retain as a cross-check/provenance compilation (Jones 2004 / Isler 2012 precedent)."
+evidence,"Build record, `~/workspace/evom1-candidates-build/hall2012/`"

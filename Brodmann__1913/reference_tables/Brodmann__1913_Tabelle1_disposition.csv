@@ -1,0 +1,10 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_only_decisions_from_the_36_row_review_2026_11_26__decision_1
+position,1
+added,
+form,table row
+item,"Brodmann 1913, `Tabelle1` duplicate registry row"
+disposition,`DOCUMENTED SKIP`
+reason / preferred item,"The locally held 1913 *Verhandlungen* paper prints the same table already captured by `Brodmann__1913_Table1`; the latter's citation was corrected to the held source. The separately titled 1912/1913 *Anatomischer Anzeiger* paper remains a distinct bibliographic work, but its table is not held here."

@@ -1,0 +1,9 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_row_1
+position,14
+added,
+form,table row
+date,2026-09-05
+decision,"Medina-González 2026 changed from `HOLD` to `BUILT`: 3 supplementary files obtained from the Wiley online article (onlinelibrary.wiley.com/doi/10.1002/jez.70069) rather than the still-restricted Zenodo deposit; built as MedinaGonzalez__2026_SupplementaryFile1/2/3 (all 3 registered as full items, Data role = both), wired into __merging_behaviour. Registered in __ReadMe.xlsx rows 258-260 by the owner."

@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,5
+added,
+form,table row
+source item,Dos Santos et al. 2020 published Table 1
+level,item + cell-count merge
+disposition,`WIRED`
+reason / replacement,"Live in the isotropic-fractionator merge since 2026-11-21 (curator decision: the published table is the source). Ten printed cells are corrected in the merge (step 3.4e): eight with values derived from the publication, two (E007, E008) with values from the authors' unpublished workbook, named as the source; its re-reported mass, C, N and N/mg rank below the primary tables. The authors' unpublished table that replaced it until then is no longer an item and has left this repo."
+evidence,[`DosSantos_etal_2020.README.md`](DosSantos_etal_2020/DosSantos_etal_2020.README.md); [`DosSantos_etal_2020_errata.csv`](DosSantos_etal_2020/reference_tables/DosSantos_etal_2020_errata.csv)

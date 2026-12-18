@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,9
+added,
+form,table row
+source item,Changizi & He 2005 Table 2
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,Conceptual examples of lower- and higher-level behavioral relationships across systems; no species rows or directly mergeable comparative measures.
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

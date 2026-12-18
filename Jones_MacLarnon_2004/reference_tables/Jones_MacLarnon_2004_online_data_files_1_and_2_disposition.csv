@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,4
+added,
+form,table row
+source item,Jones & MacLarnon 2004 online data files 1 and 2
+level,supplementary data items + measured-brain-mass merge
+disposition,`EXCLUDED FROM MERGE`; secondary data and reference map built
+reason / replacement,Owner supplied the original supplements on 2026-10-29: 313 reported brain masses in mg and 148 reference entries. Joint body/brain source lists include Baron 1996 on 275 rows; do not double-count the upstream lineage. One absent citation key (123) affects gestation only.
+evidence,[`Jones source note`](Jones_MacLarnon_2004/README.md)

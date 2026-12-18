@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,8
+added,
+form,table row
+source item,Changizi & He 2005 Table 1
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,Conceptual examples of hierarchical relationships between nodes and structures across network types; no species-level intelligence measurements. Retain as potentially useful network-complexity metadata if that becomes in scope.
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

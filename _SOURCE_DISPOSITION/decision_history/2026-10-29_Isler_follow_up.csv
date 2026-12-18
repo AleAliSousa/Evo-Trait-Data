@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,8
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-10-29
+label,Isler follow-up
+text,"Owner supplied the 2009a SOM and the 2006 paper/appendix. The SOM gives broad sources, not per-cell provenance. Created the restricted `restricted_checks/Isler_vanSchaik_2012/comparison` candidate search for the available 2012 descendant; retained the three explicit 2006 skull-capacity method statements and the Mace shift correction as evidence without assigning later values to those measurements."

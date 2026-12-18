@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,whole_source_decisions__decision_1
+position,9
+added,
+form,table row
+source,"Halley & Krubitzer 2019, Figure 1 thalamus-neocortex plot"
+current disposition,`DOCUMENTED SKIP`
+why,All 39 points reconstruct from upstream primary tables already held: 37 Stephan et al. 1981 rows plus the two Campos & Welker 1976 rodents. Digitization would create rounded secondary duplicates.
+preferred source / action,Use the upstream source tables and retain the 39-row source audit; do not create a public Halley TSV or measurement team.
+reconsider only if,A citable machine-readable source supplies genuinely new measurements not present in Stephan or Campos.
+evidence,[`Halley_Krubitzer_2019_Figure1.README.md`](_SOURCE_DISPOSITION/Halley_Krubitzer_2019/Halley_Krubitzer_2019_Figure1.README.md)

@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,3
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-11-26
+label,36-row registry review
+text,"Archived the Anderson & Gallup 2015, Gallup 1977, Jacobs & Williams 2001, and Castrillon 2023 whole-source folders and listed each on the `SOURCE_DISPOSITION` worksheet. Moved the redundant Brodmann Tabelle1, superseded Dos Santos unpublished item, Schenker Table 3.1b reference, and Titova Table 4 to item-level disposition. Corrected the built Brodmann Table1 citation and encoded source ID to its held 1913 *Verhandlungen* paper. Two erroneous duplicate Wong auditory-paper rows were merged into one correctly cited Collins visual Table1 row. Other active source and figure holds remain in Sheet1 with named next actions; see `_checks/neither_36_resolution_2026-11-26.md`."

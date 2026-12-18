@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_2
+position,1
+added,
+form,paragraph
+blank_line_before,no
+date,2026-10-29
+label,combined view
+text,"Owner requested separate traits plus an explicitly labelled combined trait. Added Brain mass (measured or estimated from volume), selecting an existing value with measured mass preferred, followed by brain-tissue-volume, endocranial-volume and unspecified-volume estimates. All separate traits remain; source counts and values are copied rather than summed or averaged across methods. The 1,277-row selection/provenance table records the method for each species."

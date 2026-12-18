@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,19
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-12-14
+label,Nowak 1999 Dermoptera registration
+text,"Under the amended AddON-only mechanism, the order item `Nowak__1999_Dermoptera` (`__ReadMeAddON.xlsx` row 97; 11 rows assembled from the 1 verified per-genus build) was registered, under the Dec 12, 2026 per-order filing decision. The order has no live per-genus items (verified live census, FILING_PLAN.md §0/§1; column-J census of the AddON base, Dec 14, 2026), so nothing was superseded and no SUPERSEDED entry is recorded for this order; the filing is a pure first registration of the current build. The Cynocephalus v2 build's own note that it replaces a live Dec 2026 Cynocephalus item (PR #164) is one of the unreliable worklist PR attributions (FILING_PLAN.md §6.4); the verified census governs. Galeopterus has no build and no account in the book (the printed account treats C. variegatus inside Cynocephalus) and stands on the master checklist only as a Tier 4 screening-only scaffold row, which this item answers. PR #10."

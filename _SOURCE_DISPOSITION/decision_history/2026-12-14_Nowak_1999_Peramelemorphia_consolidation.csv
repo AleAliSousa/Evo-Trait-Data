@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,13
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-12-14
+label,Nowak 1999 Peramelemorphia consolidation
+text,"Under the amended AddON-only mechanism, the one live per-genus Peramelemorphia item (Nowak__1999_Isoodon — moved by the owner on Dec 14, 2026 out of `__ReadMe.xlsx` into `__ReadMeAddON.xlsx` row 57, commit 80ac6e8) was superseded by the order item `Nowak__1999_Peramelemorphia` (`__ReadMeAddON.xlsx` row 92; 101 rows assembled from the 8 verified per-genus builds), under the Dec 12, 2026 per-order filing and consolidation decisions; the live item was built from a different edition's text. The superseded item's AddON row, repo files and public TSV remain in place. PR #5."

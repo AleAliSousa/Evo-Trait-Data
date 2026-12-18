@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,20
+added,
+form,table row
+source item,Shultz & Dunbar 2010 Table 4
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,"Task-specific correlations between performance and brain-size measures; comparative task-level summary, not species rows."
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

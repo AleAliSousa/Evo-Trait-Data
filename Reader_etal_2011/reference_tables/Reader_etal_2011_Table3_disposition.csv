@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,15
+added,
+form,table row
+source item,Reader et al. 2011 Table 3
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,"Correlation matrix for research-effort-corrected cognitive and socio-ecological measures. Useful relationship summary, but it does not supply raw or species-average rows."
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

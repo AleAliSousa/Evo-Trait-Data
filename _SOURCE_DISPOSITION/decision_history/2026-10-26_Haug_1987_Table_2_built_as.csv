@@ -1,0 +1,9 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_row_1
+position,20
+added,
+form,table row
+date,2026-10-26
+decision,"Haug 1987 Table 2 built as dataset item `Haug__1987_TABLE2` (primary; snapshot, CSV, README, definitions, staged species-key rows, registry row; public TSV pending owner registration; not merged). Used to resolve the DeCasien 2017 / Boddy 2012 `Chlorocebus aethiops` brain mass of 0 (source Haug 1987): Haug prints 64 cm3, so the 0 is an extraction error. Added the veto `extraction_error_zero` to `__metadata/curation/brain_mass_value_flags.csv`; the cell was re-pooled (n_sources 7 -> 6, value_min 0 -> 60, value unchanged)."

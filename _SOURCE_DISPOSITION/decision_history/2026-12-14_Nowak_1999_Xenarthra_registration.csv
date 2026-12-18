@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,29
+added,
+form,paragraph
+blank_line_before,no
+date,2026-12-14
+label,Nowak 1999 Xenarthra registration
+text,"Under the amended AddON-only mechanism, the order item `Nowak__1999_Xenarthra` (`__ReadMeAddON.xlsx` row 105; 123 rows assembled from the 12 verified per-genus builds) was registered, under the Dec 12, 2026 per-order filing decision. The order has no live per-genus items (verified live census, FILING_PLAN.md §0/§1; column-J census of the AddON base, Dec 14, 2026), so nothing was superseded and no SUPERSEDED entry is recorded for this order; the filing is a pure first registration of the current builds. The decided GroupSize to SocialGroupSize standardisation (§6.3) was checked at assembly: no row in this order carries the GroupSize form (nor does any row carry SocialGroupSize), so nothing was remapped. Counts reconcile exactly with tally-reconciliation-2026-12-12.csv (12 genera, 123 rows), agreeing with FILING_PLAN.md §1; no tally adjustment arises in this order. Printed order follows first page, with the one same-page sequence (p. 160: Euphractus before Zaedyus) resolved as a documented judgement call. PR #21."

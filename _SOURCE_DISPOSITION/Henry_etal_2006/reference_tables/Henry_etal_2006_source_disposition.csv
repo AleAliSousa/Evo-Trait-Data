@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,5
+added,
+form,table row
+source,Henry et al. 2006
+current disposition,`OUT OF SCOPE`
+why,"Its Table 1 measures receptive-field area on skin, not cortical surface area."
+preferred source / action,Retain as a citation lead only if a skin-field trait is later defined.
+reconsider only if,Project scope explicitly expands to this trait and a defensible measurement is available.
+evidence,[`README.md`](_SOURCE_DISPOSITION/Henry_etal_2006/README.md)

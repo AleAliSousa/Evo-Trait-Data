@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,6
+added,
+form,table row
+source,Isler & van Schaik 2009
+current disposition,`DOCUMENTED SKIP`
+why,SOM contains model summaries and references but no species-level values or source map.
+preferred source / action,Use built Isler 2012 descendant; retain references as provenance.
+reconsider only if,A separable primary measurement is identified and the scope or source decision is explicitly revised.
+evidence,[`Isler_vanSchaik_2009_NOTE.md`](_SOURCE_DISPOSITION/Isler_vanSchaik_2009/Isler_vanSchaik_2009_NOTE.md)

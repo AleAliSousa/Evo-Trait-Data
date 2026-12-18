@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,2
+added,
+form,table row
+source item,Mace et al. 1981 Table I brain-size estimates
+level,item + measured-brain-mass merge
+disposition,`EXCLUDED FROM MERGE`; secondary provenance build retained
+reason / replacement,"The authors measured skull capacity, then reported derived brain weights. These are not weighed brains. Retain all 278 published estimates and their original basis; do not invert with an assumed density or silently apply the later rodent correction."
+evidence,[`Mace_etal_1981_TableI.README.md`](Mace_etal_1981/Mace_etal_1981_TableI.README.md)

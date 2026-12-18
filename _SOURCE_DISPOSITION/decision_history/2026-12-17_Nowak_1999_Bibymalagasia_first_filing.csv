@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,39
+added,
+form,paragraph
+blank_line_before,no
+date,2026-12-17
+label,Nowak 1999 Bibymalagasia first filing
+text,"The order item `Nowak__1999_Bibymalagasia` was registered for the first time (registered by record file under step 52) and filed as PR #31 with 2 rows from the order's single genus, Plesiorycteropus (built on 2026-12-17 from its banked page-image transcription, p. 1050, captured the same day in the missing-account capture round). The book places the genus in its own order, Bibymalagasia (family Plesiorycteropodidae), following MacPhee (1994), not in Tubulidentata; there is no filed Bibymalagasia item and the genus stands in no filed order item, so this is a first filing, not a revision, and nothing is superseded. The item was assembled by scripted concatenation of the single genus build: 2 rows, 1 genus, both at species scope (the two estimated adult masses of the description paragraph: Plesiorycteropus madagascariensis 9–18 kg and P. germainepetterae about 6–10 kg, both cited to MacPhee (1994), the account's stated source); snapshot 7 sections (798 tokens, token-identical to the genus snapshot, itself sequence-identical to the filed transcription); species key 4 rows; definitions 11 de-duplicated rows from the single exemplar-format genus. The decided GroupSize to SocialGroupSize standardisation (§6.3) fired 0 times (the build carries no GroupSize form). The snapshot's step-48 redacted twin was generated for this filing, so a NEW row for this item is APPENDED to `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` (no prior row exists; n_cells_redacted 7, with the byte counts and hashes recorded in the staging set's `redaction_register_rows.csv`); the unredacted original is lodged in Evo-Trait-Data-sources at `Nowak__1999/Bibymalagasia/Nowak_1999_Bibymalagasia_snapshot.csv`. The genus is absent from all three cross-check sources as held (PanTHERIA WR05, AnAge build 2009, Ernest 2003 — three recorded nils). Judgement calls are recorded in the build's and the item's READMEs (headline: the estimated skull length of about 100 mm is not a target variable and stands on no row; both masses are estimates from skeletal remains, labelled as such). PR #31."

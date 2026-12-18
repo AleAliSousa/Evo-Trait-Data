@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,decision
+block,active_source_candidates_reviewed_2026_11_26__decision_1
+position,1
+added,
+form,table row
+source,"González-Lagos et al. 2010, 493-species data table (item-level decision)"
+current disposition,`HOLD`; Appendix I source audit completed
+candidate / next action,"The 493-species table is not held, so no trait item is built. All 43 Appendix I citations were checked against exact local publications: 14 have relevant brain/ECV items, 3 author-year candidates are different papers, and 26 exact works are not held. The paper supplies no species-to-source map, so this does not establish which values are covered or independent. Obtain the original 493-species data to build this item."
+evidence,[`README`](GonzálezLagos_etal_2010/GonzálezLagos_etal_2010.README.md); [`source audit`](_checks/gonzalez_lagos_appendixI_source_audit_2026-11-26.csv)

@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,22
+added,
+form,table row
+source item,Reader & Laland 2002 Table 1
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,"P values from a limited field-only reanalysis of innovation, social learning, tool use, and executive brain ratio. Raw species values were available from the authors but are not printed; do not reconstruct them from the summary statistics."
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

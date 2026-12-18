@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,30
+added,
+form,table row
+source item,Armstrong 1979 Tables 1–9 (volume rows)
+level,volume merge
+disposition,`HOLD`
+reason / replacement,"Thalamic relay-nucleus volumes (LGB, LGBp, LGBm, MGBp, VB) for 5 great-ape/human taxa. Three gates, none of them taxonomic: (i) Armstrong's LGB runs **5–6× below** the merge's existing `Corpus_geniculatum_laterale_Vol.mm3` for every shared species (*Homo sapiens* 69.1 / 78 vs 373.7; *Hylobates lar* 27.1 vs 163.7; *Pan troglodytes* 56.3 vs 330.0) — too consistent to be laterality and too large to be noise, so the structure definition or measurement basis differs and the canonical LGN term must not be used until that is established; (ii) the specimen collections include **Max Planck Institute Frankfurt** (the Stephan/Zilles collection) and the **University of Wisconsin comparative brain collection** (the Bush & Allman collection), so specimen overlap with both Tier 1 and the `Bush` team has to be checked, not assumed; (iii) `LGB` = `LGBp` + `LGBm` is a part/whole pair, and `Hylobates sp.` carries two rows per structure under one `individual_id`. The 11 `role = secondary` literature-comparison rows (Blinkov & Zvorykin 1950, Chacko 1948, Hopf 1965, Solnitzky 1945) are excluded outright."
+evidence,[`Armstrong__1979_volume_merge_GATES.md`](Armstrong__1979/Armstrong__1979_volume_merge_GATES.md)

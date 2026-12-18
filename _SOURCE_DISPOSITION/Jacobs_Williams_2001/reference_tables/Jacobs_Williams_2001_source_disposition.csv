@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,19
+added,
+form,table row
+source,"Jacobs & Williams 2001, prevalence of defective color vision"
+current disposition,`DOCUMENTED SKIP`
+why,Source-item screening found no separable per-species trait rows; Table I counts studies and subjects.
+preferred source / action,Use cited primary color-vision studies.
+reconsider only if,A source table with separable species observations is obtained.
+evidence,[`SOURCE_ITEMS_2026-10-21.md`](_SOURCE_DISPOSITION/Jacobs_Williams_2001/SOURCE_ITEMS_2026-10-21.md)

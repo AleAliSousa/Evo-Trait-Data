@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_2
+position,9
+added,
+form,table row
+source item,Nowak__1999_Thylogale
+level,item
+disposition,`SUPERSEDED` — retired by removal from `__ReadMe.xlsx` Sheet1
+reason / replacement,"Retired under the Dec 12, 2026 per-order consolidation decision (FILING_PLAN.md §2 step 8, §6.1): the per-genus item (Sheet1 row 1021 at removal — 1023 in the Dec 12, 2026 pull, before the Dec 13, 2026 restructure shifted the block up two rows; citation ""Nowak, R. M. (1999). Walker's Mammals of the World (6th ed.). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898"") is superseded by the order item `Nowak__1999_Diprotodontia` (`__ReadMeAddON.xlsx` row 29), assembled from the verified per-genus builds, never from the live item's data. The live item was built from a different edition's text. Its Sheet1 row and its repo files (the per-genus file set in `Nowak__1999/Diprotodontia/` (moved there by the Dec 13, 2026 restructure) and public TSV `__Public/comparative-data/10.56021%2F9780801857898_Thylogale.tsv`) are removed in the same PR. PR #1."
+evidence,[`Nowak_1999_Diprotodontia.README.md`](Nowak__1999/Diprotodontia/Nowak_1999_Diprotodontia.README.md)

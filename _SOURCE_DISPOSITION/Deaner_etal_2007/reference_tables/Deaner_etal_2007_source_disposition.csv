@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,3
+added,
+form,table row
+source,Deaner et al. 2007
+current disposition,`DOCUMENTED SKIP`
+why,Table 1 is model statistics; figure points are unlabeled and no per-genus data are published.
+preferred source / action,Use the cited source data; do not invent genus assignments from plots.
+reconsider only if,A separable primary measurement is identified and the scope or source decision is explicitly revised.
+evidence,[`Deaner_etal_2007_NOTE.md`](_SOURCE_DISPOSITION/Deaner_etal_2007/Deaner_etal_2007_NOTE.md)

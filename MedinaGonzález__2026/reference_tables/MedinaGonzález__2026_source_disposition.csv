@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,whole_source_decisions__decision_1
+position,7
+added,
+form,table row
+source,"Medina-González 2026, terrestrial-mammal joint excursion"
+current disposition,`BUILT` (2026-09)
+why,"Zenodo record `10.5281/zenodo.15425733` remains restricted and still returns no files to unauthenticated clients -- but 3 of the paper's supplementary files (source list, locomotor-habit classification, joint-excursion data) were obtained directly from the published article page (onlinelibrary.wiley.com/doi/10.1002/jez.70069) and built as `MedinaGonzález__2026_SupplementaryFile1/2/3`, wired into `__merging_behaviour`."
+preferred source / action,"Registered in `__ReadMe.xlsx` rows 258-260 by the owner (all 3 files as full items, `Data role = both`)."
+reconsider only if,n/a -- resolved via the Wiley supplement rather than Zenodo access.
+evidence,[`MedinaGonzález__2026.README.md`](MedinaGonzález__2026/MedinaGonzález__2026.README.md)

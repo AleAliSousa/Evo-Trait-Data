@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,5
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-11-26
+label,
+text,"Reconciled 18 whole-source nonbuild decisions: moved their source folders into `_SOURCE_DISPOSITION`, added 14 missing `SOURCE_DISPOSITION` worksheet entries, retained existing worksheet entries for Changizi, Deaner, Reader-Laland, and Weaver, and aligned this register. The already-relocated Plavcan & van Schaik 1997a source is now listed here. Active holds, unresolved source retrievals, and papers with other built items remain in their normal folders."

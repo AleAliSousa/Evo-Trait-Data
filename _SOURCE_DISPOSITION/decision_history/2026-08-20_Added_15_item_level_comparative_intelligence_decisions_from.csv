@@ -1,0 +1,9 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_row_1
+position,15
+added,
+form,table row
+date,2026-08-20
+decision,"Added 15 item-level comparative-intelligence decisions from the `__ReadMe.xlsx` `SOURCE_DISPOSITION` worksheet: Changizi & He 2005 Tables 1–2; Deaner et al. 2006 Tables 2–3; Deaner et al. 2007 Table 1; Reader et al. 2011 Tables 1–4; Shultz & Dunbar 2010 Tables 1–5; and Reader & Laland 2002 Table 1. All are retained as `DOCUMENTED SKIP` for the raw/species-average target, with their conceptual, coverage, correlation, or model-summary value recorded."

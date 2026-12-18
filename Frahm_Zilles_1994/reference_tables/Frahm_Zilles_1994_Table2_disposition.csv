@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,29
+added,
+form,table row
+source item,Frahm & Zilles 1994 Table 2
+level,volume merge
+disposition,`EXCLUDED FROM MERGE` / duplicate
+reason / replacement,"All six printed subfield columns (subiculum, CA1, CA2, CA3, hilus, fascia dentata) are already carried by `Frahm_Zilles_1994_Table1`, which is wired as Tier 1. Value-matched EXACT: **288 of 288 cells identical across all 48 species**, which is the crosspub doctrine's definition of the same data. The paper prints the subfields twice — Table 1 adds body weight, HP+HS fibres and the retrocommissural total (the stated sum of the six Table-2 regions) — so Table 2 carries no measurement the merge lacks. The item stays built and public as the faithful transcription of the printed Table 2; it must never enter the merge, where it would double-count Tier 1 against itself."
+evidence,"[`Frahm_Zilles_1994_Table2.README.md`](Frahm_Zilles_1994/Frahm_Zilles_1994_Table2.README.md), `registry_audit_20260928.md` (in `_archive/registry_audits/`, deleted in step 3; in no repository now)"

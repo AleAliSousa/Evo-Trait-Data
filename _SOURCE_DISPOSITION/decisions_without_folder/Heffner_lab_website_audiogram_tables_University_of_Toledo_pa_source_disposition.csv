@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,whole_source_decisions__decision_1
+position,10
+added,
+form,table row
+source,"Heffner lab website audiogram tables (University of Toledo pages, Wayback Machine captures 2005–2015)"
+current disposition,`DOCUMENTED SKIP`; check input only
+why,"Not a publication: six species pages, each restating the audiogram of one published paper (""threshold values taken from original data""), so merging them would count the same animals twice. The pages are a university's web content, not ours to redistribute. Full-precision tables make them a good check on digitised figure values."
+preferred source / action,"Never a dataset item or merge input. Use the published papers (Koay et al. 1998; Heffner et al. 2006; Ravizza, Heffner & Masterton 1969 hedgehog; Heffner & Masterton 1980; Koay et al. 2002 Scn8a mice). The archive and its check live in the restricted repo: `restricted_checks/_cross_table/HeffnerLab_website_vs_published_audiograms/`."
+reconsider only if,"A page carries a measurement no paper prints, and the lab gives permission to use it."
+evidence,"Restricted check, 2026-10-22: text-quoted Heffner 2006 values match exactly; Koay 1998 Figure 6 digitised values within about 2%; sensory merge pools wild and domestic *Mus musculus* interaural distance (40 vs 61 µs on the website)."

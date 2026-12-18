@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,19
+added,
+form,table row
+source item,Shultz & Dunbar 2010 Table 3
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,"Best multivariate models relating executive performance to hippocampus, neocortex ratio, and other brain measures; model summary rather than species observations."
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

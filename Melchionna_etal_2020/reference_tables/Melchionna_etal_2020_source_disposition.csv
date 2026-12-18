@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,decision
+block,active_source_candidates_reviewed_2026_11_26__decision_1
+position,2
+added,
+form,table row
+source,"Melchionna et al. 2020, *From Smart Apes to Human Brain Boxes*"
+current disposition,`BUILT`; merge review pending
+candidate / next action,"Deposited `DATA.rda` read into a 123-row ECV analysis item. Confirm source unit, specimen identities, and overlap before wiring. This is distinct from the built Melchionna brain-mass paper."
+evidence,[`README.md`](Melchionna_etal_2020_brain_shape/README.md)

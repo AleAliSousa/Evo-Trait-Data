@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_2
+position,19
+added,
+form,table row
+source item,Nowak__1999_Xenuromys
+level,item
+disposition,"`SUPERSEDED` — superseded by the order item `Nowak__1999_Rodentia` under the Dec 14, 2026 AddON-only amendment; the item's live registration sits in `__ReadMeAddON.xlsx`"
+reason / replacement,"Superseded under the Dec 12, 2026 per-order consolidation decision (FILING_PLAN.md §2) as amended Dec 14, 2026 (filing is AddON-only from here): the per-genus item (citation ""Nowak, R. M. (1999). Walker's Mammals of the World (6th ed). Johns Hopkins University Press. https://doi.org/10.56021/9780801857898""; title ""Xenuromys (white-tailed New Guinea rat): genus account"") is superseded by the order item `Nowak__1999_Rodentia` (`__ReadMeAddON.xlsx` row 99), assembled from the verified per-genus builds, never from the live item's data. The live item was built from a different edition's text. On Dec 14, 2026 the owner moved all 62 remaining live per-genus Nowak items out of `__ReadMe.xlsx` into `__ReadMeAddON.xlsx` (commit 80ac6e8, ""updated registry""): this item now stands registered in the AddON at row 89, where it remains in place under the amended mechanism; this PR does not delete its repo item files or its public TSV `__Public/comparative-data/10.56021%2F9780801857898_Xenuromys.tsv`. PR #13."
+evidence,[`Nowak_1999_Rodentia.README.md`](Nowak__1999/Rodentia/Nowak_1999_Rodentia.README.md)

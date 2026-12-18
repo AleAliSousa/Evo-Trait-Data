@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,decision
+block,active_source_candidates_reviewed_2026_11_26__decision_1
+position,4
+added,
+form,table row
+source,"Hertz & Clausen 1963, brain-slice oxygen uptake"
+current disposition,`BUILT`; separate ex-vivo assay
+candidate / next action,Table 1 built with 14 calf CNS regions and both KCl conditions. Resolve calf species identity and Mink 1981 duplication before any merge; keep out of the current in-vivo metabolic pool.
+evidence,[`README.md`](Hertz_Clausen_1963/README.md)

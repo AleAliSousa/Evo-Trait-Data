@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,13
+added,
+form,table row
+source item,Reader et al. 2011 Table 1
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,PCA loadings for five cognitive measures and general-intelligence component gS1 across 62 species; species-level scores are not printed in the table. Use the accompanying digital species dataset for species values.
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

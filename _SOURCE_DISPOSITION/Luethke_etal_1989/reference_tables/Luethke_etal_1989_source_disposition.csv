@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,11
+added,
+form,table row
+source,Luethke et al. 1989
+current disposition,`OUT OF SCOPE`
+why,Rough linear extents of auditory areas cannot be multiplied into a measured cortical area.
+preferred source / action,Use a source that reports area directly; retain this paper as anatomical context.
+reconsider only if,Project scope explicitly expands to this trait and a defensible measurement is available.
+evidence,[`README.md`](_SOURCE_DISPOSITION/Luethke_etal_1989/README.md)

@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,22
+added,
+form,paragraph
+blank_line_before,no
+date,2026-12-14
+label,Nowak 1999 Cetacea registration
+text,"Under the amended AddON-only mechanism, the order item `Nowak__1999_Cetacea` (`__ReadMeAddON.xlsx` row 100; 593 rows assembled from the 41 verified per-genus builds) was registered, under the Dec 12, 2026 per-order filing decision. The order has no live per-genus items (verified live census, FILING_PLAN.md §0/§1; column-J census of the AddON base, Dec 14, 2026), so nothing was superseded and no SUPERSEDED entry is recorded for this order; the filing is a pure first registration of the current builds. Lissodelphis enters at its v2 build (12 rows), per the plan's §0 adjustment to the Dec 12, 2026 tally (590 as tallied; 593 with the adjustment, agreeing with FILING_PLAN.md §1). PR #14."

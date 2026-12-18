@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,21
+added,
+form,table row
+source item,Shultz & Dunbar 2010 Table 5
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,Task-by-task BIC comparison of alternative brain-measure models; model-comparison statistics rather than species values.
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

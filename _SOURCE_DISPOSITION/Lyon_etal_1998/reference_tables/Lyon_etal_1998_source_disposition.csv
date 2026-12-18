@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,12
+added,
+form,table row
+source,Lyon et al. 1998
+current disposition,`OUT OF SCOPE`
+why,"Tracer spread and patch spacing describe connectivity, not cortical-field surface area."
+preferred source / action,Use a direct field-area measurement if one becomes available.
+reconsider only if,Project scope explicitly expands to this trait and a defensible measurement is available.
+evidence,[`README.md`](_SOURCE_DISPOSITION/Lyon_etal_1998/README.md)

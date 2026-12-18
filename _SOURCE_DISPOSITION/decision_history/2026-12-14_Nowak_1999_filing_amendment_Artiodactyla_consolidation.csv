@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,12
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-12-14
+label,Nowak 1999 filing amendment + Artiodactyla consolidation
+text,"Michael amended the filing mechanism: from here filing is AddON-only — order items are registered by editing `__ReadMeAddON.xlsx` only; the retired per-genus rows are NOT removed from `__ReadMe.xlsx` and the retired items' repo files and public TSVs are NOT deleted; retirements are recorded in this register as SUPERSEDED, and filing PRs themselves remove nothing and delete nothing (the owner later the same day moved the 62 remaining live per-genus items into the AddON himself and out of `__ReadMe.xlsx`, commit 80ac6e8). Diprotodontia (PR #1) stands as the only removal-based retirement. Under the amended mechanism, the two live per-genus Artiodactyla items (Nowak__1999_Bubalus and Nowak__1999_Tragulus — moved by the owner on Dec 14, 2026 from `__ReadMe.xlsx` Sheet1 rows 968 and 1018 into `__ReadMeAddON.xlsx` rows 36 and 86, commit 80ac6e8) were superseded by the order item `Nowak__1999_Artiodactyla` (`__ReadMeAddON.xlsx` row 91; 1,687 rows assembled from the 85 verified per-genus builds), under the Dec 12, 2026 per-order filing and consolidation decisions; both live items were built from a different edition's text. First exercise of the amended AddON-only mechanism. PR #3."

@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,16
+added,
+form,table row
+source,"Plavcan & van Schaik 1997a, intrasexual competition and body-weight dimorphism"
+current disposition,`DOCUMENTED SKIP`
+why,The held 1997a source records statistics rather than a raw data table; it is distinct from the active 1997b Table 1 build candidate.
+preferred source / action,Keep the 1997b Table 1 source in the normal paper folder and use primary measurements for raw data.
+reconsider only if,An extractable primary table is identified in the 1997a source.
+evidence,`Plavcan_vanSchaik_1997_a` (held in the private source repository: `_SOURCE_DISPOSITION/Plavcan_vanSchaik_1997_a/Plavcan-1997-Intrasexual competit.pdf`)

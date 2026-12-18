@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,10
+added,
+form,table row
+source,Luethke et al. 1988
+current disposition,`OUT OF SCOPE`
+why,No reliable tabulated auditory-field surface area; connectivity maps do not supply one.
+preferred source / action,"Reconsider for a separately defined connectivity trait, not an inferred area."
+reconsider only if,Project scope explicitly expands to this trait and a defensible measurement is available.
+evidence,[`README.md`](_SOURCE_DISPOSITION/Luethke_etal_1988/README.md)

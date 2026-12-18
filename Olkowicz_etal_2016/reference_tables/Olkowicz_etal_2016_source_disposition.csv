@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,whole_source_decisions__decision_1
+position,6
+added,
+form,table row
+source,"Olkowicz et al. 2016, avian brain cell counts"
+current disposition,`BUILT`; `EXCLUDED FROM MERGE`
+why,"Valid 28-species avian comparative dataset, but current compilations are mammal-only. The registered `DatasetS1` naming and explicit `Class = Aves` gate are now implemented."
+preferred source / action,Retain the public shelf dataset; keep it out of mammal merges until a class-aware route and avian region-term destination exist.
+reconsider only if,Compile only after the class/taxonomy gate and a destination for avian region terms are implemented.
+evidence,[`Olkowicz_etal_2016_DatasetS1.README.md`](Olkowicz_etal_2016/Olkowicz_etal_2016_DatasetS1.README.md)

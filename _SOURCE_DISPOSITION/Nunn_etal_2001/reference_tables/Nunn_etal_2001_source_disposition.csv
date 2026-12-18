@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,21
+added,
+form,table row
+source,"Nunn, van Schaik & Zinner 2001, exaggerated sexual swellings"
+current disposition,`DOCUMENTED SKIP` (Evo Trait item)
+why,"The article does not print its unpublished adult male/female database. Carnes et al. 2011 cites this exact paper for the estrous-overlap calculation, while its group-count source list names the distinct Nunn & Barton 2000 study. No unique 2001 species cells are verified."
+preferred source / action,Use built Carnes 2011 and Lindenfors 2007 according to their own provenance. Keep the unpublished database as an acquisition lead only for a demonstrated gap.
+reconsider only if,"The original species table, definitions and source list become available and supply a needed distinct value or provenance resolution."
+evidence,[`README.md`](_SOURCE_DISPOSITION/Nunn_etal_2001/README.md)

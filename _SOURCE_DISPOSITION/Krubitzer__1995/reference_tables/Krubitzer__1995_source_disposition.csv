@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,8
+added,
+form,table row
+source,Krubitzer 1995
+current disposition,`DOCUMENTED SKIP`
+why,"Review/citation roadmap, not an independent cortical-area dataset."
+preferred source / action,Use cited primary cortical-map papers.
+reconsider only if,A separable primary measurement is identified and the scope or source decision is explicitly revised.
+evidence,[`README.md`](_SOURCE_DISPOSITION/Krubitzer__1995/README.md)

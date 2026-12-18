@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,18
+added,
+form,table row
+source,"Gallup 1977, self-recognition review"
+current disposition,`DOCUMENTED SKIP`
+why,"Review and coding provenance, not a published numerical mirror scale."
+preferred source / action,Use primary mirror experiments; keep student-created ordinal scores distinct.
+reconsider only if,A separable primary measurement is demonstrated.
+evidence,[`README.md`](_SOURCE_DISPOSITION/Gallup__1977/README.md)

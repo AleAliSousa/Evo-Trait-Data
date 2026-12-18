@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,20
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-12-14
+label,Nowak 1999 Carnivora registration
+text,"Under the amended AddON-only mechanism, the order item `Nowak__1999_Carnivora` (`__ReadMeAddON.xlsx` row 98; 2,318 rows assembled from the 90 verified per-genus builds) was registered, under the Dec 12, 2026 per-order filing decision. The order has no live per-genus items (verified live census, FILING_PLAN.md §0/§1; column-J census of the AddON base, Dec 14, 2026), so nothing was superseded and no SUPERSEDED entry is recorded for this order; the filing is a pure first registration of the current builds. Felis enters at its v2 completion build (348 rows, restoring the bieti, rubiginosa and jacobita accounts omitted from the v1 build), per the plan's §0 adjustment to the Dec 12, 2026 tally; its completion discharges the programme's most visible open flag (§3 step 5). PR #12."

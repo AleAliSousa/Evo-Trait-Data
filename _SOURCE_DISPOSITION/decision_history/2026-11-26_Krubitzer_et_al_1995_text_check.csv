@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_2
+position,3
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-11-26
+label,Krubitzer et al. 1995 text check
+text,"Confirmed the primary monotreme paper matches the existing provisional Flatmap dataset by source SHA-256. Its approximate A/V dimensions are scale checks, not a separate measured SI/R/PV area item. Moved only this distinct four-author paper to `_SOURCE_DISPOSITION` and the workbook disposition sheet; the solo-author Krubitzer 1995 review remains separately identified."

@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,16
+added,
+form,table row
+source item,Reader et al. 2011 Table 4
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,"Regression summary relating gS1 to four brain-size measures, including across-species and independent-contrast analyses; no species-level observations."
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

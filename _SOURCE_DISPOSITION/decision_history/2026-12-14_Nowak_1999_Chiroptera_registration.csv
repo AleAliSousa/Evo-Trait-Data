@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,23
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-12-14
+label,Nowak 1999 Chiroptera registration
+text,"Under the amended AddON-only mechanism, the order item `Nowak__1999_Chiroptera` (`__ReadMeAddON.xlsx` row 101; 345 rows assembled from the 36 verified per-genus builds) was registered, under the Dec 12, 2026 per-order filing decision. The order has no live per-genus items (verified live census, FILING_PLAN.md §0/§1; column-J census of the AddON base, Dec 14, 2026), so nothing was superseded and no SUPERSEDED entry is recorded for this order; the filing is a pure first registration of the current builds. The decided GroupSize to SocialGroupSize standardisation (§6.3) was applied at assembly: 43 rows in 19 genera. Counts reconcile exactly with tally-reconciliation-2026-12-12.csv (36 genera, 345 rows), agreeing with FILING_PLAN.md §1; no tally adjustment arises in this order. PR #15."

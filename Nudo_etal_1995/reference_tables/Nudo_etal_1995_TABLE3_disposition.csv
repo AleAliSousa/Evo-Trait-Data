@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,23
+added,
+form,table row
+source item,Nudo et al. 1995 Table 3
+level,item + all merges
+disposition,`EXCLUDED FROM MERGE`
+reason / replacement,Arithmetically derived from Table 2 and retained only for provenance.
+evidence,[`Nudo_etal_1995_TABLE3.README.md`](Nudo_etal_1995/Nudo_etal_1995_TABLE3.README.md)

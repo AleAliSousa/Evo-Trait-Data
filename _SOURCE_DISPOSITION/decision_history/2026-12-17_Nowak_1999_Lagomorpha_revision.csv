@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,27
+added,
+form,paragraph
+blank_line_before,no
+date,2026-12-17
+label,Nowak 1999 Lagomorpha revision
+text,"The order item `Nowak__1999_Lagomorpha` (originally registered 2026-12-14 and filed as PR #19 with 192 rows from 11 genera) was revised to fold in the order's two remaining genus builds, Caprolagus and Poelagus (both Tier 2 on the master checklist, recorded in the original filing as outstanding build work), built on 2026-12-17 from their banked page-image transcriptions (Caprolagus pp. 1731–1732, caption p. 1733; Poelagus p. 1731, caption p. 1732; 5 rows each, all at species scope under the monotypic accounts' single species). The item was re-assembled by scripted concatenation in printed order, the two genera inserted between Oryctolagus and Lepus at their printed places: 202 rows, 13 genera; snapshot 97 sections (14,471 tokens, token-identical to the per-genus snapshots, the filed 84 sections standing unchanged inside it in order); species key 97 rows; definitions 141 de-duplicated rows from the 12 exemplar-format genera (Brachylagus's definitions file remains in the audit layer under its own schema). The decided GroupSize to SocialGroupSize standardisation (§6.3) is unchanged (one row remapped, Oryctolagus, as filed; neither new build carries a GroupSize form). The snapshot's step-48 redacted twin was regenerated for the revised snapshot, so the item's row in `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` CHANGES (n_cells_redacted 84 → 97; new byte counts and hashes for both the private original and the public twin; the revised unredacted original is lodged in Evo-Trait-Data-sources at the same path, superseding the PR #19 lodging). Counts reconcile with tally-reconciliation-2026-12-12.csv as extended by the two new builds (13 genera, 202 rows); the tally itself is extended, not corrected. Judgement calls in the new builds are recorded in their READMEs (headline: Caprolagus's printed mean home ranges carried on the plain sex-specific m2 forms with the mean disclosed in the qualifiers, the coined-mean-form alternative recorded for merge; the two home-range rows labelled captivity free-ranging under Rule R5). PR #32."

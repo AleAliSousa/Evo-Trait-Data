@@ -1,0 +1,9 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_row_1
+position,2
+added,
+form,table row
+date,2026-09-28
+decision,Frahm & Zilles 1994 Table 2 set to `EXCLUDED FROM MERGE` (duplicate): 288/288 subfield cells identical to the already-wired Table 1. The 2026-09-28 audit had listed it as the lowest-risk volume addition; that recommendation was wrong and is retracted here.

@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_2
+position,2
+added,
+form,table row
+source item,"West 1990, `West__1990_TableIV`"
+level,item + merge
+disposition,`EXCLUDED FROM MERGE`; human rows `SUPERSEDED`
+reason / replacement,"All 45 rows are secondary. The human neuron numbers are the means of the West & Gundersen 1990 counts, already built — pooling Table IV would double-count them. Retain the item as provenance (it is the printed source Maliković et al. 2025 relays), flagged secondary."
+evidence,"Build record, `~/workspace/evom1-candidates-build/west1990/`"

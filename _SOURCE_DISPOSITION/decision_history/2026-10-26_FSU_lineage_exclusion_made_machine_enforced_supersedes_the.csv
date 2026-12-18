@@ -1,0 +1,9 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_row_1
+position,19
+added,
+form,table row
+date,2026-10-26
+decision,"FSU-lineage exclusion made machine-enforced (supersedes the ""merge unchanged"" note of the previous entry). Nudo 1995 Table 1 brain mass (24 rows) and body mass (24 rows) and the 5 DeCasien 2017 brain-mass rows sourced from Glendenning 1998 (green monkey, rhesus, slow loris, galago, brown lemur) are skipped by `brain_mass_value_flags.csv` / `body_ecology_value_flags.csv`; vetoed rows are listed in `*_vetoed_rows.csv`. Reason recorded as owner policy (unvalidated absolute weights, treated as non-shrinkage-corrected), not as shown shrinkage. `brain_mass_*` and `body_ecology_*` outputs re-pooled; `_keys/brain_size_basis.csv` not regenerated (its Nudo `in_brain_mass_merge`/`merge_rows` entries are stale until `build_brain_size_basis.py` is re-run). Nudo Table 2 cell counts are unaffected."

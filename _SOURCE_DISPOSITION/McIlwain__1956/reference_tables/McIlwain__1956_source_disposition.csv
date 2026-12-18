@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,13
+added,
+form,table row
+source,McIlwain 1956
+current disposition,`DOCUMENTED SKIP`
+why,Review of earlier brain-metabolism experiments; the Mink 1981 lineage already labels it secondary.
+preferred source / action,Follow original experiments for primary rates; retain this paper as provenance.
+reconsider only if,A distinct primary measurement with traceable methods is identified.
+evidence,[`README.md`](_SOURCE_DISPOSITION/McIlwain__1956/README.md)

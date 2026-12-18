@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,15
+added,
+form,table row
+source,Shultz & Dunbar 2007
+current disposition,`DOCUMENTED SKIP`
+why,"Article and supplement contain model summaries, category definitions, and trees but no species values."
+preferred source / action,Use the cited primary data sources; do not infer values from model summaries.
+reconsider only if,A separable primary measurement is identified and the scope or source decision is explicitly revised.
+evidence,[`Shultz_Dunbar_2007_NOTE.md`](_SOURCE_DISPOSITION/Shultz_Dunbar_2007/Shultz_Dunbar_2007_NOTE.md)

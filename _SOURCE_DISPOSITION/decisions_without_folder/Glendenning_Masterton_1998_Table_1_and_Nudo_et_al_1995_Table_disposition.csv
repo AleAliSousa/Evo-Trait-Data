@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_2
+position,1
+added,
+form,table row
+source item,"Glendenning & Masterton 1998 Table 1 and Nudo et al. 1995 Table 1 — absolute brain mass, body mass and neocortical area (FSU lineage; relayed by Boddy 2012 and DeCasien 2017)"
+level,measure (species-mean pooling)
+disposition,"`EXCLUDED FROM MERGE` for species-level pooling (brain mass, body mass); enforced by value-veto files `__metadata/curation/brain_mass_value_flags.csv` and `__merging_body_ecology/body_ecology_value_flags.csv`"
+reason / replacement,"Single FSU animals; Nudo is a retabulation of Nudo & Masterton 1989/1990b. For the green monkey (1,370 g / 36.54 g) the brain is 0.57 of the *C. sabaeus* median and below every comparable specimen; Nudo's primate brain masses are 27-43% below literature medians and areas are below other sources. Cause unresolved (young animals, partial brain, preparation or recording); Glendenning's Results text says Table 1 weights were recorded at sacrifice/dissection (footnote covers body weight only) and does not state whether brain weight is fresh or post-fixation, so shrinkage is neither established nor excluded. Boddy 2012 Table S1 excludes the whole Glendenning source. Do not pool in species means; keep within-paper use."
+evidence,[`Green_monkey_FSU_specimen_note.md`](_keys/specimen_crosswalk/Green_monkey_FSU_specimen_note.md); [`Nudo_etal_1995_TABLE1.README.md`](Nudo_etal_1995/Nudo_etal_1995_TABLE1.README.md)

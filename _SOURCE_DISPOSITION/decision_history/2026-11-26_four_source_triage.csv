@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_1
+position,4
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-11-26
+label,four-source triage
+text,"McIlwain 1956 is a secondary review, moved to `_SOURCE_DISPOSITION` and listed on the workbook disposition sheet. Melchionna 2020 brain shape, Sheridan 2012, and Hertz & Clausen 1963 remain active paper-folder candidates with named acquisition, overlap, or method gates. No item or merge was built from this triage."

@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,2
+added,
+form,table row
+source,Changizi & He 2005
+current disposition,`DOCUMENTED SKIP`
+why,Tables are conceptual; plotted biological numbers reuse earlier publications.
+preferred source / action,Use original quantitative sources if network-complexity traits enter scope.
+reconsider only if,A separable primary measurement is identified and the scope or source decision is explicitly revised.
+evidence,[`Changizi_He_2005_NOTE.md`](_SOURCE_DISPOSITION/Changizi_He_2005/Changizi_He_2005_NOTE.md)

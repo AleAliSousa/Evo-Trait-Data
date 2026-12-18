@@ -1,0 +1,9 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_row_1
+position,12
+added,
+form,table row
+date,2026-08-15
+decision,"Canonical volume outputs made explicitly core-only; DeCasien-only papers remain confined to the `_DeCasien` comparison subset. Matano 1992, Kverkova 2018 Table S1, and Smaers 2011 Supplementary Table 2 were added to the core."

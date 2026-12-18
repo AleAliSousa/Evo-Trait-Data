@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,7
+added,
+form,table row
+source,Ketten 2012
+current disposition,`DOCUMENTED SKIP`
+why,Review reproduces threshold-shift exposure values without traceable primary citations per value.
+preferred source / action,Use primary hearing studies or the original Southall compilation.
+reconsider only if,A separable primary measurement is identified and the scope or source decision is explicitly revised.
+evidence,[`Ketten__2012_NOTE.md`](_SOURCE_DISPOSITION/Ketten__2012/Ketten__2012_NOTE.md)

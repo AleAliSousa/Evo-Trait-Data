@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,11
+added,
+form,table row
+source item,Deaner et al. 2006 Table 3
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,"Pair-wise probabilities comparing mean global cognitive variables among broad taxonomic groups, not raw or species-average observations. Higher global-variable values mean worse performance in this table."
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

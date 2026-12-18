@@ -1,0 +1,9 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_row_1
+position,16
+added,
+form,table row
+date,2026-08-24
+decision,Halley & Krubitzer 2019 Figure 1 set to `DOCUMENTED SKIP`: all 39 points were reconstructed from Stephan 1981 (37) and Campos & Welker 1976 (2); no plot digitization or public TSV.

@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_2
+position,3
+added,
+form,table row
+source,"Assaf et al. 2020, *Conservation of brain connectivity and wiring across the mammalian class* (G02)"
+current disposition,`HOLD`
+why,"The article contains no tables and no species list (Supplementary Table 1, now in hand); the proposed item is the Zenodo deposit 10.5281/zenodo.7143143 (network matrices only, CC BY 4.0) — a data-freeze decision, not a transcription. The paper's own data-availability statement offers data only on request."
+preferred source / action,"Owner decides: freeze the named Zenodo release verbatim as a frozen-source item, or freeze + an approved per-species reduction (MSP, commissural proportion, wiring cost, brain volume). Never pool MRI connectome measures with histology."
+reconsider only if,The freeze decision is taken and a download route to the deposit is available.
+evidence,`~/workspace/evom1-candidates-build/assaf2020/build/DECISION_NEEDED.md`

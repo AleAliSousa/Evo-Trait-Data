@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,decision
+block,active_source_candidates_reviewed_2026_11_26__decision_1
+position,3
+added,
+form,table row
+source,"Sheridan et al. 2012, institutionalization and neural development"
+current disposition,`BUILT`; supplement gap
+candidate / next action,Tables 1–2 and Figures 1–2 built as four cohort-specific analysis items. Obtain SI Tables S2–S3 and resolve cohort overlap before downstream use; intervention arms are not healthy species baselines.
+evidence,[`README.md`](Sheridan_etal_2012/README.md)

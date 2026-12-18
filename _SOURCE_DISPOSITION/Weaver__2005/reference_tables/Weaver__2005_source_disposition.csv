@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,whole_source_decisions__decision_1
+position,1
+added,
+form,table row
+source,"Weaver 2005, *Reciprocal evolution of the cerebellum and neocortex in fossil humans*"
+current disposition,`DOCUMENTED SKIP`
+why,No new raw table; quantitative content is derived from or reuses Weaver 2001.
+preferred source / action,Use the built Weaver 2001 Tables A-11/A-15; retain the 2005 source under `_SOURCE_DISPOSITION`.
+reconsider only if,A genuinely new primary value is identified and can be separated from the 2001 data; any figure digitization must be explicitly marked derived.
+evidence,[`Weaver_2005_NOTE.md`](_SOURCE_DISPOSITION/Weaver__2005/Weaver__2005_NOTE.md)

@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,14
+added,
+form,table row
+source,Reader & Laland 2002
+current disposition,`DOCUMENTED SKIP`
+why,Table 1 does not print separable per-species values.
+preferred source / action,Use original innovation/learning sources and the built Reader 2011 data.
+reconsider only if,A separable primary measurement is identified and the scope or source decision is explicitly revised.
+evidence,[`Reader_Laland_2002_NOTE.md`](_SOURCE_DISPOSITION/Reader_Laland_2002/Reader_Laland_2002_NOTE.md)

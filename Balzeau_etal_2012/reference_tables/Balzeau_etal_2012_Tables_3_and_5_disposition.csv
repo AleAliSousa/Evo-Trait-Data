@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,24
+added,
+form,table row
+source item,Balzeau et al. 2012 Tables 3 and 5
+level,volume merge
+disposition,`EXCLUDED FROM MERGE`
+reason / replacement,"Size-corrected dimensions and derived percentages, not absolute volume measures. Other paper items remain usable."
+evidence,"[`Balzeau_etal_2012_Table3.README.md`](Balzeau_etal_2012/Balzeau_etal_2012_Table3.README.md), [`Balzeau_etal_2012_Table5.README.md`](Balzeau_etal_2012/Balzeau_etal_2012_Table5.README.md)"

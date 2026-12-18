@@ -1,0 +1,10 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_only_decisions_from_the_36_row_review_2026_11_26__decision_1
+position,5
+added,
+form,table row
+item,"Wong et al. 2013, duplicate `Table1` registry rows"
+disposition,`REGISTRY ERROR`
+reason / preferred item,Both rows described the visual-structures Table 1 in Collins et al. 2013 while citing Wong's separate auditory paper. The two false Wong rows were removed and one correct Collins Table1 row registered. No Wong auditory data are claimed by the Collins build.

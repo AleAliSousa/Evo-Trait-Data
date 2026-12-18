@@ -1,0 +1,9 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_row_1
+position,17
+added,
+form,table row
+date,2026-10-22
+decision,"Heffner lab website audiogram tables set to `DOCUMENTED SKIP` (check input only). The Wayback archive briefly committed as `Heffner_Heffner_wayback/` was removed before push and moved, with its scraper, to the restricted repo as `restricted_checks/_cross_table/HeffnerLab_website_vs_published_audiograms/`."

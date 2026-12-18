@@ -1,0 +1,11 @@
+field,value
+record_version,1
+record_kind,history
+block,decision_history__history_paragraph_2
+position,2
+added,
+form,paragraph
+blank_line_before,yes
+date,2026-11-26
+label,Nunn 2001 citation audit
+text,"The exact Nunn, van Schaik & Zinner 2001 article is cited by Carnes 2011 for estrous-overlap methodology, while the adult group-count source pool lists the different Nunn & Barton 2000 paper. The unpublished 2001 database is not in the source PDF and no independent Evo Trait rows are verified. Moved the source folder to `_SOURCE_DISPOSITION`, moved its citation from Sheet1 to the workbook disposition sheet, and retained a conditional acquisition lead."

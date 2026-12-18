@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,22
+added,
+form,table row
+source,"Krubitzer, Manger, Pettigrew & Calford 1995, monotreme somatosensory cortex"
+current disposition,`DOCUMENTED SKIP` (separate Evo Trait text-area item)
+why,"The primary maps are already being traced in the Flatmap project. Text gives approximate dimensions for A and V and two ~1 mm² auditory patches, but no measured SI/R/PV or whole-neocortex surface areas. A separate text-derived area item would repackage rough dimensions or duplicate the figure project. This is distinct from the solo-author 1995 review above."
+preferred source / action,Keep the scale checks in `Flatmap_SurfaceArea_Project/flatmap_measurements/Krubitzer_etal_1995/documentation/text_scale_checks.md` beside the case-identified provisional tracings; retain only the source-disposition pointer here.
+reconsider only if,A direct printed quantitative field-area value or independently measured item absent from the Flatmap dataset is identified.
+evidence,[`README.md`](_SOURCE_DISPOSITION/Krubitzer_etal_1995/README.md)

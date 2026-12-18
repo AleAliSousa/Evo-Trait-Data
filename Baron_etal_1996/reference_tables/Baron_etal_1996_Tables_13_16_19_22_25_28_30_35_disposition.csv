@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,27
+added,
+form,table row
+source item,"Baron et al. 1996 Tables 13, 16, 19, 22, 25, 28, 30, 35"
+level,items + volume merge
+disposition,`HOLD` (laterality)
+reason / replacement,"The eight paired-structure tables — trigeminal and somatosensory brainstem, medullary motor/relay, vestibular, auditory, mesencephalic colliculi, cerebellar nuclei, lateral lemniscus + geniculates, accessory olfactory bulb. Held for one unanswered question, not for taxonomy: **the book does not state whether these nuclei are one side or both.** Its captions (""Volumes of the vestibular nuclei of the medulla oblongata"") and its front matter say neither, and the school is split — Stephan et al. 1981 Tables XII/XIII and Matano 1986 print these nuclei **unilateral**, while Baron et al. 1988 Table 1 maps the identical abbreviations (VC/VM/VI/VL/VS) to the **bilateral** terms. Mapping one side to a both-sides term is a silent 2× error and `laterality_known.csv` requires a suffix on any one-side column, so these wait on a determination from the book's methods. Baron 1988's convention is the likely answer and would be quick to confirm. Note Table 30 also needs a `Corpus_geniculatum_mediale_Vol.mm3` term (the merge has no medial-geniculate term yet) and separate dorsal/ventral CGL terms."
+evidence,"`registry_audit_20260928.md` (in `_archive/registry_audits/`, deleted in step 3; in no repository now)"

@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,additional_whole_source_decisions__decision_1
+position,17
+added,
+form,table row
+source,"Anderson & Gallup 2015, mirror self-recognition review"
+current disposition,`DOCUMENTED SKIP`
+why,A methodological review; no independent experimental observations are assigned.
+preferred source / action,Use the cited primary mirror studies.
+reconsider only if,A distinct primary observation with traceable methods is identified.
+evidence,[`README.md`](_SOURCE_DISPOSITION/Anderson_Gallup_2015/README.md)

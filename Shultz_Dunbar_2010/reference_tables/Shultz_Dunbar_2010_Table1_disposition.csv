@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,17
+added,
+form,table row
+source item,Shultz & Dunbar 2010 Table 1
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,"Presence/absence coverage matrix showing which primate genera occur in eight executive-function tasks. Useful sampling metadata, but not performance values."
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

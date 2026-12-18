@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,10
+added,
+form,table row
+source item,Deaner et al. 2006 Table 2
+level,item + comparative-intelligence target
+disposition,`DOCUMENTED SKIP`
+reason / replacement,"Predictive-ability summary for eight hierarchical Bayesian model variants, not taxon-level cognitive measurements."
+evidence,`__ReadMe.xlsx` → `SOURCE_DISPOSITION`

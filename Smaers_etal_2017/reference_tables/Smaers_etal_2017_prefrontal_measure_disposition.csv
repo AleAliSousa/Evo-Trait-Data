@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,25
+added,
+form,table row
+source item,Smaers et al. 2017 prefrontal measure
+level,measure + volume merge
+disposition,`SUPERSEDED` / duplicate
+reason / replacement,Duplicates Smaers 2011 Supplementary Table 2; use the earlier/raw source. This does not exclude the paper's other measures.
+evidence,`crosspub_Smaers2017_FINDINGS.md` (file not in this repository)

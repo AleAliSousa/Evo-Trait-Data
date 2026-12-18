@@ -1,0 +1,13 @@
+field,value
+record_version,1
+record_kind,decision
+block,whole_source_decisions__decision_1
+position,8
+added,
+form,table row
+source,"Heuer et al. 2019, 3-D neocortical folding"
+current disposition,"`SEPARATE`; metadata built, measurement registration pending"
+why,"Its 3-D folding metrics are not interchangeable with the Zilles 2-D GI. The 65-case author measurement table is now held locally as `Heuer_etal_2019_Data.csv` and was checked against the author stats file, but it lacks a registered item, frozen local source copy, item reader, and public TSV. The earlier claim that measurements were unavailable is obsolete."
+preferred source / action,"Complete the `Data` item with a frozen author stats source, definitions, reader, registry row, and TSV; keep it outside `__merging_gyrification`."
+reconsider only if,Merge only into a method-explicit folding product that preserves the 3-D measure identities.
+evidence,[`Heuer_etal_2019.README.md`](Heuer_etal_2019/Heuer_etal_2019.README.md)
