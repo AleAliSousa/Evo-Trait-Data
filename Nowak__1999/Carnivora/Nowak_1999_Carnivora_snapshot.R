@@ -3,7 +3,7 @@
 # Snapshot for item Nowak_1999_Carnivora: the CARNIVORA
 # order text of Nowak, R. M. (1999) Walker's Mammals of the World, 6th
 # edition, Johns Hopkins University Press (vol. 1, printed pp. 636-836,
-# and vol. 2, printed pp. 844-895), assembled from the 90 per-genus
+# and vol. 2, printed pp. 844-895), assembled from the 109 per-genus
 # frozen snapshots, each genus's sections kept intact under its own
 # locators.
 # ASSEMBLY (per-order filing, FILING_PLAN.md SS2 steps 3-4): this item is
@@ -12,7 +12,7 @@
 # remain the extraction record, and this script concatenates their outputs
 # in the book's printed order and re-checks them at order level.
 #
-# Printed order: the 90 genus builds in the order their accounts stand in
+# Printed order: the 109 genus builds in the order their accounts stand in
 # the book (vol. 1, printed pp. 636-836, and vol. 2, printed pp. 844-895;
 # the order straddles the volume break between Acinonyx and
 # Arctocephalus). Five genera share a first page with the next genus;
@@ -23,17 +23,28 @@
 # disk record discriminates the two accounts, both spanning pp. 783-784).
 #
 # Assembly normalisations (values, qualifiers and citations untouched):
-# all 90 builds stand in the standard 11-column layout, so no by-name
+# all 109 builds stand in the standard 11-column layout, so no by-name
 # projection fires. DECIDED standardisation (FILING_PLAN.md SS6.3):
-# GroupSize -> SocialGroupSize during concatenation -- 6 rows in 5
-# pinniped genera (Zalophus 1, Phocarctos 1, Lobodon 1, Mirounga 1,
-# Phoca 2); the per-genus audit builds keep their as-built form. Felis
+# GroupSize -> SocialGroupSize during concatenation -- 11 rows in 7
+# genera (the 6 filed rows in 5 pinniped genera: Zalophus 1,
+# Phocarctos 1, Lobodon 1, Mirounga 1, Phoca 2; plus 5 rows in the
+# 2026-12-17 builds folded in by the REVISION: Callorhinus 4,
+# Pteronura 1); the per-genus audit builds keep their as-built form. Felis
 # enters at its v2 completion build (348 rows; felis-v2/), per the
 # FILING_PLAN.md SS0 adjustment to the Dec 12, 2026 tally (332).
 # Three builds (Canis, Ursus, Mustela) carry the variant
 # (section, text, source_locator) snapshot layout; their columns are
-# mapped by name below. The other 87 carry the standard (section,
+# mapped by name below. The other 106 carry the standard (section,
 # locator, section_text) layout.
+
+# REVISION (2026-12-17): the 19 remaining genus builds of the
+# order (Callorhinus, Cynogale, Lontra, Lutrogale, Parahyaena,
+# Pteronura, Tremarctos, Bassaricyon, Meles, Mydaus, Melogale,
+# Mephitis, Conepatus, Diplogale, Salanoia, Crossarchus,
+# Liberiictis, Helogale, Dologale -- all built 2026-12-17) are
+# folded in at their printed places by this re-assembly. The
+# item now covers 109 genera and 2,514 rows. The original
+# filing of this item (90 genera, 2,318 rows) is PR #12.
 
 .args <- commandArgs(trailingOnly = FALSE)
 .file <- sub("^--file=", "", .args[grepl("^--file=", .args)])
@@ -41,8 +52,8 @@ item_dir <- if (length(.file) == 1L) dirname(normalizePath(.file)) else getwd()
 build_root <- normalizePath(file.path(item_dir, "..", "..", ".."))
 genus_dir <- function(folder) file.path(build_root, folder, "root", "Nowak__1999", "Carnivora")
 
-genera  <- c("Vulpes", "Fennecus", "Alopex", "Urocyon", "Lycalopex", "Pseudalopex", "Dusicyon", "Cerdocyon", "Nyctereutes", "Atelocynus", "Speothos", "Canis", "Chrysocyon", "Otocyon", "Cuon", "Lycaon", "Ursus", "Ailuropoda", "Ailurus", "Bassariscus", "Procyon", "Nasua", "Potos", "Mustela", "Vormela", "Martes", "Eira", "Galictis", "Ictonyx", "Poecilogale", "Gulo", "Mellivora", "Arctonyx", "Taxidea", "Spilogale", "Lutra", "Aonyx", "Enhydra", "Viverra", "Civettictis", "Genetta", "Viverricula", "Prionodon", "Nandinia", "Arctogalidia", "Paradoxurus", "Paguma", "Arctictis", "Hemigalus", "Chrotogale", "Fossa", "Eupleres", "Galidia", "Galidictis", "Mungotictis", "Herpestes", "Galerella", "Mungos", "Ichneumia", "Atilax", "Cynictis", "Paracynictis", "Suricata", "Cryptoprocta", "Proteles", "Hyaena", "Crocuta", "Felis", "Otocolobus", "Profelis", "Neofelis", "Panthera", "Acinonyx", "Arctocephalus", "Zalophus", "Phocarctos", "Neophoca", "Otaria", "Eumetopias", "Odobenus", "Monachus", "Lobodon", "Hydrurga", "Leptonychotes", "Ommatophoca", "Mirounga", "Erignathus", "Cystophora", "Halichoerus", "Phoca")
-folders <- c("vulpes", "fennecus", "alopex", "urocyon", "lycalopex", "pseudalopex", "dusicyon", "cerdocyon", "nyctereutes", "atelocynus", "speothos", "canis", "chrysocyon", "otocyon", "cuon", "lycaon", "ursus", "ailuropoda", "ailurus", "bassariscus", "procyon", "nasua", "potos", "mustela", "vormela", "martes", "eira", "galictis", "ictonyx", "poecilogale", "gulo", "mellivora", "arctonyx", "taxidea", "spilogale", "lutra", "aonyx", "enhydra", "viverra", "civettictis", "genetta", "viverricula", "prionodon", "nandinia", "arctogalidia", "paradoxurus", "paguma", "arctictis", "hemigalus", "chrotogale", "fossa", "eupleres", "galidia", "galidictis", "mungotictis", "herpestes", "galerella", "mungos", "ichneumia", "atilax", "cynictis", "paracynictis", "suricata", "cryptoprocta", "proteles", "hyaena", "crocuta", "felis-v2", "otocolobus", "profelis", "neofelis", "panthera", "acinonyx", "arctocephalus", "zalophus", "phocarctos", "neophoca", "otaria", "eumetopias", "odobenus", "monachus", "lobodon", "hydrurga", "leptonychotes", "ommatophoca", "mirounga", "erignathus", "cystophora", "halichoerus", "phoca")
+genera  <- c("Vulpes", "Fennecus", "Alopex", "Urocyon", "Lycalopex", "Pseudalopex", "Dusicyon", "Cerdocyon", "Nyctereutes", "Atelocynus", "Speothos", "Canis", "Chrysocyon", "Otocyon", "Cuon", "Lycaon", "Tremarctos", "Ursus", "Ailuropoda", "Ailurus", "Bassariscus", "Procyon", "Nasua", "Potos", "Bassaricyon", "Mustela", "Vormela", "Martes", "Eira", "Galictis", "Ictonyx", "Poecilogale", "Gulo", "Mellivora", "Meles", "Arctonyx", "Mydaus", "Taxidea", "Melogale", "Spilogale", "Mephitis", "Conepatus", "Lutra", "Lutrogale", "Lontra", "Pteronura", "Aonyx", "Enhydra", "Viverra", "Civettictis", "Genetta", "Viverricula", "Prionodon", "Nandinia", "Arctogalidia", "Paradoxurus", "Paguma", "Arctictis", "Hemigalus", "Diplogale", "Chrotogale", "Cynogale", "Fossa", "Eupleres", "Galidia", "Galidictis", "Mungotictis", "Salanoia", "Herpestes", "Galerella", "Mungos", "Crossarchus", "Liberiictis", "Helogale", "Dologale", "Ichneumia", "Atilax", "Cynictis", "Paracynictis", "Suricata", "Cryptoprocta", "Proteles", "Parahyaena", "Hyaena", "Crocuta", "Felis", "Otocolobus", "Profelis", "Neofelis", "Panthera", "Acinonyx", "Callorhinus", "Arctocephalus", "Zalophus", "Phocarctos", "Neophoca", "Otaria", "Eumetopias", "Odobenus", "Monachus", "Lobodon", "Hydrurga", "Leptonychotes", "Ommatophoca", "Mirounga", "Erignathus", "Cystophora", "Halichoerus", "Phoca")
+folders <- c("vulpes", "fennecus", "alopex", "urocyon", "lycalopex", "pseudalopex", "dusicyon", "cerdocyon", "nyctereutes", "atelocynus", "speothos", "canis", "chrysocyon", "otocyon", "cuon", "lycaon", "tremarctos", "ursus", "ailuropoda", "ailurus", "bassariscus", "procyon", "nasua", "potos", "bassaricyon", "mustela", "vormela", "martes", "eira", "galictis", "ictonyx", "poecilogale", "gulo", "mellivora", "meles", "arctonyx", "mydaus", "taxidea", "melogale", "spilogale", "mephitis", "conepatus", "lutra", "lutrogale", "lontra", "pteronura", "aonyx", "enhydra", "viverra", "civettictis", "genetta", "viverricula", "prionodon", "nandinia", "arctogalidia", "paradoxurus", "paguma", "arctictis", "hemigalus", "diplogale", "chrotogale", "cynogale", "fossa", "eupleres", "galidia", "galidictis", "mungotictis", "salanoia", "herpestes", "galerella", "mungos", "crossarchus", "liberiictis", "helogale", "dologale", "ichneumia", "atilax", "cynictis", "paracynictis", "suricata", "cryptoprocta", "proteles", "parahyaena", "hyaena", "crocuta", "felis-v2", "otocolobus", "profelis", "neofelis", "panthera", "acinonyx", "callorhinus", "arctocephalus", "zalophus", "phocarctos", "neophoca", "otaria", "eumetopias", "odobenus", "monachus", "lobodon", "hydrurga", "leptonychotes", "ommatophoca", "mirounga", "erignathus", "cystophora", "halichoerus", "phoca")
 
 # Repo writing convention: LF endings, character fields quoted, numeric
 # fields and NA unquoted, UTF-8 BOM.

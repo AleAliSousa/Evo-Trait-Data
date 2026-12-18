@@ -1,4 +1,4 @@
-# Nowak_1999_Carnivora — order item
+# Nowak_1999_Carnivora — order item (REVISED 2026-12-17)
 
 Item: Nowak, R. M. (1999) *Walker's Mammals of the World*, 6th edition,
 Johns Hopkins University Press — CARNIVORA, vol. 1, printed
@@ -6,10 +6,17 @@ pp. 636–836, and vol. 2, printed pp. 844–895 (the order straddles the
 volume break between Acinonyx and Arctocephalus). DOI
 10.56021/9780801857898. All rows data_role = secondary.
 
-**Status: assembled for filing on Dec 14, 2026 under FILING_PLAN.md §2
-(per-order filing grain, decided Dec 12, 2026), as amended Dec 14, 2026:
-filing is AddON-only, so this item is registered by a new row in
-`__ReadMeAddON.xlsx` (row 98). Human visual check: Pending human RA.**
+**Status: REVISED on Dec 17, 2026. This set supersedes the item as
+filed in PR #12 (90 genera, 2,318 rows) by folding in the order's 19
+remaining genus builds (built 2026-12-17: Callorhinus, Cynogale,
+Lontra, Lutrogale, Parahyaena, Pteronura, Tremarctos, Bassaricyon,
+Meles, Mydaus, Melogale, Mephitis, Conepatus, Diplogale, Salanoia,
+Crossarchus, Liberiictis, Helogale, Dologale). The revised item
+covers 109 genera: 2,514 rows, 803 snapshot sections. The revision
+is staged locally only; no PR has been opened for it. The registry
+row is unchanged (`__ReadMeAddON.xlsx` row 98); its N.B. is updated
+to the revised counts in the staged workbook. Human visual check:
+Pending human RA.**
 
 **No live item is superseded by this filing.** The order has no live
 per-genus registry items: the verified live census of Dec 12, 2026
@@ -18,6 +25,10 @@ census of the AddON base on Dec 14, 2026 confirms that no
 Carnivora-genus row and no `Nowak__1999_Carnivora` row stands in
 `__ReadMeAddON.xlsx`. This item is a pure first registration of the
 current builds; no SUPERSEDED entry is recorded for this order.
+The 19 genera folded in by the 2026-12-17 revision were likewise
+never registered as per-genus items, so the revision supersedes
+nothing either; it is recorded as a new decision-history entry
+(2026-12-17) referencing the original filing (PR #12).
 
 **Felis — the flagship item, at its completion build.** Felis enters
 this item at its **v2 completion build** (folder `felis-v2/`, built
@@ -32,19 +43,30 @@ superseded v1 build stays on disk untouched as part of the audit
 layer.
 
 **Decisions applied.** The decided `GroupSize` → `SocialGroupSize`
-standardisation (§6.3) was applied during concatenation: **6 rows in
-5 pinniped genera** carried the `GroupSize` form and were remapped
-(Zalophus 1, Phocarctos 1, Lobodon 1, Mirounga 1, Phoca 2), bringing
-the item's `SocialGroupSize` rows to 59; no `GroupSize` or
+standardisation (§6.3) was applied during concatenation: **11 rows in
+7 genera** carried the `GroupSize` form and were remapped — the 6
+filed rows in 5 pinniped genera (Zalophus 1, Phocarctos 1, Lobodon 1,
+Mirounga 1, Phoca 2) plus 5 rows in the 2026-12-17 builds folded in
+by the revision (Callorhinus 4, Pteronura 1) — bringing
+the item's `SocialGroupSize` rows to 77; no `GroupSize` or
 `GroupSize_max` row remains, and no `SocialGroupSize_max` row stands.
 The per-genus audit builds keep their as-built forms; the remap is
 logged per genus in the assembly record.
 
 ## Assembly
 
-Scripted concatenation of the 90 genera's current builds (highest
+Scripted concatenation of the 109 genera's current builds (highest
 `-vN` folder per genus; only Felis is versioned in this order, at
-`felis-v2/`) in the book's printed order — by first printed page from
+`felis-v2/`) in the book's printed order. The 2026-12-17 revision
+assembles by scripted insertion into the filed item, the 19 new
+genera standing at their printed places: Tremarctos after Lycaon;
+Bassaricyon after Potos; Meles after Mellivora; Mydaus after
+Arctonyx; Melogale after Taxidea; Mephitis and Conepatus after
+Spilogale; Lutrogale, Lontra and Pteronura after Lutra; Diplogale
+after Hemigalus; Cynogale after Chrotogale; Salanoia after
+Mungotictis; Crossarchus, Liberiictis, Helogale and Dologale after
+Mungos; Parahyaena after Proteles; Callorhinus after Acinonyx, at
+the volume break before Arctocephalus — by first printed page from
 the snapshot heading locators, with the five same-page sequences
 resolved from the builds' own layout records: Lycalopex before
 Pseudalopex (p. 648 — the Lycalopex account stands in the right-hand
@@ -64,18 +86,22 @@ layer.
 
 ## Verification (all run Dec 14, 2026, and passing)
 
-- **Row total:** 2,318 built rows = the sum of the 90 genera's
+- **Row total:** 2,514 built rows = the sum of the 109 genera's
   verified counts, matched genus by genus, not just in aggregate
-  (reader check 1): the tally-reconciliation sum for the order
-  (2,302) plus the documented Felis v2 adjustment (+16). FILING_PLAN.md
-  §1 agrees (90 genera, 2,318 rows).
-- **Population-form check:** every one of the 2,318 rows' qualifiers
-  begins with the `population form:` segment — **0 failures in all 90
+  (reader check 1): the filed 2,318 (the tally-reconciliation sum
+  for the order, 2,302, plus the documented Felis v2 adjustment,
+  +16) plus the 19 genus builds of 2026-12-17 (+196). The revision
+  is a pure insertion: removing the 196 new rows from the revised
+  item reproduces the filed item row-for-row, in order (verified
+  programmatically for the item CSV, snapshot, species key,
+  definitions and TSV).
+- **Population-form check:** every one of the 2,514 rows' qualifiers
+  begins with the `population form:` segment — **0 failures in all 109
   genera**, so no genus in this order needs the §5.2 retrofit.
-  Population form: wild 2,195, domestic 37, feral 23, unspecified 63
+  Population form: wild 2,391, domestic 37, feral 23, unspecified 63
   (the domestic and feral rows stand in Canis — domestic 18, feral
   15 — Felis — domestic 18, feral 8 — and Mustela — domestic 1);
-  captivity: free-ranging 362, captive 188, unspecified 1,768.
+  captivity: free-ranging 393, captive 217, unspecified 1,904.
 - **Duplicate scan:** no (species_as_printed, variable, value_low,
   value_high, unit) tuple is duplicated across genera (reader
   check 3). Four tuples repeat *within* a genus but are distinct
@@ -84,14 +110,15 @@ layer.
   two statements standing without numeric bounds as printed),
   *Genetta* TailLen_mm 390–530 mm, *Mustela vison* LitterSize_mean
   4, and *Panthera onca* EstrusDuration_d 6–17 days.
-- **Snapshot:** 651 sections; the merged snapshot's section texts are
-  token-identical to the concatenation of the 90 frozen per-genus
-  snapshots (147,401 tokens, sequence-identical). The snapshot script
-  re-run reports "unchanged", and the reader regenerates the item CSV
-  byte-identically (md5 cf924260e3a2054614555654d1bfe35f across the
-  assembler's output and the reader run).
-- **Scope:** 2,159 rows at species scope, 159 at genus scope, as
-  built. All 2,318 rows data_role = secondary.
+- **Snapshot:** 803 sections; the merged snapshot's section texts are
+  token-identical to the concatenation of the 109 frozen per-genus
+  snapshots (162,871 tokens = the filed 147,401 plus the 19 new
+  builds' 15,470, sequence-identical). The revised snapshot's
+  step-48 redacted twin stands in the public position in this set;
+  the unredacted revised snapshot is staged under `_sources_bound/`
+  (see REVISION_NOTES.md).
+- **Scope:** 2,290 rows at species scope, 224 at genus scope, as
+  built. All 2,514 rows data_role = secondary.
 
 ## Assembly findings
 
@@ -112,10 +139,12 @@ layer.
    canonical_name / note — the kind column, carrying species/genus
    rank, is not carried into the standard key; its content is
    recoverable from the printed form and the note). The merged key
-   holds 318 rows.
-4. **Definitions:** 86 of the 90 genera carry definitions in the
-   exemplar 10-column format; the merged definitions file holds 956
-   de-duplicated rows from those 86. The other 4 genera's definitions
+   holds 394 rows (the 19 genera folded in by the revision all carry
+   standard-format keys).
+4. **Definitions:** 105 of the 109 genera carry definitions in the
+   exemplar 10-column format; the merged definitions file holds 1,165
+   de-duplicated rows from those 105 (the 19 genera folded in by the
+   revision all carry exemplar-format definitions). The other 4 genera's definitions
    files use other schemas and are excluded from the merge, remaining
    in the audit layer (conversions owed there): Mustela, Atilax,
    Lobodon and Erignathus. Definitions rows in 14 genera (Canis 10,
@@ -138,6 +167,22 @@ layer.
    Reads normalised on the BOM; outputs follow the repo convention
    (BOM on the item CSV, snapshot and public TSV; none on the key and
    definitions).
+6. **Revision flags carried open (2026-12-17 builds).** Two flags
+   from the folded-in builds stay open for the human pass: the
+   Callorhinus PAGE FLAG (its 15 breeding/life-history rows are
+   stamped p. 842, the last page marked in the transcription, each
+   with a PAGE FLAG in its qualifier, for RA confirmation against
+   the page images — not assigned to pp. 843–844 by extent) and the
+   Parahyaena density-statement tension (the three printed density
+   statements — Eaton's ~1/130 sq km, Skinner's count within
+   20 sq km, Mills's 1.8/100 sq km — stand on no row under the
+   no-reciprocal/no-derived-density rule; the build README records
+   the tension with the built Acinonyx/Ailurus reciprocal-rate
+   precedent for RA decision). Gestation totals with delayed
+   implantation in the new builds (Meles, Lontra, Callorhinus)
+   stand unmerged with post-implantation figures, as built. All
+   other judgement calls of the 19 builds are recorded in their
+   own READMEs.
 
 ## Judgement calls carried from the per-genus builds (not re-litigated)
 
@@ -175,6 +220,7 @@ Lutra-lineage precedent) rather than on `ActivityCycle` rows.
 | Otocyon | otocyon | p. 673 | 16 |
 | Cuon | cuon | p. 674 | 18 |
 | Lycaon | lycaon | p. 676 | 13 |
+| Tremarctos | tremarctos | p. 680 | 10 |
 | Ursus | ursus | p. 681 | 98 |
 | Ailuropoda | ailuropoda | p. 693 | 16 |
 | Ailurus | ailurus | p. 695 | 16 |
@@ -182,6 +228,7 @@ Lutra-lineage precedent) rather than on `ActivityCycle` rows.
 | Procyon | procyon | p. 698 | 21 |
 | Nasua | nasua | p. 700 | 17 |
 | Potos | potos | p. 702 | 17 |
+| Bassaricyon | bassaricyon | p. 703 | 11 |
 | Mustela | mustela | p. 705 | 184 |
 | Vormela | vormela | p. 714 | 11 |
 | Martes | martes | p. 716 | 98 |
@@ -191,10 +238,18 @@ Lutra-lineage precedent) rather than on `ActivityCycle` rows.
 | Poecilogale | poecilogale | p. 724 | 13 |
 | Gulo | gulo | p. 726 | 20 |
 | Mellivora | mellivora | p. 727 | 9 |
+| Meles | meles | p. 728 | 16 |
 | Arctonyx | arctonyx | p. 730 | 8 |
+| Mydaus | mydaus | p. 730 | 6 |
 | Taxidea | taxidea | p. 731 | 18 |
+| Melogale | melogale | p. 732 | 5 |
 | Spilogale | spilogale | p. 733 | 15 |
+| Mephitis | mephitis | p. 735 | 17 |
+| Conepatus | conepatus | p. 736 | 12 |
 | Lutra | lutra | p. 737 | 17 |
+| Lutrogale | lutrogale | p. 739 | 6 |
+| Lontra | lontra | p. 740 | 15 |
+| Pteronura | pteronura | p. 742 | 12 |
 | Aonyx | aonyx | p. 743 | 18 |
 | Enhydra | enhydra | p. 745 | 17 |
 | Viverra | viverra | p. 749 | 10 |
@@ -208,15 +263,22 @@ Lutra-lineage precedent) rather than on `ActivityCycle` rows.
 | Paguma | paguma | p. 759 | 9 |
 | Arctictis | arctictis | p. 761 | 14 |
 | Hemigalus | hemigalus | p. 762 | 8 |
+| Diplogale | diplogale | p. 763 | 2 |
 | Chrotogale | chrotogale | p. 763 | 7 |
+| Cynogale | cynogale | p. 764 | 6 |
 | Fossa | fossa | p. 765 | 7 |
 | Eupleres | eupleres | p. 766 | 9 |
 | Galidia | galidia | p. 768 | 8 |
 | Galidictis | galidictis | p. 769 | 3 |
 | Mungotictis | mungotictis | p. 769 | 10 |
+| Salanoia | salanoia | p. 770 | 3 |
 | Herpestes | herpestes | p. 771 | 19 |
 | Galerella | galerella | p. 773 | 9 |
 | Mungos | mungos | p. 774 | 13 |
+| Crossarchus | crossarchus | p. 775 | 9 |
+| Liberiictis | liberiictis | p. 776 | 7 |
+| Helogale | helogale | p. 777 | 18 |
+| Dologale | dologale | p. 778 | 4 |
 | Ichneumia | ichneumia | p. 780 | 11 |
 | Atilax | atilax | p. 781 | 11 |
 | Cynictis | cynictis | p. 782 | 18 |
@@ -224,6 +286,7 @@ Lutra-lineage precedent) rather than on `ActivityCycle` rows.
 | Suricata | suricata | p. 783 | 18 |
 | Cryptoprocta | cryptoprocta | p. 785 | 10 |
 | Proteles | proteles | p. 786 | 14 |
+| Parahyaena | parahyaena | p. 787 | 15 |
 | Hyaena | hyaena | p. 790 | 22 |
 | Crocuta | crocuta | p. 791 | 20 |
 | Felis | felis-v2 | p. 796 | 348 |
@@ -232,6 +295,7 @@ Lutra-lineage precedent) rather than on `ActivityCycle` rows.
 | Neofelis | neofelis | p. 820 | 12 |
 | Panthera | panthera | p. 821 | 118 |
 | Acinonyx | acinonyx | p. 834 | 23 |
+| Callorhinus | callorhinus | p. 840 | 22 |
 | Arctocephalus | arctocephalus | p. 844 | 86 |
 | Zalophus | zalophus | p. 852 | 17 |
 | Phocarctos | phocarctos | p. 855 | 10 |
@@ -249,4 +313,4 @@ Lutra-lineage precedent) rather than on `ActivityCycle` rows.
 | Cystophora | cystophora | p. 882 | 13 |
 | Halichoerus | halichoerus | p. 884 | 18 |
 | Phoca | phoca | p. 886 | 86 |
-| **Total** | **90 genera** |  | **2318** |
+| **Total** | **109 genera** |  | **2514** |
