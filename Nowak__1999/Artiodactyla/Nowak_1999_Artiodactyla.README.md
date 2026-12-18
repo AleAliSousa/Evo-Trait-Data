@@ -1,15 +1,17 @@
-# Nowak_1999_Artiodactyla — order item
+# Nowak_1999_Artiodactyla — order item (REVISED 2026-12-17)
 
 Item: Nowak, R. M. (1999) *Walker's Mammals of the World*, 6th edition,
 Johns Hopkins University Press — ARTIODACTYLA, vol. 2, printed
 pp. 1054–1238. DOI 10.56021/9780801857898. All rows data_role = secondary.
 
-**Status: assembled for filing on Dec 14, 2026 under FILING_PLAN.md §2
-(per-order filing grain, decided Dec 12, 2026), as amended Dec 14, 2026:
-filing is AddON-only, so this item is registered by a new row in
-`__ReadMeAddON.xlsx` (row 30) and the per-genus items it supersedes are
-retired on paper only — their rows, repo files and public TSVs stay in
-place. Human visual check: Pending human RA.**
+**Status: REVISED on Dec 17, 2026. This set supersedes the item as
+filed in PR #3 (85 genera, 1,687 rows) by folding in the order's one
+remaining genus build (Odocoileus, built 2026-12-17). The revised
+item covers 86 genera: 1,719 rows, 740 snapshot sections. The
+revision is staged locally only; no PR has been opened for it.
+Registration is by record file under the owner's step 52 brief
+(the generated registry workbooks are read-only views); see
+REVISION_NOTES.md. Human visual check: Pending human RA.**
 
 **Live items superseded.** This item supersedes the order's two live
 per-genus registry items, recorded as SUPERSEDED in
@@ -36,13 +38,20 @@ Saiga (1) and Capra (1). The assembled item carries 163
 `SocialGroupSize` rows and no `GroupSize` form in either variant. The
 per-genus audit builds keep the as-built forms; no row's values,
 qualifiers or citations were altered. `EmbryoCount` stands as built
-in the genera that carry it.
+in the genera that carry it. The Odocoileus build folded in by the
+2026-12-17 revision carries no `GroupSize` form, so the revision
+leaves the §6.3 total unchanged (9 remapped rows; 163
+`SocialGroupSize` rows).
 
 ## Assembly
 
-Scripted concatenation of the 85 genera's current builds (no
+Scripted concatenation of the 86 genera's current builds (no
 Artiodactyla genus build is versioned; every genus's current folder is
-the plain genus folder) in the book's printed order — by first printed
+the plain genus folder) in the book's printed order. The 2026-12-17
+revision assembles by scripted insertion into the filed item,
+Odocoileus standing at its printed place between Elaphurus
+(p. 1113) and Blastocerus (p. 1118) — its account stands on
+pp. 1114–1118, immediately below Elaphurus on p. 1114 — by first printed
 page from the snapshot heading locators, with the four same-page
 sequences as they stand in the book: Moschiola before Tragulus
 (p. 1082), Elaphodus before Muntiacus (p. 1094 — the Elaphodus account
@@ -57,12 +66,20 @@ audit layer.
 
 ## Verification (all run Dec 14, 2026, and passing)
 
-- **Row total:** 1,687 built rows = the sum of the 85 genera's verified
-  counts in `tally-reconciliation-2026-12-12.csv`, matched genus by
-  genus, not just in aggregate (reader check 1).
-- **Population-form check:** every one of the 1,687 rows' qualifiers
-  begins with the `population form:` segment — **0 failures in all 85
+- **Row total:** 1,719 built rows = the filed 1,687 (the sum of the
+  85 genera's verified counts in `tally-reconciliation-2026-12-12.csv`,
+  matched genus by genus, not just in aggregate, reader check 1)
+  plus the Odocoileus build of 2026-12-17 (32 rows). The revision
+  is a pure insertion: removing the 32 new rows from the revised
+  item reproduces the filed item row-for-row, in order (verified
+  programmatically for the item CSV, snapshot, species key,
+  definitions and TSV).
+- **Population-form check:** every one of the 1,719 rows' qualifiers
+  begins with the `population form:` segment — **0 failures in all 86
   genera**, so no genus in this order needs the §5.2 retrofit.
+  Population form: wild 1,577, domestic 21, feral 19, unspecified
+  102; captivity: free-ranging 507, captive 142, unspecified 1,070;
+  scope: species 1,416, genus 296, subgenus 7.
 - **Duplicate scan:** no (species_as_printed, variable, value_low,
   value_high, unit) tuple is duplicated across genera (reader check 3).
   Two tuples repeat *within* a genus but are distinct statements
@@ -72,12 +89,13 @@ audit layer.
   9/sq km in the Alps) and *Cervus eldii* LitterSize (the uncited
   general statement and the captive Front Royal study, Monfort et al.
   1990).
-- **Snapshot:** 723 sections; the merged snapshot's section texts are
-  token-identical to the concatenation of the 85 frozen per-genus
-  snapshots (105,470 tokens, sequence-identical). The snapshot script
-  re-run reports "unchanged", and the reader regenerates the item CSV
-  byte-identically (md5 7401ef204d5890069bad92d9cdd1818c across the
-  assembler's output and the reader run).
+- **Snapshot:** 740 sections; the merged snapshot's section texts are
+  token-identical to the concatenation of the 86 frozen per-genus
+  snapshots (107,765 tokens = the filed 105,470 plus the Odocoileus
+  build's 2,295, sequence-identical). The revised snapshot's step-48
+  redacted twin stands in the public position in this set; the
+  unredacted revised snapshot is staged under `_sources_bound/`
+  (see REVISION_NOTES.md).
 
 ## Assembly findings
 
@@ -104,10 +122,16 @@ audit layer.
    recoverable from the name and status) and Oreamnos (name_as_printed,
    canonical_name as the harmonised name, status — used / not_used —
    as match_level; the rank column is not carried). The merged key
-   holds 603 rows.
-4. **Definitions:** 65 of the 85 genera carry definitions in the
-   exemplar 10-column format; the merged definitions file holds 713
-   de-duplicated rows from those 65. The other 20 genera's definitions
+   holds 610 rows (the Odocoileus key folded in by the 2026-12-17
+   revision stands in the standard four columns; its four not_used
+   rows naming Cervus, Blastocerus, Ozotoceros and Dama stand as
+   built).
+4. **Definitions:** 66 of the 86 genera carry definitions in the
+   exemplar 10-column format; the merged definitions file holds 724
+   de-duplicated rows from those 66 (the Odocoileus build folded in
+   by the revision carries exemplar-format definitions; its Source
+   Notes use the newer builds' "Reader: ..." style and stand as
+   built). The other 20 genera's definitions
    files use other schemas and are excluded from the merge, remaining
    in the audit layer (conversions owed there): Tragulus, Okapia,
    Taurotragus, Tetracerus, Syncerus, Kobus, Redunca, Pelea,
@@ -128,6 +152,21 @@ audit layer.
    and 2 definitions files carry a UTF-8 BOM. Reads normalised on the
    BOM; outputs follow the repo convention (BOM on the item CSV,
    snapshot and public TSV; none on the key and definitions).
+6. **Revision flags carried open (Odocoileus build, 2026-12-17).**
+   The build's judgement calls stand as built and are recorded in
+   its README; the headlines for the human pass: the pregnant
+   female's estimated age (19–23 years, Tullar 1983) stands on
+   `MaxLongevity_yr` for *O. virginianus* as the species' printed
+   age extreme — a single-specimen, estimated basis, flagged in
+   the build for the human pass; the *O. hemionus* 22-year record
+   stands on the pooled `MaxLongevity_yr` with the printed word
+   "semicaptive" preserved in the qualifier and the captivity
+   axis at captive (not relabelled in the measure name); the
+   social-unit composition (doe, yearling daughter, two fawns)
+   stands on no row — no total derived from parts; and the
+   cross-source check records weaning-age discrepancies in
+   PanTHERIA and Ernest against Nowak's "about 4 months", with
+   no built row changed.
 
 ## Provenance (genus — build folder — first page — rows)
 
@@ -160,6 +199,7 @@ audit layer.
 | Axis | axis | p. 1100 | 24 |
 | Cervus | cervus | p. 1102 | 123 |
 | Elaphurus | elaphurus | p. 1113 | 11 |
+| Odocoileus | odocoileus | p. 1114 | 32 |
 | Blastocerus | blastocerus | p. 1118 | 8 |
 | Ozotoceros | ozotoceros | p. 1119 | 12 |
 | Hippocamelus | hippocamelus | p. 1122 | 9 |
@@ -218,4 +258,4 @@ audit layer.
 | Pseudois | pseudois | p. 1228 | 15 |
 | Ammotragus | ammotragus | p. 1229 | 12 |
 | Ovis | ovis | p. 1231 | 36 |
-| **Total** | **85 genera** |  | **1687** |
+| **Total** | **86 genera** |  | **1719** |
