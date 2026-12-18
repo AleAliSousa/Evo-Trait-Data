@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_2
+position,
+added,2026-12-17
+form,table row
+source item,Nowak__1999_Rodentia
+level,item
+disposition,"`SUPERSEDED` — the item as originally filed (3,410 rows from 385 genera) is superseded by its 2026-12-17 revision (4,021 rows from 467 genera)"
+reason / replacement,"The 82 Rodentia genera found by the gap audit of 2026-12-17 to have banked page-image transcriptions but no builds were built on 2026-12-17 and folded into the item at their printed places; the revised item Nowak__1999_Rodentia (4,021 rows, 467 genera; snapshot 2,803 sections) replaces the originally filed item"
+evidence,Nowak__1999/Rodentia/Nowak_1999_Rodentia.README.md
