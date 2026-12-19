@@ -1,17 +1,23 @@
-# Nowak_1999_Xenarthra — order item (REVISED 2026-12-17)
+# Nowak_1999_Xenarthra — order item (REVISED 2026-12-18)
 
 Item: Nowak, R. M. (1999) *Walker's Mammals of the World*, 6th edition,
 Johns Hopkins University Press — XENARTHRA, vol. 1, printed
 pp. 149–168. DOI 10.56021/9780801857898. All rows data_role = secondary.
 
-**Status: REVISED on Dec 17, 2026. This set supersedes the item as
-filed on Dec 16, 2026 (12 genera, 123 rows; `__ReadMeAddON.xlsx`
-row 105) by folding in the one remaining genus build, Tolypeutes
-(built 2026-12-17, 12 rows). The revised item covers 13 genera:
-135 rows, 73 snapshot sections. The revision is staged locally
-only; no PR has been opened for it. The registry row is unchanged
-(`__ReadMeAddON.xlsx` row 105); its N.B. is updated to the revised
-counts in the staged workbook. Human visual check: Pending human RA.**
+**Status: REVISED again on Dec 18, 2026. This set supersedes the
+item as revised on Dec 17, 2026 (13 genera, 135 rows) by folding
+in Parocnus (1 row), the genus account the completeness audit of
+Dec 17, 2026 found missing from the order's coverage of the book
+through its index sweep — captured from the archive.org page
+images on Dec 18, 2026 and built the same day. The item now
+covers 14 genera: 136 rows, 76 snapshot sections. The
+Dec 17, 2026 revision itself folded in the order's one
+remaining banked genus build, Tolypeutes, over the original
+filing (12 genera, 123 rows). This revision is staged locally
+only; no PR has been opened for it. Registration is by the
+item's registry record file (step 52); of that record only the
+N.B. changes, to the counts in this README. Human visual check:
+Pending human RA.**
 
 **No live item is superseded by this filing or by the revision.** The
 order has no live per-genus registry items: the verified live census
@@ -23,6 +29,10 @@ and no `Nowak__1999_Xenarthra` row other than this item's stands in
 item, so nothing is superseded by folding it in; the revision is
 recorded as a new decision-history entry (2026-12-17) in
 `_SOURCE_DISPOSITION_REGISTER.md`, referencing the original filing.
+Parocnus was likewise never registered as a per-genus item; the
+2026-12-18 revision is recorded by the item's disposition record
+and a new decision-history entry (2026-12-18) noting that it
+supersedes the item's 2026-12-17 revised state.
 
 **Decisions applied.** The decided `GroupSize` → `SocialGroupSize`
 standardisation (§6.3) was applied during concatenation: **as filed,
@@ -31,14 +41,17 @@ remapped; the Tolypeutes build carries one `GroupSize` row
 (*T. matacus*, up to 12 individuals in a cold-season nest), which is
 remapped at assembly, so `SocialGroupSize` stands at 1 row**; no
 `GroupSize`, `GroupSize_max` or `SocialGroupSize_max` row stands.
-The per-genus audit builds keep their as-built forms in any case.
+The Parocnus build folded in by the 2026-12-18 revision carries
+no `GroupSize` row, so the §6.3 remap does not fire for it and
+the item's remapped count stands at 1. The per-genus audit
+builds keep their as-built forms in any case.
 
 ## Assembly
 
-Scripted concatenation of the 13 genera's current builds (no genus
+Scripted concatenation of the 14 genera's current builds (no genus
 in this order is versioned) in the book's printed order — by first
-printed page from the snapshot heading locators, with the one
-same-page sequence resolved as a documented judgement call:
+printed page from the snapshot heading locators, with the two
+same-page sequences resolved as documented judgement calls:
 
 - **p. 160 — Euphractus before Zaedyus.** Both accounts head on
   p. 160, below the end of Chaetophractus's text (Chaetophractus
@@ -48,6 +61,14 @@ same-page sequence resolved as a documented judgement call:
   Zaedyus's own account is written looking back at it ("Zaedyus
   resembles Euphractus externally, but … Zaedyus appears to be more
   closely related to Chaetophractus than to Euphractus").
+- **Parocnus (p. 149)** stands first in the order, ahead of
+  Choloepus (pp. 149–152). Both accounts head on p. 149: the
+  Parocnus account stands in the Megalonychidae family matter at
+  the head of the page, and the Choloepus heading stands in the
+  right-hand column of the same page (the Choloepus build's
+  capture record notes the Parocnus photograph caption on p. 149
+  as a neighbouring account's matter, not part of Choloepus). No
+  judgement call was needed for its placement.
 - **Tolypeutes (pp. 163–165)** stands between Cabassous (p. 162)
   and Dasypus (p. 164) at its printed place; its account ends on
   p. 165, before the Dasypus account. No judgement call was needed
@@ -55,58 +76,70 @@ same-page sequence resolved as a documented judgement call:
 
 The assembler and checks live in `Nowak_1999_Xenarthra_snapshot.R`
 and `Nowak_1999_Xenarthra.R` beside this README (re-runnable); the
-per-genus builds remain the audit layer. The revision assembly is
-additionally recorded, with its verification output, in the revision
-staging notes (`order-items/xenarthra-revision/REVISION_NOTES.md`
-in the build workspace).
+per-genus builds remain the audit layer. The revision assemblies are
+additionally recorded, with their verification output, in the
+revision staging notes (`order-items/xenarthra-revision/
+REVISION_NOTES.md` for the 2026-12-17 revision and
+`order-items/xenarthra-revision-2/REVISION_NOTES.md` for the
+2026-12-18 revision, in the build workspace).
 
-## Verification (original filing run Dec 14, 2026; revision run Dec 17, 2026)
+## Verification (original filing run Dec 14, 2026; revisions re-verified at their assemblies, Dec 17 and Dec 18, 2026 — all passing)
 
-- **Row total:** 135 built rows = the sum of the 13 genera's verified
+- **Row total:** 136 built rows = the sum of the 14 genera's verified
   counts, matched genus by genus, not just in aggregate (reader
   check 1). The 12 original genera reconcile **exactly** with the
   Dec 12, 2026 tally (123 rows), and FILING_PLAN.md §1 agrees; the
-  2026-12-17 Tolypeutes build adds 12 rows. No tally adjustment
-  arises in this order; the tally is extended by the new build, not
-  corrected.
-- **Population-form check:** every one of the 135 rows' qualifiers
+  2026-12-17 Tolypeutes build adds 12 rows and the 2026-12-18
+  Parocnus build adds 1 row. No tally adjustment arises in this
+  order; the tally is extended by the new builds, not corrected.
+  Each revision is a pure insertion: removing the Parocnus row
+  (and its 3 snapshot sections, 2 species-key rows and 11
+  definitions rows) from the revised files reproduces the
+  2026-12-17 revised files row-for-row, in order (verified
+  programmatically for the item CSV, snapshot, species key,
+  definitions and TSV).
+- **Population-form check:** every one of the 136 rows' qualifiers
   begins with the `population form:` segment — **0 failures in all
-  13 genera**, so no genus in this order needs the §5.2 retrofit.
-  Population form: wild 126, unspecified 9; captivity: unspecified
-  99, free-ranging 20, captive 16.
+  14 genera**, so no genus in this order needs the §5.2 retrofit.
+  Population form: wild 127, unspecified 9; captivity: unspecified
+  100, free-ranging 20, captive 16.
 - **Duplicate scan:** no (species_as_printed, variable, value_low,
   value_high, unit) tuple is duplicated across genera (reader
-  check 3), Tolypeutes included, and none repeats within a genus.
-- **Snapshot:** 73 sections; the merged snapshot's section texts are
-  token-identical to the concatenation of the 13 frozen per-genus
-  snapshots (9,548 tokens, sequence-identical). The filed item's 66
-  sections stand unchanged inside it, in order; the 7 new Tolypeutes
-  sections (935 tokens) are inserted between the Cabassous and
-  Dasypus blocks. The snapshot's step-48 redacted twin was
-  regenerated for the revision (73 tokens audited, 73/73 passed).
-- **Scope:** 97 rows at species scope and 38 at genus scope, as
-  built. All 135 rows data_role = secondary.
+  check 3), Tolypeutes and Parocnus included, and none repeats
+  within a genus.
+- **Snapshot:** 76 sections; the merged snapshot's section texts are
+  token-identical to the concatenation of the 14 frozen per-genus
+  snapshots (9,649 tokens, sequence-identical). The 2026-12-17
+  revised item's 73 sections stand unchanged inside it, in order;
+  the 3 new Parocnus sections (101 tokens) are inserted at the
+  head, before the Choloepus block. The snapshot's step-48
+  redacted twin was regenerated for the revision (76 tokens
+  audited, 76/76 passed); the twin generator was calibrated
+  before use — it reproduces the filed twin byte-for-byte from
+  the base unredacted snapshot.
+- **Scope:** 98 rows at species scope and 38 at genus scope, as
+  built. All 136 rows data_role = secondary.
 
 ## Assembly findings
 
-1. **No item-column variant fired.** All 13 builds stand in the
+1. **No item-column variant fired.** All 14 builds stand in the
    standard 11-column item layout, so the assembler's by-name
    projection (the Manis case in the Pholidota filing) did not fire
    and no columns were dropped or renamed.
-2. **No snapshot-column variant fired.** All 13 builds carry the
+2. **No snapshot-column variant fired.** All 14 builds carry the
    standard (section, locator, section_text) snapshot layout.
-3. **Species keys:** all 13 keys stand in the standard four-column
+3. **Species keys:** all 14 keys stand in the standard four-column
    format (species_as_printed, species_harmonised, match_level,
-   note); the merged key holds 59 rows. No key row needed the
+   note); the merged key holds 61 rows. No key row needed the
    unquoted-comma recovery.
-4. **Definitions:** all 13 genera carry definitions in the exemplar
-   10-column format; the merged definitions file holds 143
-   de-duplicated rows from all 13. Two rows needed the
+4. **Definitions:** all 14 genera carry definitions in the exemplar
+   10-column format; the merged definitions file holds 154
+   de-duplicated rows from all 14. Two rows needed the
    unquoted-comma recovery parse (Myrmecophaga 1, Cyclopes 1) and
    were repaired exactly.
-5. **BOM:** all 13 snapshot CSVs carry a UTF-8 BOM, as do 6 of the
-   13 item CSVs (Cabassous, Chlamyphorus, Cyclopes, Euphractus,
-   Tolypeutes, Zaedyus); the species keys and definitions files
+5. **BOM:** all 14 snapshot CSVs carry a UTF-8 BOM, as do 7 of the
+   14 item CSVs (Cabassous, Chlamyphorus, Cyclopes, Euphractus,
+   Parocnus, Tolypeutes, Zaedyus); the species keys and definitions files
    carry none. Reads normalised on the BOM; outputs follow the repo
    convention (BOM on the item CSV, snapshot and public TSV; none on
    the key and definitions).
@@ -170,6 +203,24 @@ in the build workspace).
   derived. The genus-scope placement (the sentence names no
   species) and the eye-opening weeks-to-days conversion (21–28 d)
   are recorded in the build's README for the human pass.
+- **Parocnus — an account the capture sweep missed (new in the
+  second revision).** The genus stands in neither the filed
+  corpus nor the master checklist; the completeness audit's
+  index sweep found its titled account on p. 149, in the family
+  matter ahead of Choloepus, and it was captured and built on
+  Dec 18, 2026. A checklist entry for the genus is owed in the
+  §4 annotation pass. Its single figure is a hedged compiled
+  estimate ("probably weighed about 70 kg") carried as printed
+  at species scope under *P. serus*; the species is absent from
+  PanTHERIA, AnAge and Ernest as held, and PHYLACINE's imputed
+  53.07 kg for *P. serus* is recorded in the build's
+  cross-checks as a noted comparison, no row changed. The
+  Parocnus photograph caption on p. 149 (noted in the Choloepus
+  capture record) was not returned by the Dec 18, 2026 capture
+  of the account text; a page-image check the same day confirmed
+  it stands within the account's span, at the foot of the left
+  column under the photograph of the thigh bone, and its text
+  now stands in the snapshot as the build's caption section.
 
 ## Judgement calls carried from the per-genus builds (not re-litigated)
 
@@ -185,6 +236,7 @@ the revision).
 
 | Genus | Build folder | First page | Rows |
 |---|---|---|---|
+| Parocnus | parocnus | p. 149 | 1 |
 | Choloepus | choloepus | p. 149 | 13 |
 | Bradypus | bradypus | p. 152 | 12 |
 | Myrmecophaga | myrmecophaga | p. 155 | 7 |
@@ -198,21 +250,21 @@ the revision).
 | Tolypeutes | tolypeutes | p. 163 | 12 |
 | Dasypus | dasypus | p. 164 | 17 |
 | Chlamyphorus | chlamyphorus | p. 166 | 5 |
-| **Total** | **13 genera** |  | **135** |
+| **Total** | **14 genera** |  | **136** |
 
 ## Files
 
-- `Nowak_1999_Xenarthra.csv` — the item table (135 rows).
+- `Nowak_1999_Xenarthra.csv` — the item table (136 rows).
 - `Nowak_1999_Xenarthra_snapshot.csv` — the merged snapshot in its
-  step-48 redacted-twin form (73 sections); the unredacted original
+  step-48 redacted-twin form (76 sections); the unredacted original
   is lodged with the revision set under `_sources_bound/`.
 - `Nowak_1999_Xenarthra.R` — the order reader (regenerates the
   item table from the per-genus builds; in-memory checks 1–3).
 - `Nowak_1999_Xenarthra_snapshot.R` — the order snapshot script.
-- `reference_tables/Nowak_1999_Xenarthra_definitions.csv` — 143
-  merged definitions rows (all 13 genera).
+- `reference_tables/Nowak_1999_Xenarthra_definitions.csv` — 154
+  merged definitions rows (all 14 genera).
 - `reference_tables/Nowak_1999_Xenarthra_species_key_proposed.csv`
-  — the merged species key (59 rows).
+  — the merged species key (61 rows).
 - Public TSV: `__Public/comparative-data/10.56021%2F9780801857898_Xenarthra.tsv`
   — a tab-delimited rendering of the identical table (parsed tables
   verified identical).
