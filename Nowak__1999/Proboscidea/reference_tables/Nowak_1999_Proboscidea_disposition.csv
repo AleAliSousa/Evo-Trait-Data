@@ -1,0 +1,12 @@
+field,value
+record_version,1
+record_kind,decision
+block,item_or_merge_level_decisions__decision_1
+position,
+added,2026-12-18
+form,table row
+source item,Nowak__1999_Proboscidea
+level,item
+disposition,`SUPERSEDED` — the item as filed on 2026-12-14 (74 rows from 2 genera) is superseded by its 2026-12-18 revision (86 rows from 3 genera)
+reason / replacement,"The one genus account the completeness audit of 2026-12-17 and its index sweep found missing from the order's coverage of the book (Mammuthus), captured from the page images on 2026-12-18 and built the same day, was folded into the item at its printed place; the revised item Nowak__1999_Proboscidea (86 rows, 3 genera; snapshot 37 sections) replaces the item as filed on 2026-12-14"
+evidence,Nowak__1999/Proboscidea/Nowak_1999_Proboscidea.README.md
