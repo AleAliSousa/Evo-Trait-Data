@@ -3,10 +3,10 @@ record_version,1
 record_kind,decision
 block,item_or_merge_level_decisions__decision_2
 position,
-added,2026-12-17
+added,2026-12-18
 form,table row
 source item,Nowak__1999_Primates
 level,item
-disposition,"`SUPERSEDED` — the item as originally filed (980 rows from 52 genera) is superseded by its 2026-12-17 revision (1,155 rows from 71 genera)"
-reason / replacement,"The order’s 19 remaining genus builds, built on 2026-12-17 from their banked page-image transcriptions, were folded into the item at their printed places; the revised item Nowak__1999_Primates (1,155 rows, 71 genera; snapshot 593 sections) replaces the originally filed item"
+disposition,"`SUPERSEDED` — the item as revised on 2026-12-17 (1,155 rows from 71 genera) is superseded by its 2026-12-18 revision (1,171 rows from 75 genera)"
+reason / replacement,"The four genus accounts the completeness audit's index sweep found missing from the order's coverage of the book (Megaladapis, Xenothrix, Antillothrix, Homo), captured from the page images on 2026-12-18 and built the same day, were folded into the item at their printed places; the revised item Nowak__1999_Primates (1,171 rows, 75 genera; snapshot 623 sections) replaces the 2026-12-17 revised item"
 evidence,Nowak__1999/Primates/Nowak_1999_Primates.README.md

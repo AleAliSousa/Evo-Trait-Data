@@ -2,7 +2,7 @@
 # Nowak_1999_Primates.R
 #
 # Reader for item Nowak_1999_Primates (Nowak 1999, PRIMATES, vol. 1,
-# printed pp. 495-626; 71 genera, 1,155 rows expected): assembles the
+# printed pp. 495-631; 75 genera, 1,171 rows expected): assembles the
 # order item from the verified per-genus builds, which stay on disk as
 # the audit layer. It does not re-extract from the book: the per-genus
 # readers remain the extraction record, and this script concatenates
@@ -10,7 +10,7 @@
 # order level (per-order filing, FILING_PLAN.md SS2 steps 3-4).
 #
 # Printed order: by first printed page of each genus account, pp. 495
-# (Arctocebus) to 622 (Pan). The 52 filed genera's first pages are all
+# (Arctocebus) to 626 (Homo). The 52 filed genera's first pages are all
 # distinct; the 19 Wave B genera folded in by the REVISION of
 # 2026-12-17 share first pages with their neighbours, and their
 # same-page sequences are resolved from the builds' own layout
@@ -19,6 +19,15 @@
 # and Callimico (FILING_PLAN.md S5.3). The original filing of this
 # item (52 genera, 980 rows) is PR #30 (2026-12-16); this revised
 # script assembles the 71-genus item for the revision filing.
+#
+# REVISION (2026-12-18): the four genus accounts the
+# completeness audit's index sweep found missing from the
+# order's coverage of the book (Megaladapis, Xenothrix,
+# Antillothrix, Homo -- captured from the page images on
+# 2026-12-18 and built the same day; 16 rows, two of the
+# builds nil returns) are folded in at their printed places
+# by this second re-assembly. The item now covers 75 genera
+# and 1,171 rows.
 #
 # Assembly normalisations (values and citations untouched):
 # - All 71 builds stand in the standard 11-column item layout, so the
@@ -38,8 +47,10 @@
 #   Wave B builds folded in by the 2026-12-17 revision (Euoticus
 #   elegantulus "two or three individuals", p. 500; Lepilemur
 #   edwardsi "Two or three individuals", p. 522; Rhinopithecus
-#   "60-600", p. 597); the per-genus audit builds keep the
-#   as-built forms.
+#   "60-600", p. 597); the four builds folded in by the
+#   2026-12-18 second revision carry no GroupSize rows, so
+#   the remap does not fire for them; the per-genus audit
+#   builds keep the as-built forms.
 # - Cebus legacy forms (the Dec 6, 2026 pilot build predates the
 #   standard vocabulary): Estrus_d -> EstrusDuration_d;
 #   AgeSexualMaturity_female_yr -> SexualMaturityAge_female_yr;
@@ -64,20 +75,21 @@ genera <- c(
   "Euoticus", "Galago", "Otolemur", "Galagoides",
   "Microcebus", "Mirza", "Cheirogaleus", "Allocebus",
   "Phaner", "Hapalemur", "Lemur", "Varecia",
-  "Pachylemur", "Eulemur", "Lepilemur", "Indri",
-  "Avahi", "Propithecus", "Mesopropithecus", "Babakotia",
-  "Palaeopropithecus", "Archaeoindris", "Archaeolemur", "Hadropithecus",
-  "Daubentonia", "Tarsius", "Lagothrix", "Ateles",
-  "Brachyteles", "Alouatta", "Pithecia", "Chiropotes",
-  "Cacajao", "Callicebus", "Aotus", "Cebus",
-  "Saimiri", "Callimico", "Saguinus", "Callithrix",
-  "Cebuella", "Leontopithecus", "Erythrocebus", "Chlorocebus",
-  "Cercopithecus", "Miopithecus", "Allenopithecus", "Cercocebus",
-  "Lophocebus", "Macaca", "Papio", "Mandrillus",
-  "Theropithecus", "Nasalis", "Simias", "Pygathrix",
-  "Rhinopithecus", "Presbytis", "Semnopithecus", "Trachypithecus",
-  "Colobus", "Piliocolobus", "Procolobus", "Hylobates",
-  "Pongo", "Gorilla", "Pan")
+  "Pachylemur", "Eulemur", "Lepilemur", "Megaladapis",
+  "Indri", "Avahi", "Propithecus", "Mesopropithecus",
+  "Babakotia", "Palaeopropithecus", "Archaeoindris", "Archaeolemur",
+  "Hadropithecus", "Daubentonia", "Tarsius", "Lagothrix",
+  "Ateles", "Brachyteles", "Alouatta", "Pithecia",
+  "Chiropotes", "Cacajao", "Xenothrix", "Antillothrix",
+  "Callicebus", "Aotus", "Cebus", "Saimiri",
+  "Callimico", "Saguinus", "Callithrix", "Cebuella",
+  "Leontopithecus", "Erythrocebus", "Chlorocebus", "Cercopithecus",
+  "Miopithecus", "Allenopithecus", "Cercocebus", "Lophocebus",
+  "Macaca", "Papio", "Mandrillus", "Theropithecus",
+  "Nasalis", "Simias", "Pygathrix", "Rhinopithecus",
+  "Presbytis", "Semnopithecus", "Trachypithecus", "Colobus",
+  "Piliocolobus", "Procolobus", "Hylobates", "Pongo",
+  "Gorilla", "Pan", "Homo")
 
 item_paths <- c(
   "arctocebus/root/Nowak_1999/Primates/Nowak_1999_Arctocebus.csv", "loris/root/Nowak_1999/Primates/Nowak_1999_Loris.csv",
@@ -89,43 +101,45 @@ item_paths <- c(
   "phaner/root/Nowak_1999/Primates/Nowak_1999_Phaner.csv", "hapalemur/root/Nowak_1999/Primates/Nowak_1999_Hapalemur.csv",
   "lemur/root/Nowak_1999/Primates/Nowak_1999_Lemur.csv", "varecia/root/Nowak_1999/Primates/Nowak_1999_Varecia.csv",
   "pachylemur/root/Nowak__1999/Primates/Nowak_1999_Pachylemur.csv", "eulemur/root/Nowak_1999/Primates/Nowak_1999_Eulemur.csv",
-  "lepilemur/root/Nowak__1999/Primates/Nowak_1999_Lepilemur.csv", "indri/root/Nowak_1999/Primates/Nowak_1999_Indri.csv",
-  "avahi/root/Nowak_1999/Primates/Nowak_1999_Avahi.csv", "propithecus/root/Nowak_1999/Primates/Nowak_1999_Propithecus.csv",
-  "mesopropithecus/root/Nowak__1999/Primates/Nowak_1999_Mesopropithecus.csv", "babakotia/root/Nowak__1999/Primates/Nowak_1999_Babakotia.csv",
-  "palaeopropithecus/root/Nowak__1999/Primates/Nowak_1999_Palaeopropithecus.csv", "archaeoindris/root/Nowak__1999/Primates/Nowak_1999_Archaeoindris.csv",
-  "archaeolemur/root/Nowak__1999/Primates/Nowak_1999_Archaeolemur.csv", "hadropithecus/root/Nowak__1999/Primates/Nowak_1999_Hadropithecus.csv",
-  "daubentonia/root/Nowak_1999/Primates/Nowak_1999_Daubentonia.csv", "tarsius/root/Nowak_1999/Primates/Nowak_1999_Tarsius.csv",
-  "lagothrix/root/Nowak_1999/Primates/Nowak_1999_Lagothrix.csv", "ateles/root/Nowak_1999/Primates/Nowak_1999_Ateles.csv",
-  "brachyteles/root/Nowak_1999/Primates/Nowak_1999_Brachyteles.csv", "alouatta/root/Nowak_1999/Primates/Nowak_1999_Alouatta.csv",
-  "pithecia/root/Nowak_1999/Primates/Nowak_1999_Pithecia.csv", "chiropotes/root/Nowak_1999/Primates/Nowak_1999_Chiropotes.csv",
-  "cacajao/root/Nowak_1999/Primates/Nowak_1999_Cacajao.csv", "callicebus/root/Nowak_1999/Primates/Nowak_1999_Callicebus.csv",
-  "aotus/root/Nowak_1999/Primates/Nowak_1999_Aotus.csv", "cebus/root/Nowak_1999/Primates/Nowak_1999_Cebus.csv",
-  "saimiri/root/Nowak__1999/Primates/Nowak_1999_Saimiri.csv", "callimico/root/Nowak_1999/Primates/Nowak_1999_Callimico.csv",
-  "saguinus/root/Nowak_1999/Primates/Nowak_1999_Saguinus.csv", "callithrix/root/Nowak_1999/Primates/Nowak_1999_Callithrix.csv",
-  "cebuella/root/Nowak__1999/Primates/Nowak_1999_Cebuella.csv", "leontopithecus/root/Nowak_1999/Primates/Nowak_1999_Leontopithecus.csv",
-  "erythrocebus/root/Nowak_1999/Primates/Nowak_1999_Erythrocebus.csv", "chlorocebus/root/Nowak__1999/Primates/Nowak_1999_Chlorocebus.csv",
-  "cercopithecus/root/Nowak_1999/Primates/Nowak_1999_Cercopithecus.csv", "miopithecus/root/Nowak_1999/Primates/Nowak_1999_Miopithecus.csv",
-  "allenopithecus/root/Nowak_1999/Primates/Nowak_1999_Allenopithecus.csv", "cercocebus/root/Nowak_1999/Primates/Nowak_1999_Cercocebus.csv",
-  "lophocebus/root/Nowak_1999/Primates/Nowak_1999_Lophocebus.csv", "macaca/root/Nowak_1999/Primates/Nowak_1999_Macaca.csv",
-  "papio/root/Nowak_1999/Primates/Nowak_1999_Papio.csv", "mandrillus/root/Nowak_1999/Primates/Nowak_1999_Mandrillus.csv",
-  "theropithecus/root/Nowak_1999/Primates/Nowak_1999_Theropithecus.csv", "nasalis/root/Nowak_1999/Primates/Nowak_1999_Nasalis.csv",
-  "simias/root/Nowak__1999/Primates/Nowak_1999_Simias.csv", "pygathrix/root/Nowak__1999/Primates/Nowak_1999_Pygathrix.csv",
-  "rhinopithecus/root/Nowak__1999/Primates/Nowak_1999_Rhinopithecus.csv", "presbytis/root/Nowak__1999/Primates/Nowak_1999_Presbytis.csv",
-  "semnopithecus/root/Nowak_1999/Primates/Nowak_1999_Semnopithecus.csv", "trachypithecus/root/Nowak_1999/Primates/Nowak_1999_Trachypithecus.csv",
-  "colobus/root/Nowak_1999/Primates/Nowak_1999_Colobus.csv", "piliocolobus/root/Nowak__1999/Primates/Nowak_1999_Piliocolobus.csv",
-  "procolobus/root/Nowak_1999/Primates/Nowak_1999_Procolobus.csv", "hylobates/root/Nowak_1999/Primates/Nowak_1999_Hylobates.csv",
-  "pongo/root/Nowak_1999/Primates/Nowak_1999_Pongo.csv", "gorilla/root/Nowak_1999/Primates/Nowak_1999_Gorilla.csv",
-  "pan/root/Nowak_1999/Primates/Nowak_1999_Pan.csv")
+  "lepilemur/root/Nowak__1999/Primates/Nowak_1999_Lepilemur.csv", "megaladapis/root/Nowak__1999/Primates/Nowak_1999_Megaladapis.csv",
+  "indri/root/Nowak_1999/Primates/Nowak_1999_Indri.csv", "avahi/root/Nowak_1999/Primates/Nowak_1999_Avahi.csv",
+  "propithecus/root/Nowak_1999/Primates/Nowak_1999_Propithecus.csv", "mesopropithecus/root/Nowak__1999/Primates/Nowak_1999_Mesopropithecus.csv",
+  "babakotia/root/Nowak__1999/Primates/Nowak_1999_Babakotia.csv", "palaeopropithecus/root/Nowak__1999/Primates/Nowak_1999_Palaeopropithecus.csv",
+  "archaeoindris/root/Nowak__1999/Primates/Nowak_1999_Archaeoindris.csv", "archaeolemur/root/Nowak__1999/Primates/Nowak_1999_Archaeolemur.csv",
+  "hadropithecus/root/Nowak__1999/Primates/Nowak_1999_Hadropithecus.csv", "daubentonia/root/Nowak_1999/Primates/Nowak_1999_Daubentonia.csv",
+  "tarsius/root/Nowak_1999/Primates/Nowak_1999_Tarsius.csv", "lagothrix/root/Nowak_1999/Primates/Nowak_1999_Lagothrix.csv",
+  "ateles/root/Nowak_1999/Primates/Nowak_1999_Ateles.csv", "brachyteles/root/Nowak_1999/Primates/Nowak_1999_Brachyteles.csv",
+  "alouatta/root/Nowak_1999/Primates/Nowak_1999_Alouatta.csv", "pithecia/root/Nowak_1999/Primates/Nowak_1999_Pithecia.csv",
+  "chiropotes/root/Nowak_1999/Primates/Nowak_1999_Chiropotes.csv", "cacajao/root/Nowak_1999/Primates/Nowak_1999_Cacajao.csv",
+  "xenothrix/root/Nowak__1999/Primates/Nowak_1999_Xenothrix.csv", "antillothrix/root/Nowak__1999/Primates/Nowak_1999_Antillothrix.csv",
+  "callicebus/root/Nowak_1999/Primates/Nowak_1999_Callicebus.csv", "aotus/root/Nowak_1999/Primates/Nowak_1999_Aotus.csv",
+  "cebus/root/Nowak_1999/Primates/Nowak_1999_Cebus.csv", "saimiri/root/Nowak__1999/Primates/Nowak_1999_Saimiri.csv",
+  "callimico/root/Nowak_1999/Primates/Nowak_1999_Callimico.csv", "saguinus/root/Nowak_1999/Primates/Nowak_1999_Saguinus.csv",
+  "callithrix/root/Nowak_1999/Primates/Nowak_1999_Callithrix.csv", "cebuella/root/Nowak__1999/Primates/Nowak_1999_Cebuella.csv",
+  "leontopithecus/root/Nowak_1999/Primates/Nowak_1999_Leontopithecus.csv", "erythrocebus/root/Nowak_1999/Primates/Nowak_1999_Erythrocebus.csv",
+  "chlorocebus/root/Nowak__1999/Primates/Nowak_1999_Chlorocebus.csv", "cercopithecus/root/Nowak_1999/Primates/Nowak_1999_Cercopithecus.csv",
+  "miopithecus/root/Nowak_1999/Primates/Nowak_1999_Miopithecus.csv", "allenopithecus/root/Nowak_1999/Primates/Nowak_1999_Allenopithecus.csv",
+  "cercocebus/root/Nowak_1999/Primates/Nowak_1999_Cercocebus.csv", "lophocebus/root/Nowak_1999/Primates/Nowak_1999_Lophocebus.csv",
+  "macaca/root/Nowak_1999/Primates/Nowak_1999_Macaca.csv", "papio/root/Nowak_1999/Primates/Nowak_1999_Papio.csv",
+  "mandrillus/root/Nowak_1999/Primates/Nowak_1999_Mandrillus.csv", "theropithecus/root/Nowak_1999/Primates/Nowak_1999_Theropithecus.csv",
+  "nasalis/root/Nowak_1999/Primates/Nowak_1999_Nasalis.csv", "simias/root/Nowak__1999/Primates/Nowak_1999_Simias.csv",
+  "pygathrix/root/Nowak__1999/Primates/Nowak_1999_Pygathrix.csv", "rhinopithecus/root/Nowak__1999/Primates/Nowak_1999_Rhinopithecus.csv",
+  "presbytis/root/Nowak__1999/Primates/Nowak_1999_Presbytis.csv", "semnopithecus/root/Nowak_1999/Primates/Nowak_1999_Semnopithecus.csv",
+  "trachypithecus/root/Nowak_1999/Primates/Nowak_1999_Trachypithecus.csv", "colobus/root/Nowak_1999/Primates/Nowak_1999_Colobus.csv",
+  "piliocolobus/root/Nowak__1999/Primates/Nowak_1999_Piliocolobus.csv", "procolobus/root/Nowak_1999/Primates/Nowak_1999_Procolobus.csv",
+  "hylobates/root/Nowak_1999/Primates/Nowak_1999_Hylobates.csv", "pongo/root/Nowak_1999/Primates/Nowak_1999_Pongo.csv",
+  "gorilla/root/Nowak_1999/Primates/Nowak_1999_Gorilla.csv", "pan/root/Nowak_1999/Primates/Nowak_1999_Pan.csv",
+  "homo/root/Nowak__1999/Primates/Nowak_1999_Homo.csv")
 
 expected_counts <- c(
   11, 13, 12, 15, 13, 17, 18, 34, 20, 10,
-  16, 7, 7, 14, 24, 18, 0, 45, 21, 12,
-  9, 18, 1, 1, 1, 1, 1, 0, 15, 15,
-  19, 18, 13, 38, 13, 12, 11, 13, 15, 21,
-  22, 16, 30, 14, 16, 18, 18, 22, 26, 14,
-  9, 16, 18, 32, 33, 16, 20, 22, 7, 10,
-  18, 13, 23, 20, 20, 11, 7, 7, 25, 28,
-  42)
+  16, 7, 7, 14, 24, 18, 0, 45, 21, 1,
+  12, 9, 18, 1, 1, 1, 1, 1, 0, 15,
+  15, 19, 18, 13, 38, 13, 12, 11, 0, 0,
+  13, 15, 21, 22, 16, 30, 14, 16, 18, 18,
+  22, 26, 14, 9, 16, 18, 32, 33, 16, 20,
+  22, 7, 10, 18, 13, 23, 20, 20, 11, 7,
+  7, 25, 28, 42, 15)
 
 std_cols <- c("species_as_printed", "scope", "variable", "value_as_printed",
               "value_low", "value_high", "unit", "qualifier", "source_page",
@@ -210,5 +224,5 @@ writeBin(as.raw(c(0xEF, 0xBB, 0xBF)), con)
 utils::write.table(out, con, sep = "\t", quote = FALSE, row.names = FALSE,
                    fileEncoding = "UTF-8")
 close(con)
-cat(sprintf("%s: %d statements assembled from %d genus builds (printed order, pp. 495-626).\n",
+cat(sprintf("%s: %d statements assembled from %d genus builds (printed order, pp. 495-631).\n",
             item_name, nrow(out), length(genera)))
