@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Smith, F. A., Lyons, S. K., Ernest, S. K. M., Jones, K. E., Kaufman, D. M., Dayan, T., Marquet, P. A., Brown, J. H., & Haskell, J. P. (2003). Body mass of late Quaternary mammals. Ecology, 84(12), 3403. https://doi.org/10.1890/02-9003"
+sequence,
+DOI if different from article or doi Alt,
+Item number,MOMv3.3.txt
+1st Author,Smith
+other author(s),etal
+year,2003
+Publication name,Smith_etal_2003
+DOI (or Alt),10.1890%2F02-9003
+Item name,Smith_etal_2003_MOMv3.3.txt
+Item encoded,10.1890%2F02-9003_MOMv3.3.txt
+DOI URL,https://doi.org/10.1890/02-9003
+Item full original title,Body mass of late Quaternary mammals
+"Source format (table, figure, text; legibility notes)","database export (tab-delimited), Ecological Archives data paper"
+"Source filetype (pdf, xlsx, csv…)",txt
+N.B.,"Digital-native: download copy-renamed untouched to _snapshot.tsv. MOM v3.3 data file (5,731 records, no header row, CR line endings) and metadata.htm retrieved 2026-12-19 from Ecological Archives E084-094. Metadata authentication sums (Log Mass total and by continent; Combined Mass total) are checked in the reader (table_checks). metadata.htm is lodged in Evo-Trait-Data-sources and read through evom1_source_file() by the references script; the lodge was outstanding when this record was written (2026-12-19), so the references table was generated from the obtained metadata.htm copy of the same date."
+Progress stage,BUILT (R run 2026-12-19; public TSV written; metadata.htm lodge in Evo-Trait-Data-sources outstanding)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",tsv
+Source URL (if not DOI URL),https://esapubs.org/archive/ecol/E084/094/
+Flags pre-addressed,
+Flags possible,"1,372 records carry -999 in both mass columns (no mass estimate; status/reference only); Reference column mixes comma, period and semicolon separators as printed; one Continent value printed 'Af'"
+Flags active (skips),
+Topic,body mass
+Taxon,"Mammalia (extant, historical, introduced and late Quaternary extinct; 29 orders, 5,731 species-by-continent records)"
+Main Trait(s),adult body mass
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,literature compilation (MOM v3.3); adult mass averaged across males and females and geographic locations
+Measure type,mass (g)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"numbered literature sources cited per record: 161 works listed in metadata.htm Section C (reference_tables/Smith_etal_2003_MOMv3.3.txt_references.csv); 156 distinct keys cited by the data rows, one of them (655) without an entry in the list, and 6 listed works cited by no data row; status of extant species follows Wilson & Reeder (1993), updated electronic version of 6 June 2002"
+recommendation,"Comparison source for mammal body-mass values, including extinct late Quaternary taxa; not for merge as primary"
+Human visual check of snapshot,
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
