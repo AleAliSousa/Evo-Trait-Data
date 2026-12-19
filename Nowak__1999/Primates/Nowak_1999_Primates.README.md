@@ -4,7 +4,7 @@ Order item for **Primates** in Nowak, R. M. (1999) *Walker's Mammals of
 the World*, 6th edition, Johns Hopkins University Press (source DOI
 10.56021/9780801857898). Assembled 2026-12-14 from the 52 verified
 per-genus builds of the Evo Trait extraction programme, in the printed
-order of the accounts (pp. 495–626, volume 1). Filed as the order's
+order of the accounts (pp. 495–631, volume 1). Filed as the order's
 single Evo Trait table under the consolidation decision of 2026-12-12
 (one item per order), as amended 2026-12-14 (AddON-only filing). All
 rows are `data_role` **secondary**, pending human RA.
@@ -26,10 +26,33 @@ staged locally only; no PR has been opened for it. The registry
 row is unchanged (`__ReadMeAddON.xlsx` row 114); its N.B. is
 updated to the revised counts in the staged workbook.**
 
+**REVISION 2026-12-18: this set supersedes the item as revised
+on Dec 17, 2026 (71 genera, 1,155 rows) by folding in the four
+genus accounts the completeness audit's index sweep found
+missing from the order's coverage of the book (Megaladapis,
+Xenothrix, Antillothrix, Homo — captured from the archive.org
+page images on Dec 18, 2026 and built the same day; 16 rows),
+inserted at their printed places. The second-revised item
+covers 75 genera: 1,171 rows, 623 snapshot sections, a merged
+species key of 334 rows and merged definitions of 819 rows.
+Two of the four builds are nil returns (Xenothrix and
+Antillothrix: 0 rows; their snapshot sections and species keys
+are folded in). The revision is a pure insertion: removing the
+new genera's rows/sections from every revised file reproduces
+the Dec 17, 2026 files row-for-row, in order (verified
+programmatically; see the revision staging notes,
+`order-items/primates-revision-2/REVISION_NOTES.md` in the
+build workspace). The revision is staged locally only; no PR
+has been opened for it. Registration is by the item's registry
+record file (step 52); of that record the N.B. changes to the
+counts in this README, and the Source format page range is
+updated to pp. 495-631 (drafted in the staging notes). Human
+visual check: Pending human RA.**
 
-**Contents:** 1,155 statement rows over 71 genera; a merged snapshot
-of 593 account sections in printed order; a merged species key
-(318 rows); merged variable definitions (775 rows; see the
+
+**Contents:** 1,171 statement rows over 75 genera; a merged snapshot
+of 623 account sections in printed order; a merged species key
+(334 rows); merged variable definitions (819 rows; see the
 definitions note below).
 
 ## Reconciliation against the tally
@@ -60,12 +83,17 @@ The 2026-12-17 revision extends the tally rather than correcting
 it: the 19 Wave B builds (175 rows, built 2026-12-17 from banked
 transcriptions under the programme-wide gap audit of 2026-12-17)
 bring the item to **71 genera, 1,155 rows**, reproduced genus by
-genus exactly (the assembler asserts each genus's count).
+genus exactly (the assembler asserts each genus's count). The
+2026-12-18 revision extends the tally again rather than
+correcting it: the four index-sweep builds (16 rows, built
+2026-12-18 from their page-image transcriptions) bring the item
+to **75 genera, 1,171 rows**, likewise reproduced genus by genus
+exactly.
 
 ## Printed order
 
 Genera stand in the order their accounts are printed, keyed on each
-account's first page (Arctocebus p. 495 to Pan p. 622). The 52 filed
+account's first page (Arctocebus p. 495 to Homo p. 626). The 52 filed
 genera's first pages are all distinct — there are no ties among
 them. Cebus (p. 553) stands at its printed place between Aotus
 (p. 551) and Callimico (p. 559). The 19 Wave B genera folded in by
@@ -82,6 +110,9 @@ their sequences are resolved from the builds' own layout records:
   account begins at the foot of the same page.
 - **Lepilemur** (pp. 522–523) between Eulemur (ends p. 521) and
   Indri (p. 524).
+- **Megaladapis** (pp. 523–524) between Lepilemur (ends p. 523)
+  and Indri (begins p. 524), folded in by the 2026-12-18
+  revision.
 - The palaeopropithecid and archaeolemurid sequence on
   pp. 529–532, between Propithecus (p. 526) and Daubentonia
   (p. 532): **Mesopropithecus** (p. 529; ends immediately before
@@ -109,25 +140,31 @@ their sequences are resolved from the builds' own layout records:
   merged them.
 - **Piliocolobus** (pp. 606–607) between Colobus and Procolobus
   (p. 607).
+- **Xenothrix** (pp. 548–549) between Cacajao (ends p. 548) and
+  Callicebus (begins p. 549), and **Antillothrix** (p. 549)
+  immediately after Xenothrix on the same page, both folded in
+  by the 2026-12-18 revision.
+- **Homo** (pp. 626–631) after Pan (ends p. 626), at the end of
+  the order, folded in by the 2026-12-18 revision.
 
 ## Population form
 
 Every row carries the standardised qualifier prefix (`population
-form:` / `captivity:`) — 1,155 of 1,155, asserted at assembly. Unlike
+form:` / `captivity:`) — 1,171 of 1,171, asserted at assembly. Unlike
 most orders, **all 52 original builds predated the labelling**, so
 that part of the order was retrofitted before assembly under POPULATION_FORM_SPEC.md
 §9.1, each genus through its own reader, with the keyed tables held
 at `<genus>/population_form_retrofit.csv` (the 19 Wave B builds
 were built with the labelling in place and carry no retrofit
-table): all 1,155 rows `population
+table, as do the four 2026-12-18 builds): all 1,171 rows `population
 form: wild` (Rule W(ii) — no primate account treats a domestic or
 feral form of its genus); captivity **captive on 116**
 (Rules R4/R8 — figures the account states of captive, zoo, colony or
 laboratory animals, and the Jones longevity records stated of captive
-specimens), **free-ranging on 481** (Rules R3/R5 —
+specimens), **free-ranging on 485** (Rules R3/R5 —
 figures the account states "in the wild" and field studies, censuses
 and radio-tracking of free-living animals), **unspecified on
-558** (compiled life-history statements whose
+570** (compiled life-history statements whose
 conditions the account does not state; Rule R9 discipline — a
 captive source's probability is not evidence). The retrofit changed
 no value, variable, scope, page or citation: a diff of each genus's
@@ -188,7 +225,12 @@ standardisation is followed without qualification, as for Cebus
 (no build qualifier argues against the remap; the Cebus build is
 the pilot and states the figures as the species' group sizes). A
 further 147 rows already stand on SocialGroupSize in their builds
-(154 SocialGroupSize rows in the revised item in total).
+(154 SocialGroupSize rows in the revised item in total). The
+four builds folded in by the 2026-12-18 revision carry no
+`GroupSize` rows, so the remap does not fire for them; their
+two social statements (both Homo, Hayden 1981) stand on
+`SocialGroupSize` as built, bringing the item's SocialGroupSize
+rows to 156.
 
 ## Variant builds projected at assembly
 
@@ -225,6 +267,17 @@ further 147 rows already stand on SocialGroupSize in their builds
   genera); no Wave B definitions row needed the malformed-row
   omission, and the merged definitions table gains all 209 Wave B
   rows (775 in total).
+- **2026-12-18 builds**: all four stand in the standard
+  11-column item layout and the standard (section, locator,
+  section_text) snapshot layout, in the newer `Nowak__1999/
+  Primates/` tree layout. Their species keys stand in the
+  standard four-column format (the genus column is prepended
+  at assembly, as for the filed genera) and their definitions
+  in the exemplar ten-column format (the `Code` is prefixed
+  `Genus::` at assembly); no 2026-12-18 definitions row needed
+  the malformed-row omission. The merged definitions table
+  gains all 44 of their rows (819 in total) and the merged
+  species key gains their 16 rows (334 in total).
 
 ## Duplicate check
 
@@ -241,7 +294,10 @@ Galago and Cheirogaleus), and the revision adds five
 InterbirthInterval_yr 1 in Callicebus and Chlorocebus;
 MaxLongevity_yr "more than 30" in Cercopithecus and Chlorocebus;
 SexualMaturityAge_male_yr 5 in Papio and Saimiri; TeatNumber 2 in
-Lepilemur and Macaca). Within Pan, two rows share the key (Pan
+Lepilemur and Macaca). The 2026-12-18 revision adds no new
+coincidence: the Megaladapis genus-scope weight tuple stands
+alone in the item, and the Homo rows stand under their own
+species name. Within Pan, two rows share the key (Pan
 troglodytes, HomeRange_km2, "7–8", p. 624): they are distinct
 statements (Sugiyama 1973 groups of 70–80 and of 50–60 animals)
 with different qualifiers, and both stand; the Pan retrofit table
@@ -249,22 +305,22 @@ pairs its duplicate keys sequentially in built order.
 
 ## Files
 
-- `Nowak_1999_Primates.csv` — the item table (1,155 rows).
+- `Nowak_1999_Primates.csv` — the item table (1,171 rows).
 - `Nowak_1999_Primates.R` — reader: reassembles the table from the
   per-genus builds (paths relative to the build tree), runs the
   count, population-form and cross-genus duplicate checks, applies
   the §6.3 remap and the Cebus form normalisations, and verifies
   the regeneration against the filed table.
 - `Nowak_1999_Primates_snapshot.csv` — the merged snapshot in its
-  step-48 redacted-twin form (593 sections); the unredacted original
+  step-48 redacted-twin form (623 sections); the unredacted original
   is lodged with the revision set under `_sources_bound/`.
 - `Nowak_1999_Primates_snapshot.R` — snapshot script: rebuilds the
   merged snapshot from the builds and verifies it section-for-section
   and token-for-token per genus.
 - `reference_tables/Nowak_1999_Primates_species_key_proposed.csv` — merged
-  species key (318 rows, genus column added).
+  species key (334 rows, genus column added).
 - `reference_tables/Nowak_1999_Primates_definitions.csv` —
-  merged variable definitions (775 rows; see the definitions note).
+  merged variable definitions (819 rows; see the definitions note).
 - Public TSV: `__Public/comparative-data/10.56021%2F9780801857898_Primates.tsv`
   (tab-delimited rendering of the item table, BOM, unquoted fields —
   the builds' own convention).
@@ -298,6 +354,42 @@ pairs its duplicate keys sequentially in built order.
   in each Wave B build's README and in
   `gap-audit-2026-12-17/LEDGER.md`; they are carried into this
   item unchanged.
+
+## Open flags carried from the 2026-12-18 builds (second revision)
+
+- **The two disposition overturns.** Antillothrix and Homo both
+  enter the item against the completeness audit's earlier
+  species-key dispositions (Antillothrix treated as a subgenus
+  or synonym of another genus; Homo treated as scaffold-only):
+  the index sweep's deciding page reads classified both as
+  titled genus accounts in their own right (Antillothrix
+  p. 549; Homo pp. 626–631), and the sweep's classification
+  governs. The overturns are recorded in the sweep notes
+  (`completeness-audit-2026-12-17/SWEEP_FINAL.md`) and in each
+  build's README and registry-changes N.B.
+- **Homo, conservative treatment.** The account is a six-page
+  essay; only species-level rows for Homo sapiens stand, every
+  value verbatim-supported. The racial-subdivision passages
+  support NO rows (including the Ituri pygmy and Tutsi height
+  notes inside them); the Hayden (1981) hunter-gatherer
+  figures are society-level and their qualifiers say so; the
+  male standing height reuses the established
+  `StandingHeight_male_m` form (printed in cm, carried in m).
+  The deliberate non-extractions are listed in the build
+  README (fertility span, life-expectancy averages, individual
+  anecdotes, cranial capacity, Mbuti single-society figures,
+  fossil-taxon values).
+- **The two nil returns.** Xenothrix (pp. 548–549) and
+  Antillothrix (p. 549) yield 0 item rows: the accounts offer
+  only dental-morphology prose and site (radiocarbon) dates,
+  no target variables. Their snapshot sections (3 and 2) and
+  species keys (2 rows each) are folded in, so both genera
+  stand in the item's snapshot and key.
+- **Megaladapis cranial lengths.** The three species' cranial
+  lengths (277–317 mm; 235–44 mm as printed; 273–300 mm) are
+  not a target variable and stand on no row (the Pachylemur
+  handling); the build's single row is the pooled weight
+  estimate at genus scope.
 
 ## Superseded per-genus items
 
@@ -384,6 +476,7 @@ disposition register carries the SUPERSEDED entries.
 | Pachylemur | `pachylemur/root/Nowak__1999/Primates/Nowak_1999_Pachylemur.csv` | 0 | 517 |
 | Eulemur | `eulemur/root/Nowak_1999/Primates/Nowak_1999_Eulemur.csv` | 45 | 517 |
 | Lepilemur | `lepilemur/root/Nowak__1999/Primates/Nowak_1999_Lepilemur.csv` | 21 | 522 |
+| Megaladapis | `megaladapis/root/Nowak__1999/Primates/Nowak_1999_Megaladapis.csv` | 1 | 523 |
 | Indri | `indri/root/Nowak_1999/Primates/Nowak_1999_Indri.csv` | 12 | 524 |
 | Avahi | `avahi/root/Nowak_1999/Primates/Nowak_1999_Avahi.csv` | 9 | 525 |
 | Propithecus | `propithecus/root/Nowak_1999/Primates/Nowak_1999_Propithecus.csv` | 18 | 526 |
@@ -402,6 +495,8 @@ disposition register carries the SUPERSEDED entries.
 | Pithecia | `pithecia/root/Nowak_1999/Primates/Nowak_1999_Pithecia.csv` | 13 | 545 |
 | Chiropotes | `chiropotes/root/Nowak_1999/Primates/Nowak_1999_Chiropotes.csv` | 12 | 546 |
 | Cacajao | `cacajao/root/Nowak_1999/Primates/Nowak_1999_Cacajao.csv` | 11 | 547 |
+| Xenothrix | `xenothrix/root/Nowak__1999/Primates/Nowak_1999_Xenothrix.csv` | 0 | 548 |
+| Antillothrix | `antillothrix/root/Nowak__1999/Primates/Nowak_1999_Antillothrix.csv` | 0 | 549 |
 | Callicebus | `callicebus/root/Nowak_1999/Primates/Nowak_1999_Callicebus.csv` | 13 | 549 |
 | Aotus | `aotus/root/Nowak_1999/Primates/Nowak_1999_Aotus.csv` | 15 | 551 |
 | Cebus | `cebus/root/Nowak_1999/Primates/Nowak_1999_Cebus.csv` | 21 | 553 |
@@ -436,3 +531,4 @@ disposition register carries the SUPERSEDED entries.
 | Pongo | `pongo/root/Nowak_1999/Primates/Nowak_1999_Pongo.csv` | 25 | 615 |
 | Gorilla | `gorilla/root/Nowak_1999/Primates/Nowak_1999_Gorilla.csv` | 28 | 618 |
 | Pan | `pan/root/Nowak_1999/Primates/Nowak_1999_Pan.csv` | 42 | 622 |
+| Homo | `homo/root/Nowak__1999/Primates/Nowak_1999_Homo.csv` | 15 | 626 |
