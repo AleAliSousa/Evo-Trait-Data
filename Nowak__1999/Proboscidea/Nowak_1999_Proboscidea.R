@@ -1,29 +1,42 @@
 # Nowak_1999_Proboscidea.R
 #
 # Reader for item Nowak_1999_Proboscidea (Nowak 1999,
-# PROBOSCIDEA, vol. 2, printed pp. 994-1004; 2 genera, 74 rows expected).
+# PROBOSCIDEA, vol. 2, printed pp. 994-1006; 3 genera, 86 rows expected).
 # ASSEMBLY (per-order filing, FILING_PLAN.md SS2 steps 3-4): this item is
 # assembled from the verified per-genus builds, which stay on disk as the
 # audit layer. It does not re-extract from the book: the per-genus readers
 # remain the extraction record, and this script concatenates their outputs
 # in the book's printed order and re-checks them at order level.
 #
-# Printed order: the 2 genus builds in the order their accounts stand
-# in the book (vol. 2, printed pp. 994-1004): Elephas (p. 994) before
-# Loxodonta (p. 998). No first-page tie arises.
+# Printed order: the 3 genus builds in the order their accounts stand
+# in the book (vol. 2, printed pp. 994-1006): Elephas (p. 994) before
+# Loxodonta (p. 998) before Mammuthus (p. 1004). No first-page tie
+# arises.
 #
 # Assembly normalisations (values, qualifiers and citations untouched):
-# both builds stand in a 13-column variant of the item layout carrying
-# two constant columns beyond the standard 11 (the item name --
-# Elephas 'item', Loxodonta 'item_id' -- and 'source_locator'); the
-# reader projects onto the standard 11 columns by name, the constant
-# columns verified constant and dropped. DECIDED standardisation
-# (FILING_PLAN.md SS6.3): GroupSize -> SocialGroupSize during
-# concatenation -- one row is remapped (the Loxodonta "clan" of
-# associated herds, 50-200, which the build carries on GroupSize);
-# the per-genus audit builds keep their as-built form in any case.
-# No tally adjustment arises in this order: the 2 builds reconcile
-# exactly with the Dec 12, 2026 tally (74 rows).
+# the 2 original builds stand in a 13-column variant of the item
+# layout carrying two constant columns beyond the standard 11 (the
+# item name -- Elephas 'item', Loxodonta 'item_id' -- and
+# 'source_locator'); the reader projects onto the standard 11
+# columns by name, the constant columns verified constant and
+# dropped; the Mammuthus build folded in by the REVISION stands in
+# the standard 11-column layout, so no projection fires for it.
+# DECIDED standardisation (FILING_PLAN.md SS6.3): GroupSize ->
+# SocialGroupSize during concatenation -- one row is remapped (the
+# Loxodonta "clan" of associated herds, 50-200, which the build
+# carries on GroupSize); the Mammuthus build carries no GroupSize
+# row, so the remap does not fire for it; the per-genus audit
+# builds keep their as-built form in any case.
+# No tally adjustment arises in this order: the 2 original builds
+# reconcile exactly with the Dec 12, 2026 tally (74 rows).
+#
+# REVISION (2026-12-18): the one genus account the completeness
+# audit of 2026-12-17 and its index sweep found missing from the
+# order's coverage of the book (Mammuthus, pp. 1004-1006 --
+# captured from the page images on 2026-12-18 and built the same
+# day; 12 rows) is folded in at its printed place, last in the
+# order, by this re-assembly. The item now covers 3 genera and
+# 86 rows.
 # Table checks are in-memory only (programme rule): they print their
 # results and stop the run on a hard mismatch; nothing is written but
 # the built item CSV.
@@ -34,9 +47,9 @@ item_dir <- if (length(.file) == 1L) dirname(normalizePath(.file)) else getwd()
 build_root <- normalizePath(file.path(item_dir, "..", "..", ".."))
 genus_dir <- function(folder) file.path(build_root, folder, "root", "Nowak__1999", "Proboscidea")
 
-genera   <- c("Elephas", "Loxodonta")
-folders  <- c("elephas", "loxodonta")
-expected <- c(38L, 36L)
+genera   <- c("Elephas", "Loxodonta", "Mammuthus")
+folders  <- c("elephas", "loxodonta", "mammuthus")
+expected <- c(38L, 36L, 12L)
 names(expected) <- genera
 
 # Repo writing convention: LF endings, character fields quoted, numeric
@@ -88,7 +101,7 @@ names(counts) <- genera
 cat("check 1: per-genus row counts vs the verified build counts\n")
 bad <- genera[counts != expected]
 if (length(bad)) stop("row-count mismatch in: ", paste(bad, collapse = ", "))
-cat("  PASS - both genera match; total ", sum(counts), " rows\n", sep = "")
+cat("  PASS - all 3 genera match; total ", sum(counts), " rows\n", sep = "")
 
 item <- do.call(rbind, parts)
 rownames(item) <- NULL
