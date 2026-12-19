@@ -54,8 +54,9 @@ class Check:
 
 
 PYTHON_CHECKS = (
-    Check("_tools/audit_folders.py", ("__ReadMe.xlsx",)),
-    Check("_tools/check_naming.py", ("__ReadMe.xlsx",)),
+    # step 52c: these two checks read the registry from the per-item records, so they declare no workbook input
+    Check("_tools/audit_folders.py"),
+    Check("_tools/check_naming.py"),
     Check("_checks/check_taxon_clarity.py",
           ("_keys/taxon_clarity.csv", "_keys/taxon_clarity_observed.csv")),
     Check("_keys/verify_source_statements.py",

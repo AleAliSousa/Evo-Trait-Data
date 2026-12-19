@@ -4,9 +4,10 @@
 ## depends on validate_dataset_item() already being in scope).
 ##
 ## Key behaviours:
-##   * __ReadMe.xlsx is resolved by walking up from item_dir to the repo root
-##     (same sentinel-file walk used by run_all_scripts_v2.R), so cwd does not
-##     matter.
+##   * The repository root is found by walking up from item_dir to the folder that
+##     holds the marker file _PUBLIC_ROOT.md (same walk as run_all_scripts_v2.R), so
+##     cwd does not matter. The registry is read from the per-item records
+##     (_helpers/item_registry.R; step 52c), not from a workbook.
 ##   * The builder is selected by its exact item name, never by taking the
 ##     first R file. Snapshot makers and other items' scripts cannot be run.
 ##   * Public TSVs are looked up in __Public/comparative-data/ (their canonical
@@ -19,35 +20,31 @@
 build_dataset_item <- function(
     item_dir,
     item_name,
-    registry_file  = NULL,   ## NULL → resolve via repo-root walk
+    root_dir       = NULL,   ## NULL → the repository root is found by walking up from item_dir
     dry_run        = TRUE,
     create_backup  = TRUE,
     run_comparison = TRUE,
     verbose        = TRUE
 ) {
 
-  if (!requireNamespace("readxl", quietly = TRUE))
-    stop("Package 'readxl' required.")
-
   item_dir <- normalizePath(item_dir, mustWork = TRUE)
   item_name <- .dataset_key(item_name)
 
-  ## ---- resolve __ReadMe.xlsx via repo-root walk ----------------------------
-  registry_file <- .dataset_registry_path(item_dir, registry_file)
-  if (is.null(registry_file))
-    stop("__ReadMe.xlsx not found walking up from item_dir: ", item_dir,
-         "\nSupply registry_file= explicitly if the repo root is elsewhere.")
-  root_dir <- dirname(registry_file)
+  ## ---- find the repository root (the folder with _PUBLIC_ROOT.md) ----------
+  root_dir <- .dataset_root(item_dir, root_dir)
+  if (is.null(root_dir))
+    stop("Repository root (the folder with _PUBLIC_ROOT.md) not found walking up from item_dir: ", item_dir,
+         "\nSupply root_dir= explicitly if the repo root is elsewhere.")
 
-  ## ---- load registry and look up item by name (never by row number) --------
-  registry <- readxl::read_excel(registry_file, sheet = "Sheet1")
+  ## ---- load registry (the per-item records) and look up item by name -------
+  registry <- .dataset_registry(root_dir)
 
   registered <- .dataset_key(registry[["Item name"]])
   row <- registry[which(registered == item_name), , drop = FALSE]
 
   if (nrow(row) == 0L)
     stop(
-      "Item '", item_name, "' not found in registry: ", registry_file
+      "Item '", item_name, "' has no registry record under: ", root_dir
     )
   if (nrow(row) != 1L)
     stop("Item '", item_name, "' has multiple registry rows; resolve the ambiguity.")

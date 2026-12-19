@@ -17,7 +17,7 @@
 ##   source_match_all()       — every item with a references file; index in _checks/
 ##                              (SOURCE_MATCH_CONVENTION.md)
 ## Plus the helper:
-##   repo_root()              — walk up to the directory containing __ReadMe.xlsx
+##   repo_root()              — walk up to the directory containing the marker file _PUBLIC_ROOT.md
 
 ## ---- locate this file's own directory (Rscript / source() / RStudio) -------
 ## This file is normally source()d FROM a build script, so the innermost
@@ -55,14 +55,14 @@ source(file.path(.ldb_dir, "source_match.R"))         # source -> variable match
 
 ## ---- repo_root() helper -----------------------------------------------------
 ## Walk up from `from` (default: current working directory) until a directory
-## containing __ReadMe.xlsx is found. Returns the path, or NULL (with a
-## warning) if the sentinel file is not found.
+## containing the marker file _PUBLIC_ROOT.md is found (step 52c). Returns the path,
+## or NULL (with a warning) if the marker file is not found.
 repo_root <- function(from = getwd()) {
   d <- normalizePath(from, mustWork = FALSE)
   while (dirname(d) != d) {
-    if (file.exists(file.path(d, "__ReadMe.xlsx"))) return(d)
+    if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) return(d)
     d <- dirname(d)
   }
-  warning("__ReadMe.xlsx not found walking up from: ", from)
+  warning("_PUBLIC_ROOT.md not found walking up from: ", from)
   invisible(NULL)
 }

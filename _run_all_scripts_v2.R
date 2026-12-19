@@ -30,7 +30,7 @@ for (.loc in c("en_US.UTF-8", "en_GB.UTF-8", "C.UTF-8", "UTF-8")) {
   }
 }
 
-## project root = nearest ancestor containing __ReadMe.xlsx (clone-safe; Rscript/source/RStudio)
+## project root = nearest ancestor containing the marker file _PUBLIC_ROOT.md (clone-safe; Rscript/source/RStudio)
 .script_path <- local({
   argv <- commandArgs(FALSE)
   f <- sub("^--file=", "", argv[grep("^--file=", argv)])
@@ -45,8 +45,8 @@ for (.loc in c("en_US.UTF-8", "en_GB.UTF-8", "C.UTF-8", "UTF-8")) {
 })
 root_dir <- local({
   d <- if (file.exists(.script_path)) dirname(.script_path) else normalizePath(getwd())
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d
   else if (file.exists(.script_path)) dirname(.script_path) else normalizePath(getwd())
 })
 checks_dir <- file.path(root_dir, "_checks")
@@ -228,7 +228,7 @@ if (nzchar(only)) {
 }
 
 ## ---- frozen (human-checked) snapshots -------------------------------------------------------------
-## __ReadMe.xlsx column "Human visual check of snapshot" holds DDMMYYYY_initials once a person has
+## The registry field "Human visual check of snapshot" holds DDMMYYYY_initials once a person has
 ## checked a snapshot. Those snapshots are frozen evidence: this sweep must not rewrite them.
 ## See _tools/snapshot_freeze.R. Layer 1 (here): skip scripts that, by static scan, write a frozen
 ## snapshot. Layer 2 (in the run loop): re-hash the frozen files after every script and restore any

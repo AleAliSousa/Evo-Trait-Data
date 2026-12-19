@@ -501,8 +501,8 @@ def main(argv):
             sys.stderr.write('assemble_redaction_register: unknown or incomplete argument %r (see --help)\n' % a)
             return 2
     root = os.path.abspath(opt['--root'] or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-    if not os.path.isfile(os.path.join(root, '__ReadMe.xlsx')):
-        sys.stderr.write('assemble_redaction_register: %s is not the data repository (no __ReadMe.xlsx)\n' % root)
+    if not os.path.isfile(os.path.join(root, '_PUBLIC_ROOT.md')):     # step 52c: the root marker file
+        sys.stderr.write('assemble_redaction_register: %s is not the data repository (no _PUBLIC_ROOT.md)\n' % root)
         return 2
     private = os.path.abspath(os.path.expanduser(opt['--private'])) if opt['--private'] else None
     if private and not os.path.isdir(private):

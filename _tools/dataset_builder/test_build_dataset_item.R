@@ -1,7 +1,6 @@
 ## Focused regression test; all synthetic files are created in tempdir().
 ## Run from the repository root: Rscript _tools/dataset_builder/test_build_dataset_item.R
-stopifnot(requireNamespace("readxl", quietly = TRUE),
-          requireNamespace("openxlsx", quietly = TRUE))
+## step 52c: the test registry is written as record files (one per item), as the real registry is.
 source("_tools/dataset_builder/load_dataset_builder.R")
 
 root <- tempfile("dataset-builder-test-")
@@ -22,7 +21,19 @@ tryCatch({
       "journal (original).xlsx", "journal;original.xlsx", "journal_original.xlsx; other.csv", ""),
     check.names = FALSE
   )
-  openxlsx::write.xlsx(list(Sheet1 = registry), file.path(root, "__ReadMe.xlsx"))
+  writeLines("test root", file.path(root, "_PUBLIC_ROOT.md"))
+  record_dir <- file.path(root, "RegistryRecords", "reference_tables")
+  dir.create(record_dir, recursive = TRUE)
+  write_registry <- function(reg) {
+    unlink(list.files(record_dir, pattern = "_registry\\.csv$", full.names = TRUE))
+    quote_value <- function(x) if (grepl("[,\"\n]", x)) paste0("\"", gsub("\"", "\"\"", x, fixed = TRUE), "\"") else x
+    for (i in seq_len(nrow(reg))) {
+      values <- vapply(reg[i, , drop = TRUE], function(x) quote_value(as.character(x)), character(1))
+      writeLines(c("field,value", "record_version,1", "registry_table,main", paste0(names(reg), ",", values)),
+                 file.path(record_dir, sprintf("item_%02d_registry.csv", i)))
+    }
+  }
+  write_registry(registry)
   path <- function(x) file.path(item_dir, x)
   writeLines("published source A", path("Paper_TableA_snapshot.csv"))
   writeLines("published source B", path("Paper_TableB_snapshot.csv"))
@@ -59,7 +70,7 @@ tryCatch({
     data.frame(check = "fixture", passed = TRUE, status = "PASS")
   }
   run <- function(item, dry_run = FALSE) build_dataset_item(
-    item_dir, item, registry_file = file.path(root, "__ReadMe.xlsx"),
+    item_dir, item, root_dir = root,
     dry_run = dry_run, create_backup = FALSE, run_comparison = FALSE, verbose = FALSE
   )
   error_contains <- function(expr, expected) {
@@ -87,12 +98,11 @@ tryCatch({
   error_contains(run("Paper_Multiple"), "Multiple declared snapshot/source files")
   stopifnot(!file.exists(marker))
 
-  # Duplicate workbook items cannot be silently resolved by taking the first.
-  workbook <- file.path(root, "__ReadMe.xlsx")
-  openxlsx::write.xlsx(list(Sheet1 = rbind(registry, registry[2, ])), workbook)
-  error_contains(run("Paper_TableB"), "multiple registry rows")
+  # Duplicate registry items cannot be silently resolved by taking the first.
+  write_registry(rbind(registry, registry[2, ]))
+  error_contains(run("Paper_TableB"), "the same Item name")
   stopifnot(!file.exists(marker))
-  openxlsx::write.xlsx(list(Sheet1 = registry), workbook)
+  write_registry(registry)
 
   # Prefer a matching item dictionary over an unrelated shared dictionary.
   specific_def <- path("reference_tables/Paper_TableB_definitions.csv")
@@ -148,7 +158,7 @@ tryCatch({
     reg <- registry
     field <- "Snapshot filename (only if not <Item name>_snapshot)"
     reg[reg[["Item name"]] == "Paper_Digital", field] <- native
-    openxlsx::write.xlsx(list(Sheet1 = reg), workbook)
+    write_registry(reg)
     report <- audit_dataset_item(item_dir, FALSE, item_name = "Paper_Digital")
     role <- report$files[report$files$relative_path == native, ]
     stopifnot(role$frozen_source, !role$analysis_csv, !role$orphan_tsv, !role$review_tsv,
@@ -170,7 +180,7 @@ tryCatch({
   scoped <- "source_data/Paper_Digital.csv"
   stopifnot(file.copy(path("Paper_Digital.csv"), path(scoped)))
   reg[reg[["Item name"]] == "Paper_Digital", field] <- scoped
-  openxlsx::write.xlsx(list(Sheet1 = reg), workbook)
+  write_registry(reg)
   run("Paper_Digital")
   stopifnot(observed$frozen_source_file == normalizePath(path(scoped)),
             observed$csv_file == normalizePath(path("Paper_Digital.csv")))
@@ -182,13 +192,13 @@ tryCatch({
   for (bad in c("Paper_Digital.csv", "alias.csv")) {
     if (bad == "alias.csv") stopifnot(file.link(path("Paper_Digital.csv"), path(bad)))
     reg[reg[["Item name"]] == "Paper_Digital", field] <- bad
-    openxlsx::write.xlsx(list(Sheet1 = reg), workbook)
+    write_registry(reg)
     error_contains(run("Paper_Digital"), "resolves to an analysis output")
     report <- audit_dataset_item(item_dir, FALSE, item_name = "Paper_Digital")
     stopifnot(report$convention$status[report$convention$check == "snapshot"] == "REVIEW",
               !file.exists(marker))
   }
-  openxlsx::write.xlsx(list(Sheet1 = registry), workbook)
+  write_registry(registry)
   writeLines("metadata", path("support.tsv"))
   writeLines("public TSV copy", path("source_Digital.tsv"))
   report <- audit_dataset_item(item_dir, FALSE)

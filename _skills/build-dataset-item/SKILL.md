@@ -61,11 +61,16 @@ from the root. [Audit scope](../../_checks/open_build_or_source_decisions_2026-1
 3. **Build** — write/extend `<Item>.R` per §3 of the build HOWTO
    (one script per CSV/TSV, named like it; it only *reads* the snapshot):
    read the frozen source, clean, convert to project units, keep the printed
-   species name, write the analysis CSV, look up `Item encoded` in
-   `__ReadMe.xlsx` by `Item name` and write the public TSV to
-   `__Public/comparative-data/`. For a new item, write its registry record and run
-   the assembler first (step 6): `__ReadMe.xlsx` is a generated view of the records,
-   and a record whose names fail the naming rule stops there, before a TSV is written.
+   species name, write the analysis CSV, get `Item encoded` from the registry
+   helper (`evom1_item_encoded(item_name)`, after the loading lines printed in §4
+   of the build HOWTO and at the top of `_helpers/item_registry.R`; a new script
+   never reads or tests `__ReadMe.xlsx`) and write the public TSV to
+   `__Public/comparative-data/`. Scripts written before step 52c still read the
+   workbook until the owner's next script rewrites them; a session does not rewrite
+   a script that its work does not otherwise change. For a new item, write its
+   registry record and run the assembler first (step 6): the helper reads the record
+   itself, and a record whose names fail the naming rule stops at the assembler,
+   before a TSV is written.
    **Table check, where the table allows it** (rare): if the table prints its
    own totals (a sum row, a 100.00 percentage total) or another relation that
    can be recomputed from its cells, the same reader checks it and leaves the

@@ -9,13 +9,11 @@ file system returns (macOS may hand back NFD), rows are sorted by the NFC name, 
 with LF line ends. Before this, 25 of the 27 accented folder names in the committed CSV were NFD and the same
 names came back NFC on another checkout, so a regeneration looked like a rewrite of 46 names.
 """
-import os, re, sys, zipfile, csv, unicodedata
-from xml.etree import ElementTree as ET
+import os, re, sys, csv, unicodedata
 
 # Derived from this script's own location (_tools/ lives at the dataset root), so the audit
 # runs on any machine. It used to hardcode a sandbox path that no longer existed.
 ROOT = os.environ.get("EVOM1_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-NS = '{http://schemas.openxmlformats.org/spreadsheetml/2006/main}'
 
 # Step 42: publisher-origin files (paper PDFs, publisher supplements) are held in the private source repository.
 # They are counted here from the public register (_SOURCE_DISPOSITION/private_source_register.csv) or, when the
@@ -46,30 +44,11 @@ def _held_private():
 HELD, HELD_HOW = _held_private()
 
 # ---------------------------------------------------------------- registry
-z = zipfile.ZipFile(os.path.join(ROOT, "__ReadMe.xlsx"))
-ss = [''.join(t.text or '' for t in si.iter(NS + 't'))
-      for si in ET.fromstring(z.read('xl/sharedStrings.xml')).iter(NS + 'si')]
-
-def grid(path):
-    sh = ET.fromstring(z.read(path)); out = []
-    for row in sh.iter(NS + 'row'):
-        d = {}
-        for c in row.iter(NS + 'c'):
-            col = ''.join(ch for ch in c.get('r') if ch.isalpha())
-            v = c.find(NS + 'v'); isx = c.find(NS + 'is')
-            if c.get('t') == 's' and v is not None: val = ss[int(v.text)]
-            elif isx is not None: val = ''.join(t.text or '' for t in isx.iter(NS + 't'))
-            elif v is not None: val = v.text
-            else: val = None
-            d[col] = val
-        out.append(d)
-    return out
-
-g = grid('xl/worksheets/sheet1.xml')
-hdr = g[0]
-COL = {v: k for k, v in hdr.items() if v}
-def cell(r, name): return (r.get(COL.get(name, '~')) or '').strip()
-reg = g[1:]
+# step 52c: the registry is read from the per-item records (_helpers/item_registry.py), not from the workbook.
+# table="main": the items of the main registry table, the same rows as before (the report texts are unchanged).
+from item_registry import evom1_registry_items  # noqa: E402
+reg = evom1_registry_items(ROOT, table="main")
+def cell(r, name): return (r.get(name) or '').strip()
 print("registry data rows: %d" % len(reg))
 print("private source files counted: %d (%s)" % (sum(len(v) for v in HELD.values()), HELD_HOW))
 

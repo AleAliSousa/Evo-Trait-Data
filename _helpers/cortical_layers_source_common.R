@@ -13,8 +13,9 @@ current_script_path <- function() {
 
 find_repo_base <- function(start) {
   d <- normalizePath(start)
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "__ReadMe.xlsx"))) {
+  ## step 52c: the root is the folder that holds the marker file _PUBLIC_ROOT.md
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) {
     stop("Could not locate repository root from ", start, call. = FALSE)
   }
   d
@@ -88,12 +89,13 @@ finish_cortical_layer_source <- function(df, folder, item_name, encoded_fallback
   public_dir <- file.path(repo_base, "__Public", "comparative-data")
   dir.create(public_dir, recursive = TRUE, showWarnings = FALSE)
   encoded <- encoded_fallback
-  if (requireNamespace("readxl", quietly = TRUE)) {
-    registry <- readxl::read_excel(file.path(repo_base, "__ReadMe.xlsx"), sheet = "Sheet1")
-    registry_encoded <- registry$`Item encoded`[match(item_name, registry$`Item name`)]
-    if (length(registry_encoded) && !is.na(registry_encoded) && nzchar(registry_encoded)) {
-      encoded <- registry_encoded
-    }
+  ## step 52c: 'Item encoded' comes from the item's registry record (_helpers/item_registry.R), not from a workbook.
+  ## As before, the fallback code stays when the item has no record or its 'Item encoded' is empty.
+  if (!exists("evom1_item_encoded", mode = "function"))
+    source(file.path(repo_base, "_helpers", "item_registry.R"), local = TRUE)
+  registry_encoded <- unname(evom1_item_encoded(item_name, root = repo_base, must_exist = FALSE))
+  if (length(registry_encoded) && !is.na(registry_encoded) && nzchar(registry_encoded)) {
+    encoded <- registry_encoded
   }
   write.table(df, file.path(public_dir, paste0(encoded, ".tsv")), sep = "\t",
               row.names = FALSE, na = "", fileEncoding = "UTF-8")

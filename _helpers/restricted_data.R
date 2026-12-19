@@ -37,7 +37,7 @@ evom1_restricted <- function(quiet = FALSE) {
     if (!quiet) warning("EVOM1_RESTRICTED is set to '", env, "' but no _paths.R is there.")
   }
 
-  here <- local({                      # this repo's root: nearest ancestor with __ReadMe.xlsx
+  here <- local({                      # this repo's root: nearest ancestor with the marker file _PUBLIC_ROOT.md
     d <- normalizePath(getwd(), mustWork = FALSE)
     a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
     ## Rscript passes --file= exactly as typed, so it is often RELATIVE to the directory the build
@@ -47,8 +47,8 @@ evom1_restricted <- function(quiet = FALSE) {
       f <- sub("^--file=", "", a[1])
       if (file.exists(f)) d <- dirname(normalizePath(f))
     }
-    while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-    if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+    while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+    if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
   })
   if (!is.na(here)) {
     cand <- file.path(dirname(here), "Evo-Trait-Data-restricted")   # the sibling; no other layout is tried

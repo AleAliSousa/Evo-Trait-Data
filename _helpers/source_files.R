@@ -49,10 +49,10 @@
 })
 
 ## Root of this public repository: the parent of `_helpers/` when sourced; otherwise the nearest
-## ancestor of the working directory (or of the running script) that holds __ReadMe.xlsx.
+## ancestor of the working directory (or of the running script) that holds the marker file _PUBLIC_ROOT.md (step 52c).
 evom1_public_root <- function() {
   if (!is.na(.evom1_source_files_dir) &&
-      file.exists(file.path(dirname(.evom1_source_files_dir), "__ReadMe.xlsx")))
+      file.exists(file.path(dirname(.evom1_source_files_dir), "_PUBLIC_ROOT.md")))
     return(dirname(.evom1_source_files_dir))
   d <- normalizePath(getwd(), mustWork = FALSE)
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -60,8 +60,8 @@ evom1_public_root <- function() {
     f <- sub("^--file=", "", a[1])
     if (file.exists(f)) d <- dirname(normalizePath(f))
   }
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 }
 
 ## Where the sources root is expected when EVOM1_SOURCES is not set (named in every "not mounted" message).

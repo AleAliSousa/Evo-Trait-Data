@@ -3,7 +3,7 @@
 ##
 ## RULE
 ##   A snapshot is frozen evidence once a person has visually checked it against the paper.
-##   The check is recorded in __ReadMe.xlsx, Sheet1, column "Human visual check of snapshot", as
+##   The check is recorded in the registry record of the item, field "Human visual check of snapshot", as
 ##       DDMMYYYY_initials          e.g.  14102026_AAdS      (YYYY-MM-DD_initials is accepted too)
 ##   Any item with such a value is FROZEN: no sweep or build script may rewrite its snapshot files
 ##   (`<Item name>_snapshot.*`, and `<Item name>_<word>_snapshot.*` such as reference_tables context
@@ -52,6 +52,7 @@ for (.loc in c("en_US.UTF-8", "en_GB.UTF-8", "C.UTF-8", "UTF-8")) {
 }
 
 FREEZE_COL_PATTERN <- "visual check of snapshot"
+FREEZE_REGISTRY_TABLE <- "main"   ## "main" = the items of the main table only, as before step 52c; "all" adds the AddON items
 FREEZE_DIR  <- file.path("_checks", "snapshot_freeze")
 FREEZE_NA   <- "^\\s*Not applicable"
 FREEZE_SKIP_EXT <- "\\.(R|Rmd|py|md|ipynb|sh)$"
@@ -61,8 +62,9 @@ FREEZE_SKIP_DIR <- "(^|/)(\\.git|_archive|__Public|_checks|_skills|renv)(/|$)"
 
 freeze_root <- function(start = getwd()) {
   d <- normalizePath(start, mustWork = FALSE)
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "__ReadMe.xlsx"))) stop("snapshot_freeze: no __ReadMe.xlsx above ", start)
+  ## step 52c: the root is the folder that holds the marker file _PUBLIC_ROOT.md
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("snapshot_freeze: no _PUBLIC_ROOT.md at or above ", start)
   d
 }
 
@@ -85,10 +87,15 @@ freeze_classify_check <- function(x) {
 }
 
 freeze_registry <- function(root = freeze_root()) {
-  rg <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1", col_types = "text", .name_repair = "minimal")
+  ## step 52c: the registry is read from the per-item records (_helpers/item_registry.R), not from a workbook
+  rg <- local({
+    if (!exists("evom1_registry_items", mode = "function"))
+      source(file.path(root, "_helpers", "item_registry.R"), local = TRUE)
+    evom1_registry_items(root, table = FREEZE_REGISTRY_TABLE, na_empty = TRUE)
+  })
   col <- grep(FREEZE_COL_PATTERN, names(rg), ignore.case = TRUE)
-  if (length(col) != 1L) stop("snapshot_freeze: expected exactly one column matching '", FREEZE_COL_PATTERN,
-                              "' in __ReadMe.xlsx Sheet1; found ", length(col))
+  if (length(col) != 1L) stop("snapshot_freeze: expected exactly one registry field matching '", FREEZE_COL_PATTERN,
+                              "'; found ", length(col))
   items <- .nfc(rg[["Item name"]]); val <- rg[[col]]
   keep <- !is.na(items) & nzchar(items)
   cls <- lapply(val[keep], freeze_classify_check)

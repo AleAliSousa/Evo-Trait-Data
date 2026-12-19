@@ -17,11 +17,12 @@ source("_tools/dataset_builder/load_dataset_builder.R")
 ```
 
 The loader resolves its own path and loads the shared file-selection rules,
-audit, builder and validator. These tools use `readxl` for the registry,
+audit, builder and validator. These tools read the registry from the per-item record
+files through `_helpers/item_registry.R`, and use
 `stringi` for Unicode filename matching and `fs` for physical file identity.
 
 ```r
-root <- repo_root()   # walks up from getwd() to the __ReadMe.xlsx sentinel
+root <- repo_root()   # walks up from getwd() to the folder that holds the marker file _PUBLIC_ROOT.md
 ```
 
 ## Workflow
@@ -58,7 +59,7 @@ item reader and dictionary.
 The existing `audit_dataset_item(item_dir)` call summarizes the paper folder.
 Its counts can combine several items. Alongside registered items, it can
 identify conventional snapshots and top-level item readers with matching CSVs.
-Supply `registry_file` for a registry stored elsewhere. Without a registry,
+Supply `root_dir` when the repository root is elsewhere. Without a registry,
 a native file under an arbitrary name may require manual identification.
 Local TSVs matching registered public filenames are flagged as possible export
 copies. A declared frozen TSV is recorded as evidence. Other local TSVs are
@@ -73,7 +74,7 @@ listed under `review_tsv` for their role to be checked in the item README.
 5. **frozen_source** — the supplied frozen representation exists as a file
    distinct from the local CSV and public TSV, including through symbolic and hard links.
    A born-digital author download can keep its original filename and bytes.
-6. **registry_row** — item is found in `__ReadMe.xlsx` by `Item name` (never row number)
+6. **registry_row** — item is found in the registry records by `Item name` (never row number)
 7. **tsv_name_match** — TSV file name equals `paste0(Item encoded, ".tsv")`
    - includes **no_trailing_underscore** guard: an `Item encoded` ending with `_`
      indicates a blank source column in the registry (empty-col-D failure mode)
@@ -132,8 +133,8 @@ _skills/build-dataset-item/references/__HOWTO_make_a_snapshot.md
 
 ## Notes
 
-- `__ReadMe.xlsx` is resolved by walking up from `item_dir` to the nearest
-  ancestor containing that file (same logic as `run_all_scripts_v2.R`).
+- The repository root is resolved by walking up from `item_dir` to the nearest
+  ancestor containing the marker file `_PUBLIC_ROOT.md` (same logic as `run_all_scripts_v2.R`).
   `cwd` does not need to be the repo root.
 - The build-script picker requires exactly one `<Item name>.R`; snapshot makers,
   comparison scripts, and other items' builders cannot be selected by accident.

@@ -231,8 +231,8 @@ def check_verbatim_private(root, pr):
 
 def main(argv=None):
     a = parse_args(argv); root = os.path.abspath(a.root)
-    if not os.path.exists(os.path.join(root, '__ReadMe.xlsx')):
-        print('check_no_publisher_files: %s is not the data repository (no __ReadMe.xlsx)' % root); return 2
+    if not os.path.exists(os.path.join(root, '_PUBLIC_ROOT.md')):     # step 52c: the root marker file
+        print('check_no_publisher_files: %s is not the data repository (no _PUBLIC_ROOT.md)' % root); return 2
     paths, tracked, how = listing(root); pset = set(paths)
     fails, warns, counts = [], [], []
 

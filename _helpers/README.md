@@ -19,8 +19,44 @@ neither on its own; it is machinery the other two and the paper builds borrow.
 | `cortical_layers_source_common.R` | shared build steps for the cortical-layer sources | `Jacobs_etal_2015`, `Jacobs_etal_2016`, `Johnson_etal_2016`, `Peruffo_etal_2019` table builds |
 | `restricted_data.R` | `evom1_restricted()` / `evom1_restricted_file()` — the **only sanctioned read across the public/private boundary**. Resolves the private repo from `EVOM1_RESTRICTED` or the default layout and stops with an explanatory message if it is not mounted. See `REPO_BOUNDARY.md`. | no build at present (`DosSantos_etal_2020_unpublished.R`, its one caller, moved to the private repo on 2026-11-21) |
 | `source_files.R` / `sources_root.py` | `evom1_sources()` / `evom1_source_file(paper, name)` (+ `evom1_source_dir`, `evom1_source_list`, Python `evom1_source_glob`, `evom1_register`; step 48: `evom1_verbatim_file`, Python `evom1_verbatim_register`) — the **only sanctioned read of the private source repository** `Evo-Trait-Data-sources` (publisher PDFs, supplements, downloads; `_REPO_BOUNDARY.md` I2 and section 8). The file in this tree wins, else the sources root (except `evom1_verbatim_file`: the sources root wins and a redacted twin is never returned) (`EVOM1_SOURCES`, marker `_SOURCES_ROOT.md`); if neither has it the call stops with `PRIVATE SOURCE NOT MOUNTED: <paper>/<name>` and the sweep logs the script SKIPPED. Never used by `__compiled/` or the apps. | the snapshot makers, item readers, checks and tools that name a moved file |
+| `item_registry.R` / `item_registry.py` | **the ONE way for a script to read the item registry** (step 52c): `evom1_repo_root()`, `evom1_item_encoded(item_name)`, `evom1_item_record(item_name)`, `evom1_registry_items()`. Reads the per-item record files (`<item directory>/reference_tables/<stem>_registry.csv`) themselves, never a workbook; finds the root by the marker file `_PUBLIC_ROOT.md`. See the section below. | new and revised item scripts; `build_source_table.R`, `build_recent_source.R`, `cortical_layers_source_common.R`; `__compiled/datapoints.R`; `_tools/snapshot_freeze.R`; `_tools/dataset_builder/`; `_tools/audit_folders.py`, `_tools/check_naming.py` |
 | `figure_live_registry.py` | Python module (imported, not `source()`d; step 51c, formerly `____TODO/`): `FigureRegistry` reads `Sheet1` of `__ReadMe.xlsx` through openpyxl and checks that the workbook is unchanged after an audit; `historical_workbook_bytes()` | the figure verifiers in `_checks/` and the figure audit tools in `_tools/` |
 | `figure_source_review_history.py` | Python module (imported; step 51c, formerly `____TODO/`): finds the byte-verified files from before the 2026-12-02 source reviews through the manifests in `_audits/figure_snapshot_2026-12/reference_captures/` (`captures()`, `prior_path()`, `prior_legacy_path()`, `verify_recorded_edits()`) | the figure verifiers in `_checks/` |
+
+## The item registry helper (step 52c)
+
+`item_registry.R` and `item_registry.py` read the item registry. The registry is one record file per item:
+`<item directory>/reference_tables/<stem>_registry.csv`. The helper reads these files. It does not read a workbook
+and it does not need the private repositories.
+
+| function (R and Python) | gives |
+|---|---|
+| `evom1_repo_root()` | the root folder of the repository: the nearest folder that holds the marker file `_PUBLIC_ROOT.md` |
+| `evom1_item_encoded(item_name)` | the `Item encoded` of an item (R: also of several items at once) |
+| `evom1_item_record(item_name)` | the whole record of one item (R: a named list; Python: a dict) |
+| `evom1_registry_items()` | the table of all items (R: a data frame; Python: a list of dicts); `table = "main"` or `"addon"` selects one registry table |
+
+What the functions do when something is wrong:
+
+- No record has the item name: the call stops and names `_tools/registry/new_record.py`.
+- The record has an empty `Item encoded`: the call stops and names the record.
+- More than one record has the item name: `evom1_registry_items()` always stops and lists the records. A lookup of
+  one item stops when it had to scan a folder or the tree to find the record. A lookup that the path rule answers
+  reads one file and does not search for a second record; `_tools/registry/new_record.py` and
+  `assemble_registry.py` are the guards that refuse two records with one name.
+- With `must_exist = FALSE` (Python: `must_exist=False`) the first two cases give `NA` (Python: `None`) and no stop. This
+  is what the old lookup in the workbook gave, so a script that was written for the workbook keeps its own lines
+  after the lookup.
+
+A new or revised item script loads the helper with the loading lines that are printed at the top of
+`item_registry.R` (Python: at the top of `item_registry.py`) and calls `evom1_item_encoded()`. The loading lines
+find `_helpers/` from the script's own place, so the script does not need to know the root. A script must not read a
+registry workbook and must not test that one exists.
+
+The root marker `_PUBLIC_ROOT.md` is a small file at the top of the repository. Do not delete, rename or move it.
+`source_files.R`, `restricted_data.R`, the sweep (`_run_all_scripts_v2.R`), `_tools/snapshot_freeze.R`,
+`_tools/dataset_builder/` and the root tests of `_checks/check_no_publisher_files.py`,
+`_tools/registry/assemble_redaction_register.py` and `_tools/registry/add_redaction_row.py` use it.
 
 ## Naming
 

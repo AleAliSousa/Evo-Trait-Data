@@ -71,8 +71,10 @@ build_source_table <- function(folder, item_name, base, raw_transform=NULL) {
   final.dataframe$source_item<-item_name
   final.dataframe$data_role<-spec$role
   if(!is.null(spec$species_constant)) final.dataframe$species_as_published<-spec$species_constant
-  filecodes<-as.data.frame(readxl::read_excel(file.path(base,'__ReadMe.xlsx'),sheet='Sheet1', col_types='text'))
-  item_encoded<-filecodes[['Item encoded']][match(item_name,filecodes[['Item name']])]
+  ## step 52c: 'Item encoded' comes from the item's registry record (_helpers/item_registry.R), not from a workbook.
+  ## must_exist=FALSE gives NA for an item without a record or with an empty code, so the stop below is as before.
+  if (!exists('evom1_item_encoded', mode='function')) source(file.path(base,'_helpers','item_registry.R'), local=TRUE)
+  item_encoded<-unname(evom1_item_encoded(item_name, root=base, must_exist=FALSE))
   if(length(item_encoded)!=1L || is.na(item_encoded) || !nzchar(item_encoded)) {
     stop('Registry entry missing for ',item_name)
   }

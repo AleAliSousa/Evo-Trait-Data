@@ -2,11 +2,11 @@
 build_recent_source <- function(folder, item_name, snapshot, sheet = 1, skip = 0,
                                 transform, description, source_note) {
   base <- dirname(folder)
-  registry <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1",
-                                 col_types = "text")
-  hit <- match(item_name, registry$`Item name`)
-  stopifnot(length(hit) == 1L, !is.na(hit))
-  item_encoded <- registry$`Item encoded`[hit]
+  ## step 52c: 'Item encoded' comes from the item's registry record (_helpers/item_registry.R), not from a workbook.
+  ## An item without a record, or with an empty 'Item encoded', stops here (as before, with a clearer message).
+  if (!exists("evom1_item_encoded", mode = "function"))
+    source(file.path(base, "_helpers", "item_registry.R"), local = TRUE)
+  item_encoded <- unname(evom1_item_encoded(item_name, root = base))
   stopifnot(length(item_encoded) == 1L, !is.na(item_encoded), nzchar(item_encoded),
             !grepl("_$", item_encoded))
   raw <- readxl::read_excel(file.path(folder, snapshot), sheet = sheet, skip = skip,

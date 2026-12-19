@@ -154,8 +154,8 @@ def main(argv):
         sys.stderr.write('add_redaction_row: give --path, --class and exactly one of --private-file, --private (see --help)\n')
         return 2
     root = os.path.abspath(opt['--root'] or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-    if not os.path.isfile(os.path.join(root, '__ReadMe.xlsx')):
-        sys.stderr.write('add_redaction_row: %s is not the data repository (no __ReadMe.xlsx)\n' % root)
+    if not os.path.isfile(os.path.join(root, '_PUBLIC_ROOT.md')):     # step 52c: the root marker file
+        sys.stderr.write('add_redaction_row: %s is not the data repository (no _PUBLIC_ROOT.md)\n' % root)
         return 2
     path = A.nfc(opt['--path'].replace(os.sep, '/'))
     while path.startswith('./'):

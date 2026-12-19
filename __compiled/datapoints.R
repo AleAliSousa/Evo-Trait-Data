@@ -510,7 +510,7 @@ dp_read_source <- function(repo, m, enc_of) {
   }
   enc <- unname(enc_of[m$item])
   if (length(enc) != 1L || is.na(enc) || !nzchar(enc))
-    stop("item_columns.csv: item not in __ReadMe.xlsx: ", m$item, call. = FALSE)
+    stop("item_columns.csv: item has no main-table registry record with an 'Item encoded': ", m$item, call. = FALSE)
   p <- file.path(repo, "__Public", "comparative-data", paste0(sub("\\.tsv$", "", enc), ".tsv"))
   if (!file.exists(p)) stop("item_columns.csv: public TSV missing for ", m$item, ": ", p, call. = FALSE)
   rd_tsv(p)
@@ -526,7 +526,13 @@ dp_eval <- function(spec, d, typed, what, item) {
 
 dp_points <- function(repo, rename = identity) {
   map <- dp_read_map(repo)
-  reg <- suppressWarnings(readxl::read_excel(file.path(repo, "__ReadMe.xlsx"), sheet = 1))
+  ## step 52c: the registry is read from the per-item records (_helpers/item_registry.R), not from a workbook.
+  ## table = "main": the items of the main table only, as before (sheet 1 of the workbook).
+  reg <- local({
+    if (!exists("evom1_registry_items", mode = "function"))
+      source(file.path(repo, "_helpers", "item_registry.R"), local = TRUE)
+    evom1_registry_items(repo, table = "main")
+  })
   enc_of <- setNames(as.character(reg[["Item encoded"]]), as.character(reg[["Item name"]]))
   cache <- list(); tcache <- list(); out <- vector("list", nrow(map))
   ## parts of one table (DP_PARTS): the files of an item, in path order, and the rows before each

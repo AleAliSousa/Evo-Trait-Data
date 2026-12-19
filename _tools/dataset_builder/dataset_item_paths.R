@@ -3,15 +3,30 @@
 .dataset_key <- function(x) stringi::stri_trans_nfc(x)
 .dataset_snapshot_extensions <- c("csv", "xlsx", "xls", "tsv", "txt", "doc", "docx", "nex")
 
-.dataset_registry_path <- function(item_dir, registry_file) {
-  if (!is.null(registry_file)) return(normalizePath(registry_file, mustWork = TRUE))
+## step 52c: the registry is read from the per-item records (_helpers/item_registry.R), not from a workbook.
+## Root of the repository for an item folder: `root_dir` when it is given, else the nearest folder at or above
+## item_dir that holds the marker file _PUBLIC_ROOT.md. NULL when there is none.
+.dataset_root <- function(item_dir, root_dir = NULL) {
+  if (!is.null(root_dir)) return(normalizePath(root_dir, mustWork = TRUE))
   directory <- normalizePath(item_dir, mustWork = TRUE)
   repeat {
-    path <- file.path(directory, "__ReadMe.xlsx")
-    if (file.exists(path)) return(path)
+    if (file.exists(file.path(directory, "_PUBLIC_ROOT.md"))) return(directory)
     if (dirname(directory) == directory) return(NULL)
     directory <- dirname(directory)
   }
+}
+
+## The registry as a data frame: one row per item (every item of the registry), the registry headers as column
+## names, every column text, NA for an empty value (as the workbook reader gave).
+.dataset_registry <- function(root_dir) {
+  if (!exists("evom1_registry_items", mode = "function")) {
+    cand <- c(file.path(root_dir, "_helpers", "item_registry.R"),
+              if (exists(".ldb_dir")) file.path(dirname(dirname(.ldb_dir)), "_helpers", "item_registry.R"))
+    cand <- cand[file.exists(cand)]
+    if (!length(cand)) stop("_helpers/item_registry.R not found (looked in ", root_dir, ").", call. = FALSE)
+    source(cand[1L], local = TRUE)
+  }
+  evom1_registry_items(root_dir, na_empty = TRUE)
 }
 
 ## Compare physical files so a symlink or hard link to a writable output

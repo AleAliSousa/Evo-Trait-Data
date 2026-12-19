@@ -31,10 +31,8 @@ WHAT IT DOES NOT GOVERN:
   or lack an underscore entirely -- and are entered by hand in each script. This checker
   skips them, and also skips mentions of them inside otherwise-governed files.
 """
-import os, re, csv, sys, zipfile, argparse, collections, unicodedata
-from xml.etree import ElementTree as ET
+import os, re, csv, sys, argparse, collections, unicodedata
 
-NS = '{http://schemas.openxmlformats.org/spreadsheetml/2006/main}'
 ROOT = os.environ.get("EVOM1_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # ---------------------------------------------------------------- editable allowances
@@ -134,45 +132,27 @@ def nu(s):
 
 # ---------------------------------------------------------------- registry
 def read_registry(root):
-    z = zipfile.ZipFile(os.path.join(root, "__ReadMe.xlsx"))
-    ss = [''.join(t.text or '' for t in si.iter(NS + 't'))
-          for si in ET.fromstring(z.read('xl/sharedStrings.xml')).iter(NS + 'si')]
-
-    def grid(path):
-        sh = ET.fromstring(z.read(path)); out = []
-        for row in sh.iter(NS + 'row'):
-            d = {}
-            for c in row.iter(NS + 'c'):
-                col = ''.join(ch for ch in c.get('r') if ch.isalpha())
-                v = c.find(NS + 'v'); isx = c.find(NS + 'is')
-                if c.get('t') == 's' and v is not None:
-                    val = ss[int(v.text)]
-                elif isx is not None:
-                    val = ''.join(t.text or '' for t in isx.iter(NS + 't'))
-                elif v is not None:
-                    val = v.text
-                else:
-                    val = None
-                d[col] = val
-            out.append(d)
-        return out
-
-    g = grid('xl/worksheets/sheet1.xml')
-    hdr = g[0]
-    COL = {v: k for k, v in hdr.items() if v}
+    # step 52c: the registry is read from the per-item records (_helpers/item_registry.py), not from the workbook.
+    # table="main": the items of the main registry table, the same rows as before. 'xlrow' is the row an item has in
+    # Sheet1 of the generated workbook (row 1 is the header; the items are sorted by Item name), so the findings
+    # of this check keep the row numbers they had.
+    sys.path.insert(0, os.path.join(root, "_helpers"))
+    from item_registry import evom1_registry_items
+    table = evom1_registry_items(root, table="main")
+    COL = set(table[0]) if table else set()
     snap_hdr = next((h for h in SNAPSHOT_FILENAME_HEADERS if h in COL), None)
     if snap_hdr is None:
-        print("WARNING: __ReadMe.xlsx Sheet1 has no snapshot-filename column (expected '%s'); "
+        print("WARNING: the registry records have no snapshot-filename field (expected '%s'); "
               "the registry snapshot-name check is skipped. Update SNAPSHOT_FILENAME_HEADERS "
               "in _tools/check_naming.py." % SNAPSHOT_FILENAME_HEADERS[0], file=sys.stderr)
 
     def cell(r, name):
         if not name:
             return ''
-        return (r.get(COL.get(name, '~')) or '').strip()
+        return (r.get(name) or '').strip()
 
     rows = []
-    for i, r in enumerate(g[1:], start=2):
+    for i, r in enumerate(table, start=2):
         d = dict(xlrow=i, pub=cell(r, 'Publication name'), a=cell(r, '1st Author'),
                  o=cell(r, 'other author(s)'), y=cell(r, 'year'), seq=cell(r, 'sequence'),
                  item=cell(r, 'Item name'), snap=cell(r, snap_hdr),

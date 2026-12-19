@@ -81,8 +81,8 @@ the curator's judgement and the shape of the source table.
    - **Text.** Freeze the claims with source wording and locations. Keep links
      between passages that support the same observation.
 2. The build writes **both** a local analysis CSV **and** a DOI/PMID-coded TSV into
-   `__Public/comparative-data/`, with the code looked up from `__ReadMe.xlsx` (`Sheet1`,
-   `Item encoded` matched on `Item name`). *(§4)*
+   `__Public/comparative-data/`, with the code given by the registry helper
+   (`evom1_item_encoded(item_name)`: the `Item encoded` of the item's registry record). *(§4)*
 3. The **journal's own species name is preserved** verbatim in the data (whether kept as
    `Species_<Paper>` or recorded alongside a harmonised name — see §5). Never overwrite it silently.
 4. **Project units** in the analysis CSV (volume mm³, body g, brain mg), with the conversion shown
@@ -229,20 +229,38 @@ snapshot script writes the hardcopy and the item script only reads it.
 
 Every built table gets a copy in **`__Public/comparative-data/`**, named by its **Item encoded**
 (a URL-safe DOI/PMID/ISBN + table), e.g. `PMID%3A7161483_Table1.tsv`,
-`10.1016%2Fj.jhevol.2012.12.003_Table1.tsv`. The reformat looks this up:
+`10.1016%2Fj.jhevol.2012.12.003_Table1.tsv`. The reformat gets this code from the registry
+helper `_helpers/item_registry.R`. A new or revised script loads the helper with these loading
+lines (copy them exactly; they are also printed at the top of the helper) and calls
+`evom1_item_encoded()`:
 
 ```
-filecodes    <- read_excel(".../__ReadMe.xlsx", sheet = "Sheet1")
-item_encoded <- filecodes$"Item encoded"[match(item_name, filecodes$"Item name")]
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+item_encoded <- evom1_item_encoded(item_name)
 write.table(df, paste0(tsv_dir, item_encoded, ".tsv"), sep = "\t", row.names = FALSE)
 ```
+
+`evom1_item_encoded()` stops with a message when the item has no registry record, or when the
+record has an empty `Item encoded`. A new script never reads `__ReadMe.xlsx` or
+`__ReadMeAddON.xlsx` and never tests that one exists; when it needs the root of the repository it
+calls `evom1_repo_root()`. (A Python script uses `_helpers/item_registry.py`; its loading lines are
+printed at the top of that file.) Scripts written before step 52c still read the workbook
+(`read_excel()` and `match()`) until the owner's next script rewrites them; a session does not
+rewrite a script that its work does not otherwise change.
 
 Since step 52 (17 December 2026) an item is registered by its **record file**,
 `<item directory>/reference_tables/<stem>_registry.csv` (one line per registry field).
 `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are generated
 views of the records: `_tools/registry/assemble_registry.py` writes them whole and they are
-never edited by hand. The lookup above reads the generated workbook, so for a new item
-write the record and run the assembler before the build. Commit the record, never the
+never edited by hand. The lookup above reads the record itself, not a generated workbook; for a
+new item still write the record and run the assembler before the build. Commit the record, never the
 generated files (the owner's build on `main` commits those). `Item name` and `Item encoded`
 are stored in the record and enforced by the naming rule: a record that fails stops the
 assembler before a TSV is written. The legacy names listed in
@@ -617,7 +635,8 @@ A few habits in older scripts work but aren't ideal — prefer the better form w
 - **No shared helper.** The `num()`/`parse_number` helper, the `__ReadMe.xlsx` lookup, and the
   CSV+TSV save block are copy-pasted into every script and have drifted. If you find yourself copying
   them again, that's fine for now — but the obvious refactor is a single sourced
-  `_keys/build_helpers.R`; flag it rather than inventing a new variant.
+  `_keys/build_helpers.R`; flag it rather than inventing a new variant. The exception is the
+  `__ReadMe.xlsx` lookup: never copy it into a new script; call `evom1_item_encoded()` (§4).
 - **Stub scripts.** A few `.R` files only set up paths and document intent without producing the
   clean CSV/TSV (e.g. some `Bush_Allman` tables). A script isn't "done" until it actually writes the
   CSV **and** the public TSV (invariant 2).

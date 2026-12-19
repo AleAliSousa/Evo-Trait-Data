@@ -1,5 +1,5 @@
 ## Audit file roles before building. With item_name omitted, summarize the folder.
-audit_dataset_item <- function(item_dir, verbose = TRUE, item_name = NULL, registry_file = NULL) {
+audit_dataset_item <- function(item_dir, verbose = TRUE, item_name = NULL, root_dir = NULL) {
   if (!dir.exists(item_dir)) stop("item_dir does not exist: ", item_dir)
   item_dir <- normalizePath(item_dir)
   rel <- list.files(item_dir, recursive = TRUE)
@@ -7,9 +7,9 @@ audit_dataset_item <- function(item_dir, verbose = TRUE, item_name = NULL, regis
   filenames <- .dataset_key(basename(rel))
   folder <- .dataset_key(basename(item_dir))
   if (!is.null(item_name)) item_name <- .dataset_key(item_name)
-  registry_file <- .dataset_registry_path(item_dir, registry_file)
-  registry <- if (is.null(registry_file)) data.frame() else
-    readxl::read_excel(registry_file, sheet = "Sheet1")
+  ## step 52c: the registry is read from the per-item records (_helpers/item_registry.R), not from a workbook
+  root_dir <- .dataset_root(item_dir, root_dir)
+  registry <- if (is.null(root_dir)) data.frame() else .dataset_registry(root_dir)
   registered <- .dataset_key(as.character(registry[["Item name"]]))
   if (nrow(registry)) registry[["Item name"]] <- registered
   # Some paper folders are prefixes of other paper folders (e.g. year suffixes).
@@ -39,7 +39,7 @@ audit_dataset_item <- function(item_dir, verbose = TRUE, item_name = NULL, regis
   encoded <- encoded[!is.na(encoded) & nzchar(encoded)]
   public_names <- if (length(encoded)) paste0(encoded, ".tsv") else character()
   if (length(public_names))
-    output_files <- c(output_files, file.path(dirname(registry_file), "__Public", "comparative-data", public_names))
+    output_files <- c(output_files, file.path(root_dir, "__Public", "comparative-data", public_names))
 
   sources <- lapply(items, function(item) {
     row <- local[which(local[["Item name"]] == item), , drop = FALSE]
