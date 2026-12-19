@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Carey, J. R., & Judge, D. S. (2000). Longevity records: Life spans of mammals, birds, amphibians, reptiles, and fish. Odense University Press. (Monographs on Population Aging, 8). ISBN 8778385393."
+sequence,
+DOI if different from article or doi Alt,ISBN:8778385393
+Item number,Table 1
+1st Author,Carey
+other author(s),Judge
+year,2000
+Publication name,Carey_Judge_2000
+DOI (or Alt),ISBN%3A8778385393
+Item name,Carey_Judge_2000_Table1
+Item encoded,ISBN%3A8778385393_Table1
+DOI URL,
+Item full original title,"Longevity records: Life spans of mammals, birds, amphibians, reptiles, and fish"
+"Source format (table, figure, text; legibility notes)","published table (Table 1, Record Life Spans of Mammals), read from the publisher's complete online edition (HTML)"
+"Source filetype (pdf, xlsx, csv…)",html (web capture of the online edition)
+N.B.,"Print book: Odense University Press, 2000 (Monographs on Population Aging, 8), ISBN 87-7838-539-3. Built from the complete online edition at the Max Planck Institute for Demographic Research (https://www.demogr.mpg.de/books/odense/6/), HTML only (no PDF), downloaded 2026-12-19; the mammal data are its Table 1 (file 0203.htm), the numbered references its 0204.htm. The online edition's contents page prints ISBN 87-7838-479-6 in one line; the title-page ISBN 87-7838-539-3 is the one used. The captured HTML files are lodged in Evo-Trait-Data-sources (Carey_Judge_2000/html/) and read only through evom1_source_file(); that lodge is outstanding at this build (2026-12-19), so the snapshot and item scripts are written but not yet run."
+Progress stage,REGISTERED (record written 2026-12-19; snapshot and build outstanding: the Evo-Trait-Data-sources lodge of the captured HTML is not yet made)
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.demogr.mpg.de/books/odense/6/
+Flags pre-addressed,
+Flags possible,"The 1,519 printed data rows carry 928 distinct name strings, including 86 genus-level 'spp.' strings and 46 rows whose name carries a printed '(= ...)' synonym; 290 records are marked '(+)' (animal still alive at publication, so the printed value is a lower bound on the final life span). The count in the acquisition note (1,477 rows, 896 distinct names) could not be reproduced from the files: the build's own census of the captured table gives 1,519 data rows and 928 distinct name strings; see the item README."
+Flags active (skips),
+Topic,longevity
+Taxon,Mammalia
+Main Trait(s),"maximum longevity (record life span), wild and captive"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,literature compilation of record life spans; one row per published record
+Measure type,time (years)
+Team,
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"336 numbered literature sources (the book's reference list, entries [1]-[336]), cited per record by bracketed number (reference_tables/Carey_Judge_2000_Table1_references.csv, from the online edition's references page); the table compiles published record life spans from zoo, laboratory and field reports"
+recommendation,Comparison source for mammal longevity values (a source of the PanTHERIA longevity values and of AnAge entries)
+Human visual check of snapshot,Not applicable: tabulated and digital already
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
