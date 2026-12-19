@@ -3,10 +3,10 @@ record_version,1
 record_kind,decision
 block,item_or_merge_level_decisions__decision_2
 position,
-added,2026-12-17
+added,2026-12-18
 form,table row
 source item,Nowak__1999_Xenarthra
 level,item
-disposition,`SUPERSEDED` — the item as originally filed (123 rows from 12 genera) is superseded by its 2026-12-17 revision (135 rows from 13 genera)
-reason / replacement,"The order's one remaining genus build, Tolypeutes, built on 2026-12-17 from its banked page-image transcription, was folded into the item at its printed place; the revised item Nowak__1999_Xenarthra (135 rows, 13 genera; snapshot 73 sections) replaces the originally filed item"
+disposition,`SUPERSEDED` — the item as revised on 2026-12-17 (135 rows from 13 genera) is superseded by its 2026-12-18 revision (136 rows from 14 genera)
+reason / replacement,"The genus account the completeness audit of 2026-12-17 found missing from the order's coverage of the book (Parocnus, printed p. 149), captured from the archive.org page images on 2026-12-18 and built the same day, was folded into the item at its printed place, first in the order; the revised item Nowak__1999_Xenarthra (136 rows, 14 genera; snapshot 76 sections) replaces the 2026-12-17 revised item"
 evidence,Nowak__1999/Xenarthra/Nowak_1999_Xenarthra.README.md
