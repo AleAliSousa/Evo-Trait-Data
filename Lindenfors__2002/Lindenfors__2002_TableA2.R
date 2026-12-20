@@ -83,10 +83,17 @@ if (any(table_checks$status == 'mismatch'))
   warning('A source-defined rate relation exceeds its rounding tolerance')
 utils::write.csv(final.dataframe, paste0(base, '.csv'),
                  row.names=FALSE, na='', fileEncoding='UTF-8')
-reg <- readxl::read_excel(file.path(root, '__ReadMeAddON.xlsx'), sheet='Sheet1')
-hit <- which(reg[['Item name']] == item_name)
-if (length(hit) != 1L) stop('Expected exactly one AddON registry row')
-item_encoded <- as.character(reg[['Item encoded']][hit])
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+item_encoded <- as.character(unname(evom1_item_encoded(item_name, must_exist = FALSE)))
+if (is.na(item_encoded)) stop('Expected exactly one AddON registry row')
 if (!nzchar(item_encoded) || grepl('_$', item_encoded)) stop('Invalid Item encoded')
 utils::write.table(final.dataframe,
   file.path(root, '__Public', 'comparative-data', paste0(item_encoded, '.tsv')),

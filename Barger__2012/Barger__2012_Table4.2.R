@@ -49,7 +49,16 @@ if (item == 'Barger__2012_Table4.1') {
 } else stopifnot(!any(out$has_printed_specimen_id))
 write.csv(out,file.path(folder,paste0(item,'.csv')),
           row.names=FALSE,na='',fileEncoding='UTF-8')
-registry <- readxl::read_excel(file.path(root,'__ReadMeAddON.xlsx'),sheet='Sheet1')
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+registry <- evom1_registry_items(table = "all", na_empty = TRUE)
 matches <- registry[registry[['Item name']] == item,,drop=FALSE]
 if (nrow(matches) != 1L) stop('Expected one AddON registry row')
 encoded <- as.character(matches[['Item encoded']][1])
