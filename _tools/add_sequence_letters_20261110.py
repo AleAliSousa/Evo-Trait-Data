@@ -108,8 +108,6 @@ def main():
     root = os.path.abspath(a.root) if a.root else find_root(os.path.dirname(os.path.abspath(__file__)))
     if not root or not os.path.isdir(root):
         sys.exit("Repo root not found; pass --root.")
-    if os.path.exists(os.path.join(root, "~$__ReadMe.xlsx")):
-        sys.exit("__ReadMe.xlsx is open in Excel (~$__ReadMe.xlsx present). Close it and run again.")
     mode = "APPLY" if a.apply else "DRY RUN"
     print(f"[{mode}] repo: {root}")
 

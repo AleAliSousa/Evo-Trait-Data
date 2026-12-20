@@ -225,9 +225,9 @@ if (!is.na(base) && dir.exists(file.path(base, "__Public", "comparative-data")))
     if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
     source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
   })
-  filecodes <- evom1_registry_items(table = "main", na_empty = TRUE); registry_source <- "__ReadMe.xlsx"
+  filecodes <- evom1_registry_items(table = "main", na_empty = TRUE); registry_source <- "item registry (main table)"
   if (!item_name %in% filecodes[["Item name"]] && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
-    filecodes <- evom1_registry_items(table = "addon", na_empty = TRUE); registry_source <- "__ReadMeAddON.xlsx"
+    filecodes <- evom1_registry_items(table = "addon", na_empty = TRUE); registry_source <- "item registry (AddON table)"
   }
   rr <- which(!is.na(filecodes[["Item name"]]) & filecodes[["Item name"]] == item_name)
   item_encoded <- if (length(rr) == 1L) filecodes[["Item encoded"]][rr] else NA_character_

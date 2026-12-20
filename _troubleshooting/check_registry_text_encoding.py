@@ -6,7 +6,6 @@ opened in Excel for Mac and pasted into the item registry: "–" turns into "‚
 See registry_rows_csv_garbled_characters.md (same folder).
 
 Usage, from the repository root:
-  python3 _troubleshooting/check_registry_text_encoding.py              # __ReadMe.xlsx
   python3 _troubleshooting/check_registry_text_encoding.py A.csv B.xlsx # named files
 
 For a workbook it lists every text cell with garbled characters (and the repaired text) and
@@ -109,7 +108,10 @@ def check_csv(path):
 
 
 def main(argv):
-    paths = argv[1:] or ["__ReadMe.xlsx"]
+    paths = argv[1:]
+    if not paths:
+        print("usage: python3 _troubleshooting/check_registry_text_encoding.py FILE [FILE ...]   (CSV files or workbooks)")
+        return 2
     status = 0
     for p in paths:
         if not os.path.exists(p):

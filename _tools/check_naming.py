@@ -286,18 +286,18 @@ def main():
     # ---- 1. registry internal consistency ------------------------------------------
     for d in reg:
         if d['a'] and d['y'] and d['pub'] and d['pub'] != expected_pub(d):
-            add('P1', 'registry_pub_name', 'PUB', '__ReadMe.xlsx', d['xlrow'], d['pub'],
+            add('P1', 'registry_pub_name', 'PUB', 'registry (main table)', d['xlrow'], d['pub'],
                 expected_pub(d), 'Publication name (H) != the H formula on E/F/G/B')
         if d['item'] and d['pub'] and not d['item'].startswith(d['pub'] + '_') \
                 and d['item'] != d['pub']:
-            add('P1', 'registry_item_name', 'PUB', '__ReadMe.xlsx', d['xlrow'], d['item'],
+            add('P1', 'registry_item_name', 'PUB', 'registry (main table)', d['xlrow'], d['item'],
                 d['pub'] + '_<item token>',
                 'Item name (K) does not start with the Publication name -- a broken K formula '
                 'here halts _tools/file_list.R for the whole sheet')
         for m in TOKEN.finditer(d['snap'] or ''):
             r = check_token(m.group(1))
             if r:
-                add('P2', 'registry_snapshot_value', 'PUB', '__ReadMe.xlsx', d['xlrow'],
+                add('P2', 'registry_snapshot_value', 'PUB', 'registry (main table)', d['xlrow'],
                     r[1], r[0], 'Snapshot filename column (R) names a file with the wrong spelling')
 
     # ---- 2. folders, filenames, file contents --------------------------------------
