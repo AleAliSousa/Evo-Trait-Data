@@ -49,14 +49,13 @@ folder        <- dirname(.sp)
 item_name     <- tools::file_path_sans_ext(basename(.sp))          # Hansen_etal_2022_PET-parcellated-scale033
 dataset_root  <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 tracer_key_csv <- file.path(folder, "reference_tables", paste0(item_name, "_tracer_units.csv"))
 dk_key_csv     <- file.path(folder, "reference_tables", paste0(item_name, "_dk_region_key.csv"))
 final_csv      <- file.path(folder, paste0(item_name, ".csv"))
-readme_xlsx    <- file.path(dataset_root, "__ReadMe.xlsx")
 public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
 
 ## 1. PACKAGES ---------------------------------------------------------------
@@ -184,8 +183,16 @@ message("DK join: ", sum(!is.na(out$dk_region_johansen)) / 41L, " of 83 regions 
 ## 6. SAVE  (local CSV + DOI-coded public TSV) ------------------------------
 options(scipen = 999)
 utils::write.csv(out, final_csv, row.names = FALSE, na = "")
-filecodes    <- readxl::read_excel(readme_xlsx, sheet = "Sheet1")
-item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(dataset_root, "_helpers", "item_registry.R")))) source(file.path(dataset_root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 if (is.na(item_encoded)) stop("No 'Item encoded' in __ReadMe.xlsx for: ", item_name)
 dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
 utils::write.table(out, file.path(public_tsv_dir, paste0(item_encoded, ".tsv")),

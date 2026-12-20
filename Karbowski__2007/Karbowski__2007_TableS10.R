@@ -32,7 +32,6 @@ suppressPackageStartupMessages({ library(readxl); library(readr); library(dplyr)
 item_name <- tools::file_path_sans_ext(basename(.script_path))   # = Karbowski__2007_TableS<N>
 here     <- dirname(dirname(.script_path))
 snap     <- file.path(here, "Karbowski__2007", paste0(item_name, "_snapshot.xlsx"))
-readme   <- file.path(here, "__ReadMe.xlsx")
 tsv_dir  <- file.path(here, "__Public", "comparative-data")
 csv_dir  <- file.path(here, "Karbowski__2007")
 key_file <- file.path(here, "_keys", "Stephan", "species_key.csv")
@@ -70,9 +69,17 @@ pdf_lexeme <- function(x, digits) {
                                 decimal.mark = "."))
 }
 
-filecodes <- read_excel(readme, sheet = "Sheet1")
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(here, "_helpers", "item_registry.R")))) source(file.path(here, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
 enc_of <- function(item_name)
-  filecodes[["Item encoded"]][match(item_name, filecodes[["Item name"]])]
+  unname(evom1_item_encoded(item_name, must_exist = FALSE))
 
 cols <- c("table","source_snapshot_row","structure","subregion","species_printed",
           "species","is_average","measure","value","value_printed","sd",

@@ -22,8 +22,8 @@ folder <- paper_dir <- dirname(.sp)                                   # this pap
 item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches __ReadMe.xlsx)
 base <- dataset_root <- local({                                      # repo root; NA if run as a lone folder
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 options(scipen = 999)
@@ -34,7 +34,7 @@ suppressPackageStartupMessages({
 
 snapshot_xlsx  <- file.path(folder, paste0(item_name, ".xlsx"))
 final_csv      <- file.path(folder, paste0(item_name, ".csv"))
-readme_xlsx    <- file.path(base, "__ReadMe.xlsx")
+readme_xlsx    <- file.path(base, "_PUBLIC_ROOT.md")
 public_tsv_dir <- file.path(base, "__Public", "comparative-data")
 
 ## ---- read the faithful table: row 1 = title, row 2 = header, rows 3+ = data ----
@@ -72,8 +72,16 @@ write.csv(clean, final_csv, row.names = FALSE)
 message("Wrote ", final_csv, "  (", nrow(clean), " species rows)")
 
 enc <- if (!is.na(base) && file.exists(readme_xlsx)) {
-  fc <- read_excel(readme_xlsx, sheet = "Sheet1")
-  fc$`Item encoded`[match(item_name, fc$`Item name`)]
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  unname(evom1_item_encoded(item_name, must_exist = FALSE))
 } else NA_character_
 
 if (length(enc) != 1L || is.na(enc) || !nzchar(enc)) {

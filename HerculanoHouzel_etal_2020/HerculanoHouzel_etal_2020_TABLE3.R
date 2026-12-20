@@ -17,14 +17,13 @@ folder <- paper_dir <- dirname(.sp)                                   # this pap
 item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches __ReadMe.xlsx)
 base <- dataset_root <- local({                                      # repo root; NA if run as a lone folder
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 
 snapshot_csv  <- file.path(paper_dir, paste0(table_name, "_snapshot.csv"))
 final_csv     <- file.path(paper_dir, paste0(table_name, ".csv"))
-readme_xlsx   <- file.path(dataset_root, "__ReadMe.xlsx")
 public_tsv_dir<- file.path(dataset_root, "__Public", "comparative-data")
 ## 1. PACKAGES ---------------------------------------------------------------
 library(tidyverse)
@@ -72,8 +71,16 @@ write.csv(final.dataframe, final_csv, row.names = FALSE)
 # Public TSV: named by 'Item encoded', looked up by 'Item name'. Until the item has its row in
 # __ReadMe.xlsx there is no code: the TSV is skipped with a warning (the CSV above is written).
 item_encoded <- if (!is.na(dataset_root)) {
-  filecodes <- read_excel(readme_xlsx, sheet = "Sheet1")
-  filecodes$`Item encoded`[match(table_name, filecodes$`Item name`)]
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(dataset_root, "_helpers", "item_registry.R")))) source(file.path(dataset_root, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  unname(evom1_item_encoded(table_name, must_exist = FALSE))
 } else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
   warning("No 'Item encoded' in __ReadMe.xlsx for: ", table_name, "; public TSV skipped. Register the item, then re-run.", call. = FALSE)

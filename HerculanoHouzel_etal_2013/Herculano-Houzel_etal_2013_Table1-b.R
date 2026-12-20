@@ -15,12 +15,11 @@
 folder       <- dirname(.sp)
 item_name    <- "HerculanoHouzel_etal_2013_Table1-b"
 dataset_root <- local({ d<-folder
-  while (dirname(d)!=d && !file.exists(file.path(d,"__ReadMe.xlsx"))) d<-dirname(d)
-  if (file.exists(file.path(d,"__ReadMe.xlsx"))) d else NA_character_ })
+  while (dirname(d)!=d && !file.exists(file.path(d,"_PUBLIC_ROOT.md"))) d<-dirname(d)
+  if (file.exists(file.path(d,"_PUBLIC_ROOT.md"))) d else NA_character_ })
 setwd(folder)
 snapshot_xlsx  <- file.path(folder, "HerculanoHouzel_etal_2013_Table1-a_snapshot.xlsx")
 final_csv      <- file.path(folder, paste0(item_name, ".csv"))
-readme_xlsx    <- file.path(dataset_root, "__ReadMe.xlsx")
 public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
 
 library(readxl)
@@ -38,8 +37,16 @@ out <- data.frame(
   stringsAsFactors=FALSE, check.names=FALSE)
 
 options(scipen=999); write.csv(out, final_csv, row.names=FALSE, na="")
-fc <- read_excel(readme_xlsx, sheet="Sheet1")
-ie <- fc$`Item encoded`[match(item_name, fc$`Item name`)]
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(dataset_root, "_helpers", "item_registry.R")))) source(file.path(dataset_root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+ie <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 if (is.na(ie)) stop("No Item encoded for ", item_name)
 dir.create(public_tsv_dir, recursive=TRUE, showWarnings=FALSE)
 write.table(out, file.path(public_tsv_dir, paste0(ie, ".tsv")), sep="\t", row.names=FALSE, na="")

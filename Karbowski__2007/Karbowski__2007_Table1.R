@@ -35,7 +35,6 @@ item_name <- tools::file_path_sans_ext(basename(.script_path))   # "Karbowski__2
 base      <- dirname(folder)
 snap      <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv <- file.path(folder, paste0(item_name, ".csv"))
-readme    <- file.path(base, "__ReadMe.xlsx")
 tsv_dir   <- file.path(base, "__Public", "comparative-data")
 
 ## 1. LOAD THE FROZEN SNAPSHOT ------------------------------------------------
@@ -193,8 +192,16 @@ message(sprintf("table_checks: %d pass, %d mismatch",
 
 ## 5. WRITE CSV + PUBLIC TSV ---------------------------------------------------
 write_csv(final.dataframe, final_csv, na = "")
-filecodes    <- read_excel(readme, sheet = "Sheet1")
-item_encoded <- filecodes[["Item encoded"]][match(item_name, filecodes[["Item name"]])]
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) ||
     grepl("_$", item_encoded))
   stop("No usable 'Item encoded' in __ReadMe.xlsx for ", item_name, call. = FALSE)

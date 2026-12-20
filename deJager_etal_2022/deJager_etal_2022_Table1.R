@@ -48,11 +48,19 @@ final.dataframe <- local({
               quote = FALSE, row.names = FALSE)
 
   root <- dirname(folder)
-  registry <- file.path(root, "__ReadMe.xlsx")
+  registry <- file.path(root, "_PUBLIC_ROOT.md")
   public_dir <- file.path(root, "__Public", "comparative-data")
   if (file.exists(registry) && dir.exists(public_dir)) {
-    items <- readxl::read_excel(registry, sheet = "Sheet1")
-    encoded <- items[["Item encoded"]][match("deJager_etal_2022_Table1", items[["Item name"]])]
+    if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+    if (!exists("evom1_item_encoded", mode = "function")) local({
+      a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+      o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+      d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+      while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+      if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+      source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+    })
+    encoded <- unname(evom1_item_encoded("deJager_etal_2022_Table1", must_exist = FALSE))
     if (!is.na(encoded) && nzchar(encoded)) {
       public_file <- file.path(public_dir, paste0(encoded, ".tsv"))
       write.table(tab1, public_file, sep = "\t", row.names = FALSE)
