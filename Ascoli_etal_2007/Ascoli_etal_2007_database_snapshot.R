@@ -76,8 +76,8 @@ cache_dir  <- tools::R_user_dir("EvoM1", which = "cache")            # outside t
 cache_file <- file.path(cache_dir, paste0(item_name, "_download_cache.rds"))
 repo_root  <- local({                                                  # repo root; NA if run as a lone folder
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 
 ## 0b. FILE SIZE (AGENTS.md, "File size and GitHub") ---------------------------------

@@ -39,8 +39,8 @@ folder    <- dirname(check_dir)                           # <Paper>
 item_name <- sub("_internal_check$", "", tools::file_path_sans_ext(basename(.sp)))   # "Huttenlocher__1979_Figure5"
 base <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 check_csv    <- file.path(check_dir, paste0(item_name, "_internal_check.csv"))

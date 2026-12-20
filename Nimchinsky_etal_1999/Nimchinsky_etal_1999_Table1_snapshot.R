@@ -55,8 +55,8 @@ source_name  <- sub("_Table[^_]*$", "", item_name)          # Nimchinsky_etal_19
 snapshot_xlsx<- paste0(item_name, "_snapshot.xlsx")
 base         <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 

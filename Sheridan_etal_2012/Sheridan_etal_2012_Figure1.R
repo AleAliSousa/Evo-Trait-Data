@@ -33,8 +33,16 @@ stopifnot(all(out$lower_SEM_cap_cc<out$volume_cc),
 write.csv(out,file.path(folder,paste0(item_name,".csv")),row.names=FALSE,na="",
           fileEncoding="UTF-8")
 suppressPackageStartupMessages(library(readxl))
-reg <- readxl::read_excel(file.path(base,"__ReadMe.xlsx"),sheet="Sheet1")
-code <- reg$`Item encoded`[match(item_name,reg$`Item name`)]
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+code <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 if (length(code)==1L && !is.na(code) && nzchar(code) && !grepl("_$",code)) {
   write.table(out,file.path(base,"__Public","comparative-data",paste0(code,".tsv")),
               sep="\t",row.names=FALSE,na="",fileEncoding="UTF-8")

@@ -18,8 +18,8 @@ folder       <- dirname(.sp)
 item_name    <- tools::file_path_sans_ext(basename(.sp))
 dataset_root <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 
 snapshot_xlsx  <- file.path(folder, paste0(item_name, "_snapshot.xlsx"))
@@ -97,8 +97,16 @@ if (!is.na(dataset_root)) {
   ## Public TSV must carry the DOI-coded name from the registry ('Item encoded'), not the
   ## plain item name. (Fixed 2026-08-29: this script wrote Barger_etal_2012_Table3.tsv, which
   ## no registry row can claim — it surfaced as an orphan in check_item_name_resolution.R.)
-  registry     <- readxl::read_excel(file.path(dataset_root, "__ReadMe.xlsx"), sheet = "Sheet1")
-  item_encoded <- registry[["Item encoded"]][match(item_name, registry[["Item name"]])]
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(dataset_root, "_helpers", "item_registry.R")))) source(file.path(dataset_root, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded))
     stop("No 'Item encoded' for ", item_name, " in __ReadMe.xlsx — fix the registry row first.")
   dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)

@@ -9,10 +9,17 @@ final.dataframe <- as.data.frame(readxl::read_excel(
 stopifnot(nrow(final.dataframe) == 43L)
 
 write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), row.names = FALSE, na = "")
-registry <- as.data.frame(readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1"))
-i <- which(!is.na(registry[["Item name"]]) & registry[["Item name"]] == item_name)
-stopifnot(length(i) == 1L)
-item_encoded <- registry[["Item encoded"]][i]
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
+stopifnot(!is.na(item_encoded))
 stopifnot(!is.na(item_encoded), nzchar(item_encoded), !grepl("_$", item_encoded))
 write.table(final.dataframe, file.path(base, "__Public", "comparative-data", paste0(item_encoded, ".tsv")),
             sep = "\t", quote = TRUE, qmethod = "double", row.names = FALSE, na = "")

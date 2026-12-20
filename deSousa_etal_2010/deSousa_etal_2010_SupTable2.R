@@ -34,8 +34,8 @@ folder <- paper_dir <- dirname(.sp)                                   # this pap
 item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches __ReadMe.xlsx)
 base <- dataset_root <- local({                                      # repo root; NA if run as a lone folder
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 
@@ -131,12 +131,20 @@ write.csv(df, "deSousa_etal_2010_SupTable2.csv", row.names = FALSE)
 ## species-level, already-BILATERAL V1/LGN volumes DeCasien draws on for its LGN cells
 ## (Table 1 carries only per-specimen LEFT V1/LGN); keeping both items as Public TSVs
 ## lets the comparison attribute every deSousa-2010 cell to its correct source item.
-if (is.na(base) || !file.exists(file.path(base, "__ReadMe.xlsx"))) {
+if (is.na(base) || !file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   warning("No repository root with __ReadMe.xlsx found; TSV skipped.")
 } else {
   tsv_dir   <- file.path(base, "__Public/comparative-data")
-  filecodes <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
-  enc <- filecodes$"Item encoded"[match(item_name, filecodes$"Item name")]
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  enc <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 
   if (is.na(enc) || !nzchar(enc)) {
     warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")

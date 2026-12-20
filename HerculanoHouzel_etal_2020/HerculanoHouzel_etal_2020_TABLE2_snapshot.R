@@ -31,8 +31,8 @@ folder <- paper_dir <- dirname(.sp)                                   # this pap
 item_name <- table_name <- sub("_snapshot$", "", tools::file_path_sans_ext(basename(.sp)))  # = item name (this script is <Item>_snapshot.R)
 base <- dataset_root <- local({                                      # repo root; NA if run as a lone folder
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 
@@ -41,7 +41,6 @@ dataset_root  <- dirname(paper_dir)
 table_name    <- "HerculanoHouzel_etal_2020_TABLE2"
 snapshot_csv  <- file.path(paper_dir, paste0(table_name, "_snapshot.csv"))
 final_csv     <- file.path(paper_dir, paste0(table_name, ".csv"))
-readme_xlsx   <- file.path(dataset_root, "__ReadMe.xlsx")
 public_tsv_dir<- file.path(dataset_root, "__Public", "comparative-data")
 # --- YOU SET THIS MANUALLY ---
 pdf_file <- evom1_source_file("HerculanoHouzel_etal_2020", "Herculano-Houze-2020-Microchiropterans have a.pdf")

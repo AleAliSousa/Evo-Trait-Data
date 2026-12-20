@@ -34,7 +34,7 @@ species_as_published <- "rabbit (race X)"   # the paper's title: "... in the rab
 suppressPackageStartupMessages(library(readxl))
 
 root <- folder
-while (dirname(root) != root && !file.exists(file.path(root, "__ReadMe.xlsx"))) root <- dirname(root)
+while (dirname(root) != root && !file.exists(file.path(root, "_PUBLIC_ROOT.md"))) root <- dirname(root)
 
 ## ---- read the frozen snapshot by position -------------------------------------
 snap <- as.matrix(read_excel(paste0(base, "_snapshot.xlsx"), sheet = locus,

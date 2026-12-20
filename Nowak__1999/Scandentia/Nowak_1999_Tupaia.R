@@ -28,7 +28,7 @@ fa <- grep("^--file=", args, value = TRUE)
 item_dir <- if (length(fa)) dirname(sub("^--file=", "", fa[1])) else getwd()
 item_dir <- normalizePath(item_dir, mustWork = TRUE)
 d <- item_dir
-for (i in 1:8) { d <- dirname(d); if (file.exists(file.path(d, "__ReadMe.xlsx"))) break }
+for (i in 1:8) { d <- dirname(d); if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) break }
 root_dir <- d
 
 source(file.path(dirname(dirname(item_dir)), "_helpers", "source_files.R"), local = TRUE)

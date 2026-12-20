@@ -26,8 +26,8 @@ folder <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))
 base <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "__ReadMe.xlsx"))) stop("Place this item in the repository before running.")
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("Place this item in the repository before running.")
   d
 })
 snap <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
@@ -86,10 +86,17 @@ final.dataframe$threshold_frequency_high_Hz <- ifelse(interval,
   final.dataframe$stimulus_frequency_high_kHz * 1000, NA_real_)
 # Fresh exact-name registry lookup; no cached row number or encoded literal.
 if (!requireNamespace("readxl", quietly = TRUE)) stop("Package readxl is required.")
-filecodes <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
-row <- which(!is.na(filecodes$`Item name`) & filecodes$`Item name` == item_name)
-if (length(row) != 1L) stop("Registry must contain exactly one matching Item name.")
-item_encoded <- as.character(filecodes$`Item encoded`[row])
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+item_encoded <- as.character(unname(evom1_item_encoded(item_name, must_exist = FALSE)))
+if (is.na(item_encoded)) stop("Registry must contain exactly one matching Item name.")
 if (is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded) ||
     grepl("[/\\\\]", item_encoded)) stop("Invalid registry Item encoded; export withheld.")
 utils::write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")),

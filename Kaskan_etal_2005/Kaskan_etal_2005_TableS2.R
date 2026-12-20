@@ -86,10 +86,18 @@ message("Wrote ", nrow(result), " rows to ", out_path)
 ## authority for the filename. file_list.R only INDEXES existing TSVs; it never writes one, so
 ## the earlier note deferring this to that pipeline meant the item never got a public copy.
 root <- folder
-while (dirname(root) != root && !file.exists(file.path(root, "__ReadMe.xlsx"))) root <- dirname(root)
-if (file.exists(file.path(root, "__ReadMe.xlsx")) && requireNamespace("readxl", quietly = TRUE)) {
-  registry <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1")
-  item_encoded <- registry[["Item encoded"]][match(item_name, registry[["Item name"]])]
+while (dirname(root) != root && !file.exists(file.path(root, "_PUBLIC_ROOT.md"))) root <- dirname(root)
+if (file.exists(file.path(root, "_PUBLIC_ROOT.md")) && requireNamespace("readxl", quietly = TRUE)) {
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (length(item_encoded) == 1L && !is.na(item_encoded) && nzchar(item_encoded) &&
       !grepl("_$", item_encoded)) {
     tsv_dir <- file.path(root, "__Public", "comparative-data")

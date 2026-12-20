@@ -28,8 +28,8 @@ item_name <- tools::file_path_sans_ext(basename(.sp))
 snapshot_csv <- paste0(item_name, "_snapshot.csv")
 base <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 
@@ -167,8 +167,16 @@ stopifnot(all(summary_rows$minimum <= summary_rows$median),
 stopifnot(sum(is.na(snap$value[snap$table == "Table6"])) == 1L)
 
 if (!is.na(base)) {
-  filecodes <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
-  item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   expected <- "10.1002%2Fajpa.1330510308_Tables1-9"
   if (length(item_encoded) != 1L || is.na(item_encoded) || !identical(item_encoded, expected)) {
     stop("Unexpected or uncached registry encoding for ", item_name,

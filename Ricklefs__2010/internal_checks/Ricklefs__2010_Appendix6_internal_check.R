@@ -28,8 +28,8 @@ check_dir <- dirname(.sp)                      # <Paper>/internal_checks
 item_dir  <- dirname(check_dir)                # <Paper>
 root <- local({
   d <- item_dir
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "__ReadMe.xlsx")))
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
     stop("No __ReadMe.xlsx found above ", item_dir, call. = FALSE)
   d
 })

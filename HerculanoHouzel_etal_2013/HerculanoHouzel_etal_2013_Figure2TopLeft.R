@@ -22,9 +22,17 @@ stopifnot(all(is.finite(neurons)), all(is.finite(density)), all(density>0))
 out <- data.frame(region=key$region, neurones=neurons,
                   `vol mm^3`=neurons/density, check.names=FALSE)
 write.csv(out, file.path(folder,"HerculanoHouzel_etal_2013_Figure2TopLeft.csv"), row.names=FALSE, na="")
-registry <- read_excel(file.path(repo,"__ReadMe.xlsx"), sheet="Sheet1")
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(repo, "_helpers", "item_registry.R")))) source(file.path(repo, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
 item <- "HerculanoHouzel_etal_2013_Figure2TopLeft"
-encoded <- registry$`Item encoded`[match(item,registry$`Item name`)]
+encoded <- unname(evom1_item_encoded(item, must_exist = FALSE))
 stopifnot(length(encoded)==1L, !is.na(encoded), nzchar(encoded))
 write.table(out, file.path(repo,"__Public","comparative-data",paste0(encoded,".tsv")),
             sep="\t",row.names=FALSE,na="",quote=FALSE)

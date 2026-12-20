@@ -29,8 +29,8 @@ cat(sprintf("Data S1: %d individuals (%d Control, %d ASD), %d columns\n",
 ## ---- public TSV (database online copy) ----
 ## Written into <repo-root>/__Public/comparative-data when run inside the repo (root = has __ReadMe.xlsx).
 .tsv_base <- local({ d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_ })
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_ })
 if (!is.na(.tsv_base)) {
   .td <- file.path(.tsv_base, "__Public", "comparative-data")
   if (!dir.exists(.td)) dir.create(.td, recursive = TRUE)

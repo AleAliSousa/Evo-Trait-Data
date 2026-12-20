@@ -19,10 +19,18 @@ base <- sub("\\.R$", "", basename(folder))
 folder <- dirname(folder)
 item_name <- base
 root <- folder
-while (!file.exists(file.path(root, "__ReadMe.xlsx")) && dirname(root) != root)
+while (!file.exists(file.path(root, "_PUBLIC_ROOT.md")) && dirname(root) != root)
   root <- dirname(root)
-filecodes <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1")
-item_encoded <- filecodes[["Item encoded"]][match(item_name, filecodes[["Item name"]])]
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 stopifnot(length(item_encoded) == 1L, !is.na(item_encoded), !grepl("_$", item_encoded))
 snapshot <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
                            check.names = FALSE, stringsAsFactors = FALSE, na.strings = "", fileEncoding = "UTF-8")

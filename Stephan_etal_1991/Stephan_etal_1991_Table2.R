@@ -67,10 +67,17 @@ final.dataframe <- final.dataframe[, c("Row_ID", "Species_Stephan1991", "Label_a
 
 # Registry identity is fresh and exact-name keyed; no guessed DOI or encoded fallback.
 base <- dirname(folder)
-filecodes <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
-match_rows <- which(filecodes[["Item name"]] == item_name)
-if (length(match_rows) != 1L) stop("Expected one exact registered Item name")
-item_encoded <- as.character(filecodes[["Item encoded"]][match_rows])
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+item_encoded <- as.character(unname(evom1_item_encoded(item_name, must_exist = FALSE)))
+if (is.na(item_encoded)) stop("Expected one exact registered Item name")
 if (is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded) ||
     grepl("[/\\\\]", item_encoded)) stop("Invalid literal registry Item encoded")
 utils::write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), row.names = FALSE,

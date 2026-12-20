@@ -74,11 +74,18 @@ message("Wrote ", nrow(result), " rows to ", out_path)
 ## Public TSV (house convention: registry Item encoded = file stem). Added 2026-10-17 after owner decision.
 local({
   root <- folder
-  while (!file.exists(file.path(root, "__ReadMe.xlsx")) && dirname(root) != root) root <- dirname(root)
-  reg <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1")
-  hit <- which(reg[["Item name"]] == item_name)
-  stopifnot(length(hit) == 1L)
-  enc <- as.character(reg[["Item encoded"]][hit])
+  while (!file.exists(file.path(root, "_PUBLIC_ROOT.md")) && dirname(root) != root) root <- dirname(root)
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  enc <- as.character(unname(evom1_item_encoded(item_name, must_exist = FALSE)))
+  stopifnot(!is.na(enc))
   stopifnot(!is.na(enc), nzchar(enc), !grepl("_$", enc))
   pub <- file.path(root, "__Public", "comparative-data")
   stopifnot(dir.exists(pub))

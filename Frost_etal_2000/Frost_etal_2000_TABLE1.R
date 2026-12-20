@@ -45,7 +45,7 @@ base  <- item_name
 paper <- basename(folder)
 
 root <- folder
-while (dirname(root) != root && !file.exists(file.path(root, "__ReadMe.xlsx"))) root <- dirname(root)
+while (dirname(root) != root && !file.exists(file.path(root, "_PUBLIC_ROOT.md"))) root <- dirname(root)
 
 ## ---- read the frozen snapshot ----------------------------------------------
 ## One row per printed line: 1 caption, 2 header, then an area line (case no.
@@ -368,10 +368,17 @@ message(item_name, ": ", nrow(final.dataframe), " rows x ", ncol(final.dataframe
 
 ## ---- public TSV ----------------------------------------------------------------
 ## Item encoded is looked up in __ReadMe.xlsx by Item name (never by row number).
-if (file.exists(file.path(root, "__ReadMe.xlsx"))) {
-  registry <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1",
-                                 .name_repair = "minimal")
-  item_encoded <- registry[["Item encoded"]][match(item_name, registry[["Item name"]])]
+if (file.exists(file.path(root, "_PUBLIC_ROOT.md"))) {
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) ||
       grepl("_$", item_encoded))
     stop("No usable 'Item encoded' in __ReadMe.xlsx for ", item_name,

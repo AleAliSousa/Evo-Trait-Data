@@ -60,10 +60,10 @@ item_name <- base
 
 ## ---- repo root (walk up to __ReadMe.xlsx) ----------------------------------
 repo_root <- folder
-while (!file.exists(file.path(repo_root, "__ReadMe.xlsx")) &&
+while (!file.exists(file.path(repo_root, "_PUBLIC_ROOT.md")) &&
        dirname(repo_root) != repo_root)
   repo_root <- dirname(repo_root)
-if (!file.exists(file.path(repo_root, "__ReadMe.xlsx")))
+if (!file.exists(file.path(repo_root, "_PUBLIC_ROOT.md")))
   stop("__ReadMe.xlsx not found walking up from ", folder)
 
 ## ---- Item encoded, looked up by Item name (never by row number) ------------
@@ -71,10 +71,16 @@ if (!file.exists(file.path(repo_root, "__ReadMe.xlsx")))
 ## author's umlaut (the registry names are derived from the citation);
 ## the lookup key is stated explicitly here for clarity.
 item_name_registry <- "Röhrs__1986_Table1"
-registry     <- readxl::read_excel(file.path(repo_root, "__ReadMe.xlsx"),
-                                   sheet = "Sheet1")
-item_encoded <- registry[["Item encoded"]][match(item_name_registry,
-                                                 registry[["Item name"]])]
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(repo_root, "_helpers", "item_registry.R")))) source(file.path(repo_root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+item_encoded <- unname(evom1_item_encoded(item_name_registry, must_exist = FALSE))
 if (is.na(item_encoded)) stop("Item not found in registry: ", item_name_registry)
 
 ## ---- read the frozen snapshot (as printed; positional, everything text) ----

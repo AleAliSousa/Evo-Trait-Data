@@ -64,7 +64,7 @@ options(stringsAsFactors = FALSE, scipen = 999)
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call.=FALSE)
 })
 folder <- dirname(.sp); item_name <- sub("\\.R$","",basename(.sp)); setwd(folder)
-base <- local({ d<-folder; while(dirname(d)!=d && !file.exists(file.path(d,"__ReadMe.xlsx"))) d<-dirname(d); if(file.exists(file.path(d,"__ReadMe.xlsx"))) d else NA_character_ })
+base <- local({ d<-folder; while(dirname(d)!=d && !file.exists(file.path(d,"_PUBLIC_ROOT.md"))) d<-dirname(d); if(file.exists(file.path(d,"_PUBLIC_ROOT.md"))) d else NA_character_ })
 
 ## ---- locale (see DeCasien_Higham_2019_referencesbraindata.R for the rationale) -------------
 ctype_ok <- tryCatch({ Sys.setlocale("LC_CTYPE", "en_US.UTF-8"); grepl("UTF-8", Sys.getlocale("LC_CTYPE"), fixed=TRUE) }, error=function(e) FALSE)

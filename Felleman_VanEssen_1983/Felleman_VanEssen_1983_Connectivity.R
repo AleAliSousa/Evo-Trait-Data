@@ -16,11 +16,17 @@ item_name <- stringi::stri_trans_nfc(tools::file_path_sans_ext(basename(script))
 source(file.path(root, "_tools", "dataset_builder", "read_cortical_projection_records.R"), local = TRUE)
 final.dataframe <- read_cortical_projection_records(folder, item_name)
 
-registry <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet="Sheet1",
-                              col_types="text", .name_repair="minimal")
-matches <- which(stringi::stri_trans_nfc(registry[["Item name"]]) == stringi::stri_trans_nfc(item_name))
-stopifnot(length(matches) == 1L)
-item_encoded <- registry[["Item encoded"]][matches]
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
+stopifnot(!is.na(item_encoded))
 stopifnot(!is.na(item_encoded), nzchar(item_encoded))
 utils::write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")),
           row.names=FALSE, na="", fileEncoding="UTF-8")

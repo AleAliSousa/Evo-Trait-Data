@@ -17,7 +17,7 @@ options(scipen=999)
  stop("Run with Rscript file.R, or open in RStudio and click Source (save first).",call.=FALSE)
 })
 folder <- dirname(.sp); item_name <- tools::file_path_sans_ext(basename(.sp)); setwd(folder)
-base <- local({ d<-folder; while(dirname(d)!=d && !file.exists(file.path(d,"__ReadMe.xlsx"))) d<-dirname(d); if(file.exists(file.path(d,"__ReadMe.xlsx"))) d else NA_character_ })
+base <- local({ d<-folder; while(dirname(d)!=d && !file.exists(file.path(d,"_PUBLIC_ROOT.md"))) d<-dirname(d); if(file.exists(file.path(d,"_PUBLIC_ROOT.md"))) d else NA_character_ })
 input <- "Kaskan_etal_2005_TableS1_snapshot.xlsx"
 heading <- read_excel(input, range="A1:A1", col_names=FALSE, .name_repair="minimal")[[1]][1]
 raw <- read_excel(input,skip=1,.name_repair="minimal")
@@ -54,7 +54,16 @@ clean <- data.frame(species=species,species_as_published=species_as_published,co
 stopifnot(nrow(clean)==30L,length(map)==20L,all(nzchar(clean$species)),all(nzchar(clean$species_as_published)),all(nzchar(clean$ref)),all(nzchar(clean$table_heading_citation)),all(nzchar(clean$full_reference)))
 write.csv(clean,paste0(item_name,".csv"),row.names=FALSE,na="NA")
 if(!is.na(base)) {
- fc<-read_excel(file.path(base,"__ReadMe.xlsx"),sheet="Sheet1"); enc<-fc$`Item encoded`[match(item_name,fc$`Item name`)]; out<-file.path(base,"__Public","comparative-data")
+ if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+ if (!exists("evom1_item_encoded", mode = "function")) local({
+   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+   o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+   d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+   while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+   if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+   source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+ })
+ enc<-unname(evom1_item_encoded(item_name, must_exist = FALSE)); out<-file.path(base,"__Public","comparative-data")
  if(!is.na(enc)&&nzchar(enc)&&dir.exists(out)) write.table(clean,file.path(out,paste0(enc,".tsv")),sep="\t",row.names=FALSE,quote=TRUE,na="NA") else warning("Public TSV skipped.")
 }
 message(item_name,": ",nrow(clean)," rows written; citations captured from heading")

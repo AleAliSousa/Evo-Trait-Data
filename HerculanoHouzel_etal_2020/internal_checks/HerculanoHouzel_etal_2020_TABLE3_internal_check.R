@@ -43,8 +43,8 @@ folder    <- dirname(check_dir)                           # <Paper>
 item_name <- sub("_internal_check$", "", tools::file_path_sans_ext(basename(.sp)))   # "HerculanoHouzel_etal_2020_TABLE3"
 base <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 snapshot_csv        <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 table1_snapshot_csv <- file.path(folder, sub("TABLE3$", "TABLE1_snapshot.csv", item_name))

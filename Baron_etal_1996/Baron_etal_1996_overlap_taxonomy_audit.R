@@ -12,8 +12,8 @@ suppressPackageStartupMessages(library(taxizedb))
 paper_dir <- dirname(.sp)
 root_dir <- local({
   d <- paper_dir
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "__ReadMe.xlsx")))
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
     stop("Repository root not found above ", paper_dir, call. = FALSE)
   d
 })

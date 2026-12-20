@@ -29,10 +29,17 @@ final.dataframe <- data.frame(
   language_type=x[["Type of language (ASL/Lexigram)"]],
   age_status_printed=x[["Age at death/current age"]], source="Erbaba_etal_2025", stringsAsFactors=FALSE)
 repo_root <- dirname(folder)
-reg <- readxl::read_excel(file.path(repo_root, "__ReadMe.xlsx"), sheet = "Sheet1")
-hits <- which(!is.na(reg$`Item name`) & reg$`Item name` == item_name)
-stopifnot(length(hits) == 1L)
-code <- reg$`Item encoded`[hits]
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(repo_root, "_helpers", "item_registry.R")))) source(file.path(repo_root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+code <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
+stopifnot(!is.na(code))
 stopifnot(!is.na(code), nzchar(code), !grepl("_$", code))
 write_csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), na="")
 write_tsv(final.dataframe,

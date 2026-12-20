@@ -1,8 +1,16 @@
 .sp <- normalizePath(sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE)[1]))
 folder <- dirname(.sp); base <- dirname(folder); item_name <- tools::file_path_sans_ext(basename(.sp))
 library(readxl)
-registry <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1", col_types = "text")
-item_encoded <- registry$`Item encoded`[match(item_name, registry$`Item name`)]
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 stopifnot(length(item_encoded) == 1L, !is.na(item_encoded), nzchar(item_encoded), !grepl("_$", item_encoded))
 snapshot <- file.path(folder, paste0(item_name, "_snapshot.xlsx"))
 a <- as.data.frame(read_excel(snapshot, sheet = "Sheet1", col_types = "text"), check.names = FALSE)
