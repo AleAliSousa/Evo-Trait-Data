@@ -28,13 +28,11 @@
 folder       <- dirname(.sp)
 item_name    <- "Fleagle__2013_Table5.1"
 dataset_root <- local({ d<-folder
-  while (dirname(d)!=d && !file.exists(file.path(d,"__ReadMe.xlsx"))) d<-dirname(d)
-  if (file.exists(file.path(d,"__ReadMe.xlsx"))) d else NA_character_ })
+  while (dirname(d)!=d && !file.exists(file.path(d,"_PUBLIC_ROOT.md"))) d<-dirname(d)
+  if (file.exists(file.path(d,"_PUBLIC_ROOT.md"))) d else NA_character_ })
 setwd(folder)
 snapshot_csv   <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv      <- file.path(folder, paste0(item_name, ".csv"))
-readme_xlsx    <- file.path(dataset_root, "__ReadMe.xlsx")
-addon_xlsx     <- file.path(dataset_root, "__ReadMeAddON.xlsx")
 public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
 
 snap <- read.csv(snapshot_csv, colClasses = "character", check.names = FALSE,
@@ -120,9 +118,18 @@ options(scipen = 999); write.csv(out, final_csv, row.names = FALSE, na = "")
 ## Registry lookup: Sheet1 first, then the AddON register (new lines live there).
 library(readxl)
 ie <- NA_character_
-for (book in c(readme_xlsx, addon_xlsx)) {
-  if (is.na(ie) && file.exists(book)) {
-    fc <- read_excel(book, sheet = "Sheet1")
+for (book in c("main", "addon")) {
+  if (is.na(ie) && file.exists(file.path(dataset_root, "_PUBLIC_ROOT.md"))) {
+    if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(dataset_root, "_helpers", "item_registry.R")))) source(file.path(dataset_root, "_helpers", "item_registry.R"), local = FALSE)
+    if (!exists("evom1_item_encoded", mode = "function")) local({
+      a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+      o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+      d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+      while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+      if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+      source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+    })
+    fc <- evom1_registry_items(table = book, na_empty = TRUE)
     h <- fc$`Item encoded`[match(item_name, fc$`Item name`)]
     if (length(h) && !is.na(h)) ie <- h
   }

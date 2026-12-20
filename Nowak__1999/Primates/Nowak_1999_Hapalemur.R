@@ -94,7 +94,7 @@ item_dir <- if (length(fa)) dirname(sub("^--file=", "", fa[1])) else getwd()
 item_dir <- normalizePath(item_dir, mustWork = TRUE)
 d <- item_dir
 found <- FALSE
-for (i in 1:8) { d <- dirname(d); if (file.exists(file.path(d, "__ReadMe.xlsx"))) { found <- TRUE; break } }
+for (i in 1:8) { d <- dirname(d); if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) { found <- TRUE; break } }
 root_dir <- if (found) d else dirname(dirname(item_dir))
 
 source(file.path(dirname(dirname(item_dir)), "_helpers", "source_files.R"), local = TRUE)
@@ -451,10 +451,18 @@ utils::write.csv(out, file.path(item_dir, "Nowak_1999_Hapalemur.csv"),
 ## number "Hapalemur") stands. readxl is loaded unconditionally:
 ## a requireNamespace() guard silently skipped lookups on this VM.
 code <- "10.56021%2F9780801857898_Hapalemur"
-for (wb in c("__ReadMe.xlsx", "__ReadMeAddON.xlsx")) {
-  wb_path <- file.path(root_dir, wb)
-  if (file.exists(wb_path)) {
-    filecodes <- suppressMessages(readxl::read_excel(wb_path, sheet = "Sheet1"))
+for (wb in c("main", "addon")) {
+  if (file.exists(file.path(root_dir, "_PUBLIC_ROOT.md"))) {
+    if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root_dir, "_helpers", "item_registry.R")))) source(file.path(root_dir, "_helpers", "item_registry.R"), local = FALSE)
+    if (!exists("evom1_item_encoded", mode = "function")) local({
+      a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+      o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+      d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+      while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+      if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+      source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+    })
+    filecodes <- suppressMessages(evom1_registry_items(table = wb, na_empty = TRUE))
     if (all(c("Item name", "Item encoded") %in% names(filecodes))) {
       key <- function(x) gsub("_", "", x, fixed = TRUE)
       i <- which(!is.na(filecodes[["Item name"]]) &

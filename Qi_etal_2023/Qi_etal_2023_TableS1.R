@@ -32,8 +32,17 @@ stopifnot(all(!is.na(out$cuneate_area_difference_percent)),
           all(!is.na(out$rotunda_area_difference_percent)))
 options(scipen=999)
 write.csv(out,file.path(folder,paste0(item,'.csv')),row.names=FALSE,na='',fileEncoding='UTF-8')
-paths <- file.path(root,c('__ReadMe.xlsx','__ReadMeAddON.xlsx'))
-hits <- lapply(paths,function(p){z<-readxl::read_excel(p,sheet='Sheet1');z[z[['Item name']]==item,,drop=FALSE]})
+paths <- c("main", "addon")
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+hits <- lapply(paths,function(p){z<-evom1_registry_items(table = p, na_empty = TRUE);z[z[['Item name']]==item,,drop=FALSE]})
 hits <- hits[vapply(hits,nrow,integer(1))==1L]
 if(length(hits)!=1L)stop('Expected exactly one registry row')
 code <- as.character(hits[[1]][['Item encoded']][1])

@@ -126,7 +126,7 @@ options(scipen = 999)
 folder <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))
 base <- folder
-while (dirname(base) != base && !file.exists(file.path(base, "__ReadMe.xlsx"))) base <- dirname(base)
+while (dirname(base) != base && !file.exists(file.path(base, "_PUBLIC_ROOT.md"))) base <- dirname(base)
 
 ## ---- snapshot parsing -------------------------------------------------------
 ## The snapshot stacks the eight tables, each introduced by a quoted
@@ -432,10 +432,18 @@ key <- function(x) gsub("_", "", x, fixed = TRUE)
 ## built CSV and the checks above do not depend on it; when the item is
 ## unregistered the outcome is the same either way (TSV withheld).
 if (requireNamespace("readxl", quietly = TRUE)) {
-  for (wb in c("__ReadMe.xlsx", "__ReadMeAddON.xlsx")) {
-    f <- file.path(base, wb)
-    if (is.na(item_encoded) && file.exists(f)) {
-      filecodes <- readxl::read_excel(f, sheet = "Sheet1")
+  for (wb in c("main", "addon")) {
+    if (is.na(item_encoded) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
+      if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+      if (!exists("evom1_item_encoded", mode = "function")) local({
+        a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+        o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+        d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+        while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+        if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+        source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+      })
+      filecodes <- evom1_registry_items(table = wb, na_empty = TRUE)
       i <- which(!is.na(filecodes[["Item name"]]) & key(filecodes[["Item name"]]) == key(item_name))
       if (length(i) == 1L) item_encoded <- filecodes[["Item encoded"]][i]
     }

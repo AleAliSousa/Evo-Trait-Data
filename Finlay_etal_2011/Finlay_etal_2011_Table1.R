@@ -49,14 +49,22 @@ message("wrote ", out_path, " (", nrow(long), " rows)")
 item_name <- "Finlay_etal_2011_Table1"
 base <- normalizePath(file.path(getwd(), ".."), mustWork = FALSE)
 read_registry <- function(path) {
-  if (!file.exists(path)) return(NULL)
-  x <- suppressMessages(readxl::read_excel(path, sheet = "Sheet1"))
+  if (!file.exists(file.path(base, "_PUBLIC_ROOT.md"))) return(NULL)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  x <- suppressMessages(evom1_registry_items(table = path, na_empty = TRUE))
   if (!all(c("Item name", "Item encoded") %in% names(x))) return(NULL)
   data.frame(`Item name` = as.character(x[["Item name"]]),
              `Item encoded` = as.character(x[["Item encoded"]]),
              check.names = FALSE, stringsAsFactors = FALSE)
 }
-filecodes <- read_registry(file.path(base, "__ReadMe.xlsx"))
+filecodes <- read_registry("main")
 item_encoded <- if (is.null(filecodes)) NA_character_ else
   filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded)) {

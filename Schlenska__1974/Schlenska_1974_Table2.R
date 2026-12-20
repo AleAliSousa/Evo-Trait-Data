@@ -16,7 +16,7 @@ options(scipen = 999)
 folder <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))
 base <- folder
-while (dirname(base) != base && !file.exists(file.path(base, "__ReadMe.xlsx"))) base <- dirname(base)
+while (dirname(base) != base && !file.exists(file.path(base, "_PUBLIC_ROOT.md"))) base <- dirname(base)
 num <- function(x) as.numeric(gsub(",", ".", x, fixed = TRUE))
 raw <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")), skip = 1L, check.names = FALSE, colClasses = "character", na.strings = "", stringsAsFactors = FALSE)
 g <- raw[raw$Hemisphaere == "g", , drop = FALSE]
@@ -55,12 +55,21 @@ stopifnot(all(abs(pct[!is.na(pct)] - 100) < 0.15))
 message(item_name, ": table checks pass (13 whole-brain rows; Pferd cortex 281660 mm3; FI = total/visible surface within 0.02 on 12 of 13 rows -- specimen 10 (Macaca mulatta) is internally inconsistent in print, FI 1.63 vs surfaces ratio 1.70, kept as printed; printed percentages sum to 100)")
 utils::write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), row.names = FALSE, na = "NA")
 item_encoded <- NA_character_
-if (file.exists(file.path(base, "__ReadMe.xlsx"))) {
+if (file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   ## NOTE: readxl is loaded unconditionally here. The earlier requireNamespace()
   ## guard silently skipped the lookup on this VM (readxl::read_excel itself
   ## works); an unregistered item still withholds the TSV because the lookup
   ## then finds no row.
-  filecodes <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)
   ## The registry J formula uppercases the item locus as typed in column D, so
   ## the registered Item name is "Schlenska__1974_Table1" (double underscore)
   ## while this file/item stem uses a single underscore. Match on the stem with
@@ -69,8 +78,17 @@ if (file.exists(file.path(base, "__ReadMe.xlsx"))) {
   i <- which(!is.na(filecodes[["Item name"]]) & key(filecodes[["Item name"]]) == key(item_name))
   if (length(i) == 1L) item_encoded <- filecodes[["Item encoded"]][i]
 }
-if (is.na(item_encoded) && file.exists(file.path(base, "__ReadMeAddON.xlsx"))) {
-  filecodes <- readxl::read_excel(file.path(base, "__ReadMeAddON.xlsx"), sheet = "Sheet1")
+if (is.na(item_encoded) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  filecodes <- evom1_registry_items(table = "addon", na_empty = TRUE)
   key <- function(x) gsub("_", "", x, fixed = TRUE)
   i <- which(!is.na(filecodes[["Item name"]]) & key(filecodes[["Item name"]]) == key(item_name))
   if (length(i) == 1L) item_encoded <- filecodes[["Item encoded"]][i]

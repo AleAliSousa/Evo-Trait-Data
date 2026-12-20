@@ -31,8 +31,8 @@ folder    <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))   # "Baldwin_etal_2017_Figure7"
 base <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
 final_csv    <- file.path(folder, paste0(item_name, ".csv"))
@@ -216,9 +216,18 @@ if (exists("table_checks") && nrow(table_checks)) {
 ## 5. WRITE CSV + PUBLIC TSV ----------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 if (!is.na(base) && dir.exists(file.path(base, "__Public", "comparative-data"))) {
-  filecodes <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1"); registry_source <- "__ReadMe.xlsx"
-  if (!item_name %in% filecodes[["Item name"]] && file.exists(file.path(base, "__ReadMeAddON.xlsx"))) {
-    filecodes <- read_excel(file.path(base, "__ReadMeAddON.xlsx"), sheet = "Sheet1"); registry_source <- "__ReadMeAddON.xlsx"
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  filecodes <- evom1_registry_items(table = "main", na_empty = TRUE); registry_source <- "__ReadMe.xlsx"
+  if (!item_name %in% filecodes[["Item name"]] && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
+    filecodes <- evom1_registry_items(table = "addon", na_empty = TRUE); registry_source <- "__ReadMeAddON.xlsx"
   }
   rr <- which(!is.na(filecodes[["Item name"]]) & filecodes[["Item name"]] == item_name)
   item_encoded <- if (length(rr) == 1L) filecodes[["Item encoded"]][rr] else NA_character_
