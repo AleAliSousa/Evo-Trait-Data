@@ -68,9 +68,18 @@ utils::write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), 
 # Re-read the actual registry on each invocation; never use a cached row number or guessed encoded name.
 registered <- FALSE
 publication_allowed <- FALSE
-if (file.exists(file.path(base, "__ReadMe.xlsx"))) {
+if (file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!requireNamespace("readxl", quietly = TRUE)) stop("readxl is required for the current registry lookup.")
-  filecodes <- as.data.frame(readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1"), stringsAsFactors = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  filecodes <- as.data.frame(evom1_registry_items(table = "main", na_empty = TRUE), stringsAsFactors = FALSE)
   required <- c("Item name", "Item encoded", "Publication name", "DOI (or Alt)", "Item number", "Citation (APA 7th-Annotated)", "Flags active (skips)")
   if (!all(required %in% names(filecodes))) stop("Registry headers do not match the required named schema.")
   matches <- which(!is.na(filecodes$`Item name`) & filecodes$`Item name` == item_name)

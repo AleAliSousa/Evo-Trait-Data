@@ -56,8 +56,8 @@ options(scipen = 999)
 folder    <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))      # Grabowski_etal_2023_DataFileS1Diet
 base <- local({ d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "__ReadMe.xlsx"))) stop("No __ReadMe.xlsx found above ", folder, call. = FALSE)
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("No __ReadMe.xlsx found above ", folder, call. = FALSE)
   d })
 source(file.path(base, "_tools", "dataset_builder", "load_dataset_builder.R"))
 frozen <- evom1_source_file("Grabowski_etal_2023", "Grabowski_SB_Data_File_S1.xlsx")
@@ -275,7 +275,16 @@ if (any(table_checks$status == "mismatch"))
 writeBin(as.raw(c(0xEF, 0xBB, 0xBF)), .con); writeBin(charToRaw(.csv_txt), .con); close(.con)
 
 ## ---- 6. Public TSV: Item encoded looked up by Item name in __ReadMe.xlsx ----
-filecodes <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)
 item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]
 tsv_path <- NA_character_
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded)) {

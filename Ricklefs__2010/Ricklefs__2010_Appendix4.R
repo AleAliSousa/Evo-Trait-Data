@@ -42,8 +42,8 @@ if (!exists("evom1_source_file", mode = "function")) local({
 item_dir <- dirname(.sp)
 root <- local({
   d <- item_dir
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "__ReadMe.xlsx")))
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
     stop("No __ReadMe.xlsx found above ", item_dir, call. = FALSE)
   d
 })
@@ -134,7 +134,16 @@ csv_path <- file.path(item_dir, paste0(item_name, ".csv"))
 write.csv(final.dataframe, csv_path, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 
 # ---- Public TSV: look up Item encoded from __ReadMe.xlsx by Item name, write TSV ----
-filecodes    <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1")
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+filecodes    <- evom1_registry_items(table = "main", na_empty = TRUE)
 nfc <- function(x) if (requireNamespace("stringi", quietly = TRUE)) stringi::stri_trans_nfc(x) else x
 item_encoded <- filecodes$`Item encoded`[match(nfc(item_name), nfc(filecodes$`Item name`))]
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded))

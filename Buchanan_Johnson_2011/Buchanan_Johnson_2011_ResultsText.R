@@ -27,13 +27,21 @@ write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), row.nam
 doi <- "10.1111/j.1749-6632.2011.06022.x"
 expected_encoded <- paste0(utils::URLencode(doi, reserved=TRUE), "_ResultsText")
 item_encoded <- expected_encoded
-registry_path <- file.path(base, "__ReadMe.xlsx")
+registry_path <- file.path(base, "_PUBLIC_ROOT.md")
 if (file.exists(registry_path)) {
   if (!requireNamespace("readxl", quietly=TRUE)) stop("readxl is needed to check the registry")
-  registry <- readxl::read_excel(registry_path, sheet="Sheet1")
-  ix <- match(item_name, registry[["Item name"]])
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  ix <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (!is.na(ix)) {
-    item_encoded <- registry[["Item encoded"]][ix]
+    item_encoded <- ix
     stopifnot(identical(item_encoded, expected_encoded))
   } else warning("Item not yet in __ReadMe.xlsx; using provisional DOI-coded TSV name")
 }

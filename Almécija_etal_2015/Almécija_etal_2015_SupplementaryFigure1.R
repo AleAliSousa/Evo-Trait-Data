@@ -122,7 +122,7 @@ message(item_name, ": wrote ", nrow(rows), " rows (", sum(rows$data_role == "pri
 find_repo_root <- function(start) {
   d <- normalizePath(start, mustWork = TRUE)
   for (i in 1:8) {
-    if (file.exists(file.path(d, "__ReadMe.xlsx")) || file.exists(file.path(d, "__ReadMeAddON.xlsx"))) return(d)
+    if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) return(d)
     p <- dirname(d); if (p == d) break; d <- p
   }
   NULL
@@ -135,13 +135,24 @@ read_sheet1 <- function(path) {
 }
 root <- find_repo_root(folder)
 reg <- NULL
-if (!is.null(root)) for (wb in c("__ReadMe.xlsx", "__ReadMeAddON.xlsx")) {
-  s <- read_sheet1(file.path(root, wb))
+if (!is.null(root)) {
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+for (wb in c("main", "addon")) {
+  s <- evom1_registry_items(root, table = wb, na_empty = TRUE)
   if (is.null(s) || ncol(s) < 11L) next
-  nm   <- as.character(s[[10L]])
-  enc  <- as.character(s[[11L]])
+  nm   <- as.character(s[["Item name"]])
+  enc  <- as.character(s[["Item encoded"]])
   hit  <- which(!is.na(nm) & gsub("_", "", nm) == gsub("_", "", item_name))
   if (length(hit)) { reg <- list(workbook = wb, encoded = enc[hit[1L]]); break }
+}
 }
 if (is.null(reg)) {
   warning(item_name, ": not found in __ReadMe.xlsx / __ReadMeAddON.xlsx Sheet1 (Item encoded). ",

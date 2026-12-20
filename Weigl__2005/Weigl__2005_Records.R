@@ -17,7 +17,16 @@ base <- sub('\\.R$', '', basename(.sp))
 item_name <- base
 stopifnot(item_name == 'Weigl__2005_Records')
 
-registry <- readxl::read_excel(file.path(root, '__ReadMe.xlsx'), sheet = 'Sheet1')
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+registry <- evom1_registry_items(table = "main", na_empty = TRUE)
 registry_row <- registry[which(registry[['Item name']] == item_name), , drop = FALSE]
 stopifnot(nrow(registry_row) == 1L)
 item_encoded <- registry_row[['Item encoded']][[1L]]

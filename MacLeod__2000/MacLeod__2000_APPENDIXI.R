@@ -40,10 +40,10 @@ setwd(paper_dir)
 find_repo_root <- function(start_dir) {
   d <- normalizePath(start_dir)
   while (dirname(d) != d) {
-    if (file.exists(file.path(d, "__ReadMe.xlsx"))) return(d)
+    if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) return(d)
     d <- dirname(d)
   }
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 }
 
 dataset_root <- find_repo_root(paper_dir)
@@ -433,12 +433,21 @@ message("Wrote local CSV: ", final_csv)
 
 ## Public TSV, if this script is being run inside the full Evo-Trait-Data repo.
 if (!is.na(dataset_root)) {
-  readme_xlsx <- file.path(dataset_root, "__ReadMe.xlsx")
+  readme_xlsx <- file.path(dataset_root, "_PUBLIC_ROOT.md")
   public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
 
   item_encoded <- NA_character_
   if (file.exists(readme_xlsx) && requireNamespace("readxl", quietly = TRUE)) {
-    filecodes <- readxl::read_excel(readme_xlsx, sheet = "Sheet1")
+    if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(dataset_root, "_helpers", "item_registry.R")))) source(file.path(dataset_root, "_helpers", "item_registry.R"), local = FALSE)
+    if (!exists("evom1_item_encoded", mode = "function")) local({
+      a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+      o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+      d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+      while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+      if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+      source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+    })
+    filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)
 
     ## Try exact match first; then tolerate single-vs-double underscore differences.
     item_encoded <- filecodes$`Item encoded`[match(table_name, filecodes$`Item name`)]

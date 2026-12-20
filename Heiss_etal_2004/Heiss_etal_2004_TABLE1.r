@@ -57,10 +57,10 @@ if (identical(item_name, "unknown_script")) {
 
 base <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) {
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) {
     d <- dirname(d)
   }
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 
 setwd(folder)
@@ -69,7 +69,7 @@ snapshot_xlsx <- file.path(folder, paste0(item_name, "_snapshot.xlsx"))
 final_csv     <- file.path(folder, paste0(item_name, ".csv"))
 
 if (!is.na(base)) {
-  readme_xlsx    <- file.path(base, "__ReadMe.xlsx")
+  readme_xlsx    <- file.path(base, "_PUBLIC_ROOT.md")
   public_tsv_dir <- file.path(base, "__Public", "comparative-data")
 } else {
   readme_xlsx    <- NA_character_
@@ -227,7 +227,16 @@ if (is.na(base)) {
 } else if (!file.exists(readme_xlsx)) {
   warning("__ReadMe.xlsx not found at ", readme_xlsx, "; TSV skipped.")
 } else {
-  filecodes <- read_excel(readme_xlsx, sheet = "Sheet1")
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)
   
   norm_key <- function(x) {
     tolower(gsub("[ _]", "", as.character(x)))

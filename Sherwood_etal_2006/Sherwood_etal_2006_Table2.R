@@ -94,7 +94,16 @@ if (!all(final.dataframe$data_role == "primary")) stop("Unexpected original-sour
 
 # Re-read the current registry on each run, never a cached row position.
 if (!requireNamespace("readxl", quietly = TRUE)) stop("Install readxl to read the current registry.")
-filecodes <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)
 required_headers <- c("Item name", "Item encoded", "Data role (primary/secondary/both)")
 if (!all(required_headers %in% names(filecodes))) stop("Current registry headers are missing.")
 registry_row <- which(!is.na(filecodes$`Item name`) & filecodes$`Item name` == item_name)

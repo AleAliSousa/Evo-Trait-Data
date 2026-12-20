@@ -216,7 +216,7 @@ message("Wrote ", csv_file, " (", nrow(out), " species rows, ",
 find_registry <- function(start_dir) {
   d <- normalizePath(start_dir)
   repeat {
-    f <- file.path(d, "__ReadMe.xlsx")
+    f <- file.path(d, "_PUBLIC_ROOT.md")
     if (file.exists(f)) return(f)
     parent <- dirname(d)
     if (parent == d) return(NULL)
@@ -226,7 +226,16 @@ find_registry <- function(start_dir) {
 item_encoded <- NULL
 reg <- find_registry(folder)
 if (!is.null(reg) && requireNamespace("readxl", quietly = TRUE)) {
-  sheet1 <- tryCatch(readxl::read_excel(reg, sheet = "Sheet1"),
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(dirname(reg), "_helpers", "item_registry.R")))) source(file.path(dirname(reg), "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  sheet1 <- tryCatch(evom1_registry_items(table = "main", na_empty = TRUE),
                      error = function(e) NULL)
   if (!is.null(sheet1) && "Item name" %in% names(sheet1)) {
     hit <- which(sheet1[["Item name"]] == source_name)

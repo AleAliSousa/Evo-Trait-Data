@@ -56,9 +56,17 @@ stopifnot(nrow(final.dataframe)>0,all(is.finite(final.dataframe$effect)),all(fin
 write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), row.names=FALSE, na="NA")
 # Match the local item name where possible. The current registry uses the
 # Sønderby__2021 prefix; the DOI and item suffix identify the same public TSV.
-filecodes <- as.data.frame(readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet="Sheet1"))
-idx <- match(item_name, filecodes[["Item name"]])
-item_encoded <- if (!is.na(idx)) filecodes[["Item encoded"]][idx] else NA_character_
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+idx <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
+item_encoded <- if (!is.na(idx)) idx else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
   item_encoded <- paste0(URLencode(doi, reserved=TRUE), "_", sub(paste0(basename(folder), "_"), "", item_name, fixed=TRUE))
   message("Exact local name absent from registry; DOI-based TSV code: ", item_encoded)

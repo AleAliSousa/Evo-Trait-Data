@@ -54,7 +54,7 @@ options(stringsAsFactors = FALSE, warn = 1)
   stop("Run with Rscript _tools/__apply_size_rule_Myhrvold_20261203.R [--apply], or source() it.", call. = FALSE)
 })
 root <- dirname(dirname(.sp))
-if (!file.exists(file.path(root, "__ReadMe.xlsx"))) stop("No __ReadMe.xlsx at ", root, call. = FALSE)
+if (!file.exists(file.path(root, "_PUBLIC_ROOT.md"))) stop("No __ReadMe.xlsx at ", root, call. = FALSE)
 APPLY <- "--apply" %in% commandArgs(trailingOnly = TRUE)
 paper <- file.path(root, "Myhrvold_etal_2015")
 pub   <- file.path(root, "__Public", "comparative-data")
@@ -132,7 +132,16 @@ if (file.exists(whole_file)) {
 
 ## ---- 2. registry ----------------------------------------------------------------------------------
 say("\n2. Registry")
-reg <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1")
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+reg <- evom1_registry_items(table = "main", na_empty = TRUE)
 enc <- setNames(as.character(reg$`Item encoded`), as.character(reg$`Item name`))
 missing <- new_items[!new_items %in% names(enc) | is.na(enc[new_items]) | grepl("_$", enc[new_items])]
 if (length(missing)) stop("Not registered (or no Item encoded) in __ReadMe.xlsx: ", paste(missing, collapse = ", "),

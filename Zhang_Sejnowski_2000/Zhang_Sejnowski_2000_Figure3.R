@@ -20,12 +20,20 @@ final.dataframe <- data.frame(result_as_printed=snapshot$result_as_printed,
 write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), row.names=FALSE, na="")
 # The registry, not a guessed DOI stem, is authoritative for public TSV naming.
 base <- folder
-while (dirname(base) != base && !file.exists(file.path(base, "__ReadMe.xlsx"))) base <- dirname(base)
+while (dirname(base) != base && !file.exists(file.path(base, "_PUBLIC_ROOT.md"))) base <- dirname(base)
 item_encoded <- NA_character_
-if (file.exists(file.path(base, "__ReadMe.xlsx")) && requireNamespace("readxl", quietly=TRUE)) {
-  registry <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet="Sheet1")
-  hit <- which(registry$`Item name` == item_name)
-  if (length(hit)==1) item_encoded <- registry$`Item encoded`[hit]
+if (file.exists(file.path(base, "_PUBLIC_ROOT.md")) && requireNamespace("readxl", quietly=TRUE)) {
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  hit <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
+  if (!is.na(hit)) item_encoded <- hit
 }
 if (length(item_encoded)!=1 || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$",item_encoded)) {
   warning("Registry Item encoded unavailable; writing provisional local item-name TSV only")

@@ -40,12 +40,11 @@ folder        <- dirname(.sp)
 series_name   <- sub("_build$", "", tools::file_path_sans_ext(basename(.sp)))   # PalomeroGallagher_etal_2018
 dataset_root  <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 if (is.na(dataset_root)) stop("__ReadMe.xlsx not found walking up from ", folder)
 setwd(folder)
-readme_xlsx    <- file.path(dataset_root, "__ReadMe.xlsx")
 public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
 metadata_csv   <- file.path(folder, "reference_tables", paste0(series_name, "_dataset_metadata.csv"))
 species_key    <- file.path(dataset_root, "_keys", "General", "species_key.csv")
@@ -58,8 +57,17 @@ SERIES_ID <- "EBRAINS_receptor_densities_Juelich"
 library(readxl)
 
 ## 2. REGISTRY ROWS OF THE SERIES (by header, by Item name) -----------------
-filecodes <- readxl::read_excel(readme_xlsx, sheet = "Sheet1", guess_max = 100000)   # sparse columns ("Data series") are typed from all rows, not the first 1000
-citation  <- as.character(filecodes[[1]])
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(dataset_root, "_helpers", "item_registry.R")))) source(file.path(dataset_root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)   # sparse columns ("Data series") are typed from all rows, not the first 1000
+citation  <- as.character(filecodes[["Citation (APA 7th-Annotated)"]])
 series    <- filecodes[!is.na(citation) & startsWith(citation, SERIES_CITATION_PREFIX) &
                        !is.na(filecodes$`Data series`) & filecodes$`Data series` == SERIES_ID, ]
 if (nrow(series) == 0) stop("No registry rows for series ", SERIES_ID)

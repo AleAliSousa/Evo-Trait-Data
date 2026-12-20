@@ -66,9 +66,18 @@ analysis_csv <- file.path(paper_dir, paste0(item_name, ".csv"))
 write.csv(out, analysis_csv, row.names = FALSE, na = "NA", fileEncoding = "UTF-8")
 
 encoded <- "10.7554%2FeLife.85907_Data"
-registry <- file.path(root, "__ReadMe.xlsx")
+registry <- file.path(root, "_PUBLIC_ROOT.md")
 if (file.exists(registry)) {
-  reg <- tryCatch(read_excel(registry, sheet = "Sheet1"), error = function(e) NULL)
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  reg <- tryCatch(evom1_registry_items(table = "main", na_empty = TRUE), error = function(e) NULL)
   if (!is.null(reg) && item_name %in% reg$`Item name`) {
     hit <- reg$`Item encoded`[match(item_name, reg$`Item name`)]
     if (!is.na(hit) && nzchar(hit)) encoded <- hit

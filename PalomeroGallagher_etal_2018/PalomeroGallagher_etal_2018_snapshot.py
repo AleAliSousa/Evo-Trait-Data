@@ -71,15 +71,24 @@ ONLY    = [a for a in sys.argv[1:] if not a.startswith("--")]
 ## ---- registry rows for this series (by header, by Item name) --------------------------------------
 def repo_root(start):
     d = start
-    while os.path.dirname(d) != d and not os.path.exists(os.path.join(d, "__ReadMe.xlsx")):
+    while os.path.dirname(d) != d and not os.path.exists(os.path.join(d, "_PUBLIC_ROOT.md")):
         d = os.path.dirname(d)
-    if not os.path.exists(os.path.join(d, "__ReadMe.xlsx")):
+    if not os.path.exists(os.path.join(d, "_PUBLIC_ROOT.md")):
         sys.exit("__ReadMe.xlsx not found walking up from " + start)
     return d
 
 root = repo_root(HERE)
-wb   = openpyxl.load_workbook(os.path.join(root, "__ReadMe.xlsx"), read_only=True, data_only=True)
-rows = list(wb["Sheet1"].iter_rows(values_only=True))
+import sys
+from pathlib import Path
+for _d in Path(__file__).resolve().parents:
+    if (_d / "_helpers" / "item_registry.py").is_file():
+        sys.path.insert(0, str(_d / "_helpers"))
+        break
+from item_registry import evom1_repo_root, evom1_item_encoded
+from item_registry import evom1_registry_items
+_items = evom1_registry_items(table="main")
+_hdr0 = [h for h in _items[0] if h not in ("record_version", "registry_table", "record_path")]
+rows = [tuple(_hdr0)] + [tuple((x[h] if x[h] != "" else None) for h in _hdr0) for x in _items]
 hdr  = [str(h) if h is not None else "" for h in rows[0]]
 col  = {h: i for i, h in enumerate(hdr)}
 def cell(r, name):

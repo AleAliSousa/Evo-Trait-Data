@@ -24,8 +24,8 @@ item_name <- tools::file_path_sans_ext(basename(.sp))          # Young_etal_2013
 paper_doi <- "10.3389%2Ffncir.2013.00030"                      # disambiguates the 2 Young_etal_2013_Table1 rows
 base      <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 library(readxl)
@@ -151,8 +151,17 @@ message(item_name, ": ", nrow(clean), " rows written to ", basename(csv_file))
 
 ## ---- public TSV: resolve the code by (Item name AND this paper's DOI) — the name is shared by the
 ##      epileptic-baboon table (folder _b), so match on DOI to pick the M1 row ----
-if (!is.na(base) && file.exists(file.path(base, "__ReadMe.xlsx"))) {
-  fc <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
+if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  fc <- evom1_registry_items(table = "main", na_empty = TRUE)
   hit <- which(fc$`Item name` == item_name & grepl(paper_doi, fc$`Item encoded`, fixed = TRUE))
   item_encoded <- if (length(hit)) fc$`Item encoded`[hit[1]] else NA_character_
   tsv_dir <- file.path(base, "__Public", "comparative-data")

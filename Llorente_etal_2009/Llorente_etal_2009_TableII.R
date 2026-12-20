@@ -25,8 +25,8 @@ item_name <- nfc(sub("\\.R$", "", basename(.sp)))
 base      <- item_name
 root <- local({
   d <- item_dir
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "__ReadMe.xlsx"))) stop("No __ReadMe.xlsx found above ", item_dir, call. = FALSE)
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("No __ReadMe.xlsx found above ", item_dir, call. = FALSE)
   d
 })
 source(file.path(root, "_tools", "dataset_builder", "load_dataset_builder.R"))
@@ -116,7 +116,16 @@ report_checks(table_checks)
 ## ---- outputs: analysis CSV (UTF-8 + BOM) and public TSV ----
 csv_path <- file.path(item_dir, paste0(item_name, ".csv"))
 write_csv_bom(final.dataframe, csv_path)
-filecodes <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1")
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)
 filecodes$`Item name` <- nfc(as.character(filecodes$`Item name`))
 item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]
 tsv_path <- NA_character_

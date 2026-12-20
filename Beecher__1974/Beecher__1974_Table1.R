@@ -52,10 +52,19 @@ Beecher__1974_Table1 <- function(dir = ".") {
   registry_row <- NULL
   expected_public_tsv_stem <- "10.1037%2Fh0036416_Table1"
   repo_root <- normalizePath(file.path(dir, "..", ".."), mustWork = FALSE)
-  registry_file <- file.path(repo_root, "__ReadMe.xlsx")
+  registry_file <- file.path(repo_root, "_PUBLIC_ROOT.md")
   if (file.exists(registry_file)) {
     if (requireNamespace("openxlsx", quietly = TRUE)) {
-      reg <- openxlsx::read.xlsx(registry_file, sheet = 1)
+      if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(dirname(registry_file), "_helpers", "item_registry.R")))) source(file.path(dirname(registry_file), "_helpers", "item_registry.R"), local = FALSE)
+      if (!exists("evom1_item_encoded", mode = "function")) local({
+        a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+        o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+        d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+        while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+        if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+        source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+      })
+      reg <- evom1_registry_items(table = "main", na_empty = TRUE)
       if (all(c("Citation", "Item name") %in% names(reg))) {
         hit <- which(
           grepl("Beecher", reg[["Citation"]], fixed = TRUE) &

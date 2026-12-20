@@ -25,13 +25,22 @@ if (!length(.script_candidates)) stop("Cannot locate this exact saved item reade
 folder <- dirname(.script)
 item_name <- sub("\\.R$", "", basename(.script))
 base <- dirname(folder)
-while (!file.exists(file.path(base, "__ReadMe.xlsx"))) {
+while (!file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   .parent <- dirname(base)
   if (identical(.parent, base)) stop("A repository with a current __ReadMe.xlsx is required; no encoded stem is guessed.")
   base <- .parent
 }
 if (!requireNamespace("readxl", quietly = TRUE)) stop("Install readxl in the local R environment before this exact-item build.")
-filecodes <- as.data.frame(readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1"), stringsAsFactors = FALSE)
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+filecodes <- as.data.frame(evom1_registry_items(table = "main", na_empty = TRUE), stringsAsFactors = FALSE)
 if (!all(c("Item name", "Item encoded") %in% names(filecodes))) stop("Registry naming columns are absent.")
 .matches <- which(!is.na(filecodes[["Item name"]]) & filecodes[["Item name"]] == item_name)
 if (length(.matches) != 1L) stop("Expected exactly one fresh registry match by exact Item name.")

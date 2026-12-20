@@ -31,14 +31,14 @@ folder    <- dirname(.sp)                                # this paper's folder
 item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches __ReadMe.xlsx
 base      <- local({                                     # repo root; NA if run as a lone folder
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 ## step 44: the repository root (for __ReadMe.xlsx and the DOI-coded TSV) comes from this script's own place (`base`, above)
 ## or from EVOM1_REPO -- never from a fixed path. Stop here, before anything is written.
 repo_dir <- if (nzchar(Sys.getenv("EVOM1_REPO", ""))) path.expand(Sys.getenv("EVOM1_REPO")) else base
-if (is.na(repo_dir) || !file.exists(file.path(repo_dir, "__ReadMe.xlsx")))
+if (is.na(repo_dir) || !file.exists(file.path(repo_dir, "_PUBLIC_ROOT.md")))
   stop("Cannot locate the Evo-Trait-Data checkout (no __ReadMe.xlsx above ", folder, ", EVOM1_REPO not set). ",
        "Run this script from inside the repository. Nothing was written.", call. = FALSE)
 
@@ -64,9 +64,17 @@ options(scipen = 999)
 write.csv(final.dataframe, file = paste0(item_name, ".csv"), row.names = FALSE)
 message("Wrote ", item_name, ".csv  (", nrow(final.dataframe), " rows)")
 
-readme_file <- file.path(repo_dir, "__ReadMe.xlsx")
 tsv_dir     <- file.path(repo_dir, "__Public", "comparative-data", "")   # trailing slash: paste0(tsv_dir, <file>)
-filecodes    <- read_excel(readme_file, sheet = "Sheet1")
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(repo_dir, "_helpers", "item_registry.R")))) source(file.path(repo_dir, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+filecodes    <- evom1_registry_items(table = "main", na_empty = TRUE)
 norm_key     <- function(x) tolower(gsub("[ _]", "", as.character(x)))
 item_encoded <- filecodes$"Item encoded"[match(norm_key(item_name), norm_key(filecodes$"Item name"))]
 if (is.na(item_encoded) || !nzchar(item_encoded)) {

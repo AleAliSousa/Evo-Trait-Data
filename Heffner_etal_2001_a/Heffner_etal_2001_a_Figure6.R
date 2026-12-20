@@ -42,8 +42,8 @@ folder    <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))   # "Heffner_etal_2001_a_Figure6"
 base <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 ## step 48: the frozen snapshot is read from the private copy, not from the redacted twin
@@ -148,14 +148,22 @@ stopifnot(nrow(final.dataframe) == 24L,
 readr::write_csv(final.dataframe, final_csv, na = "")
 ## TSV is PREPARED until the owner pastes this paper's registry rows (see the ResultsText script).
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
-  filecodes <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
-  hit       <- match(item_name, filecodes$`Item name`)
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  hit <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (is.na(hit)) {
     warning("No registry row for ", item_name,
             " yet -- public TSV pending the owner's registry paste (Progress stage: PREPARED).",
             call. = FALSE)
   } else {
-    item_encoded <- filecodes$`Item encoded`[hit]
+    item_encoded <- hit
     if (is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded))
       stop("Registry row for ", item_name, " has no usable 'Item encoded'.", call. = FALSE)
     readr::write_tsv(final.dataframe, file.path(tsv_dir, paste0(item_encoded, ".tsv")), na = "")

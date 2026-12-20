@@ -35,8 +35,8 @@ folder    <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))          # = ManyPrimates__2022_speciespredictors
 base      <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 
@@ -122,8 +122,16 @@ message("Wrote ", item_name, ".csv  (", nrow(final.dataframe), " rows)")
 
 tsv_dir <- file.path(base, "__Public/comparative-data")
 if (is.na(base)) stop("Repository registry __ReadMe.xlsx not found")
-registry <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1",
-                       col_types = "text")
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+registry <- evom1_registry_items(table = "main", na_empty = TRUE)
 row <- registry[registry[["Item name"]] == item_name &
                   !is.na(registry[["Item name"]]), , drop = FALSE]
 if (nrow(row) != 1L) stop("Expected one registry row for ", item_name)

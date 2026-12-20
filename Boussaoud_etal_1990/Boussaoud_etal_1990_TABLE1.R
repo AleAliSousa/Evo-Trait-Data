@@ -78,8 +78,16 @@ stopifnot(nrow(final.dataframe) == 365L, !anyDuplicated(final.dataframe$observat
           all(nzchar(final.dataframe$source_record)))
 utils::write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")),
                  row.names = FALSE, na = "", fileEncoding = "UTF-8")
-registry <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1",
-                              col_types = "text", .name_repair = "minimal")
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+registry <- evom1_registry_items(table = "main", na_empty = TRUE)
 row <- which(registry[["Item name"]] == item_name)
 stopifnot(length(row) <= 1L)
 if (length(row)) {

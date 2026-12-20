@@ -17,5 +17,15 @@ final.dataframe$n_nominal<-10
 final.dataframe$age_as_published<-"three months";final.dataframe$source_note<-"Maternal deprivation for 24 h at P3. Four experimental arms retained; primary deprivation contrast is MD vs noMD within vehicle. PFC overlaps its OFC, mPFC and insular subdivisions; never sum or fit parent and children together. Table n=10 per group retained as nominal; model degrees of freedom vary. 1 μl = 1 mm3."
 table_checks<-data.frame(check='no_independent_printed_total_or_percent_relation',passed=NA,notes='Row counts are structural checks, not independent validation of values.')
 write.csv(final.dataframe,file.path(folder,paste0(item_name,'.csv')),row.names=FALSE,na='',fileEncoding='UTF-8')
-if(file.exists(file.path(base,'__ReadMe.xlsx'))){filecodes<-readxl::read_excel(file.path(base,'__ReadMe.xlsx'),sheet='Sheet1');r<-filecodes[which(!is.na(filecodes[['Item name']])&filecodes[['Item name']]==item_name),];if(nrow(r)==1L){item_encoded<-r[['Item encoded']];stopifnot(!is.na(item_encoded),!grepl('_$',item_encoded));dir.create(file.path(base,'__Public','comparative-data'),recursive=TRUE,showWarnings=FALSE);write.table(final.dataframe,file.path(base,'__Public','comparative-data',paste0(item_encoded,'.tsv')),sep='\t',row.names=FALSE,quote=FALSE,na='',fileEncoding='UTF-8')}else message('Main-registry registration pending; public TSV not written.')}else message('Staging build; public TSV awaits main-registry registration.')
+if(file.exists(file.path(base,"_PUBLIC_ROOT.md"))){
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+filecodes<-evom1_registry_items(table = "main", na_empty = TRUE);r<-filecodes[which(!is.na(filecodes[['Item name']])&filecodes[['Item name']]==item_name),];if(nrow(r)==1L){item_encoded<-r[['Item encoded']];stopifnot(!is.na(item_encoded),!grepl('_$',item_encoded));dir.create(file.path(base,'__Public','comparative-data'),recursive=TRUE,showWarnings=FALSE);write.table(final.dataframe,file.path(base,'__Public','comparative-data',paste0(item_encoded,'.tsv')),sep='\t',row.names=FALSE,quote=FALSE,na='',fileEncoding='UTF-8')}else message('Main-registry registration pending; public TSV not written.')}else message('Staging build; public TSV awaits main-registry registration.')
 cat(item_name,':',nrow(final.dataframe),'source cells parsed.\n')

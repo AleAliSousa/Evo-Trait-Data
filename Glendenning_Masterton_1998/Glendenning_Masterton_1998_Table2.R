@@ -24,8 +24,8 @@ folder    <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))   # "Glendenning_Masterton_1998_Table2"
 base <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
@@ -109,10 +109,18 @@ doi <- "10.1159/000006530"
 expected_encoded <- paste0(utils::URLencode(doi, reserved = TRUE), "_", sub("^.*_", "", item_name))
 item_encoded <- expected_encoded
 if (!is.na(base)) {
-  filecodes <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
-  ix <- match(item_name, filecodes$`Item name`)
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  ix <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (!is.na(ix)) {
-    item_encoded <- filecodes$`Item encoded`[ix]
+    item_encoded <- ix
     if (!identical(item_encoded, expected_encoded))
       stop("Registry Item encoded '", item_encoded, "' != derived '", expected_encoded,
            "' -- the registry is the authority; rename the TSV.", call. = FALSE)

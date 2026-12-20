@@ -36,8 +36,8 @@ folder <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))
 base <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 snap <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
   header = FALSE, colClasses = "character", check.names = FALSE,
@@ -95,7 +95,16 @@ item_encoded <- NA_character_
 if (identical(Sys.getenv("EVOM1_SEMENDEFERI_PUBLIC_EXPORT"), "YES_AFTER_VALIDATION")) {
   if (is.na(base)) stop("Fresh mounted __ReadMe.xlsx is required.", call. = FALSE)
   if (!requireNamespace("readxl", quietly = TRUE)) stop("Install project dependency readxl.", call. = FALSE)
-  filecodes <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)
   hit <- which(!is.na(filecodes$`Item name`) & filecodes$`Item name` == item_name)
   if (length(hit) != 1L) stop("Exactly one current Item name row required.", call. = FALSE)
   item_encoded <- as.character(filecodes$`Item encoded`[hit])

@@ -122,13 +122,22 @@ message(sprintf("Table checks: %d pass, %d mismatch of %d.",
 repo_root <- folder
 repeat {
   parent <- dirname(repo_root)
-  if (file.exists(file.path(repo_root, "__ReadMe.xlsx")) || parent == repo_root) break
+  if (file.exists(file.path(repo_root, "_PUBLIC_ROOT.md")) || parent == repo_root) break
   repo_root <- parent
 }
 tsv_done <- FALSE
-if (file.exists(file.path(repo_root, "__ReadMe.xlsx")) &&
+if (file.exists(file.path(repo_root, "_PUBLIC_ROOT.md")) &&
     requireNamespace("readxl", quietly = TRUE)) {
-  reg <- tryCatch(readxl::read_excel(file.path(repo_root, "__ReadMe.xlsx"), sheet = "Sheet1"),
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(repo_root, "_helpers", "item_registry.R")))) source(file.path(repo_root, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  reg <- tryCatch(evom1_registry_items(table = "main", na_empty = TRUE),
                   error = function(e) NULL)
   enc_col <- "Item encoded"; name_col <- "Item name"
   if (!is.null(reg) && all(c(enc_col, name_col) %in% names(reg))) {

@@ -112,12 +112,21 @@ utils::write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")),
 
 # Try a fresh exact-name registry lookup, even for the default analysis-only run.
 root <- folder
-while (!file.exists(file.path(root, "__ReadMe.xlsx")) && dirname(root) != root)
+while (!file.exists(file.path(root, "_PUBLIC_ROOT.md")) && dirname(root) != root)
   root <- dirname(root)
 item_encoded <- NA_character_
 registry.matches.source <- FALSE
-if (file.exists(file.path(root, "__ReadMe.xlsx")) && requireNamespace("readxl", quietly = TRUE)) {
-  filecodes <- readxl::read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1", trim_ws = FALSE)
+if (file.exists(file.path(root, "_PUBLIC_ROOT.md")) && requireNamespace("readxl", quietly = TRUE)) {
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)
   required <- c("Item name", "Item encoded", "Item number", "DOI (or Alt)",
                 "Citation (APA 7th-Annotated)", "DOI if different from article or doi Alt ")
   ## Registry headers have gained and lost trailing spaces over time (the column-C header lost its

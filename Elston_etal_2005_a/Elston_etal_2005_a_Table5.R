@@ -35,7 +35,7 @@ if (is.null(.ev_script)) stop("Cannot locate this saved item reader; use source(
 folder <- dirname(.ev_script)
 item_name <- sub("\\.R$", "", basename(.ev_script))
 base <- folder
-while (!file.exists(file.path(base, "__ReadMe.xlsx")) && dirname(base) != base) base <- dirname(base)
+while (!file.exists(file.path(base, "_PUBLIC_ROOT.md")) && dirname(base) != base) base <- dirname(base)
 snapshot <- utils::read.csv(file.path(folder, paste0(item_name, "_snapshot.csv")),
   header = FALSE, colClasses = "character", check.names = FALSE, na.strings = NULL,
   fileEncoding = "UTF-8", stringsAsFactors = FALSE, blank.lines.skip = FALSE)
@@ -93,9 +93,18 @@ expected_encoded <- paste0(gsub("/", "%2F", source_doi, fixed = TRUE), "_",
   substring(item_name, nchar(basename(folder)) + 2L))
 item_encoded <- NA_character_
 export_public <- isTRUE(getOption("evom1.export_public", FALSE))
-registry_found <- file.exists(file.path(base, "__ReadMe.xlsx"))
+registry_found <- file.exists(file.path(base, "_PUBLIC_ROOT.md"))
 if (registry_found && requireNamespace("readxl", quietly = TRUE)) {
-  filecodes <- readxl::read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)
   if (!all(c("Item name", "Item encoded") %in% names(filecodes))) stop("Registry identity columns absent.")
   matches <- which(!is.na(filecodes$"Item name") & filecodes$"Item name" == item_name)
   if (length(matches) != 1L) stop("Registry must match this Item name exactly once.")

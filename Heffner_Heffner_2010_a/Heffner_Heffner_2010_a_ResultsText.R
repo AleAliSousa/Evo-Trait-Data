@@ -34,8 +34,8 @@ folder    <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))   # "Heffner_Heffner_2010_ResultsText"
 base <- local({
   d <- folder
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d else NA_character_
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
 snapshot_csv <- file.path(folder, paste0(item_name, "_snapshot.csv"))
@@ -71,7 +71,16 @@ final.dataframe <- tibble(
 ## 4. WRITE CSV + PUBLIC TSV ------------------------------------------
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "")
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
-  filecodes    <- read_excel(file.path(base, "__ReadMe.xlsx"), sheet = "Sheet1")
+  if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+  if (!exists("evom1_item_encoded", mode = "function")) local({
+    a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+    o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+    d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+    while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+    if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+    source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+  })
+  filecodes    <- evom1_registry_items(table = "main", na_empty = TRUE)
   ## Registry lookup name differs from this file's name (added 2026-09-27): the citation's first author is "Heffner, Jr., H.", and the extra comma makes the registry formula read it as "etal", giving Heffner_etal_2010_ResultsText (a different paper from the Heffner_etal_2010 folder's TableI).
   ## Prefer the corrected key after owner paste; accept the legacy key until then.
   registry_item_names <- c("Heffner_Heffner_2010_a_ResultsText", "Heffner_Heffner_2010_ResultsText", "Heffner_etal_2010_ResultsText")

@@ -3,7 +3,7 @@
 options(scipen=999)
 .sp <- local({ a <- grep("^--file=", commandArgs(FALSE), value=TRUE); if(length(a)) return(normalizePath(sub("^--file=","",a[1]))); if(requireNamespace("rstudioapi",quietly=TRUE)&&rstudioapi::isAvailable()){p<-rstudioapi::getSourceEditorContext()$path;if(nzchar(p))return(normalizePath(p))}; stop("Run with Rscript or Source in RStudio.",call.=FALSE) })
 folder<-dirname(.sp); item_name<-tools::file_path_sans_ext(basename(.sp))
-base<-local({d<-folder;while(dirname(d)!=d&&!file.exists(file.path(d,"__ReadMe.xlsx")))d<-dirname(d);if(file.exists(file.path(d,"__ReadMe.xlsx")))d else NA_character_})
+base<-local({d<-folder;while(dirname(d)!=d&&!file.exists(file.path(d,"_PUBLIC_ROOT.md")))d<-dirname(d);if(file.exists(file.path(d,"_PUBLIC_ROOT.md")))d else NA_character_})
 raw<-read.csv(file.path(folder,paste0(item_name,"_snapshot.csv")),check.names=FALSE,stringsAsFactors=FALSE,na.strings=c("","*"))
 cases<-data.frame(case_id=c("NQ3","NQ5","SP1"),Species=c("Dasyurus hallucatus","Dasyurus hallucatus","Dactylopsila trivirgata"),common_name=c("northern quoll","northern quoll","striped possum"),stringsAsFactors=FALSE)
 rows<-list();k<-0L
@@ -12,5 +12,15 @@ clean<-do.call(rbind,rows)
 stopifnot(nrow(clean)==32L,!anyNA(clean[c("Species","structure","area_mm2","pct_SI")]))
 table_checks<-data.frame(check_id=paste0("whole_SI_",cases$case_id),observed=clean$pct_SI[clean$structure=="Entire contralateral body"],expected=100,tolerance=0,pass=clean$pct_SI[clean$structure=="Entire contralateral body"]==100,note="Body-part rows intentionally do not sum to 100 because measurements overlap and some are subsets",stringsAsFactors=FALSE)
 write.csv(clean,file.path(folder,paste0(item_name,".csv")),row.names=FALSE)
-if(!is.na(base)){fc<-readxl::read_excel(file.path(base,"__ReadMe.xlsx"),sheet="Sheet1");enc<-fc$`Item encoded`[match(item_name,fc$`Item name`)];if(is.na(enc)||!nzchar(enc))warning("Registry row missing for ",item_name) else write.table(clean,file.path(base,"__Public","comparative-data",paste0(enc,".tsv")),sep="\t",row.names=FALSE)}
+if(!is.na(base)){
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+fc<-evom1_registry_items(table = "main", na_empty = TRUE);enc<-fc$`Item encoded`[match(item_name,fc$`Item name`)];if(is.na(enc)||!nzchar(enc))warning("Registry row missing for ",item_name) else write.table(clean,file.path(base,"__Public","comparative-data",paste0(enc,".tsv")),sep="\t",row.names=FALSE)}
 message(item_name,": ",nrow(clean)," rows written")

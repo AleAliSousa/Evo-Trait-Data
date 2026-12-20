@@ -50,9 +50,8 @@ import requests, pandas as pd, openpyxl
 HERE   = os.path.dirname(os.path.abspath(__file__))
 series = os.path.splitext(os.path.basename(__file__))[0].removesuffix("_download")       # Dickscheid_etal_2021
 root   = HERE
-while not os.path.exists(os.path.join(root, "__ReadMe.xlsx")) and os.path.dirname(root) != root:
+while not os.path.exists(os.path.join(root, "_PUBLIC_ROOT.md")) and os.path.dirname(root) != root:
     root = os.path.dirname(root)
-registry_xlsx = os.path.join(root, "__ReadMe.xlsx")
 dl_dir        = str(evom1_source_dir("Dickscheid_etal_2021", "ebrains_downloads"))
 kg_dir        = os.path.join(dl_dir, "kg_records")
 manifest_csv  = os.path.join(dl_dir, "download_manifest.csv")
@@ -69,8 +68,17 @@ WANT_PATCH = {"info.txt", "layerinfo.txt", "segments.txt"}
 WANT_TOP   = {"README.md", "stats.pdf"}            # + DataDescriptor_*.pdf
 
 ## 1. registry rows of the series -------------------------------------------------------------------------------
-wb = openpyxl.load_workbook(registry_xlsx, read_only=True, data_only=True)
-rows = list(wb["Sheet1"].iter_rows(values_only=True)); hdr = list(rows[0])
+import sys
+from pathlib import Path
+for _d in Path(__file__).resolve().parents:
+    if (_d / "_helpers" / "item_registry.py").is_file():
+        sys.path.insert(0, str(_d / "_helpers"))
+        break
+from item_registry import evom1_repo_root, evom1_item_encoded
+from item_registry import evom1_registry_items
+_items = evom1_registry_items(table="main")
+hdr = [h for h in _items[0] if h not in ("record_version", "registry_table", "record_path")]
+rows = [tuple(hdr)] + [tuple((x[h] if x[h] != "" else None) for h in hdr) for x in _items]
 col = {h: i for i, h in enumerate(hdr)}
 reg = [r for r in rows[1:] if r[0] and str(r[0]).startswith(CITATION_START)]
 if not reg:
