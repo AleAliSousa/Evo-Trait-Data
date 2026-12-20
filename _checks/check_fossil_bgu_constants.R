@@ -13,7 +13,16 @@
 # Run from the repository root:  Rscript _checks/check_fossil_bgu_constants.R
 # =============================================================================
 args <- commandArgs(TRUE); repo <- if (length(args)) args[1] else "."
-reg <- suppressWarnings(readxl::read_excel(file.path(repo, "__ReadMe.xlsx"), sheet = 1))
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(repo, "_helpers", "item_registry.R")))) source(file.path(repo, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+reg <- evom1_registry_items(repo, table = "main", na_empty = TRUE)
 enc <- setNames(as.character(reg[["Item encoded"]]), as.character(reg[["Item name"]]))
 tsv <- function(it) read.delim(file.path(repo, "__Public", "comparative-data", paste0(sub("\\.tsv$", "", enc[[it]]), ".tsv")),
                                check.names = FALSE, stringsAsFactors = FALSE, encoding = "UTF-8")

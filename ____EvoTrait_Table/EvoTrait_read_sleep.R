@@ -11,9 +11,9 @@ library(readxl); library(writexl)
   if (nzchar(d)) d <- path.expand(d) else {
     a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
     d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
-    while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
+    while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   }
-  if (!file.exists(file.path(d, "__ReadMe.xlsx")))
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
     stop("Cannot locate the Evo-Trait-Data checkout (no __ReadMe.xlsx at or above the script, or at EVOM1_REPO). ",
          "Run the script from inside the repository or set EVOM1_REPO.", call. = FALSE)
   normalizePath(d)

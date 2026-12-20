@@ -64,31 +64,33 @@ suppressPackageStartupMessages(library(readxl))
 })
 root_dir <- local({
   d <- if (file.exists(.script_path)) dirname(.script_path) else normalizePath(getwd())
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d
   else if (file.exists(.script_path)) dirname(.script_path) else normalizePath(getwd())
 })
-readme_xlsx <- file.path(root_dir, "__ReadMe.xlsx")
-addon_xlsx  <- file.path(root_dir, "__ReadMeAddON.xlsx")
 tsv_dir     <- file.path(root_dir, "__Public", "comparative-data")
 
 # ---- Registry ---------------------------------------------------------------
-registry <- read_excel(readme_xlsx, sheet = "Sheet1")
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root_dir, "_helpers", "item_registry.R")))) source(file.path(root_dir, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+registry <- evom1_registry_items(root_dir, table = "main", na_empty = TRUE)
 reg_name <- as.character(registry[["Item name"]])
 reg_enc  <- as.character(registry[["Item encoded"]])
-reg_cite <- as.character(registry[[1]])
+reg_cite <- as.character(registry[["Citation (APA 7th-Annotated)"]])
 
 ## AddON sheet (same columns as Sheet1). Absent file: say so and continue with
 ## Sheet1 alone (a clone without the AddON workbook still gets the old behaviour).
-if (file.exists(addon_xlsx)) {
-  addon <- read_excel(addon_xlsx, sheet = 1)
-  add_name <- as.character(addon[["Item name"]])
-  add_enc  <- as.character(addon[["Item encoded"]])
-  add_cite <- as.character(addon[[1]])
-} else {
-  message("NOTE: __ReadMeAddON.xlsx not found; checking against Sheet1 only.")
-  add_name <- add_enc <- add_cite <- character()
-}
+addon <- evom1_registry_items(root_dir, table = "addon", na_empty = TRUE)
+add_name <- as.character(addon[["Item name"]])
+add_enc  <- as.character(addon[["Item encoded"]])
+add_cite <- as.character(addon[["Citation (APA 7th-Annotated)"]])
 
 ## read_item() matches CASE-INSENSITIVELY and with spaces stripped, because the
 ## registry drifts between e.g. Table2 and TABLE2; the encoding keeps its own

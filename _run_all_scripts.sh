@@ -54,8 +54,8 @@ done
 # ---- repo root = nearest folder above this script that holds __ReadMe.xlsx ------------------------
 here="$(cd "$(dirname "$0")" && pwd)"
 root="$here"
-while [ "$root" != "/" ] && [ ! -f "$root/__ReadMe.xlsx" ]; do root="$(dirname "$root")"; done
-if [ ! -f "$root/__ReadMe.xlsx" ]; then
+while [ "$root" != "/" ] && [ ! -f "$root/_PUBLIC_ROOT.md" ]; do root="$(dirname "$root")"; done
+if [ ! -f "$root/_PUBLIC_ROOT.md" ]; then
   echo "No __ReadMe.xlsx found in $here or any folder above it." >&2; exit 2
 fi
 cd "$root" || exit 2
@@ -108,11 +108,11 @@ missing_registry_rows() {
     a     <- commandArgs(trailingOnly = TRUE)
     nfc   <- function(x) if (requireNamespace("stringi", quietly = TRUE)) stringi::stri_trans_nfc(enc2utf8(x)) else enc2utf8(x)
     items <- nfc(readLines(a[2], encoding = "UTF-8", warn = FALSE))
-    reg   <- suppressMessages(readxl::read_excel(a[1], sheet = "Sheet1"))
-    enc   <- reg[["Item encoded"]][match(items, nfc(as.character(reg[["Item name"]])))]
+    source(file.path(a[1], "_helpers", "item_registry.R"))
+    enc   <- unname(evom1_item_encoded(items, root = a[1], must_exist = FALSE))
     bad   <- items[is.na(enc) | !nzchar(enc) | grepl("_$", enc)]
     if (length(bad)) { cat(bad, sep = "\n"); quit(status = 3) }
-  ' "$root/__ReadMe.xlsx" "$1"
+  ' "$root" "$1"
 }
 
 summarise_log() {

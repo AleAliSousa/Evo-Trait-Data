@@ -293,9 +293,10 @@ def main():
     if args.check_exports:
         sys.dont_write_bytecode = True
         from analysis_export_parity import compare_exports
-    book = openpyxl.load_workbook(ROOT / '__ReadMe.xlsx', read_only=True, data_only=True)
-    rows = book['Sheet1'].values
-    header = next(rows)
+    from item_registry import evom1_registry_items  # step 52c: the registry is read from the per-item records
+    records = evom1_registry_items(ROOT, table='main')
+    header = [h for h in records[0] if h not in ('record_version', 'registry_table', 'record_path')]
+    rows = (tuple((r[h] if r[h] != '' else None) for h in header) for r in records)
     fields = [header.index(name) for name in (
         'Publication name', 'Item name', 'Item encoded', 'Snapshot filename (only if not <Item name>_snapshot)')]
     counts, parity = Counter(), Counter()
@@ -347,7 +348,6 @@ def main():
         except (ValueError, OSError, KeyError, zipfile.BadZipFile) as error:
             errors += 1
             print(f'Sheet1 {number}, {item}: {error}', file=sys.stderr)
-    book.close()
     print(f'{tabular} registered tabular rows; {aliases} local prefix aliases; {excluded} source-only or tree rows.')
     print('Frozen inputs:', ', '.join(f'{k}={v}' for k, v in sorted(counts.items())))
     if args.check_exports:

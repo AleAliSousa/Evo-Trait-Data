@@ -218,7 +218,8 @@ def match_folder(p):
         return pool[0], "matched" if exact else "matched_pattern_differs", cands
     return None, "ambiguous_repo_match", pool
 
-reg = pd.read_excel(os.path.join(ROOT, "__ReadMe.xlsx"), sheet_name="Sheet1")
+from item_registry import evom1_registry_items  # step 52c: the registry is read from the per-item records
+reg = pd.DataFrame([{k: (v if v != "" else float("nan")) for k, v in r.items() if k not in ("record_version", "registry_table", "record_path")} for r in evom1_registry_items(ROOT, table="main")])
 reg = reg.rename(columns={"Data role (primary/secondary/both)": "role", "Source (if secondary)": "src"})
 def item_folder(item):
     item = str(item)

@@ -51,16 +51,18 @@ def matches_digest(path, expected):
 
 
 def verify(claims):
-    book = openpyxl.load_workbook(ROOT / "__ReadMe.xlsx", read_only=True, data_only=True)
-    sheet = iter(book["Sheet1"].values)
-    header = next(sheet)
+    sys.path.insert(0, str(ROOT / "_helpers"))
+    from item_registry import evom1_registry_items  # step 52c: the registry is read from the per-item records
+    records = evom1_registry_items(ROOT, table="main")
+    header = [h for h in records[0] if h not in ("record_version", "registry_table", "record_path")]
+    sheet = (tuple((r[h] if r[h] != "" else None) for h in header) for r in records)
     registry = {normalized(row[9]): row for row in sheet if row[9]}
     assert header[9] == "Item name" and header[10] == "Item encoded"
     ledger = rows(TODO / "text_snapshot_audit_ledger.csv")
     items = {row["item"]: row for row in ledger}
     assert len(items) == len(ledger), "duplicate item"
     for item, row in registry.items():
-        if "text" in item.lower() or re.search("text|prose", str(row[14]), re.I):
+        if "text" in item.lower() or re.search("text|prose", str(row[header.index("Source format (table, figure, text; legibility notes)")]), re.I):
             assert item in items, ("unclassified registry candidate", item)
     captures = {normalized(row["snapshot"]).casefold() for row in ledger}
     for pattern in ("*/*[Tt]ext*_snapshot.*", "*/reference_tables/*[Tt]ext*_snapshot.*"):
@@ -92,7 +94,7 @@ def verify(claims):
         complete = dispositions[item] == {"checked"}
         assert complete == (row["source_comparison"] == "checked at extracted scope"), item
         live_record = registry.get(row["registry_item"])
-        original = str(live_record[38] or "") if live_record else ""
+        original = str(live_record[header.index("Human visual check of snapshot")] or "") if live_record else ""
         assert row["human_signoff"] == (original if original.startswith("Checked snapshot") else "pending"), item
     figures = {normalized(row["item"]): row for row in rows(TODO / "figure_snapshot_audit_ledger.csv")}
     for link in rows(TODO / "text_snapshot_figure_crosswalk.csv"):

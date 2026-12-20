@@ -25,8 +25,8 @@ manifest="$tmp_dir/items.tsv"
 Rscript --vanilla - "$root" > "$manifest" <<'RS'
 args <- commandArgs(trailingOnly = TRUE)
 root <- args[[1]]
-suppressPackageStartupMessages(library(readxl))
-reg <- read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1")
+source(file.path(root, "_helpers", "item_registry.R"))  # step 52c: the registry is read from the per-item records
+reg <- evom1_registry_items(root, table = "main", na_empty = TRUE)
 for (i in seq_len(nrow(reg))) {
   pub <- as.character(reg[["Publication name"]][i])
   item <- as.character(reg[["Item name"]][i])

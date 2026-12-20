@@ -31,8 +31,8 @@ script_path <- local({
 ## script sits at the project root or in a subfolder such as _tools/)
 project_root <- local({
   d <- if (file.exists(script_path)) dirname(script_path) else normalizePath(getwd())
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (file.exists(file.path(d, "__ReadMe.xlsx"))) d
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d
   else if (file.exists(script_path)) dirname(script_path) else normalizePath(getwd())
 })
 setwd(project_root)

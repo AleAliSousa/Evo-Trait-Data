@@ -20,8 +20,16 @@ tt_dir <- dirname(.sp)
 root <- normalizePath(file.path(tt_dir, ".."))
 item_name <- "Reader_etal_2011_Data"
 
-filecodes <- read_excel(file.path(root, "__ReadMe.xlsx"), sheet = "Sheet1")
-item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 if (is.na(item_encoded) || !nzchar(item_encoded))
   item_encoded <- "10.1098%2Frstb.2010.0342_Data"
 

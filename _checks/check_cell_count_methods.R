@@ -26,8 +26,8 @@
 })
 root <- local({
   d <- if (file.exists(.script_path)) dirname(.script_path) else normalizePath(getwd())
-  while (dirname(d) != d && !file.exists(file.path(d, "__ReadMe.xlsx"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "__ReadMe.xlsx"))) stop("Repository root (folder with __ReadMe.xlsx) not found.")
+  while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("Repository root (folder with __ReadMe.xlsx) not found.")
   d
 })
 key_dir <- file.path(root, "_keys", "cell_count_methods")
@@ -134,14 +134,22 @@ for (i in seq_len(nrow(rules)))
 check_decision(rules, "pooling_rules.csv", function(i) rules$rule_id[i])
 
 ## item names against the registry (warning only)
-reg <- file.path(root, "__ReadMe.xlsx")
-if (requireNamespace("readxl", quietly = TRUE)) {
-  items <- tryCatch(readxl::read_excel(reg, sheet = "Sheet1")$`Item name`, error = function(e) NULL)
+if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
+if (!exists("evom1_item_encoded", mode = "function")) local({
+  a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
+  o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
+  d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
+  while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
+  source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
+})
+{
+  items <- tryCatch(evom1_registry_items(root, table = "main")[["Item name"]], error = function(e) NULL)
   if (!is.null(items)) {
     unknown <- setdiff(unique(sources$item_name), items)
     for (u in unknown) add("warning", "source_methods.csv", match(u, sources$item_name) + 1L, u, "item_name not found in __ReadMe.xlsx Sheet1")
   }
-} else add("note", "", NA, "", "readxl not installed: registry item-name check skipped")
+}
 
 utils::write.csv(findings, out_csv, row.names = FALSE)
 n_err <- sum(findings$severity == "error")

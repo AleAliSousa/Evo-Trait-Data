@@ -8,9 +8,10 @@ cd "$root"
 tmp="$(mktemp)"
 trap 'rm -f "$tmp"' EXIT
 Rscript --vanilla - "$tmp" <<'RS'
-suppressPackageStartupMessages(library(readxl))
 args <- commandArgs(trailingOnly = TRUE)
-write.csv(read_excel("__ReadMe.xlsx", sheet = "Sheet1"), args[[1]],
+source(file.path("_helpers", "item_registry.R"))  # step 52c: the registry is read from the per-item records
+x <- evom1_registry_items(getwd(), table = "main", na_empty = TRUE)
+write.csv(x[setdiff(names(x), c("record_version", "registry_table", "record_path"))], args[[1]],
           row.names = FALSE, na = "")
 RS
 python3 - "$tmp" <<'PY'

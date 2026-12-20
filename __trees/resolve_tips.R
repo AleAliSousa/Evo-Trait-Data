@@ -189,11 +189,11 @@ evom1_paths <- function() {
   if (!nzchar(repo)) {
     here <- get0(".here", envir = globalenv(), inherits = FALSE)
     here <- if (is.character(here) && length(here) == 1L) normalizePath(here, mustWork = FALSE) else NA_character_
-    repo <- if (!is.na(here) && basename(here) == "__trees" && file.exists(file.path(dirname(here), "__ReadMe.xlsx"))) {
+    repo <- if (!is.na(here) && basename(here) == "__trees" && file.exists(file.path(dirname(here), "_PUBLIC_ROOT.md"))) {
       dirname(here)
-    } else if (dir.exists("__trees") && file.exists("__ReadMe.xlsx")) {
+    } else if (dir.exists("__trees") && file.exists("_PUBLIC_ROOT.md")) {
       getwd()
-    } else if (basename(getwd()) == "__trees" && file.exists(file.path(dirname(getwd()), "__ReadMe.xlsx"))) {
+    } else if (basename(getwd()) == "__trees" && file.exists(file.path(dirname(getwd()), "_PUBLIC_ROOT.md"))) {
       dirname(getwd())
     } else {
       stop("Cannot locate the Evo-Trait-Data checkout: no __trees/ next to __ReadMe.xlsx at the script or the working ",

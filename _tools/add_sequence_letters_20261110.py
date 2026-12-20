@@ -91,7 +91,7 @@ def is_log(path, root):
 def find_root(start):
     d = os.path.abspath(start)
     while True:
-        if os.path.isfile(os.path.join(d, "__ReadMe.xlsx")):
+        if os.path.isfile(os.path.join(d, "_PUBLIC_ROOT.md")):
             return d
         parent = os.path.dirname(d)
         if parent == d:

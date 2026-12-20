@@ -165,10 +165,8 @@ def load_registry():
         import pandas as pd
     except ImportError:
         return {}
-    xl = glob.glob(os.path.join(ROOT, "__ReadMe.xlsx"))
-    if not xl:
-        return {}
-    s1 = pd.read_excel(xl[0], sheet_name="Sheet1")
+    from item_registry import evom1_registry_items  # step 52c: the registry is read from the per-item records
+    s1 = pd.DataFrame([{k: (v if v != "" else float("nan")) for k, v in r.items() if k not in ("record_version", "registry_table", "record_path")} for r in evom1_registry_items(ROOT, table="main")])
     s1.columns = [c.strip() for c in s1.columns]
     reg = {}
     for _, r in s1.iterrows():
