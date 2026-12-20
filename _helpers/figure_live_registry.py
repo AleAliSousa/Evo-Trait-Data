@@ -1,17 +1,19 @@
-"""Read current Sheet1 identities, check figure scope, and detect writes during an audit."""
+"""Read the current registry identities (main table), check figure scope, and detect writes during an audit.
+
+Step 52c: the registry is read from the per-item records through _helpers/item_registry.py, not from a workbook.
+"""
 import csv
 import hashlib
 import re
 import subprocess
 import sys
 from collections import Counter
-from io import BytesIO
 from pathlib import Path
 from unicodedata import normalize
 
-from openpyxl import load_workbook
-
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / '_helpers'))
+from item_registry import evom1_registry_items
 TODO = ROOT / '_audits/figure_snapshot_2026-12'
 sys.path.insert(0, str(ROOT / '_tools'))
 from analysis_export_parity import compare_exports
@@ -57,34 +59,29 @@ def historical_workbook_bytes(name):
 
 class FigureRegistry:
     def __init__(self):
-        path = ROOT / '__ReadMe.xlsx'
-        data = path.read_bytes()
-        addon = ROOT / '__ReadMeAddON.xlsx'
-        self.initial = {path: hashlib.sha256(data).digest(), addon: hashlib.sha256(addon.read_bytes()).digest()}
-        workbook = load_workbook(BytesIO(data), read_only=True, data_only=True)
+        # the records of both tables are fingerprinted (as both workbooks were); the rows are the main table (as Sheet1 was)
+        records = evom1_registry_items(str(ROOT))
+        self.initial = {ROOT / r['record_path']: hashlib.sha256((ROOT / r['record_path']).read_bytes()).digest()
+                        for r in records}
         self.rows = {}
         encoded_items = {}
-        try:
-            values = iter(workbook['Sheet1'].values)
-            headers = next(values)
-            assert len(set(headers)) == len(headers), 'duplicate Sheet1 header'
-            assert {'Publication name', 'Item name', 'Item encoded', FORMAT} <= set(headers), 'missing Sheet1 fields'
-            for cells in values:
-                row = {h: clean(v) for h, v in zip(headers, cells)}
-                item, encoded = row['Item name'], row['Item encoded']
-                if not any((item, encoded, row['Publication name'])):
-                    continue
-                assert item and encoded and row['Publication name'], ('incomplete registry identity', item)
-                assert item not in self.rows, ('duplicate item', item)
-                assert encoded not in encoded_items, ('duplicate public key', encoded, item)
-                self.rows[item] = row
-                encoded_items[encoded] = item
-        finally:
-            workbook.close()
+        for record in records:
+            if record['registry_table'] != 'main':
+                continue
+            row = {h: clean(v) for h, v in record.items() if h not in ('record_version', 'registry_table', 'record_path')}
+            assert {'Publication name', 'Item name', 'Item encoded', FORMAT} <= set(row), 'missing registry fields'
+            item, encoded = row['Item name'], row['Item encoded']
+            if not any((item, encoded, row['Publication name'])):
+                continue
+            assert item and encoded and row['Publication name'], ('incomplete registry identity', item)
+            assert item not in self.rows, ('duplicate item', item)
+            assert encoded not in encoded_items, ('duplicate public key', encoded, item)
+            self.rows[item] = row
+            encoded_items[encoded] = item
 
     def check_unchanged(self):
         for path, before in self.initial.items():
-            assert hashlib.sha256(path.read_bytes()).digest() == before, ('workbook changed during figure audit', path)
+            assert hashlib.sha256(path.read_bytes()).digest() == before, ('registry record changed during figure audit', path)
 
     def check_figure_scope(self, index, config, ledger):
         items = set(index['items'])

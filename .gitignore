@@ -95,6 +95,15 @@ Hawrylycz_etal_2012/abagen_julich_v31/abagen_julich_v31_expression.csv
 _checks/__ReadMe_backup_*.xlsx
 *.kept-*
 
+# step 52c (December 2026): the registry workbooks and the registry snapshot left git. The reading workbook is written on
+# request (python3 _tools/registry/assemble_registry.py --export) and is never committed. The three old names stay ignored,
+# so that a copy written by an old branch or an old tool cannot be committed again.
+/__Registry_view.xlsx
+/~$__Registry_view.xlsx
+/__ReadMe.xlsx
+/__ReadMeAddON.xlsx
+/_checks/registry_snapshot.csv
+
 # step 50: listings that only make sense on the machine that wrote them (absolute paths, quoted script lines). Run the
 # generator when you need one (see _checks/README.md); do not commit its output.
 /_checks/csv_tsv_candidate_creators.csv

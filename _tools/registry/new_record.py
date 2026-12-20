@@ -8,7 +8,8 @@ Usage (Python 3.8 or later, standard library only):
           [--set "Progress stage=Built"] [--set "Taxon=Primates"] ... [--fields-csv FILE] \
           [--dir ITEM_DIR] [--stem STEM] [--expect-item-name NAME] [--expect-item-encoded CODE] [--dry-run] [--root DIR]
 
-  --table         main (listed in __ReadMe.xlsx) or addon (listed in __ReadMeAddON.xlsx)
+  --table         main or addon: the value of the field registry_table (until step 52c the two tables were the two
+                  workbooks; the reading workbook shows the table of each item in its last column)
   --citation      the full citation (column 'Citation (APA 7th-Annotated)')
   --item-number   for example "Table 1", "Figure 3A" (column 'Item number')
   --sequence      the a/b/c letter of papers with the same authors and year (column 'sequence'); usually absent
@@ -26,7 +27,8 @@ The tool computes '1st Author', 'other author(s)', 'year', 'Publication name', '
 'Item encoded' and 'DOI URL' by the rule (assemble_registry.derive_names). These fields cannot be set by hand.
 All or nothing: the record is checked together with every existing record (duplicate names, placement, name rule)
 before it is written. On any problem nothing is written and the exit status is 1. One file is written; no other file
-is touched. Run assemble_registry.py afterwards to refresh the views (do not commit the views in a pull request).
+is touched. The registry has no generated file: the helper _helpers/item_registry sees the new record at once.
+(python3 _tools/registry/assemble_registry.py --export writes a workbook to read; it is never committed.)
 Exit status: 0 done; 1 refused (nothing written); 2 wrong call or unreadable file.
 """
 import sys
@@ -141,7 +143,8 @@ def main(argv):
         print('new_record: dry run, nothing was written.')
         return 0
     A.write_files(root, {rel: A.record_bytes(opt['--table'], values)})
-    print('new_record: record written. Now run  python3 _tools/registry/assemble_registry.py  to refresh the views.')
+    print('new_record: record written. Scripts see it at once (_helpers/item_registry). For a workbook to read:  '
+          'python3 _tools/registry/assemble_registry.py --export')
     return 0
 
 

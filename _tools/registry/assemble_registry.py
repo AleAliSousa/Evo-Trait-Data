@@ -1,29 +1,40 @@
 #!/usr/bin/env python3
-"""assemble_registry.py - write the registry views from the per-item registry records.
+"""assemble_registry.py - check the per-item registry records; write the reading workbook on request.
 
 Since step 52 (17 December 2026) the registry of this repository is held in small text records:
 
   <item directory>/reference_tables/<stem>_registry.csv     one record per item (two columns: field,value)
   _SOURCE_DISPOSITION/registry_source_disposition.csv        the rows that are not items (one table)
 
-This tool reads every record and writes three GENERATED views. Never edit them by hand; edit a record
-(or use apply_edits.py / new_record.py in this folder) and run this tool again.
+Since step 52c (December 2026) the registry has NO generated file in git: the two registry workbooks and the text
+snapshot left the repository. Scripts read the records through _helpers/item_registry.R and _helpers/item_registry.py.
+For a person who wants to read the registry as one table, this tool writes a READING WORKBOOK on request:
 
-  __ReadMe.xlsx                  sheets Sheet1, SOURCE_DISPOSITION, AUTO_Public_TSV_FileList
-  __ReadMeAddON.xlsx             sheet Sheet1
-  _checks/registry_snapshot.csv  text copy of Sheet1 of __ReadMe.xlsx
+  __Registry_view.xlsx   at the repository root; ignored by git; never committed; never read by a script
+      Sheet1                     every item (main and addon): the 42 registry columns, then the column registry_table
+      SOURCE_DISPOSITION         the rows that are not items
+      AUTO_Public_TSV_FileList   the names of the public TSV files
+
+Edit a record (or use apply_edits.py / new_record.py in this folder); never edit the reading workbook: it is a copy.
 
 Usage (Python 3.8 or later, standard library only):
-  python3 _tools/registry/assemble_registry.py            validate, then write the three views
-  python3 _tools/registry/assemble_registry.py --check    write nothing; exit 1 if a view differs from what the
-                                                          records give (a hand-edited view) or validation fails
-  options: --root DIR (default: the repository that holds this file)   --outdir DIR (write the views there
-           instead, flat; the repository is not touched)   --quiet
+  python3 _tools/registry/assemble_registry.py            validate the records; write nothing
+  python3 _tools/registry/assemble_registry.py --export   validate, then write __Registry_view.xlsx at the root
+  python3 _tools/registry/assemble_registry.py --check    write nothing; validate, and compare the public TSV files
+                                                          with the records (see below); exit 1 on any error
+  options: --root DIR (default: the repository that holds this file)   --outdir DIR (write the reading workbook into
+           DIR instead; the repository is not touched)   --quiet
+
+The check of the public TSV files (--check only; it is not part of the plain validation, because a new record exists
+before its item is built): every file __Public/comparative-data/*.tsv is named by the 'Item encoded' of a record, and
+every record with an 'Item encoded' has its TSV. A difference is an error unless it is listed in
+_tools/registry/public_tsv_known_differences.csv (columns kind,name,reason; kind is tsv_without_record with the file
+name, or record_without_tsv with the Item name). A listed line that no longer applies is reported: delete it.
 
 All or nothing: every record is read and validated first. On any error nothing is written and the exit status is 1.
-Deterministic: the same records and the same list of public TSV files give byte-identical views (no dates, fixed
+Deterministic: the same records and the same list of public TSV files give a byte-identical workbook (no dates, fixed
 order, zip members stored without compression).
-Exit status: 0 done / views are current; 1 validation error or a view differs; 2 wrong call or the files cannot be read.
+Exit status: 0 done; 1 validation error or a difference that is not listed; 2 wrong call or the files cannot be read.
 """
 import sys
 sys.dont_write_bytecode = True
@@ -31,9 +42,11 @@ import os, re, struct, time, unicodedata, zlib
 
 RECORD_VERSION = '1'
 TABLES = ('main', 'addon')
-WORKBOOK = {'main': '__ReadMe.xlsx', 'addon': '__ReadMeAddON.xlsx'}
-SNAPSHOT = '_checks/registry_snapshot.csv'
-SNAPSHOT_OVERRIDES = '_checks/registry_snapshot_overrides.csv'
+READING_WORKBOOK = '__Registry_view.xlsx'       # written on request at the root; ignored by git; never committed
+H_TABLE = 'registry_table'                      # the last column of Sheet1 of the reading workbook: main or addon
+TSV_KNOWN = '_tools/registry/public_tsv_known_differences.csv'
+TSV_KNOWN_COLUMNS = ('kind', 'name', 'reason')
+TSV_KINDS = ('tsv_without_record', 'record_without_tsv')
 DISPOSITION = '_SOURCE_DISPOSITION/registry_source_disposition.csv'
 LEGACY = '_tools/registry/legacy_name_rule_exceptions.csv'
 PUBLIC_TSV_DIR = '__Public/comparative-data'
@@ -41,7 +54,8 @@ RECORD_SUFFIX = '_registry.csv'
 RECORD_DIR = 'reference_tables'
 AUTO_SHEET = 'AUTO_Public_TSV_FileList'
 
-# The 42 header texts of the registry, in sheet order (columns A to AP), exactly as in the header row.
+# The 42 header texts of the registry, in the order of the registry columns (A to AP in Sheet1 of the reading
+# workbook), exactly as in its header row.
 HEADERS = (
     'Citation (APA 7th-Annotated)',
     'sequence',
@@ -89,6 +103,7 @@ HEADERS = (
 H_CITATION, H_SEQUENCE, H_DOI_OVERRIDE, H_ITEM_NUMBER = HEADERS[0:4]
 H_FIRST, H_OTHER, H_YEAR, H_PUB, H_DOI, H_NAME, H_ENC, H_MATCH, H_DOI_URL = HEADERS[4:13]
 STORED_HEADERS = tuple(h for h in HEADERS if h != H_MATCH)      # column L is computed, never stored in a record
+# (The text of header L is kept as it was in the workbooks; the tool _tools/file_list.R that it names is retired.)
 RECORD_FIELDS = ('record_version', 'registry_table') + STORED_HEADERS
 LEGACY_COLUMNS = ('item_name', 'registry_table', 'kind', 'stored_publication_name', 'stored_item_name',
                   'stored_item_encoded', 'rule_publication_name', 'rule_item_name', 'rule_item_encoded',
@@ -141,7 +156,7 @@ def nfc(s):
 
 
 def sort_key(s):
-    # the order of _checks/registry_snapshot.R (order(method = "radix")): by code point, the same on every machine
+    # by code point (the order of R's order(method = "radix")), the same on every machine
     return s.encode('utf-8')
 
 
@@ -322,7 +337,7 @@ class Registry(object):
         self.disposition = []    # dicts {header: text}, the 42 headers, in file order
         self.legacy = {}         # item name -> dict of LEGACY_COLUMNS
         self.tsv = []            # names of the public TSV files, sorted
-        self.overrides = []      # dicts of _checks/registry_snapshot_overrides.csv (may be empty)
+        self.tsv_known = {}      # (kind, name) -> reason, from public_tsv_known_differences.csv (may be absent)
         self.errors = []         # problems found while reading
         self._listing = {}
 
@@ -465,16 +480,30 @@ def legacy_bytes(legacy):
     return csv_text(rows).encode('utf-8')
 
 
-def parse_overrides(data):
-    """_checks/registry_snapshot_overrides.csv as _checks/registry_snapshot.R reads it (a CSV written by R or by hand)."""
-    text = decode(data, SNAPSHOT_OVERRIDES).replace('\r\n', '\n').replace('\r', '\n')
-    if text and not text.endswith('\n'):
-        text += '\n'
-    rows = csv_parse(text, SNAPSHOT_OVERRIDES)
-    need = ('registry_key', 'column', 'workbook_text_starts_with', 'value', 'reason')
-    if not rows or any(c not in rows[0] for c in need):
-        raise RegistryError('%s must have the columns: %s' % (SNAPSHOT_OVERRIDES, ', '.join(need)))
-    return [dict(zip(rows[0], r)) for r in rows[1:] if len(r) == len(rows[0])]
+def parse_tsv_known(data):
+    """_tools/registry/public_tsv_known_differences.csv -> {(kind, name): reason}."""
+    rows = csv_parse(decode(data, TSV_KNOWN), TSV_KNOWN)
+    if not rows or tuple(rows[0]) != TSV_KNOWN_COLUMNS:
+        raise RegistryError('%s: the header line must be %s' % (TSV_KNOWN, ','.join(TSV_KNOWN_COLUMNS)))
+    out = {}
+    for k, r in enumerate(rows[1:], start=2):
+        if len(r) != len(TSV_KNOWN_COLUMNS):
+            raise RegistryError('%s: line %d has %d values, not %d' % (TSV_KNOWN, k, len(r), len(TSV_KNOWN_COLUMNS)))
+        kind, name, reason = r
+        if kind not in TSV_KINDS:
+            raise RegistryError('%s: line %d: kind is %r, not %s' % (TSV_KNOWN, k, kind, ' or '.join(TSV_KINDS)))
+        if not name or not reason.strip():
+            raise RegistryError('%s: line %d: name or reason is empty' % (TSV_KNOWN, k))
+        if (kind, name) in out:
+            raise RegistryError('%s: %s / %s is listed twice' % (TSV_KNOWN, kind, name))
+        out[(kind, name)] = reason
+    return out
+
+
+def tsv_known_bytes(known):
+    """The one written form of the list: by kind (in the order of TSV_KINDS), then by name."""
+    keys = sorted(known, key=lambda key: (TSV_KINDS.index(key[0]), sort_key(key[1])))
+    return csv_text([TSV_KNOWN_COLUMNS] + [[kind, name, known[(kind, name)]] for kind, name in keys]).encode('utf-8')
 
 
 def list_public_tsv(root):
@@ -496,7 +525,7 @@ def collect(root):
             reg.errors.append(str(e))
     for rel, parser, target, required in ((DISPOSITION, parse_disposition, 'disposition', True),
                                           (LEGACY, parse_legacy, 'legacy', True),
-                                          (SNAPSHOT_OVERRIDES, parse_overrides, 'overrides', False)):
+                                          (TSV_KNOWN, parse_tsv_known, 'tsv_known', False)):
         if not os.path.isfile(disk_path(root, rel)):
             if required:
                 reg.errors.append('%s: the file is missing' % rel)
@@ -725,15 +754,14 @@ def xlsx_bytes(sheets):
     return _zip_stored([(name, text.encode('utf-8')) for name, text in members])
 
 
-def table_rows(reg, table):
-    """The item rows of one table as lists of 42 texts, sorted by Item name (ties by citation); column L computed."""
+def all_rows(reg):
+    """The item rows of both tables as lists of 43 texts: the 42 registry columns (column L computed), then the
+    registry_table of the item. Sorted by Item name (ties by citation)."""
     tsv = frozenset(reg.tsv)
     rows = []
     for rec in reg.records:
-        if rec['table'] != table:
-            continue
         v = rec['values']
-        rows.append([public_tsv_match(v[H_ENC], tsv) if h == H_MATCH else v[h] for h in HEADERS])
+        rows.append([public_tsv_match(v[H_ENC], tsv) if h == H_MATCH else v[h] for h in HEADERS] + [rec['table']])
     j, a = HEADERS.index(H_NAME), HEADERS.index(H_CITATION)
     rows.sort(key=lambda r: (sort_key(r[j]), sort_key(r[a])))
     return rows
@@ -746,53 +774,65 @@ def disposition_rows(reg):
     return [rows[k] for k in order]
 
 
-def snapshot_bytes(reg, main_rows):
-    """_checks/registry_snapshot.csv in the format of _checks/registry_snapshot.R (write.csv: every value quoted),
-    with the optional overrides applied by the same rule. -> (bytes, notes)"""
-    out = [[r[HEADERS.index(H_NAME)]] + list(r) for r in main_rows]
-    out.sort(key=lambda r: sort_key(r[0]))
-    keys = [r[0] for r in out]
-    notes = []
-    for ov in reg.overrides:
-        k, cn = ov.get('registry_key', ''), ov.get('column', '')
-        val = ov.get('value', '').replace('\r\n', '\n').replace('\r', '\n')
-        guard = ov.get('workbook_text_starts_with', '').replace('\r\n', '\n').replace('\r', '\n')
-        if k not in keys or cn not in HEADERS:
-            notes.append('snapshot override NOT applied (row or column not found): %s / %s' % (k, cn))
-            continue
-        row = out[keys.index(k)]
-        c = 1 + HEADERS.index(cn)
-        if row[c] == val:
-            notes.append('snapshot override not needed (the record already holds the value; delete the line in %s): %s / %s'
-                         % (SNAPSHOT_OVERRIDES, k, cn))
-        elif guard and row[c].startswith(guard):
-            row[c] = val
-            notes.append('snapshot override applied (the record still holds the stale text): %s / %s' % (k, cn))
+def tsv_differences(reg):
+    """-> (the public TSV file names that no record names, the Item names of the records that have an
+    'Item encoded' and no TSV on disk). Both sorted."""
+    tsv = frozenset(reg.tsv)
+    named = {}
+    for rec in reg.records:
+        enc = rec['values'][H_ENC]
+        if enc:
+            named[enc if enc.lower().endswith('.tsv') else enc + '.tsv'] = rec['values'][H_NAME]
+    without_record = sorted((t for t in tsv if t not in named), key=sort_key)
+    without_tsv = sorted((named[f] for f in named if f not in tsv), key=sort_key)
+    return without_record, without_tsv
+
+
+def check_public_tsv(reg):
+    """The check 'every public TSV has a record, and every record with a code has its TSV'. -> (errors, notes).
+    It is kept apart from validate(): a record is written before its item is built, so new_record.py, apply_edits.py
+    and the plain run of this tool do not ask for the TSV. --check (the owner's build, and a session's last check) does."""
+    without_record, without_tsv = tsv_differences(reg)
+    found = [(TSV_KINDS[0], n) for n in without_record] + [(TSV_KINDS[1], n) for n in without_tsv]
+    errors, notes, listed = [], [], 0
+    for kind, name in found:
+        if (kind, name) in reg.tsv_known:
+            listed += 1
+        elif kind == TSV_KINDS[0]:
+            errors.append('PUBLIC TSV: %s/%s is named by no record (no record has this Item encoded)' % (PUBLIC_TSV_DIR, name))
         else:
-            notes.append('snapshot override NOT applied (the record holds other text than the guard): %s / %s' % (k, cn))
-    return csv_text([('registry_key',) + HEADERS] + out, always=True).encode('utf-8'), notes
+            errors.append('PUBLIC TSV: the record of %s has an Item encoded, and its TSV is not in %s/' % (name, PUBLIC_TSV_DIR))
+    if errors:
+        errors.append('PUBLIC TSV: %d difference(s) are not listed. Build or register the item; or, if the difference is '
+                      'meant, add a line to %s' % (len(errors), TSV_KNOWN))
+    still = frozenset(found)
+    for kind, name in sorted(reg.tsv_known, key=lambda key: (TSV_KINDS.index(key[0]), sort_key(key[1]))):
+        if (kind, name) not in still:
+            notes.append('%s / %s is listed in %s and no longer applies: delete its line' % (kind, name, TSV_KNOWN))
+    with_code = sum(1 for rec in reg.records if rec['values'][H_ENC])
+    notes.insert(0, 'public TSV check: %d TSV files; %d records with an Item encoded, %d without; differences: %d listed '
+                    'in %s, %d not listed' % (len(reg.tsv), with_code, len(reg.records) - with_code, listed, TSV_KNOWN,
+                                              len(found) - listed))
+    return errors, notes
 
 
 def build(reg):
-    """-> ({relative path: bytes} for the three views, notes). Call validate() first."""
-    main_rows = table_rows(reg, 'main')
-    addon_rows = table_rows(reg, 'addon')
-    head = [list(HEADERS)]
-    snap, notes = snapshot_bytes(reg, main_rows)
+    """-> ({relative path: bytes} of the reading workbook, notes). Call validate() first."""
+    rows = all_rows(reg)
+    head = list(HEADERS)
     views = {
-        WORKBOOK['main']: xlsx_bytes([('Sheet1', head + main_rows),
-                                      ('SOURCE_DISPOSITION', head + disposition_rows(reg)),
+        READING_WORKBOOK: xlsx_bytes([('Sheet1', [head + [H_TABLE]] + rows),
+                                      ('SOURCE_DISPOSITION', [head] + disposition_rows(reg)),
                                       (AUTO_SHEET, [[n] for n in reg.tsv])]),
-        WORKBOOK['addon']: xlsx_bytes([('Sheet1', head + addon_rows)]),
-        SNAPSHOT: snap,
     }
-    notes.insert(0, 'records: %d main, %d addon; disposition rows: %d; public TSV files: %d'
-                 % (len(main_rows), len(addon_rows), len(reg.disposition), len(reg.tsv)))
+    n_main = sum(1 for r in rows if r[-1] == 'main')
+    notes = ['records: %d main, %d addon; disposition rows: %d; public TSV files: %d'
+             % (n_main, len(rows) - n_main, len(reg.disposition), len(reg.tsv))]
     return views, notes
 
 
 def write_views(root, views):
-    """Write the views (all, or none). -> list of changed paths."""
+    """Write the reading workbook (all, or nothing). -> list of changed paths."""
     return write_files(root, views)
 
 
@@ -801,12 +841,14 @@ def default_root():
 
 
 def main(argv):
-    root, outdir, check, quiet = None, None, False, False
+    root, outdir, check, export, quiet = None, None, False, False, False
     args = list(argv)
     while args:
         a = args.pop(0)
         if a == '--check':
             check = True
+        elif a == '--export':
+            export = True
         elif a == '--quiet':
             quiet = True
         elif a in ('--root', '--outdir') and args:
@@ -818,6 +860,8 @@ def main(argv):
             print(__doc__); return 0
         else:
             sys.stderr.write('assemble_registry: unknown argument %r (see --help)\n' % a); return 2
+    if check and (export or outdir):
+        sys.stderr.write('assemble_registry: --check writes nothing; do not give --export or --outdir with it\n'); return 2
     root = os.path.abspath(root or default_root())
     if not os.path.isdir(root):
         sys.stderr.write('assemble_registry: %s is not a folder\n' % root); return 2
@@ -827,6 +871,10 @@ def main(argv):
     errors, notices = validate(reg)
     for n in notices:
         say('note: ' + n)
+    if check and not errors:
+        errors, notes = check_public_tsv(reg)
+        for n in notes:
+            say('note: ' + n)
     if errors:
         for e in errors:
             sys.stderr.write('ERROR: ' + e + '\n')
@@ -836,32 +884,30 @@ def main(argv):
     for n in notes:
         say('note: ' + n)
     if check:
-        bad = []
-        for rel in sorted(views):
-            full = disk_path(root, rel)
-            if not os.path.isfile(full):
-                bad.append('%s is missing' % rel)
-            elif open(full, 'rb').read() != views[rel]:
-                bad.append('%s differs from what the records give' % rel)
-        for b in bad:
-            sys.stderr.write('DIFFERENT: ' + b + '\n')
-        if bad:
-            sys.stderr.write('assemble_registry --check: %d view(s) are not what the records give. A view must not be '
-                             'edited by hand: edit the record and run assemble_registry.py.\n' % len(bad))
-            return 1
-        say('assemble_registry --check: the three views are what the records give (%.2f s).' % (time.time() - t0))
+        full = disk_path(root, READING_WORKBOOK)
+        if os.path.isfile(full):
+            with open(full, 'rb') as fh:
+                if fh.read() != views[READING_WORKBOOK]:
+                    say('note: %s in this folder is not what the records give now. It is a reading copy, not tracked: '
+                        'write it again with --export when you want to read it.' % READING_WORKBOOK)
+        say('assemble_registry --check: the %d records are valid and the public TSV files agree with them (%.2f s).'
+            % (len(reg.records), time.time() - t0))
         return 0
     if outdir:
         outdir = os.path.abspath(outdir)
         os.makedirs(outdir, exist_ok=True)
-        for rel in sorted(views):
-            with open(os.path.join(outdir, os.path.basename(rel)), 'wb') as fh:
-                fh.write(views[rel])
-        say('assemble_registry: 3 views written to %s (%.2f s); the repository was not touched.' % (outdir, time.time() - t0))
+        with open(os.path.join(outdir, READING_WORKBOOK), 'wb') as fh:
+            fh.write(views[READING_WORKBOOK])
+        say('assemble_registry: the reading workbook %s was written to %s (%.2f s); the repository was not touched.'
+            % (READING_WORKBOOK, outdir, time.time() - t0))
+        return 0
+    if not export:
+        say('assemble_registry: the %d records are valid (%.2f s). Nothing was written: the registry has no generated '
+            'file. For a workbook to read, give --export.' % (len(reg.records), time.time() - t0))
         return 0
     changed = write_views(root, views)
-    for rel in sorted(views):
-        say('%s  %s' % ('written  ' if rel in changed else 'unchanged', rel))
+    say('%s  %s   (a reading copy; ignored by git; never commit it)'
+        % ('written  ' if READING_WORKBOOK in changed else 'unchanged', READING_WORKBOOK))
     say('assemble_registry: done (%.2f s).' % (time.time() - t0))
     return 0
 

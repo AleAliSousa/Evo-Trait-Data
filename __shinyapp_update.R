@@ -161,13 +161,14 @@ if (DO_PUSH) {
     invisible(git("add", "-A"))
   } else {
     # Stage the app and what it reads from GitHub (DEPLOY.md, "Where the data
-    # comes from"), plus the two inputs build_data.R reads. Everything else in the
+    # comes from"), plus the trait tables build_data.R reads. (Until step 52c the registry
+    # workbook was staged here too; the registry is now the per-item records.) Everything else in the
     # repo (documents, paper folders, PDFs, drafts) stays unstaged, so a data
     # refresh cannot publish unrelated work in progress. --all restores the old
     # behaviour.
     stage_paths <- c("__ShinyApp", "__compiled",
                      grep("^__merging_", list.files(REPO), value = TRUE),
-                     "_keys", "__Public", "____EvoTrait_Table", "__ReadMe.xlsx")
+                     "_keys", "__Public", "____EvoTrait_Table")
     stage_paths <- stage_paths[file.exists(file.path(REPO, stage_paths))]
     invisible(git("add", "--", shQuote(stage_paths)))
     left <- sum(substr(git("status", "--porcelain"), 2, 2) != " ")  # not in the index

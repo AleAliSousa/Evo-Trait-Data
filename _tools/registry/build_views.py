@@ -2,27 +2,31 @@
 # -*- coding: utf-8 -*-
 """build_views.py - THE OWNER'S BUILD in one command: write every generated view from its records, then check (step 52b).
 
-Five files of this repository are GENERATED VIEWS. Nobody edits them by hand, and no pull request contains them:
+Two files of this repository are GENERATED VIEWS. Nobody edits them by hand, and no pull request contains them:
 
-  __ReadMe.xlsx, __ReadMeAddON.xlsx, _checks/registry_snapshot.csv     from the registry records         (assemble_registry.py)
   _SOURCE_DISPOSITION/verbatim_redaction_register.csv                  from the redaction pieces         (assemble_redaction_register.py)
   _SOURCE_DISPOSITION_REGISTER.md                                      from the disposition records      (assemble_disposition_register.py)
+
+Since step 52c (December 2026) the item registry has no generated view in git: the two registry workbooks and the
+registry snapshot left the repository. This build checks the registry records and writes the READING WORKBOOK
+__Registry_view.xlsx at the repository root (assemble_registry.py --export). The reading workbook is a copy to read:
+git ignores it, nobody commits it, and no script reads it.
 
 "The owner's build" means this tool, run by the owner on the branch main after pull requests were merged.
 
 Usage (Python 3.9 or later, standard library only; run it from anywhere, it works on the repository that holds it):
-  python3 _tools/registry/build_views.py                    assemble the five views, then run every check
+  python3 _tools/registry/build_views.py                    assemble the two views, write the reading workbook, then run every check
   python3 _tools/registry/build_views.py --sources DIR      the same, and verify the private originals in DIR, the folder of
                                                             Evo-Trait-Data-sources (it must hold _SOURCES_ROOT.md)
   python3 _tools/registry/build_views.py --check            write nothing; run only the checks (add --sources DIR for the private ones)
   option: --any-branch    run although the branch is not main (a session uses it to see the views in its working copy;
-                          it then restores the five files before its commit and never commits them)
+                          it then restores the two views before its commit and never commits them)
 
 What the default mode runs, in this order. It stops at the first step that fails, after that step's own message:
-  1  assemble_registry.py
+  1  assemble_registry.py --export                  (validates the registry records; writes the reading workbook)
   2  assemble_redaction_register.py                 (with --private DIR when --sources DIR is given)
   3  assemble_disposition_register.py
-  4  assemble_registry.py --check
+  4  assemble_registry.py --check                   (the records again, and the public TSV files against the records)
   5  assemble_redaction_register.py --check
   6  assemble_disposition_register.py --check
   7  _checks/check_no_publisher_files.py            (with --private DIR when --sources DIR is given)
@@ -46,11 +50,11 @@ import subprocess
 import sys
 import time
 
-VIEWS = ['__ReadMe.xlsx', '__ReadMeAddON.xlsx', '_checks/registry_snapshot.csv',
-         '_SOURCE_DISPOSITION/verbatim_redaction_register.csv', '_SOURCE_DISPOSITION_REGISTER.md']
+VIEWS = ['_SOURCE_DISPOSITION/verbatim_redaction_register.csv', '_SOURCE_DISPOSITION_REGISTER.md']
+READING_WORKBOOK = '__Registry_view.xlsx'          # written by step 1; ignored by git; never committed
 TOOLS = ['_tools/registry/assemble_registry.py', '_tools/registry/assemble_redaction_register.py',
          '_tools/registry/assemble_disposition_register.py', '_checks/check_no_publisher_files.py']
-COMMIT_MESSAGE = 'Build: generated views (registry, redaction register, disposition register)'
+COMMIT_MESSAGE = 'Build: generated views (redaction register, disposition register)'
 
 
 def say(text=''):
@@ -136,7 +140,7 @@ def main(argv):
         say('build_views: REFUSED. %s. The owner\'s build runs on main.'
             % ('The branch is %s, not main' % name if kind == 'branch' else 'The checkout is not on a branch'))
         say('             A session that wants to see the views in its working copy gives --any-branch,')
-        say('             restores the five generated files before its commit, and never commits them.')
+        say('             restores the two generated views before its commit, and never commits them.')
         return 2
 
     py = sys.executable or 'python3'
@@ -144,7 +148,7 @@ def main(argv):
     private = ['--private', sources] if sources else []
     steps = []
     if not args.check:
-        steps.append(('assemble_registry.py', [py, os.path.join(reg, 'assemble_registry.py')]))
+        steps.append(('assemble_registry.py --export', [py, os.path.join(reg, 'assemble_registry.py'), '--export']))
         steps.append(('assemble_redaction_register.py' + (' --private DIR' if sources else ''),
                       [py, os.path.join(reg, 'assemble_redaction_register.py')] + private))
         steps.append(('assemble_disposition_register.py', [py, os.path.join(reg, 'assemble_disposition_register.py')]))
@@ -187,7 +191,9 @@ def main(argv):
     if args.check:
         say('build_views: all %d checks passed. Nothing was written.' % len(steps))
         return 0
-    say('build_views: the five views were assembled and all checks passed (%d steps).' % len(steps))
+    say('build_views: the two views were assembled, the reading workbook was written and all checks passed (%d steps).'
+        % len(steps))
+    say('build_views: %s at the root is a copy to read. git ignores it: never commit it.' % READING_WORKBOOK)
 
     if kind != 'none':
         lines = git_lines(root, 'status', '--porcelain', '--untracked-files=all', '--', *VIEWS)

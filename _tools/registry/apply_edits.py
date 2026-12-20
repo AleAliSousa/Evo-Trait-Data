@@ -15,14 +15,14 @@ The list is a CSV in the format of the existing change lists (registry_changes_*
 Usage (Python 3.8 or later, standard library only):
   python3 _tools/registry/apply_edits.py <edits.csv>              apply to the records
   python3 _tools/registry/apply_edits.py <edits.csv> --dry-run    say what would change, write nothing
-  python3 _tools/registry/apply_edits.py <edits.csv> --assemble   apply, then write the three views as well
+  python3 _tools/registry/apply_edits.py <edits.csv> --assemble   apply, then write the reading workbook as well
   option: --root DIR (default: the repository that holds this file)
 
 All or nothing: every line is checked and the whole registry is validated with the edits in place (the same checks as
 assemble_registry.py, the name rule among them) before any record is written. On any problem nothing is written and
 the exit status is 1. The column 'Public TSV match ...' cannot be edited: the assembler computes it.
-The views (__ReadMe.xlsx, __ReadMeAddON.xlsx, _checks/registry_snapshot.csv) are not touched unless --assemble is
-given; otherwise run assemble_registry.py afterwards.
+The registry has no generated file in git. The reading workbook (__Registry_view.xlsx at the root; ignored by git)
+is written only when --assemble is given, or by: python3 _tools/registry/assemble_registry.py --export
 Exit status: 0 done; 1 refused (nothing written); 2 wrong call or unreadable file.
 """
 import sys
@@ -148,9 +148,10 @@ def main(argv):
         files_out.update(views)
     written = A.write_files(root, files_out)
     if assemble:
-        print('apply_edits: %d file(s) written (records and views).' % len(written))
+        print('apply_edits: %d file(s) written (records and the reading workbook).' % len(written))
     elif touched:
-        print('apply_edits: now run  python3 _tools/registry/assemble_registry.py  to refresh the views.')
+        print('apply_edits: the records are changed. For a workbook to read:  '
+              'python3 _tools/registry/assemble_registry.py --export')
     return 0
 
 
