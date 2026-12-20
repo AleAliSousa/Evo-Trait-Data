@@ -28,8 +28,8 @@
 #      the signature of a row added without running _tools/file_list.R, which
 #      owns the E:M formula family.
 #
-# Registry sources (step 50): a row can live in __ReadMe.xlsx (Sheet1) OR in
-# __ReadMeAddON.xlsx (the Nowak and Fleagle items; 157 build scripts read it with
+# Registry sources (step 50): a row can live in the item registry (main table) OR in
+# The item registry (AddON table) (the Nowak and Fleagle items; 157 build scripts read it with
 # their own lookup). Item names a merge references are resolved against Sheet1
 # only (that is all read_item()/enc() read); a TSV counts as CLAIMED, and a row
 # counts as half-written, when EITHER workbook has it. Before step 50 this check
@@ -48,7 +48,7 @@
 suppressPackageStartupMessages(library(readxl))
 
 # ---- Paths ------------------------------------------------------------------
-## project root = nearest ancestor containing __ReadMe.xlsx (works from _checks/
+## project root = nearest ancestor containing _PUBLIC_ROOT.md (works from _checks/
 ## or root, and on any clone, via Rscript / source() / RStudio)
 .script_path <- local({
   argv <- commandArgs(FALSE)
@@ -167,7 +167,7 @@ resolve <- function(item, override) {
     enc <- override[[item]]
   if (is.na(enc) || !nzchar(enc))
     return(list(enc = NA_character_,
-                why = "no encoding (not in __ReadMe.xlsx 'Item name', no enc_override)"))
+                why = "no encoding (not in the item registry 'Item name', no enc_override)"))
   if (!on_disk(enc)) return(list(enc = enc, why = "TSV not on disk"))
   list(enc = enc, why = NA_character_)
 }

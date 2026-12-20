@@ -73,9 +73,9 @@ stopifnot(nrow(clean) == 13L, !anyNA(clean$Structure), !anyNA(clean$Subregion),
 
 write.csv(clean, paste0(item_name, ".csv"), row.names = FALSE)
 
-## public TSV: Item encoded looked up by Item name in __ReadMe.xlsx, written to __Public/comparative-data/
+## public TSV: Item encoded looked up by Item name in the item registry, written to __Public/comparative-data/
 if (is.na(base)) {
-  warning("Repository root containing __ReadMe.xlsx was not found; public TSV skipped.")
+  warning("Repository root containing _PUBLIC_ROOT.md was not found; public TSV skipped.")
 } else {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
   if (!exists("evom1_item_encoded", mode = "function")) local({
@@ -88,7 +88,7 @@ if (is.na(base)) {
   })
   item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (is.na(item_encoded) || !nzchar(item_encoded)) {
-    warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+    warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
   } else {
     write.table(clean, file.path(base, "__Public", "comparative-data", paste0(item_encoded, ".tsv")),
                 sep = "\t", row.names = FALSE, quote = FALSE)

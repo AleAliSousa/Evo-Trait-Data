@@ -121,7 +121,7 @@ write.csv(final.dataframe, file = paste0(item_name, ".csv"), row.names = FALSE)
 message("Wrote ", item_name, ".csv  (", nrow(final.dataframe), " rows)")
 
 tsv_dir <- file.path(base, "__Public/comparative-data")
-if (is.na(base)) stop("Repository registry __ReadMe.xlsx not found")
+if (is.na(base)) stop("Repository registry _PUBLIC_ROOT.md not found")
 if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
 if (!exists("evom1_item_encoded", mode = "function")) local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)

@@ -96,7 +96,7 @@ verbatim: `F. Lachiver cited in Kayser (1961)` and `Moyle in Reardon (1999)`.
 
 ## Public export
 
-Add the row to `__ReadMe.xlsx` (`Item name = Ruf_Geiser_2015_Table1` plus the derived `Item
+Add the row to the item registry (`Item name = Ruf_Geiser_2015_Table1` plus the derived `Item
 encoded`) and run the `.R`, which writes `__Public/comparative-data/<Item encoded>.tsv`.
 
 ## Source layout audit (2026-11-28)

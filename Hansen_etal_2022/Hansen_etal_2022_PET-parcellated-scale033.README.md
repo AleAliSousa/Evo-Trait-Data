@@ -13,7 +13,7 @@ Shine JM, Carson RE, Tuominen L, Dagher A, Misic B (2022). *Mapping neurotransmi
 structural and functional organization of the human neocortex.* Nat Neurosci 25:1569–1581.
 doi:10.1038/s41593-022-01186-3.
 
-Registry (`__ReadMe.xlsx`): Item name **`Hansen_etal_2022_PET-parcellated-scale033`**; expected Item encoded
+Registry: Item name **`Hansen_etal_2022_PET-parcellated-scale033`**; expected Item encoded
 `10.1038%2Fs41593-022-01186-3_PET-parcellated-scale033` (now present in the main registry).
 Naming note: the registry formula strips spaces and underscores from `Item number`, so the item is
 hyphenated (`PET-parcellated-scale033`) rather than `PET_parcellated_scale033`; hyphens survive the formula.

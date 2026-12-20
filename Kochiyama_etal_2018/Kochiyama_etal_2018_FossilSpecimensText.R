@@ -89,7 +89,7 @@ write.csv(clean, paste0(item_name, ".csv"), row.names = FALSE)
 message(item_name, ": ", nrow(clean), " rows; date_mean_yBP computed from the printed ranges")
 
 ## ---- write public TSV ---------------------------------------------------------
-## Not yet in __ReadMe.xlsx; fall back to the proposed encoded name so a TSV is
+## Not yet in the item registry; fall back to the proposed encoded name so a TSV is
 ## still produced (matches the file already in __Public/comparative-data).
 tsv_dir <- file.path(base, "__Public", "comparative-data")
 enc <- NA_character_

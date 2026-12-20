@@ -208,7 +208,7 @@ item enters any species-resolving merge.**
 
 ## Human visual check of snapshot
 
-Not yet recorded in `__ReadMe.xlsx`. The transcription and the three checks above were done by
+Not yet recorded in the item registry. The transcription and the three checks above were done by
 an AI assistant; a human still needs to lay the snapshot beside pages R208–R209 and read a few
 rows **across**, including some from the middle of the table, and record `DDMMYYYY_initials` in
 the `Human visual check of snapshot` column.

@@ -29,7 +29,7 @@
 ## Output
 ##   Barks_etal_2014_unpublishedviaDeCasien.csv
 ##   plus a DOI/PMID-coded TSV in __Public/comparative-data/ when run inside the full
-##   Evo-Trait-Data repo (encoded name looked up from __ReadMe.xlsx).
+##   Evo-Trait-Data repo (encoded name looked up from the item registry).
 ##
 ## Notes
 ##   - No unit conversion is applied: MOESM3 values are already mm3 (the repo's
@@ -113,10 +113,10 @@ readr::write_csv(df, output_file)
 
 ## ---- 4. also write the DOI/PMID-coded TSV to __Public/comparative-data/ ------
 ## Same pattern as the deSousa / Barks-published converters: the encoded filename is
-## looked up from __ReadMe.xlsx ("Item name" -> "Item encoded"), so downstream scripts
+## looked up from the item registry ("Item name" -> "Item encoded"), so downstream scripts
 ## read this table by its stable coded name.
 if (is.na(base) || !file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
-  warning("No repository root with __ReadMe.xlsx found; TSV skipped.")
+  warning("No repository root with _PUBLIC_ROOT.md found; TSV skipped.")
 } else {
   tsv_dir   <- file.path(base, "__Public/comparative-data")
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -130,7 +130,7 @@ if (is.na(base) || !file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   })
   enc <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (is.na(enc) || !nzchar(enc)) {
-    warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+    warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
   } else if (!dir.exists(path.expand(tsv_dir))) {
     warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
   } else {

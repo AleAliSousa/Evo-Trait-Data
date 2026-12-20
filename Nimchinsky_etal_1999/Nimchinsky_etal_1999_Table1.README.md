@@ -1,6 +1,6 @@
 # Nimchinsky et al. 1999 — Table 1 (spindle cells in ACC area 24, 28 primates)
 Nimchinsky EA, Gilissen E, Allman JM, Perl DP, Erwin JM, Hof PR (1999). *A neuronal morphologic type unique to humans and great apes.* Proc Natl Acad Sci USA 96(9):5268-5273. doi:10.1073/pnas.96.9.5268. PMID 10220455. PMC21853.
-Full title (`__ReadMe.xlsx`): **"Table 1. Summary of the primate species investigated"**
+Full title (the item registry): **"Table 1. Summary of the primate species investigated"**
 
 ## Source->Snapshot
 Open-access HTML, `https://pmc.ncbi.nlm.nih.gov/articles/PMC21853/`, `section#T1` (snapshot HOWTO method 2). -> `..._Table1_snapshot.xlsx` (sheet `Table1`): 48 rows as printed — 28 species and the 20 clade rows they nest under, row order kept.

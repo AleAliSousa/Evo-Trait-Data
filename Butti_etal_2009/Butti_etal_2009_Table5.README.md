@@ -1,6 +1,6 @@
 # Butti et al. 2009 — Table 5 (total VEN numbers by species and region)
 Butti C, Sherwood CC, Hakeem AY, Allman JM, Hof PR (2009). *Total number and volume of Von Economo neurons in the cerebral cortex of cetaceans.* J Comp Neurol 515(2):243-259. doi:10.1002/cne.22055. PMID 19412956.
-Full title (`__ReadMe.xlsx`): **"Table 5. Results of Stereologic Estimates of Total VEN Numbers in the Investigated Species and Cortical Regions"**
+Full title (the item registry): **"Table 5. Results of Stereologic Estimates of Total VEN Numbers in the Investigated Species and Cortical Regions"**
 
 ## Source->Snapshot
 `..._Table5_snapshot.csv`: 9 rows as printed, species × region. The species name is printed once per block and left blank on the rows beneath it, exactly as on the page; the build carries it down. Hand transcription, as for Table 1.

@@ -16,7 +16,7 @@ Source format is a digital-native journal supplement workbook, `nyas_5978_sm_tab
 
 ## Snapshot → data readable
 
-Run `Zilles_etal_2011_TableS1.R` in a clean R session. It reads the existing snapshot (it never rebuilds it), names the 9 columns, squishes whitespace (so multi-line cells become single space-separated strings), drops blank rows; taxonomic heading rows (Insectivora, Scandentia, Chiroptera, Primates, Miscellaneous species) are carried down into `collection_group`; keeps rows with a catalogue number, adds `source_row`, and writes `Zilles_etal_2011_TableS1.csv` (1363 records). It then looks up `Item encoded` by exact `Item name` in `__ReadMe.xlsx` Sheet1 and writes the public TSV to `__Public/comparative-data/`, stopping if no registry code exists.
+Run `Zilles_etal_2011_TableS1.R` in a clean R session. It reads the existing snapshot (it never rebuilds it), names the 9 columns, squishes whitespace (so multi-line cells become single space-separated strings), drops blank rows; taxonomic heading rows (Insectivora, Scandentia, Chiroptera, Primates, Miscellaneous species) are carried down into `collection_group`; keeps rows with a catalogue number, adds `source_row`, and writes `Zilles_etal_2011_TableS1.csv` (1363 records). It then looks up `Item encoded` by exact `Item name` in the item registry (main table) and writes the public TSV to `__Public/comparative-data/`, stopping if no registry code exists.
 
 Units: Body weight g and fresh brain weight mg as printed (mg is already the project brain unit); section thickness µm; values kept as printed text, no conversion.
 

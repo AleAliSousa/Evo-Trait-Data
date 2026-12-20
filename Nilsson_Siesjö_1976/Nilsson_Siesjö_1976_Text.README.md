@@ -6,7 +6,7 @@ Nilsson, B., & Siesjö, B. K. (1976). A method for determining blood flow and ox
 
 **Item full original title:** values printed in running text (constructed snapshot)
 
-> **Not yet registered.** No `__ReadMe.xlsx` row exists for this item; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus) — the Mink_etal_1981 convention — and must be renamed if the registry resolves differently. Paste `Nilsson_Siesjö_1976_Text_registry_row.xlsx` to register.
+> **Not yet registered.** No registry row exists for this item; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus) — the Mink_etal_1981 convention — and must be renamed if the registry resolves differently. Paste `Nilsson_Siesjö_1976_Text_registry_row.xlsx` to register.
 
 ## Source
 

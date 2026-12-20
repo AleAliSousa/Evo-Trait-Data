@@ -1,6 +1,6 @@
 # Phillips_etal_2007_Table1
 
-Table 1 | Unadjusted midsagittal area measures of the CC and its subdivisions, total brain volume, and body weight. Source: `fulltext.xml` (PMC full text, PMC1945086), DOI in `__ReadMe.xlsx`.
+Table 1 | Unadjusted midsagittal area measures of the CC and its subdivisions, total brain volume, and body weight. Source: `fulltext.xml` (PMC full text, PMC1945086), DOI in the item registry.
 
 ## Build
 

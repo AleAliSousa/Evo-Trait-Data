@@ -307,6 +307,6 @@ if (file.exists(file.path(root, "_PUBLIC_ROOT.md"))) {
                 fileEncoding = "UTF-8")
     message(item_name, ": public TSV ", item_encoded, ".tsv")
   } else {
-    warning(item_name, ": no usable 'Item encoded' in __ReadMe.xlsx. Public TSV not written.")
+    warning(item_name, ": no usable 'Item encoded' in the item registry. Public TSV not written.")
   }
 }

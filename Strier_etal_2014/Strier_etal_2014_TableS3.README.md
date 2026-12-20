@@ -22,4 +22,4 @@ No published arithmetic relation recomputable from these cells; not assessed.
 
 ## Online database
 
-Registered by item name in `__ReadMe.xlsx`; public TSV: `10.1371%2Fjournal.pone.0114099_TableS3.tsv`. All columns have item-scoped definitions. Source database/catalog intake only; aggregate merge pipelines are unchanged.
+Registered by item name in the item registry; public TSV: `10.1371%2Fjournal.pone.0114099_TableS3.tsv`. All columns have item-scoped definitions. Source database/catalog intake only; aggregate merge pipelines are unchanged.

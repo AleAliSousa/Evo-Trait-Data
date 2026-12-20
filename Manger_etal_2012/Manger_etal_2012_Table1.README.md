@@ -3,7 +3,7 @@
 Manger PR, Prowse M, Haagensen M, Hemingway J (2012). *Quantitative analysis of neocortical gyrencephaly in African elephants and six species of cetaceans: comparison with other mammals.* J Comp Neurol 520(11):2430-2439. doi:10.1002/cne.23046
 
 ## Source -> snapshot -> CSV
-`Manger_etal_2012.pdf` (EndNote 2098), Table 1 on PDF p.3 (journal p.2432). `..._Table1_snapshot.csv` is a constructed snapshot read by eye from a 2.2x render: order sub-heading rows, the three elephant individuals, and the final 'Primates' range row all kept as printed. `..._Table1.R` -> `..._Table1.csv`: 30 animal rows (sub-headings carried down as `order_group`; primate range row dropped). TSV skipped until the registry row is pasted into `__ReadMe.xlsx`.
+`Manger_etal_2012.pdf` (EndNote 2098), Table 1 on PDF p.3 (journal p.2432). `..._Table1_snapshot.csv` is a constructed snapshot read by eye from a 2.2x render: order sub-heading rows, the three elephant individuals, and the final 'Primates' range row all kept as printed. `..._Table1.R` -> `..._Table1.csv`: 30 animal rows (sub-headings carried down as `order_group`; primate range row dropped). TSV skipped until the registry row is pasted into the item registry.
 
 ## Fidelity checks (all pass)
 - Elephant mean GI (4.01, 3.85, 3.81) = 3.89 and mean brain mass 5,076.67 g, as stated in the text.

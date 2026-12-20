@@ -1,6 +1,6 @@
 # Munger et al. 2022 — TABLE 1 (individuals: species, age, sex, brain weight)
 Munger EL, Edler MK, Hopkins WD, Hof PR, Sherwood CC, Raghanti MA (2022). *Comparative analysis of astrocytes in the prefrontal cortex of primates: Insights into the evolution of human brain energetics.* J Comp Neurol. doi:10.1002/cne.25387.
-Full title (`__ReadMe.xlsx`): **"TABLE 1 Individuals included in the present study with age (years), sex, and brain weight (grams) listed."**
+Full title (the item registry): **"TABLE 1 Individuals included in the present study with age (years), sex, and brain weight (grams) listed."**
 
 ## Source -> Snapshot -> Data readable
 - **Snapshot: `Munger_etal_2022_TABLE1_snapshot.csv`**, written by step 1 of `Munger_etal_2022_TABLE1.R` from the text layer of the publisher PDF held in the private source repository: `Munger_etal_2022/Munger-2022-Comparative analysis of astrocytes.pdf` (born-digital; `pdftools::pdf_text`, p. 3) **before any cleaning**. Owner decision, 04 Nov 2026, revising the same day's "snapshot not needed": the conversion to a snapshot lives in the build script and the snapshot is saved in this folder.
@@ -21,7 +21,7 @@ Full title (`__ReadMe.xlsx`): **"TABLE 1 Individuals included in the present stu
 ## Checks
 - Two PDF readers agree: the build (poppler text layer, as `pdftools`) and an independent word-position read (pdfplumber) give the same 25 rows; 0 mismatches in 100 cells. The rendered page was also compared by eye by the AI assistant.
 - Snapshot vs page (4 Nov 2026, AI assistant; **not** a human check): the rendered Table 1 was read across, row by row, against the snapshot. The caption, header and all 25 rows agree, including the blank species cells under each block and both footnote marks.
-- **Human visual check of snapshot: pending** (`__ReadMe.xlsx` column AJ; the person signs `DDMMYYYY_initials`).
+- **Human visual check of snapshot: pending** (registry column AJ; the person signs `DDMMYYYY_initials`).
 - Table 1 vs Table 4: Table 4's `n` never exceeds the Table 1 count for its species (6, 6, 7, 6; the chimpanzee EAAT2 rows have n = 4).
 - Table 1 vs text: the text says sexes were balanced; Table 1 prints 3 M / 3 F (*Macaca*, *Homo*), 4 M / 2 F (*Papio*) and 3 M / 4 F (*Pan*). Kept as printed.
 - Table checks (build HOWTO sec. 7a): none possible; Table 1 prints no totals.
@@ -44,7 +44,7 @@ Values read from the PDF text layer by the build script; no values typed by a pe
 - **Snapshot step: confirmed by R.** The owner ran this script on 4 Nov 2026 (08:43). It left the frozen snapshot unchanged, so R's extraction matched the Python mirror's (no `_snapshot_NEW.csv`). It rebuilt the CSV byte for byte and the TSV at the same size.
 
 ## Registry
-- `Item encoded` is `10.1002%2Fcne.25387_TABLE1`. The citation in column A of `__ReadMe.xlsx` ended with a space after the DOI; this was fixed on 4 Nov 2026. The script still stops, rather than write a misnamed TSV, if a space ever returns.
+- `Item encoded` is `10.1002%2Fcne.25387_TABLE1`. The citation in column A of the item registry ended with a space after the DOI; this was fixed on 4 Nov 2026. The script still stops, rather than write a misnamed TSV, if a space ever returns.
 - Snapshot columns: `Snapshot (if filename is not Item name)` stays empty, because the snapshot carries the standard name. `Snapshot filetype` is `csv`. `Human visual check of snapshot` is pending.
 
 Pipeline: Source (born-digital PDF) -> Snapshot (R step 1; confirmed by R run 04 Nov 2026) -> Data readable OK (R run 04 Nov 2026) -> Species harmonized -> Specimens registered -> Online database

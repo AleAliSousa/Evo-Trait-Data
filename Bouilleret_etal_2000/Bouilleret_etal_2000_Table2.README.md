@@ -1,7 +1,7 @@
 # Bouilleret_etal_2000_Table2
 
 **Item name** `Bouilleret_etal_2000_Table2` · **Item number** `Table 2` · **Item encoded** `10.1016%2FS0006-8993(99)02092-2_Table2` — *derived, awaiting registration*
-(the item is not yet in `__ReadMe.xlsx`; the code was derived as the registry formula would build it,
+(the item is not yet in the item registry; the code was derived as the registry formula would build it,
 DOI with `/` percent-encoded + `_` + item locus, the Mink_etal_1981 convention. Paste
 `Bouilleret_etal_2000_Table2_registry_row.xlsx`, run `_tools/file_list.R`, and rename the TSV if the registry resolves a different code.)
 

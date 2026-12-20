@@ -21,7 +21,7 @@
 #   - keeps blank CE cells blank (NA) - see errata E003/E004 for the two blanks
 #     the Methods text fills;
 #   - writes the analysis CSV, and the public TSV only once the item is
-#     registered in __ReadMe.xlsx.
+#     registered in the item registry.
 # The parameters apply to both groups (Autism and Control) alike; per case.
 # UNITS: um (grid, counting frame), counts, unitless CE. No conversion needed.
 #

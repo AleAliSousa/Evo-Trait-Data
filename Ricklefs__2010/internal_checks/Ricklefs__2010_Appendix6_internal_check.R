@@ -30,7 +30,7 @@ root <- local({
   d <- item_dir
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
-    stop("No __ReadMe.xlsx found above ", item_dir, call. = FALSE)
+    stop("No _PUBLIC_ROOT.md found above ", item_dir, call. = FALSE)
   d
 })
 folder    <- basename(item_dir)

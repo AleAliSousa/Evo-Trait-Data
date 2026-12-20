@@ -19,7 +19,7 @@ raw → snapshot → R script → usable csv/tsv.
 | `Lewitus_etal_2014_ExternalDatabaseS1sources_snapshot.xlsx` | **Snapshot** (sheet `Table`): the per-species table as printed. |
 | `Lewitus_etal_2014_ExternalDatabaseS1references.csv` | Citations, built by `Lewitus_etal_2014_ExternalDatabaseS1references.R` — **run that script first**. |
 | `Lewitus_etal_2014_ExternalDatabaseS1sources.R` | Preparation → `Lewitus_etal_2014_ExternalDatabaseS1sources.csv` (+ DOI-named TSV). Reads only the snapshot and the references CSV. |
-| `../__Public/comparative-data/10.1371%2Fjournal.pbio.1002000_ExternalDatabaseS1sources.tsv` | Public TSV, named from `__ReadMe.xlsx` (Item name → Item encoded). |
+| `../__Public/comparative-data/10.1371%2Fjournal.pbio.1002000_ExternalDatabaseS1sources.tsv` | Public TSV, named from the item registry (Item name → Item encoded). |
 
 A Word document is not digital-native in the sense of Tables S1/S8 (see the references README), so
 this item is built from a snapshot.
@@ -94,7 +94,7 @@ errors are listed in the `provenance_csv_check` column of
 
 ## Names and role
 
-Registered in `__ReadMe.xlsx` as Item number `External Database S1 _variable_sources` → Item name
+Registered in the item registry as Item number `External Database S1 _variable_sources` → Item name
 `Lewitus_etal_2014_ExternalDatabaseS1sources` (renamed 2026-09-28 from
 `Lewitus_etal_2014_ExternalDatabaseS1_variable_sources.*`). Source metadata, not trait values;
 `secondary` in the registry.

@@ -8,7 +8,7 @@
 Writes _checks/naming_check.csv (one row per finding) and exits 1 if any in-scope
 P1/P2 finding was found, 0 otherwise -- so it can gate a build.
 
-THE CONVENTION comes from __ReadMe.xlsx Sheet1 column F, which is a formula:
+THE CONVENTION comes from the registry column F, which is a formula:
 
     G & IF(H<>"", "_"&H, "_") & IF(I<>"", "_"&I, "_") & IF(B<>"", "_"&B, "")
     1st Author    other author(s)      year              optional sequence letter

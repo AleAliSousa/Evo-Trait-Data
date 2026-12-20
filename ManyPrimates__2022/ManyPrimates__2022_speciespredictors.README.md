@@ -25,7 +25,7 @@ the separate item script reads only its "Compilation for paper" sheet.
 Run ManyPrimates__2022_speciespredictors.R to write the 41-row
 ManyPrimates__2022_speciespredictors.csv and the registry-named TSV in
 __Public/comparative-data/. The script looks up its Item encoded value by
-Item name in the live __ReadMe.xlsx registry. Existing Species and
+Item name in the live item registry. Existing Species and
 vocal_repertoire_types column names and vocal numeric values are retained
 for downstream users.
 

@@ -6,7 +6,7 @@ variability and central constancy in mammalian visual system evolution.* Proc R 
 
 ## ⚠️ Registration mismatch — please review
 
-**This item was pre-registered in `__ReadMe.xlsx` as two entries, `Kaskan_etal_2005_Figure2` and
+**This item was pre-registered in the item registry as two entries, `Kaskan_etal_2005_Figure2` and
 `Kaskan_etal_2005_Figure3`.** Having now read the actual PDFs, neither figure is buildable:
 
 - **Figure 2** ("Cortical area scaling") and **Figure 3** ("Visual cortical scaling in nocturnal

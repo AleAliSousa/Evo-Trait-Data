@@ -17,7 +17,7 @@ per-genus registry items: the verified live census of Dec 12, 2026
 census of the AddON base on Dec 14, 2026 confirms that no
 Didelphimorphia-genus row (all fifteen built genus names checked, and
 Tlacuatzin besides) and no `Nowak__1999_Didelphimorphia` row stands
-in `__ReadMeAddON.xlsx`. This item is a pure first registration of the
+in the item registry (AddON table). This item is a pure first registration of the
 current builds; no SUPERSEDED entry is recorded for this order.
 
 **Tlacuatzin is not part of this item and is not a gap.** The genus

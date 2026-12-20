@@ -8,4 +8,4 @@ The exact source PDF held in the private source repository: `Gatome_etal_2010/Ga
 
 ## Build and validation
 
-From repository root run `Rscript --vanilla Gatome_etal_2010/Gatome_etal_2010_Table1.R`. The reader uses only this item’s frozen snapshot and writes its analysis CSV and the public TSV named by the `__ReadMe.xlsx` registry row. 39 long rows (13 printed rows × 3 fields), individual versus group summary flagged. Numeric cells remain as printed; no figures were extracted in this item, so no figure replot applies. The source PDF and snapshot still need the independent human source comparison.
+From repository root run `Rscript --vanilla Gatome_etal_2010/Gatome_etal_2010_Table1.R`. The reader uses only this item’s frozen snapshot and writes its analysis CSV and the public TSV named by the item registry row. 39 long rows (13 printed rows × 3 fields), individual versus group summary flagged. Numeric cells remain as printed; no figures were extracted in this item, so no figure replot applies. The source PDF and snapshot still need the independent human source comparison.

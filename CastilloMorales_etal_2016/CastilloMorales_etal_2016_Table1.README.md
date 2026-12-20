@@ -41,7 +41,7 @@ body mass^0.64), slope from the 493-species data of González-Lagos et al.
   recorded in that file's notes.
 - **Definitions:** `reference_tables/CastilloMorales_etal_2016_Table1_definitions.csv`.
 - **Online database:** public TSV `10.1098%2Frsob.160132_Table1.tsv` in
-  `__Public/comparative-data/`; registry row in `__ReadMe.xlsx`
+  `__Public/comparative-data/`; registry row in the item registry
   (Item name `CastilloMorales_etal_2016_Table1`).
 
 ## Table checks

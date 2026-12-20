@@ -45,7 +45,7 @@ clean <- snap %>%
 write_csv(clean, file.path(folder, paste0(item_name, ".csv")))
 message("Wrote ", item_name, ".csv  (", nrow(clean), " rows x ", ncol(clean), " cols)")
 
-## public TSV for the volume merge (ISBN-encoded; matches __ReadMe.xlsx + volumes_compiled.R)
+## public TSV for the volume merge (ISBN-encoded; matches the item registry + volumes_compiled.R)
 item_encoded <- "ISBN%3A0390672505_TABLE3"
 if (!is.na(base)) {
   tsv_dir <- file.path(base, "__Public", "comparative-data")

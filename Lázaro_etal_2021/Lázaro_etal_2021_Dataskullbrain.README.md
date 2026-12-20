@@ -1,6 +1,6 @@
 # Lázaro_etal_2021_Dataskullbrain
 
-Source: `Data_skull_brain.csv` (held in the private source repository: `Lázaro_etal_2021/Data_skull_brain.csv`). born-digital Dryad CSV; byte-identical frozen copy. Registry item: `Lázaro_etal_2021_Dataskullbrain` in `__ReadMe.xlsx`.
+Source: `Data_skull_brain.csv` (held in the private source repository: `Lázaro_etal_2021/Data_skull_brain.csv`). born-digital Dryad CSV; byte-identical frozen copy. Registry item: `Lázaro_etal_2021_Dataskullbrain` in the item registry.
 
 ## Build
 

@@ -55,5 +55,5 @@ on GitHub (https://github.com/jyj3010/dendritic-caliber-allometry) and Zenodo (h
 - [ ] Run the R scripts once: the three snapshot scripts (they should report "unchanged (frozen)"), the four item
       readers and the two scripts in `internal_checks/`. Then run `_tools/file_list.R` so the registry's public-TSV
       column fills.
-- [ ] Human visual check of the S1, S3 and references snapshots (`Human visual check of snapshot` in `__ReadMe.xlsx`,
+- [ ] Human visual check of the S1, S3 and references snapshots (`Human visual check of snapshot` in the item registry,
       DDMMYYYY_initials).

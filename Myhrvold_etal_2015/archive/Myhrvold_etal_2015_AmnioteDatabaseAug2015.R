@@ -146,7 +146,7 @@ if (!is.na(base)) {
   item_encoded <- unname(evom1_item_encoded(nfc(item_name), must_exist = FALSE))
   tsv_dir <- file.path(base, "__Public", "comparative-data")
   if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded)) {
-    message("No 'Item encoded' in __ReadMe.xlsx for ", item_name, " -- CSV written, public TSV skipped.")
+    message("No 'Item encoded' in the item registry for ", item_name, " -- CSV written, public TSV skipped.")
   } else if (!dir.exists(tsv_dir)) {
     message("__Public/comparative-data not mounted; TSV skipped.")
   } else {

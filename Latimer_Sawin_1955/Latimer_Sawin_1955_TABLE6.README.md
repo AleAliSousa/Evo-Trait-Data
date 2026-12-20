@@ -187,10 +187,10 @@ As for TABLES 1 and 2: `species_as_published` = "rabbit (race X)" (the paper's t
 
 ## Registry
 
-Row 998 of `__ReadMe.xlsx` (read 2026-11-07) was added by the owner: column A (the citation, ending with a single `https://doi.org/10.1002/cne.901030307`), D (`TABLE 6`) and M. Its formulas (E–L) resolve Item name `Latimer_Sawin_1955_TABLE6` and Item encoded `10.1002%2Fcne.901030307_TABLE6`, the name under which the public TSV was uploaded; L (Public TSV match) reads `notfound` until `_tools/file_list.R` is run.
+Row 998 of the item registry (read 2026-11-07) was added by the owner: column A (the citation, ending with a single `https://doi.org/10.1002/cne.901030307`), D (`TABLE 6`) and M. Its formulas (E–L) resolve Item name `Latimer_Sawin_1955_TABLE6` and Item encoded `10.1002%2Fcne.901030307_TABLE6`, the name under which the public TSV was uploaded; L (Public TSV match) reads `notfound` until `_tools/file_list.R` is run.
 
 * Columns N–AJ of the row still hold the owner's template copy of the TABLE 2 row. Paste N–AJ from `Latimer_Sawin_1955_TABLE4-7_registry_rows.xlsx` (find the row by Item name; HOW_TO_PASTE sheet). Never paste over E–L (formulas).
-* `__ReadMe.xlsx` was not edited.
+* The item registry was not edited.
 
 ## Human visual check of snapshot
 

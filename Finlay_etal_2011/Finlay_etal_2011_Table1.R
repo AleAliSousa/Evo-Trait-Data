@@ -45,7 +45,7 @@ out_path <- sub("_snapshot.csv$", ".csv", snap_path)
 write.csv(long, out_path, row.names = FALSE)
 message("wrote ", out_path, " (", nrow(long), " rows)")
 
-## ---- Public TSV: Item encoded looked up by Item name in __ReadMe.xlsx ----
+## ---- Public TSV: Item encoded looked up by Item name in the item registry ----
 item_name <- "Finlay_etal_2011_Table1"
 base <- normalizePath(file.path(getwd(), ".."), mustWork = FALSE)
 read_registry <- function(path) {
@@ -68,7 +68,7 @@ filecodes <- read_registry("main")
 item_encoded <- if (is.null(filecodes)) NA_character_ else
   filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' in __ReadMe.xlsx for ", item_name,
+  warning("No 'Item encoded' in the item registry for ", item_name,
           " -- public TSV NOT written.", call. = FALSE)
 } else {
   tsv_path <- file.path(base, "__Public", "comparative-data",

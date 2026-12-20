@@ -27,7 +27,7 @@ R run: 17 pass, 4 mismatch, 0 not_evaluable. Original values retained.
 
 ## Online database
 
-Registered by item name in `__ReadMe.xlsx`; public TSV: `10.1038%2Fncomms5747_TableS7.tsv`. All columns have item-scoped definitions. Source database/catalog intake only; aggregate merge pipelines are unchanged.
+Registered by item name in the item registry; public TSV: `10.1038%2Fncomms5747_TableS7.tsv`. All columns have item-scoped definitions. Source database/catalog intake only; aggregate merge pipelines are unchanged.
 
 <!-- errata:begin -->
 ## Errata

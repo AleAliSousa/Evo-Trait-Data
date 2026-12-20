@@ -1,6 +1,6 @@
 # Sarko_etal_2009_Table2
 
-Table 2 | Cellular composition of insectivore brains. Source: `Sarko-2009-Cellular scaling rul.pdf`, PDF page 6–7, DOI in `__ReadMe.xlsx`.
+Table 2 | Cellular composition of insectivore brains. Source: `Sarko-2009-Cellular scaling rul.pdf`, PDF page 6–7, DOI in the item registry.
 
 ## Build
 

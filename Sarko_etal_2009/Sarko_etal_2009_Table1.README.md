@@ -1,6 +1,6 @@
 # Sarko_etal_2009_Table1
 
-Table 1 | Comparative cellular composition of the brains of five insectivore species. Source: `Sarko-2009-Cellular scaling rul.pdf`, PDF page 4, DOI in `__ReadMe.xlsx`.
+Table 1 | Comparative cellular composition of the brains of five insectivore species. Source: `Sarko-2009-Cellular scaling rul.pdf`, PDF page 4, DOI in the item registry.
 
 ## Build
 

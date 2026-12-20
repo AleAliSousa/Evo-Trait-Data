@@ -4,7 +4,7 @@ van Haarlem CS, Hynes C, Jackson AL, Mitchell KJ, O'Connell RG, Healy K (2026). 
 drives the tempo of visual perception across the animal kingdom.* Nat Ecol Evol.
 doi:10.1038/s41559-026-02994-7.
 
-Registry (`__ReadMe.xlsx`): Item **`Haarlem_etal_2026_CFFdataset`**, encoded
+Registry: Item **`Haarlem_etal_2026_CFFdataset`**, encoded
 `10.1038%2Fs41559-026-02994-7_CFFdataset`. Stage cells to set (Snapshot = "none - digital-native
 (Haarlem_et_al_cff_dataset_21_10_2025.csv; SHA-256
 bc9bfd6f923c4e58e69e7aafefe02d1793d5a3a62c7d673d835747205afc1f26)").

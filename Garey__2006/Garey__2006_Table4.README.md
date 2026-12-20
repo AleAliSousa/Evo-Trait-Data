@@ -2,7 +2,7 @@
 
 Garey LJ (2006). *Brodmann's Localisation in the Cerebral Cortex* (3rd ed.; translation of K. Brodmann 1909, *Vergleichende Lokalisationslehre der Grosshirnrinde*). Springer. ISBN 978-0-387-26917-7 (catalogued under alt id `ISBN:9780387269177`). First English edition: Smith-Gordon, London, 1994.
 
-Registry (`__ReadMe.xlsx`): Item name **`Garey__2006_Table4`**, encoded `ISBN%3A9780387269177_Table4`
+Registry: Item name **`Garey__2006_Table4`**, encoded `ISBN%3A9780387269177_Table4`
 (after the registry row `Garey__2006_Table4_registry_row.xlsx` is pasted and `_tools/file_list.R` is run).
 
 ## Why this folder is not called Brodmann

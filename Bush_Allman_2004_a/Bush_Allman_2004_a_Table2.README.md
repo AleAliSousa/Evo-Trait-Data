@@ -3,7 +3,7 @@
 Bush EC, Allman JM (2004). *The scaling of frontal cortex in primates and carnivores.*
 PNAS 101(11):3962-3966.
 
-Full title (`__ReadMe.xlsx`): **"Table 2. Volumes for cortical regions for 55 species of mammals (cm3)"**
+Full title (the item registry): **"Table 2. Volumes for cortical regions for 55 species of mammals (cm3)"**
 (called Table 2 in text though linked under Supporting Information).
 
 ## Source -> Snapshot

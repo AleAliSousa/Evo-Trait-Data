@@ -1,6 +1,6 @@
 # HerculanoHouzel_etal_2006_Table1
 
-Table 1 | Comparative cellular composition of the brains of six rodent species. Source: `Herculano-Houzel-2006-Cellular scaling rul.pdf`, PDF page 2, DOI in `__ReadMe.xlsx`.
+Table 1 | Comparative cellular composition of the brains of six rodent species. Source: `Herculano-Houzel-2006-Cellular scaling rul.pdf`, PDF page 2, DOI in the item registry.
 
 ## Build
 

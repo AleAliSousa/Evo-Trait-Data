@@ -23,7 +23,7 @@ public TSV. The full verbatim extraction of all 14 tables is archived
 in `extracted_tables/` with its REPORT.md. See
 `Kruska__1980_Tabelle1.README.md` and `Kruska__1980_Tabelle2.README.md`
 for methods, data role (primary), caveats and table checks. Registry
-rows in `__ReadMe.xlsx` added 2026-11-18.
+rows in the item registry added 2026-11-18.
 
 Quality Notes:
 

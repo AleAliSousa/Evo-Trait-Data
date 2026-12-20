@@ -6,14 +6,14 @@ library(readxl)
 library(writexl)
 
 repo <- local({                       # step 44: root of THIS checkout = EVOM1_REPO, else the nearest folder above the script
-  d <- Sys.getenv("EVOM1_REPO", "")   # that holds __ReadMe.xlsx; never a fixed path, and no silent fallback
+  d <- Sys.getenv("EVOM1_REPO", "")   # that holds _PUBLIC_ROOT.md; never a fixed path, and no silent fallback
   if (nzchar(d)) d <- path.expand(d) else {
     a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
     d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
     while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   }
   if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
-    stop("Cannot locate the Evo-Trait-Data checkout (no __ReadMe.xlsx at or above the script, or at EVOM1_REPO). ",
+    stop("Cannot locate the Evo-Trait-Data checkout (no _PUBLIC_ROOT.md at or above the script, or at EVOM1_REPO). ",
          "Run the script from inside the repository or set EVOM1_REPO.", call. = FALSE)
   normalizePath(d)
 })
@@ -69,7 +69,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
 item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 if (is.na(item_encoded)) {
   item_encoded <- "10.1111%2Fjzo.12608_TableS1"     # fallback until registry row added
-  warning("Item not yet in __ReadMe.xlsx; using known encoded name.")
+  warning("Item not yet in the item registry; using known encoded name.")
 }
 tsv_dir <- "__Public/comparative-data/"
 if (dir.exists(tsv_dir))

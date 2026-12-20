@@ -5,7 +5,7 @@
 ##
 ## Input : Jang__2026_SupplementaryMaterialReferences_snapshot.csv (written by Jang__2026_SupplementaryMaterialReferences_snapshot.R)
 ## Output: Jang__2026_SupplementaryMaterialReferences.csv and __Public/comparative-data/<Item encoded>.tsv
-##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name).
+##         (Item encoded looked up in the item registry (main table) by Item name).
 ##
 ## What this reader changes (the snapshot keeps the printed layout):
 ##   - drops the 'References' heading row; one row per printed entry, in printed order;

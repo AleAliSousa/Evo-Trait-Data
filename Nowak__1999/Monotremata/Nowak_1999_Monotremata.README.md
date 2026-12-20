@@ -9,7 +9,7 @@ Ornithorhynchidae), Nowak (1999) *Walker's Mammals of the World*,
 **REVISED Dec 17, 2026** — this is the revised item, staged locally
 in `order-items/monotremata-revision/`; nothing has been pushed and
 no PR has been opened. The original filing (2 genera, 37 rows) is
-PR #7, registered in `__ReadMeAddON.xlsx` **row 94** (staged
+PR #7, registered in the item registry (AddON table) **row 94** (staged
 Dec 14, 2026). This revision folds in the order's remaining genus,
 Ornithorhynchus (built Dec 17, 2026), after Zaglossus at the tail
 of the item; the AddON row is not re-registered — its N.B. is
@@ -29,7 +29,7 @@ AddON-only mechanism, FILING_PLAN.md amendment of Dec 14, 2026):
 
 Both items' live registrations came from the owner's registry update
 of Dec 14, 2026 (commit 80ac6e8), which moved all 62 remaining live
-per-genus items from `__ReadMe.xlsx` into `__ReadMeAddON.xlsx`.
+per-genus items from the item registry (main table) into the item registry (AddON table).
 
 ## Decisions applied
 

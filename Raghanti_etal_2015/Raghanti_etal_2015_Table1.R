@@ -13,7 +13,7 @@
 ## Input : Raghanti_etal_2015_Table1_snapshot.xlsx (sheet "Table1"): two header
 ##         rows, then 8 species x (4 regions x 2 cell types)
 ## Output: <script stem>.csv   one row per species (8)
-##         <Item encoded>.tsv in __Public/comparative-data/ (named from __ReadMe.xlsx)
+##         <Item encoded>.tsv in __Public/comparative-data/ (named from the item registry)
 ##
 ## .xlsx, not .csv: the header is two tiers deep - each of the four cortical
 ## regions spans a "% VEN" and a "% Fork cells" column, and "Species" spans both
@@ -104,7 +104,7 @@ key_path <- if (!is.na(base)) file.path(base, "_keys", "Hof", "species_key.csv")
 species_accepted <- rep(NA_character_, length(species_printed))
 if (is.na(key_path) || !file.exists(key_path)) {
   stop("Species key not found. Run this script from inside a clone of the ",
-       "repository, so this folder sits under the one holding __ReadMe.xlsx. ",
+       "repository, so this folder sits under the one holding _PUBLIC_ROOT.md. ",
        "Run it from a loose folder and the species column comes out empty - ",
        "which is how the first version of this file was committed with no ",
        "species names in it.", call. = FALSE)
@@ -144,7 +144,7 @@ stopifnot(!anyNA(clean$species))   # never write a file with an empty species co
 write.csv(clean, output_csv, row.names = FALSE)
 say("built: ", output_csv, " - ", nrow(clean), " rows x ", ncol(clean), " columns.")
 
-## ---- public TSV: look up the DOI/PMID code from __ReadMe.xlsx (don't hardcode) ----
+## ---- public TSV: look up the DOI/PMID code from the item registry (don't hardcode) ----
 tsv_dir      <- file.path(base, "__Public/comparative-data/")
 item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -159,7 +159,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
   unname(evom1_item_encoded(item_name, must_exist = FALSE))
 } else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' (DOI) for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' (DOI) for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

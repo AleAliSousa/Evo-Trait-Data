@@ -36,4 +36,4 @@ The reader recomputes, in memory, the printed CCA/BM ratio from the table's own 
 Will be staged as a DOI-coded TSV in `__Public/comparative-data/` on registration:
 
 - `10.1159%2F000113587_TABLE3.tsv` <-- ONLINE COPY (read by the merge pipeline)
-- Code to be registered in `__ReadMe.xlsx` (Item name `Tarpley_Ridgway_1994_TABLE3` → Item encoded `10.1159%2F000113587_TABLE3`).
+- Code to be registered in the item registry (Item name `Tarpley_Ridgway_1994_TABLE3` → Item encoded `10.1159%2F000113587_TABLE3`).

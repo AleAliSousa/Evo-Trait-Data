@@ -17,7 +17,7 @@
 ## publisher download, jezb23105-sup-0001-sd1_data_for_cams_pigs_
 ## goats.xlsx, kept verbatim in this folder under its original name.
 ## A digital-native file needs no snapshot when the registry lists it
-## and the build script reads it directly: __ReadMe.xlsx records this
+## and the build script reads it directly: The registry records this
 ## filename in the item's "Snapshot filename" field. Nothing was
 ## re-saved or converted. This script reads ONLY that file.
 ## (SD2 and SD3, also in this folder, are the paper's methods and
@@ -41,7 +41,7 @@
 ## Outputs:
 ##   Balcarcel_etal_2022_SD1.csv   (this folder)
 ##   __Public/comparative-data/<Item encoded>.tsv
-##     (Item encoded looked up in __ReadMe.xlsx by Item name)
+##     (Item encoded looked up in the item registry by Item name)
 ## ============================================================================
 
 ## ---- self-locating header: names are derived, never retyped ----------------
@@ -87,13 +87,13 @@ folder    <- dirname(script_path)
 base      <- sub("\\.R$", "", basename(script_path))
 item_name <- base
 
-## ---- repo root (walk up to __ReadMe.xlsx) ----------------------------------
+## ---- repo root (walk up to _PUBLIC_ROOT.md) ----------------------------------
 repo_root <- folder
 while (!file.exists(file.path(repo_root, "_PUBLIC_ROOT.md")) &&
        dirname(repo_root) != repo_root)
   repo_root <- dirname(repo_root)
 if (!file.exists(file.path(repo_root, "_PUBLIC_ROOT.md")))
-  stop("__ReadMe.xlsx not found walking up from ", folder)
+  stop("_PUBLIC_ROOT.md not found walking up from ", folder)
 
 ## ---- Item encoded, looked up by Item name (never by row number) ------------
 if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(repo_root, "_helpers", "item_registry.R")))) source(file.path(repo_root, "_helpers", "item_registry.R"), local = FALSE)

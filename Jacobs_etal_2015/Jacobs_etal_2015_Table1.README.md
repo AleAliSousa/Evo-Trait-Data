@@ -25,7 +25,7 @@ The analysis table is long: one row per region x layer/total. Layer IV in M1 is 
 ## Checks
 
 The six M1 rows plus total reproduce Table 1 exactly; the five present M1 layers sum to the printed
-total of 1,591 um. The existing `__ReadMe.xlsx` row for `Jacobs_etal_2015_Table1` supplies the public
+total of 1,591 um. The existing registry row for `Jacobs_etal_2015_Table1` supplies the public
 TSV identifier.
 
 

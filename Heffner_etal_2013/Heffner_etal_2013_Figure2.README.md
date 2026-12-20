@@ -49,7 +49,7 @@ kHz; dB SPL.
 | `Heffner_etal_2013_Figure2_registry_row.xlsx` | registry row proposal (live 34-col Sheet1 header) |
 | `__Public/comparative-data/10.1016%2Fj.heares.2012.09.011_Figure2.tsv` | public TSV (repo-level) |
 
-Human visual check of the snapshot: pending (record `DDMMYYYY_initials` in `__ReadMe.xlsx` column AH).
+Human visual check of the snapshot: pending (record `DDMMYYYY_initials` in the registry column AH).
 
 ## Source audit continuation (2026-11-30; Heffner_etal_2013_Figure2)
 

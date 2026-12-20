@@ -26,7 +26,7 @@ base <- dataset_root <- local({
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
-if (is.na(base)) stop("Could not find the repository root containing __ReadMe.xlsx.", call. = FALSE)
+if (is.na(base)) stop("Could not find the repository root containing _PUBLIC_ROOT.md.", call. = FALSE)
 setwd(base)
 
 # ---- species resolver (single source of truth = _keys) ----------------------

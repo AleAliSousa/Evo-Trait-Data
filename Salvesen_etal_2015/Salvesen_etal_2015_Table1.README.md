@@ -9,7 +9,7 @@ package fields after extraction. All cells match the pre-repair workbook.
 six-row analysis CSV byte for byte (SHA-256 `3285c956630fa8bff73180851d21656b98ff8e77eb7727bd516f72eca73b93cf`).
 
 **Item name** `Salvesen_etal_2015_Table1` · **Item number** `Table 1` · **Item encoded** *not yet registered* — paste
-`Salvesen_etal_2015_Table1_registry_row.xlsx` into `__ReadMe.xlsx` Sheet1, run `_tools/file_list.R`, then re-run the build to
+`Salvesen_etal_2015_Table1_registry_row.xlsx` into the item registry (main table), run `_tools/file_list.R`, then re-run the build to
 write the public TSV (the build prints `not yet registered - TSV skipped` until then).
 
 Salvesen, L., Ullerup, B. H., Sunay, F. B., Brudek, T., Løkkegaard, A., Agander, T. K., Winge, K., & Pakkenberg, B. (2015). Changes in total cell numbers of the basal ganglia in patients with multiple system atrophy — a stereological study. *Neurobiology of Disease*, 74, 104–113. <https://doi.org/10.1016/j.nbd.2014.11.008>

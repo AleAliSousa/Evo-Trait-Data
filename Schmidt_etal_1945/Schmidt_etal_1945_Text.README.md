@@ -6,7 +6,7 @@ Schmidt, C. F., Kety, S. S., & Pennes, H. H. (1945). The gaseous metabolism of t
 
 **Item full original title:** values printed in running text (constructed snapshot)
 
-> **Not yet registered.** No `__ReadMe.xlsx` row exists for this item; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus) — the Mink_etal_1981 convention — and must be renamed if the registry resolves differently. Paste `Schmidt_etal_1945_Text_registry_row.xlsx` to register.
+> **Not yet registered.** No registry row exists for this item; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus) — the Mink_etal_1981 convention — and must be renamed if the registry resolves differently. Paste `Schmidt_etal_1945_Text_registry_row.xlsx` to register.
 
 ## Source
 

@@ -6,7 +6,7 @@ Sahlin, C., Brismar, J., Delgado, T., Owman, C., Salford, L. G., & Svendgaard, N
 
 **Item full original title:** TABLE VI — Ability of CBF to autoregulate (and effects on CMRO2) during angiotensin-induced hypertension at the MABP levels indicated, in comparison with control levels of normotension tested
 
-> **Not yet registered.** No `__ReadMe.xlsx` row exists for this item; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus) — the Mink_etal_1981 convention — and must be renamed if the registry resolves differently. Paste `Sahlin_etal_1987_TABLEVI_registry_row.xlsx` to register.
+> **Not yet registered.** No registry row exists for this item; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus) — the Mink_etal_1981 convention — and must be renamed if the registry resolves differently. Paste `Sahlin_etal_1987_TABLEVI_registry_row.xlsx` to register.
 
 ## Source
 

@@ -53,7 +53,7 @@ out <- raw[, c("Species", "species_as_published", "specimen_as_published", "area
 readr::write_csv(out, "PalomeroGallagher_Zilles_2018_TableS3.csv", na = "")
 message(item_name, ": ", nrow(out), " rows written")
 
-## ---- public TSV: look up Item encoded from __ReadMe.xlsx ----
+## ---- public TSV: look up Item encoded from the item registry ----
 tsv_dir      <- file.path(base, "__Public", "comparative-data")
 item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -69,7 +69,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
 } else NA_character_
 
 if (length(item_encoded) == 0 || is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx yet; TSV skipped. ",
+  warning("No 'Item encoded' for '", item_name, "' in the item registry yet; TSV skipped. ",
           "Paste the registry row (PalomeroGallagher_Zilles_2018_TableS3_registry_row.xlsx) first.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")

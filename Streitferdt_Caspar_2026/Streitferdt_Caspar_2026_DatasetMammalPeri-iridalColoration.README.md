@@ -21,7 +21,7 @@ Outputs:
 
 Definitions: `reference_tables/Streitferdt_Caspar_2026_DatasetMammalPeri-iridalColoration_definitions.csv`.
 
-**R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 8 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`. The public TSV name comes from `__ReadMe.xlsx`, or from `__ReadMeAddON.xlsx` while the row waits there.
+**R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 8 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`. The public TSV name comes from the item registry (main table), or from the item registry (AddON table) while the row waits there.
 
 **Columns.** `source_line`, `species_as_published`, `id`, `peri_iridal_brightness`, `eye_size_mm`, `eye_size_ref_key`, `min_latitude_deg`, `median_latitude_deg`, `latitude_ref_key`, `nocturnality`, `nocturnality_ref_key`, `locality`, `notes`, `native_lat_range`, `photo_url`, `in_interspecific_sample` (FALSE for the 30 rows noted "Only used for intraspecific comparison"), `value_flags`, `observation_level`, `source_locator`.
 

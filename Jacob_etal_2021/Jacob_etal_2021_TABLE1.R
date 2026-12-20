@@ -28,7 +28,7 @@ dataset_root <- local({
   d <- paper_dir
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
-    stop("No __ReadMe.xlsx found above ", paper_dir, call. = FALSE)
+    stop("No _PUBLIC_ROOT.md found above ", paper_dir, call. = FALSE)
   d
 })
 snapshot_csv   <- file.path(paper_dir, paste0(item_name, "_snapshot.csv"))

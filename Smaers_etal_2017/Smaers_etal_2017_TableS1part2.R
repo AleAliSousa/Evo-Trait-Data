@@ -27,7 +27,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder <- paper_dir <- dirname(.sp)                                   # this paper's folder
-item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches __ReadMe.xlsx)
+item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches the item registry)
 base <- dataset_root <- local({                                      # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -68,7 +68,7 @@ final.dataframe <- dat %>%
 
 options(scipen = 999)
 
-## ---- SAVE: local CSV + DOI-named TSV (named from __ReadMe.xlsx 'Item encoded') ----
+## ---- SAVE: local CSV + DOI-named TSV (named from the item registry 'Item encoded') ----
 item_name <- tryCatch(gsub("\\.R$", "", basename(.sp)),
                       error = function(e) tools::file_path_sans_ext(output_file))
 if (is.null(item_name) || !nzchar(item_name)) item_name <- tools::file_path_sans_ext(output_file)
@@ -92,7 +92,7 @@ filecodes    <- evom1_registry_items(table = "main", na_empty = TRUE)
 norm_key     <- function(x) tolower(gsub("[ _]", "", as.character(x)))
 item_encoded <- filecodes$"Item encoded"[match(norm_key(item_name), norm_key(filecodes$"Item name"))]
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' (DOI) for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' (DOI) for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

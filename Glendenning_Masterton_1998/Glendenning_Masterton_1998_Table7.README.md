@@ -16,7 +16,7 @@ The snapshot keeps both printed lists side by side with the printed headers ("Al
 
 ## Registry status
 
-No `__ReadMe.xlsx` row existed for this paper. **Item encoded is derived by the house convention** — url-encoded DOI + `_` + compacted Item number: `10.1159/000006530` → `10.1159%2F000006530`, Item number "Table 7" → `10.1159%2F000006530_Table7`. The build script uses that derived name and, once the owner pastes `Glendenning_Masterton_1998_Table7_registry_row.xlsx` into Sheet1, stops if the registry's Item encoded differs (the registry is the authority). `__ReadMe.xlsx` was not edited.
+No registry row existed for this paper. **Item encoded is derived by the house convention** — url-encoded DOI + `_` + compacted Item number: `10.1159/000006530` → `10.1159%2F000006530`, Item number "Table 7" → `10.1159%2F000006530_Table7`. The build script uses that derived name and, once the owner pastes `Glendenning_Masterton_1998_Table7_registry_row.xlsx` into Sheet1, stops if the registry's Item encoded differs (the registry is the authority). The item registry was not edited.
 
 ## Pipeline (reader named)
 

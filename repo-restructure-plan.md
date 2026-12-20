@@ -88,14 +88,14 @@ no longer see a dataset's full provenance in one place.
 ## What has to change either way
 
 - **Script path logic.** Item scripts self-locate from their own filename
-  and walk up to `__ReadMe.xlsx`; snapshot and source paths are relative to
+  and walk up to `_PUBLIC_ROOT.md`; snapshot and source paths are relative to
   the paper folder. Under Option A only the subfolder prefixes change.
 - **`_tools/dataset_builder`** (load/validate/audit) — its invariants look
   for the snapshot, CSV, definitions and frozen source in the current
   places; paths must be updated to match the chosen layout.
 - **`_skills/build-dataset-item`** — the HOWTOs describe the current layout;
   update after the move, not before.
-- **Registry (`__ReadMe.xlsx`)** — records the snapshot *filename*, not a
+- **Registry** — records the snapshot *filename*, not a
   path, so Option A needs no registry edits. (Another point for A.)
 - **Unaffected:** the public TSVs (`__Public/comparative-data/`), the
   `__merging_*` builders (they harvest the TSVs), and both Shiny apps (they

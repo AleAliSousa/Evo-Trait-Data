@@ -3,7 +3,7 @@
 Semendeferi K, Damasio H (2000). *The brain and its main anatomical subdivisions in living hominoids
 using magnetic resonance imaging.* J. Hum. Evol. 38(2):317–332. doi:10.1006/jhev.1999.0381.
 
-Registry (`__ReadMe.xlsx`): Item name **`Semendeferi_Damasio_2000_Table2`**, encoded
+Registry: Item name **`Semendeferi_Damasio_2000_Table2`**, encoded
 `10.1006%2Fjhev.1999.0381_Table2`. *(Set Item number = "Table 2" on the publication row so the code
 resolves — done in this pass.)*
 

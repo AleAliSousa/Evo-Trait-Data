@@ -68,5 +68,5 @@ En-dashes, `±` and `<` are preserved.
 
 ## Public export
 
-Add the row to `__ReadMe.xlsx` (`Item name = Lyamin_etal_2008_Table1` plus the derived `Item
+Add the row to the item registry (`Item name = Lyamin_etal_2008_Table1` plus the derived `Item
 encoded`) and run the `.R`, which writes `__Public/comparative-data/<Item encoded>.tsv`.

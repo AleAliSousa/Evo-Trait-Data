@@ -1,6 +1,6 @@
 # Phillips_etal_2007_Table2
 
-Table 2 | Midsagittal area measures of the CC and its subdivisions (statistically adjusted), age, handedness index and dextral group. Source: `fulltext.xml` (PMC full text, PMC1945086), DOI in `__ReadMe.xlsx`.
+Table 2 | Midsagittal area measures of the CC and its subdivisions (statistically adjusted), age, handedness index and dextral group. Source: `fulltext.xml` (PMC full text, PMC1945086), DOI in the item registry.
 
 ## Build
 

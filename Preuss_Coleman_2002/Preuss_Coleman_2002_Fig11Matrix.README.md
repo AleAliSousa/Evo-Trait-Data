@@ -32,7 +32,7 @@ Printed names are kept (`taxon_as_printed`, `taxon_in_methods`); accepted names 
 
 ## Build
 
-`Preuss_Coleman_2002_Fig11Matrix.R` reads the snapshot, checks its columns, row count (52) and coding vocabulary, resolves names through the species key, codes each feature to a trait, and writes the analysis CSV and the public TSV `__Public/comparative-data/10.1093%2Fcercor%2F12.7.671_Fig11Matrix.tsv` (Item encoded looked up from `__ReadMe.xlsx` by Item name), then runs `validate_dataset_item()`.
+`Preuss_Coleman_2002_Fig11Matrix.R` reads the snapshot, checks its columns, row count (52) and coding vocabulary, resolves names through the species key, codes each feature to a trait, and writes the analysis CSV and the public TSV `__Public/comparative-data/10.1093%2Fcercor%2F12.7.671_Fig11Matrix.tsv` (Item encoded looked up from the item registry by Item name), then runs `validate_dataset_item()`.
 For tree annotations it derives terminal states: a change annotation applies to the genera listed in `applies_to` (`?` under a label gives `uncertain`); a `root` annotation becomes an ancestral-node row; letter-coded characters get a state only where the genus's printed code includes the letter, taken from the most specific annotation covering the genus (fewest genera under the arrow).
 
 **R NOT RUN.** There is no R in this workspace: the CSV and TSV were written by a Python mirror of the R logic (same rows, columns, quoting and blanks as `write.csv` / `write.table`). Rerun the R script to confirm; it stops if the analysis row count is not 73.

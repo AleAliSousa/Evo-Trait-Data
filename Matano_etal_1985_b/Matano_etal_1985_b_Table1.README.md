@@ -16,7 +16,7 @@ shows.
 
 ## Folder ↔ registry (now consistent)
 
-This folder is registry **sequence b** = the ventral-pons paper (DOI 10.1159/000156211), and the data token is **Matano1985b** throughout (comparison CSV, `_keys/Stephan/species_key.csv`, `anatomy_key.csv`). The TSV is named by the standard Item-name lookup → `10.1159%2F000156211_Table1.tsv`. *(This folder previously held the cerebellar-nuclei paper; the a/b labels were flipped to match `__ReadMe.xlsx`.)*
+This folder is registry **sequence b** = the ventral-pons paper (DOI 10.1159/000156211), and the data token is **Matano1985b** throughout (comparison CSV, `_keys/Stephan/species_key.csv`, `anatomy_key.csv`). The TSV is named by the standard Item-name lookup → `10.1159%2F000156211_Table1.tsv`. *(This folder previously held the cerebellar-nuclei paper; the a/b labels were flipped to match the item registry.)*
 
 ## Pipeline
 

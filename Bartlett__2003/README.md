@@ -1,6 +1,6 @@
 # Current build status — 2026-10-25
 
-2 executable item(s) registered in `__ReadMe.xlsx`.
+2 executable item(s) registered in the item registry.
 
 - [Bartlett__2003_Figure4](Bartlett__2003_Figure4.README.md): `Bartlett__2003_Figure4_snapshot.csv` → reader → CSV → public TSV.
 - [Bartlett__2003_Figure5](Bartlett__2003_Figure5.README.md): `Bartlett__2003_Figure5_snapshot.csv` → reader → CSV → public TSV.

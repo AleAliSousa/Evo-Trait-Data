@@ -12,7 +12,7 @@ The analysis expands multiple explicit sleep conditions (Triturus and Papio papi
 
 Reader: `Campbell_Tobler_1984_Table1.R`. Numeric fields are derived explicitly; raw source cells remain available. Source_row is the data-row ordinal used by the context lookup; printed section and continuation heading rows mean it is not a physical CSV line number. Published contextual information, if needed, is kept separately in reference_tables/Campbell_Tobler_1984_Table1_context.csv and joined by Source_row. No taxa are inferred from genus-only examples. Source-specific records must not be pooled as independent observations with reused compilations.
 
-Build uses Item name and Item encoded from the registry. During owner registration use DATASET_REGISTRY=ManyPrimates__2022/ManyPrimates_all_items_build_registry.xlsx. Routine registry insertion remains the owner's step. Public TSV is written only under __Public/comparative-data.
+Build uses Item name and Item encoded from the registry. Routine registry insertion remains the owner's step. Public TSV is written only under __Public/comparative-data.
 
 ## Continuation headings (2026-11-28)
 

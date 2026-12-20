@@ -3,7 +3,7 @@
 Young NA, Collins CE, Kaas JH (2013). *Cell and neuron densities in the primary motor cortex of
 primates.* Front Neural Circuits 7:30. doi:10.3389/fncir.2013.00030 · Team **Kaas** (Vanderbilt).
 
-Registry (`__ReadMe.xlsx`): Item **`Young_etal_2013_Table1`**, encoded
+Registry: Item **`Young_etal_2013_Table1`**, encoded
 `10.3389%2Ffncir.2013.00030_Table1`. ⚠️ The epileptic-baboon paper (folder `Young_etal_2013_b`,
 PNAS) carries the **same Item name** `Young_etal_2013_Table1` under a different DOI — the build
 disambiguates by DOI when writing the TSV.

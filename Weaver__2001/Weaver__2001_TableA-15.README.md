@@ -8,7 +8,7 @@ Paper: Weaver, A. G. H. (2001). *The cerebellum and cognitive evolution in Plioc
 
 Table: **Table A-15: Data for Raw and Derived Variables.** 29 specimens/taxa.
 
-> **Folder-naming note.** The repo registry (`__ReadMe.xlsx`) lists the publication as **`Weaver__2001`** (double underscore, the single-author convention, cf. `MacLeod__2000`, `Kaufman__2004`). The clone also contains an older stub folder `Weaver_2001` (single underscore) holding only the PDF. This dataset was built under the registry-correct **`Weaver__2001`** (the PDF was copied in). The single-underscore `Weaver_2001` stub can be removed once this is merged.
+> **Folder-naming note.** The repo registry lists the publication as **`Weaver__2001`** (double underscore, the single-author convention, cf. `MacLeod__2000`, `Kaufman__2004`). The clone also contains an older stub folder `Weaver_2001` (single underscore) holding only the PDF. This dataset was built under the registry-correct **`Weaver__2001`** (the PDF was copied in). The single-underscore `Weaver_2001` stub can be removed once this is merged.
 
 ## What the table reports
 

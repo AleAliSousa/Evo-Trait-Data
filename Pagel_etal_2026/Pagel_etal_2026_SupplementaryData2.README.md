@@ -23,7 +23,7 @@ dominant ecology (Terrestrial 8,772; Volant 7,033; Aquatic 5,536; Semi-aquatic 3
 | `Pagel_etal_2026_SupplementaryData2.csv` | Analysis CSV, one row per species. |
 | `reference_tables/Pagel_etal_2026_SupplementaryData2_definitions.csv` | Data dictionary. |
 | `reference_tables/Pagel_etal_2026_SupplementaryData2_references.csv` | The 35 cited works (`ref_key`, `cited_in_column`, `citation`, `note`). |
-| `Pagel_etal_2026_SupplementaryData2_registry_row.xlsx` | Registry row to paste into `__ReadMe.xlsx`. |
+| `Pagel_etal_2026_SupplementaryData2_registry_row.xlsx` | Registry row to paste into the item registry. |
 
 ## Interpretation notes
 

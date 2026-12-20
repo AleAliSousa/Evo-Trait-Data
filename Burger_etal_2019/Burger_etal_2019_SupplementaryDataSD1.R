@@ -5,7 +5,7 @@
 # SD1 is a COMPILATION (secondary): brain mass with per-species literature references,
 # standardised to the taxonomy of Wilson & Reeder (2005).
 
-library(readxl)   # for the __ReadMe.xlsx Item-encoded lookup only
+library(readxl)   # for the item registry Item-encoded lookup only
 
 # ---- paths: self-contained (Rscript or RStudio; full repo or lone folder) ----
 .sp <- local({
@@ -21,7 +21,7 @@ library(readxl)   # for the __ReadMe.xlsx Item-encoded lookup only
 })
 
 folder <- paper_dir <- dirname(.sp)                                   # this paper's folder
-item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # matches __ReadMe.xlsx
+item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # matches the item registry
 
 base <- dataset_root <- local({                                      # repo root; NA if lone folder
   d <- folder
@@ -32,7 +32,7 @@ base <- dataset_root <- local({                                      # repo root
 })
 
 if (is.na(base)) {
-  stop("Could not find the repository root containing __ReadMe.xlsx.", call. = FALSE)
+  stop("Could not find the repository root containing _PUBLIC_ROOT.md.", call. = FALSE)
 }
 
 setwd(base)

@@ -17,7 +17,7 @@ sources only. AG (exposed surface area) belongs with the cortical-surface data, 
 
 ## Why this was built
 The paper was present as raw supplement (`mota.sm.xlsx`, `mota.sm.pdf`) and registered in
-`__ReadMe.xlsx` as `Mota_HerculanoHouzel_2015_TableS1`, but had no snapshot, script, or CSV/TSV.
+the item registry as `Mota_HerculanoHouzel_2015_TableS1`, but had no snapshot, script, or CSV/TSV.
 This build adds the house pipeline.
 
 ## Source → snapshot → CSV
@@ -39,7 +39,7 @@ This build adds the house pipeline.
 `AG_other_mm2`, `FI_other`, `T_other_mm`, `Reference`.
 
 ## File naming
-On-disk files, the folder, and the `__ReadMe.xlsx` registry Item name all match:
+On-disk files, the folder, and the item registry Item name all match:
 `Mota_HerculanoHouzel_2015_TableS1` (no internal hyphen in "Herculano-Houzel", consistent with the
 `HerculanoHouzel` convention used across this registry's other entries for the same author, e.g.
 `HerculanoHouzel__2015`). An earlier version of this folder briefly used a hyphenated

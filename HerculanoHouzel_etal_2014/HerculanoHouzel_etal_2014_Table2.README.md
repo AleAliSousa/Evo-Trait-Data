@@ -1,6 +1,6 @@
 # HerculanoHouzel_etal_2014_Table2
 
-Table 2 | Cortical areas and volumes in the African elephant. Source: `Herculano-Houze-2014-The elephant brain in num.pdf`, PDF page 2, DOI in `__ReadMe.xlsx`.
+Table 2 | Cortical areas and volumes in the African elephant. Source: `Herculano-Houze-2014-The elephant brain in num.pdf`, PDF page 2, DOI in the item registry.
 
 ## Build
 

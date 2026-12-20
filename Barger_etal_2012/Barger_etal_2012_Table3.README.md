@@ -5,7 +5,7 @@ Semendeferi K (2012). *Neuronal populations in the basolateral nuclei of the amy
 differentially increased in humans compared with apes: A stereological study.* J. Comp. Neurol.
 520(13):3035–3054. doi:10.1002/cne.23118.
 
-Registry (`__ReadMe.xlsx`): Item name **`Barger_etal_2012_Table3`**, encoded
+Registry: Item name **`Barger_etal_2012_Table3`**, encoded
 `10.1002%2Fcne.23118_Table3`. *(New catalog row added in this pass — the folder was previously
 uncatalogued; Item number = "Table 3".)*
 

@@ -134,7 +134,7 @@ for (book in c("main", "addon")) {
     if (length(h) && !is.na(h)) ie <- h
   }
 }
-if (is.na(ie)) stop("No Item encoded for ", item_name, " (register Fleagle 2013 Table4.4 in __ReadMeAddON.xlsx)")
+if (is.na(ie)) stop("No Item encoded for ", item_name, " (register Fleagle 2013 Table4.4 in the item registry (AddON table))")
 dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
 write.table(out, file.path(public_tsv_dir, paste0(ie, ".tsv")), sep = "\t", row.names = FALSE, na = "")
 message("Wrote ", nrow(out), " taxa -> ", ie, ".tsv")

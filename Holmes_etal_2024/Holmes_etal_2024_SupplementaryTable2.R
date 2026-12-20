@@ -21,7 +21,7 @@
 #   - re-derives the printed % Difference and Cohen's d from the printed
 #     means/SDs into `table_checks` (interval arithmetic over printed rounding);
 #   - writes the analysis CSV, and the public TSV only once the item is
-#     registered in __ReadMe.xlsx.
+#     registered in the item registry.
 #
 # Units: BPND is unitless (SRTM2, centrum semiovale reference). VT mL/cm3 and
 # K1 mL/min/cm3 are kept in the printed units; the project units (mm3, g, mg)

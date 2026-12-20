@@ -1,7 +1,7 @@
 # Noda_etal_2002_Table3
 
 **Item name** `Noda_etal_2002_Table3` · **Item number** `Table 3` · **Item encoded** `10.1016%2FS0006-8993(02)02558-1_Table3` — *derived, awaiting registration*
-(not yet in `__ReadMe.xlsx`; code derived as the registry formula builds it: DOI percent-encoded + `_` + locus, the
+(not yet in the item registry; code derived as the registry formula builds it: DOI percent-encoded + `_` + locus, the
 Mink_etal_1981 convention. Paste `Noda_etal_2002_Table3_registry_row.xlsx`, run `_tools/file_list.R`, rename the TSV if the registry differs.)
 
 Noda, A., Ohba, H., Kakiuchi, T., Futatsubashi, M., Tsukada, H., & Nishimura, S. (2002). Age-related changes in cerebral blood flow and glucose metabolism in conscious rhesus monkeys. *Brain Research*, 936(1-2), 76-81. <https://doi.org/10.1016/S0006-8993(02)02558-1>
@@ -76,7 +76,7 @@ Both compilations copied the YOUNG-ADULT group (6.2 y, n = 6), 'Average' column,
 
 ## Human visual check of snapshot
 
-Pending human RA (record `DDMMYYYY_initials` in `__ReadMe.xlsx`).
+Pending human RA (record `DDMMYYYY_initials` in the item registry).
 
 <!-- errata:begin -->
 ## Errata

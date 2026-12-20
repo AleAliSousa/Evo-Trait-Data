@@ -1,6 +1,6 @@
 # Current build status — 2026-10-25
 
-1 executable item(s) registered in `__ReadMe.xlsx`.
+1 executable item(s) registered in the item registry.
 
 - [Suddendorf_CollierBaker_2009_Table1](Suddendorf_CollierBaker_2009_Table1.README.md): `Suddendorf_CollierBaker_2009_Table1_snapshot.csv` → reader → CSV → public TSV.
 
@@ -65,6 +65,6 @@ Item verification does not establish unique new observations. Indirect coverage 
 
 Check the available full text and resolve compilation coverage before extraction. Keep published tables faithful in a snapshot; if values come from prose or figures, document a constructed snapshot and its exact source locations. Source availability is documented above. No frozen snapshot, extracted data or public TSV has been created.
 
-The accompanying Suddendorf_CollierBaker_2009_registry_rows.xlsx contains a candidate row and paste instructions. Main __ReadMe.xlsx is unchanged; registration follows the repository owner-paste workflow.
+The accompanying Suddendorf_CollierBaker_2009_registry_rows.xlsx contains a candidate row and paste instructions. The item registry (main table) is unchanged; registration follows the repository owner-paste workflow.
 
 Verified item numbers do not clear the ingestion hold. Figures and compilation tables may represent the same measurements; shared observations must count once.

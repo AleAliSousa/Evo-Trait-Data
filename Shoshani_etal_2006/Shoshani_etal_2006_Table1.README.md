@@ -24,7 +24,7 @@ A: 7 elephant brains examined by the authors (primary: brain, body, cerebellum, 
 Comparable quantities: `brain_mass_g` and `body_mass_g` for Elephas maximus / Loxodonta africana (samples 1-22, average of the adult rows; the authors give 4648 g as the mean of five adult brains in the text) and `EQ`.
 
 ## Build
-`Shoshani_etal_2006_Table1.R` -> `..._Table1.csv` (44 rows). TSV skipped until the registry row (`..._Table1_registry_row.xlsx`) is pasted into `__ReadMe.xlsx`. RA side-by-side check of the render vs snapshot still pending.
+`Shoshani_etal_2006_Table1.R` -> `..._Table1.csv` (44 rows). TSV skipped until the registry row (`..._Table1_registry_row.xlsx`) is pasted into the item registry. RA side-by-side check of the render vs snapshot still pending.
 
 ## Snapshot layout recheck (2026-11-27)
 

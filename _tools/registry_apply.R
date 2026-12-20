@@ -1,14 +1,14 @@
 # ---- step 52 (17 December 2026): RETIRED --------------------------------------------------------------------
-# __ReadMe.xlsx and __ReadMeAddON.xlsx are now GENERATED views of the per-item registry records
-# (<item directory>/reference_tables/<stem>_registry.csv). An edit written into a workbook would be lost at the
-# next assembly, so this script stops here. Use instead:
+# __ReadMe.xlsx and __ReadMeAddON.xlsx were the registry workbooks. Since step 52 the registry is the per-item
+# registry records (<item directory>/reference_tables/<stem>_registry.csv), and in step 52c (December 2026) both
+# workbooks left the repository. This script wrote into a workbook, so it stops here. Use instead:
 #   python3 _tools/registry/apply_edits.py <edits.csv>   the same list format (action,item_name,column,value,note),
 #                                                        applied to the records, all or nothing
 #   python3 _tools/registry/new_record.py                registers a new item (action=new is no longer used)
-#   python3 _tools/registry/assemble_registry.py         writes the workbooks and _checks/registry_snapshot.csv
+#   python3 _tools/registry/assemble_registry.py         validates the records (--export writes a workbook to read)
 # The code below is kept unchanged as a record.
-stop("_tools/registry_apply.R is retired (step 52): the workbooks are generated from the per-item registry records. ",
-     "Apply a list of edits with: python3 _tools/registry/apply_edits.py <edits.csv>  (new item: ",
+stop("_tools/registry_apply.R is retired (step 52): the registry is the per-item registry records, and the workbooks left ",
+     "the repository in step 52c. Apply a list of edits with: python3 _tools/registry/apply_edits.py <edits.csv>  (new item: ",
      "python3 _tools/registry/new_record.py; then: python3 _tools/registry/assemble_registry.py).", call. = FALSE)
 # ---------------------------------------------------------------------------------------------------------------
 # registry_apply.R -- apply registry changes from a CSV instead of pasting by hand.

@@ -19,7 +19,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder <- paper_dir <- dirname(.sp)                                   # this paper's folder
-item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches __ReadMe.xlsx)
+item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches the item registry)
 base <- dataset_root <- local({                                      # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -85,7 +85,7 @@ enc <- if (!is.na(base) && file.exists(readme_xlsx)) {
 } else NA_character_
 
 if (length(enc) != 1L || is.na(enc) || !nzchar(enc)) {
-  warning("No 'Item encoded' (DOI) for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' (DOI) for '", item_name, "' in the item registry; TSV skipped.")
 } else {
   dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
   tsv_path <- file.path(public_tsv_dir, paste0(enc, ".tsv"))

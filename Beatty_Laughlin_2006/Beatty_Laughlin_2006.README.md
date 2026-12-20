@@ -18,7 +18,7 @@ frozen snapshot; it refuses to overwrite a differing copy), and
 `Beatty_Laughlin_2006_Table1.R` reads only that snapshot and writes
 `Beatty_Laughlin_2006_Table1.csv` and the DOI-coded public TSV. See
 `Beatty_Laughlin_2006_Table1.README.md` for the data role (primary,
-strain-level), caveats and checks. Registry row in `__ReadMe.xlsx`
+strain-level), caveats and checks. Registry row in the item registry
 added 2026-11-18.
 
 Quality Notes:

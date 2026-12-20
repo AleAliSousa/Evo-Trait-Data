@@ -202,4 +202,4 @@ if (file.exists(file.path(repo_root, "_PUBLIC_ROOT.md")) &&
     }
   }
 }
-if (!tsv_done) warning("Repo root / readxl unavailable; public TSV skipped (registry lookup needs __ReadMe.xlsx).")
+if (!tsv_done) warning("Repo root / readxl unavailable; public TSV skipped (registry lookup needs the item registry).")

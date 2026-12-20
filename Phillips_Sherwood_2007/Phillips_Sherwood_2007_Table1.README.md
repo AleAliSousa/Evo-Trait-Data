@@ -1,6 +1,6 @@
 # Phillips_Sherwood_2007_Table1
 
-Table 1 | Subject information and asymmetry quotients for all regional petalias (positive values indicate a right-side bias). Source: `Phillips-2007-Cerebral petalias an.pdf` (NIH-PA author manuscript), PDF page 9, DOI in `__ReadMe.xlsx`.
+Table 1 | Subject information and asymmetry quotients for all regional petalias (positive values indicate a right-side bias). Source: `Phillips-2007-Cerebral petalias an.pdf` (NIH-PA author manuscript), PDF page 9, DOI in the item registry.
 
 ## Build
 

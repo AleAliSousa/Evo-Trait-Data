@@ -20,4 +20,4 @@ Definitions are limited to information explicitly printed in Table A1 and its fo
 
 ## Build
 
-`Lewitus_etal_2013_TableA1.R` reads the frozen snapshot, checks for 66 unique species rows, converts measurement fields to numeric values, appends `source = Lewitus_etal_2013`, writes the local CSV, and writes the DOI-coded public TSV using `__ReadMe.xlsx`. Taxonomic harmonisation is intentionally left downstream.
+`Lewitus_etal_2013_TableA1.R` reads the frozen snapshot, checks for 66 unique species rows, converts measurement fields to numeric values, appends `source = Lewitus_etal_2013`, writes the local CSV, and writes the DOI-coded public TSV using the item registry. Taxonomic harmonisation is intentionally left downstream.

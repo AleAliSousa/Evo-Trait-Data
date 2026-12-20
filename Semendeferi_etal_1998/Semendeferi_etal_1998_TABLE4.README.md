@@ -3,7 +3,7 @@
 Semendeferi K, Armstrong E, Schleicher A, Zilles K, Van Hoesen GW (1998). *Limbic Frontal Cortex in
 Hominoids: A Comparative Study of Area 13.* Am J Phys Anthropol 106(2):129-155.
 
-Full table title (for `__ReadMe.xlsx`): **"Table 4. Grey-Level Index in area 13"**
+Full table title (for the item registry): **"Table 4. Grey-Level Index in area 13"**
 
 ## Why this item exists
 This item was built during the `__merging_GLI` gap check: the paper's Table 4 GLI values were not
@@ -68,7 +68,7 @@ registry insertion)
 
 ## Update
 Renamed from `..._TABLE4_GLI` to `..._TABLE4` to match the registry row the project owner had
-already added to `__ReadMe.xlsx` (Item name `Semendeferi_etal_1998_TABLE4`, Item number
+already added to the item registry (Item name `Semendeferi_etal_1998_TABLE4`, Item number
 `TABLE 4`) -- the Item-encoded lookup now resolves directly and the public TSV has been written
 to `__Public/comparative-data/`. Added a minimal `.R` reformat script
 (`Semendeferi_etal_1998_TABLE4.R`) reading the frozen snapshot per the standard build convention

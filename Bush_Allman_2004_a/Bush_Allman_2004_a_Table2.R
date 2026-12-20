@@ -14,7 +14,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder <- paper_dir <- dirname(.sp)                                   # this paper's folder
-item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches __ReadMe.xlsx)
+item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches the item registry)
 base <- dataset_root <- local({                                      # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -49,7 +49,7 @@ clean <- data.frame(
 write.csv(clean, "Bush_Allman_2004_a_Table2.csv", row.names = FALSE)
 message("Bush & Allman 2004a Table 2: ", nrow(clean), " species written.")
 
-## ---- public TSV: look up the DOI/PMID code from __ReadMe.xlsx (don't write a local-named TSV) ----
+## ---- public TSV: look up the DOI/PMID code from the item registry (don't write a local-named TSV) ----
 base_dir     <- base
 item_name    <- "Bush_Allman_2004_a_Table2"
 tsv_dir      <- file.path(base_dir, "__Public/comparative-data/")
@@ -64,7 +64,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
 })
 item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' (DOI) for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' (DOI) for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

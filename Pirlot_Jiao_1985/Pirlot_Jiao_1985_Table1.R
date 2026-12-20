@@ -1,6 +1,6 @@
 ## Pirlot_Jiao_1985_Table1
 ## Input : Pirlot_Jiao_1985_Table1_snapshot.csv
-## Output: Pirlot_Jiao_1985_Table1.csv and DOI-coded public TSV from __ReadMe.xlsx
+## Output: Pirlot_Jiao_1985_Table1.csv and DOI-coded public TSV from the item registry
 options(scipen=999)
 .sp <- local({
  a <- grep("^--file=", commandArgs(FALSE), value=TRUE)

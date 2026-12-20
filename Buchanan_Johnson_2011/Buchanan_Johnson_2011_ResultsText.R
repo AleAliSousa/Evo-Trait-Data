@@ -23,7 +23,7 @@ for (v in state_cols) stopifnot(all(is.na(d[[v]]) | d[[v]] %in% allowed[[v]]))
 final.dataframe <- d[c("scientific_name_as_figure", "common_name_as_figure", "figure_panel", "figure_pdf_page", state_cols)]
 final.dataframe$source <- item_name
 write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), row.names=FALSE, na="")
-# Registry is authoritative when this item is pasted into __ReadMe.xlsx.
+# Registry is authoritative when this item is pasted into the item registry.
 doi <- "10.1111/j.1749-6632.2011.06022.x"
 expected_encoded <- paste0(utils::URLencode(doi, reserved=TRUE), "_ResultsText")
 item_encoded <- expected_encoded
@@ -43,7 +43,7 @@ if (file.exists(registry_path)) {
   if (!is.na(ix)) {
     item_encoded <- ix
     stopifnot(identical(item_encoded, expected_encoded))
-  } else warning("Item not yet in __ReadMe.xlsx; using provisional DOI-coded TSV name")
+  } else warning("Item not yet in the item registry; using provisional DOI-coded TSV name")
 }
 public_dir <- file.path(base, "__Public", "comparative-data")
 dir.create(public_dir, recursive=TRUE, showWarnings=FALSE)

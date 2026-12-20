@@ -21,7 +21,7 @@
 #
 # Input  : Zilles_etal_2013_Table1_snapshot.xlsx   sheet: Table1
 # Outputs: Zilles_etal_2013_Table1.csv             one row per GI value (54)
-#          <DOI>_Table1.tsv in __Public/comparative-data/  named from __ReadMe.xlsx
+#          <DOI>_Table1.tsv in __Public/comparative-data/  named from the item registry
 
 suppressPackageStartupMessages({
   library(readxl); library(readr); library(dplyr); library(stringr); library(tidyr)
@@ -106,7 +106,7 @@ item_encoded <- if (!is.na(base)) {
   unname(evom1_item_encoded(item_name, must_exist = FALSE))
 } else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

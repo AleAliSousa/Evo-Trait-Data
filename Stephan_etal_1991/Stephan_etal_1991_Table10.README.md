@@ -95,7 +95,7 @@ source("Stephan_etal_1991/Stephan_etal_1991_Table10.R", local = new.env(parent =
 
 The reader searches `ofile` and `file` source frames before wrapper `--file`, derives
 `folder`, `base` and `item_name` from its saved filename, and freshly resolves
-`item_encoded` by **exact Item name** from the current `__ReadMe.xlsx`.
+`item_encoded` by **exact Item name** from the item registry.
 No stale registry row number or guessed encoded stem is used. All utils IO is explicit
 for the canonical baseenv-parent environment. Public TSV export is withheld by default;
 only an explicit owner `EVOM1_WRITE_PUBLIC_TSV=YES` opt-in enables a shelf TSV, never

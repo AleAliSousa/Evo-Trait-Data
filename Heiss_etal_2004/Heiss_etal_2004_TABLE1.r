@@ -225,7 +225,7 @@ message("Wrote ", final_csv, "  (", nrow(final.dataframe), " rows)")
 if (is.na(base)) {
   warning("Repo root not found; TSV skipped.")
 } else if (!file.exists(readme_xlsx)) {
-  warning("__ReadMe.xlsx not found at ", readme_xlsx, "; TSV skipped.")
+  warning("_PUBLIC_ROOT.md not found at ", readme_xlsx, "; TSV skipped.")
 } else {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
   if (!exists("evom1_item_encoded", mode = "function")) local({
@@ -247,7 +247,7 @@ if (is.na(base)) {
   ]
   
   if (is.na(item_encoded) || !nzchar(item_encoded)) {
-    warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+    warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
   } else {
     dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
     

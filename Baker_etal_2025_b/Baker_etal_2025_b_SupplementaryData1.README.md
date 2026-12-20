@@ -76,7 +76,7 @@ species, every row carries both masses.
 
 ## Registry
 
-Registered in `__ReadMe.xlsx` Sheet1 on 2026-11-17 (Item name
+Registered in the item registry (main table) on 2026-11-17 (Item name
 `Baker_etal_2025_b_SupplementaryData1`, Item encoded
 `10.1038%2Fs41467-025-66843-0_SupplementaryData1`); the .R build looks the
 code up by Item name. The frozen-source fields (the publisher filename

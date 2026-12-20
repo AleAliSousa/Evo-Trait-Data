@@ -3,7 +3,7 @@
 Semendeferi K, Lu A, Schenker N, Damasio H (2002). *Humans and great apes share a large frontal
 cortex.* Nature Neuroscience 5(3):272-276.
 
-Full table title (for `__ReadMe.xlsx`): **"Table 1. The relative size of the frontal cortex"**
+Full table title (for the item registry): **"Table 1. The relative size of the frontal cortex"**
 
 ## Source -> Snapshot
 PDF p. 3 (text layer, clean). `Semendeferi_etal_2002_Table1_snapshot.csv` keeps all three columns as

@@ -4,7 +4,7 @@ Turner EC, Young NA, Reed JL, Collins CE, Flaherty DK, Gabi M, Kaas JH (2016). *
 and neurons across the cortical sheet in Old World macaques.* Brain Behav Evol 88(1):1–13.
 doi:10.1159/000446762 · Team **Kaas** (Vanderbilt) · flattened neocortex + flow fractionator.
 
-Registry (`__ReadMe.xlsx`): Item **`Turner_etal_2016_Table1`**, encoded
+Registry: Item **`Turner_etal_2016_Table1`**, encoded
 `10.1159%2F000446762_Table1`. Data role **primary**; main trait *brain surface total area*.
 
 ## What the data are
@@ -29,7 +29,7 @@ the PDF (snapshot guide method 5).
 
 `Turner_etal_2016_Table1.R` reads that snapshot **positionally** → `Turner_etal_2016_Table1.csv`
 (**use this**, 6 rows) and the public TSV `__Public/comparative-data/10.1159%2F000446762_Table1.tsv`,
-with the encoded name looked up from `__ReadMe.xlsx`. Cleaning done there, not in the snapshot:
+with the encoded name looked up from the item registry. Cleaning done there, not in the snapshot:
 project units (**cm² × 100 → mm²**, **g × 1000 → mg**) added alongside the printed values, the printed
 footnotes split into their own `taxon_note` / `case_note` columns, and the hemisphere suffix split off
 the case id (`12-58 LH` → `case_number` `12-58`). Columns are documented in

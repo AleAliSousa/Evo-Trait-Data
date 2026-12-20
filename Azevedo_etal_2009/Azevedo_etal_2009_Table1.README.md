@@ -1,6 +1,6 @@
 # Azevedo_etal_2009_Table1
 
-Table 1 | Observed and Expected Cellular Composition of the Human Brain According to the Cellular Scaling Rules for Primate Brains. Source: `Azevedo-2009-Equal numbers of neu.pdf`, PDF page 8 (journal page 539), DOI in `__ReadMe.xlsx`.
+Table 1 | Observed and Expected Cellular Composition of the Human Brain According to the Cellular Scaling Rules for Primate Brains. Source: `Azevedo-2009-Equal numbers of neu.pdf`, PDF page 8 (journal page 539), DOI in the item registry.
 
 ## Build
 

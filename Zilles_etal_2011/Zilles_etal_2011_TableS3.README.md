@@ -16,7 +16,7 @@ Source format is a digital-native journal supplement workbook, `nyas_5978_sm_tab
 
 ## Snapshot → data readable
 
-Run `Zilles_etal_2011_TableS3.R` in a clean R session. It reads the existing snapshot (it never rebuilds it), names the 10 columns, squishes whitespace (so multi-line cells become single space-separated strings), drops blank rows; the build intends to carry Age-only heading rows (e.g. `prenatal`) down into `developmental_group`; keeps rows with a catalogue number, adds `source_row`, and writes `Zilles_etal_2011_TableS3.csv` (152 records). It then looks up `Item encoded` by exact `Item name` in `__ReadMe.xlsx` Sheet1 and writes the public TSV to `__Public/comparative-data/`, stopping if no registry code exists.
+Run `Zilles_etal_2011_TableS3.R` in a clean R session. It reads the existing snapshot (it never rebuilds it), names the 10 columns, squishes whitespace (so multi-line cells become single space-separated strings), drops blank rows; the build intends to carry Age-only heading rows (e.g. `prenatal`) down into `developmental_group`; keeps rows with a catalogue number, adds `source_row`, and writes `Zilles_etal_2011_TableS3.csv` (152 records). It then looks up `Item encoded` by exact `Item name` in the item registry (main table) and writes the public TSV to `__Public/comparative-data/`, stopping if no registry code exists.
 
 Units: Body weight g and fresh brain weight **g** as printed (not converted to mg); age as printed (weeks/days/years); section thickness µm; values kept as printed text, `---` = not given.
 

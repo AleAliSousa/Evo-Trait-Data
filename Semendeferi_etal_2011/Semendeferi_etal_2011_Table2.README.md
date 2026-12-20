@@ -1,6 +1,6 @@
 # Semendeferi_etal_2011_Table2
 
-Table 2 | HSD in all ROIs, averaged by species, including SD (in microns). Source: `Semendeferi-2011-Spatial organization of.pdf`, PDF page 4 (journal page 1488), DOI in `__ReadMe.xlsx`.
+Table 2 | HSD in all ROIs, averaged by species, including SD (in microns). Source: `Semendeferi-2011-Spatial organization of.pdf`, PDF page 4 (journal page 1488), DOI in the item registry.
 
 ## Build
 

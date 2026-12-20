@@ -1,7 +1,9 @@
 # `_tools/registry/` — the item registry (step 52)
 
-Since step 52 (17 December 2026) an item is registered by its own **record file**. The two registry workbooks and
-the text snapshot are **generated views** of the records. This file describes the record, the tools and the
+Since step 52 (17 December 2026) an item is registered by its own **record file**. Since step 52c (December 2026) the
+registry has **no generated file in git**: the two registry workbooks and the text snapshot left the repository, scripts
+read the records through `_helpers/item_registry.R` and `_helpers/item_registry.py`, and a workbook to read is written
+on request (`__Registry_view.xlsx`, ignored by git). This file describes the record, the tools and the
 procedure for one new item. Since step 52b the redaction register and the source disposition register are generated
 views as well, and `MANIFEST.csv` of the sources repository is a generated file (sections below). The header of each
 tool is the authority for its arguments; `--help` prints it.
@@ -12,9 +14,8 @@ tool is the authority for its arguments; `--help` prints it.
 |---|---|---|
 | registry record, one per item | `<item directory>/reference_tables/<stem>_registry.csv` | the person or session that adds or changes the item |
 | whole-source decisions (the rows of the former `SOURCE_DISPOSITION` sheet) | `_SOURCE_DISPOSITION/registry_source_disposition.csv` | the owner |
-| `__ReadMe.xlsx` (sheets `Sheet1`, `SOURCE_DISPOSITION`, `AUTO_Public_TSV_FileList`) | repository root | `assemble_registry.py` only |
-| `__ReadMeAddON.xlsx` | repository root | `assemble_registry.py` only |
-| `_checks/registry_snapshot.csv` | `_checks/` | `assemble_registry.py` only |
+| `__Registry_view.xlsx`, the reading workbook (`Sheet1`: every item, with the column `registry_table`; `SOURCE_DISPOSITION`; `AUTO_Public_TSV_FileList`) | repository root; ignored by git; never committed | `assemble_registry.py --export`, on request |
+| known differences between the public TSV files and the records | `_tools/registry/public_tsv_known_differences.csv` | step 52c wrote the first list; after that the owner |
 | names that differ from the naming rule | `_tools/registry/legacy_name_rule_exceptions.csv` | the step 52 migration; the list may only shrink |
 | redaction piece of an item (step 52b) | `<item directory>/reference_tables/<stem>_redaction.csv` | the session that adds or changes a twin of that item, with `add_redaction_row.py` |
 | redaction piece of a folder (twins that fit no single item) | `<folder>/reference_tables/<folder name>_redaction.csv` | the same helper; it chooses this piece by itself |
@@ -28,10 +29,10 @@ tool is the authority for its arguments; `--help` prints it.
 | frame of the disposition register (title, rules, vocabulary, section titles, table headers) | `_SOURCE_DISPOSITION/register_frame.md` | the owner, by hand |
 | `_SOURCE_DISPOSITION_REGISTER.md` | repository root | `assemble_disposition_register.py` only |
 
-**The five generated views are never edited by hand** (the two workbooks, `_checks/registry_snapshot.csv`, the redaction
-register and the disposition register): not in Excel, not in an editor, not by a script, not by a patch. A hand
-edit is lost at the next assembly, and the `--check` of the view's assembler reports it. The workbooks can be opened in
-Excel to read, filter and sort; do not save changes into them.
+**The two generated views are never edited by hand** (the redaction register and the disposition register): not in an
+editor, not by a script, not by a patch. A hand edit is lost at the next assembly, and the `--check` of the view's
+assembler reports it. The reading workbook `__Registry_view.xlsx` can be opened in Excel to read, filter and sort. A
+change saved into it changes nothing in the registry and is lost when the workbook is written again: edit the record.
 
 ## The record
 
@@ -41,8 +42,8 @@ Excel to read, filter and sort; do not save changes into them.
 - UTF-8 without a byte-order mark, LF line ends, a final newline.
 - Two columns with the header line `field,value`. Quoting as in RFC 4180, only where a value needs it (a comma,
   a double quote or a line break inside the value).
-- Lines, in this order: `record_version` (value `1`); `registry_table` (`main` for `__ReadMe.xlsx`, `addon` for
-  `__ReadMeAddON.xlsx`); then the registry columns in workbook order, the field being the header text exactly as
+- Lines, in this order: `record_version` (value `1`); `registry_table` (`main` or `addon`: the two tables of the
+  registry, which were the two workbooks until step 52c); then the registry columns in workbook order, the field being the header text exactly as
   in the workbook's header row. An empty cell keeps its line, with an empty value.
 - Text is stored as the registry snapshot stores it: LF inside a value, no leading or trailing blanks.
 
@@ -132,30 +133,33 @@ fails the rule and is not on the list is an error. Nothing is added to the list.
 
 | tool | what it does |
 |---|---|
-| `assemble_registry.py` | Reads every `*_registry.csv` record and the disposition table. Validates first: duplicate `Item name` or `Item encoded`; two names equal ignoring case or Unicode form; a record whose file name does not match its placement; unknown or missing field lines; the naming rule. On any failure it exits non-zero and writes nothing. Otherwise it writes, all or nothing, `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv`. The workbooks hold values only (every cell text), keep the sheet names, the sheet order and the header row, and are sorted by `Item name`. Two runs on the same tree give byte-identical files. |
-| `assemble_registry.py --check` | Writes nothing. Exits non-zero if the generated views in the tree differ from what the records give (a hand-edited view, or a record that has not been assembled yet) or if validation fails. |
+| `assemble_registry.py` | Reads every `*_registry.csv` record and the disposition table and validates them: duplicate `Item name` or `Item encoded`; two names equal ignoring case or Unicode form; a record whose file name does not match its placement; unknown or missing field lines; the naming rule. On any failure it exits non-zero. It writes nothing: since step 52c the registry has no generated file. |
+| `assemble_registry.py --export` | Validates, then writes the reading workbook `__Registry_view.xlsx` at the root (or into `--outdir DIR`). `Sheet1` holds every item, main and addon, with the 42 registry columns and, last, the column `registry_table`; `SOURCE_DISPOSITION` and `AUTO_Public_TSV_FileList` are as they were in `__ReadMe.xlsx`. Values only (every cell text), sorted by `Item name`. Two runs on the same tree give byte-identical files. git ignores the file; nobody commits it and no script reads it. |
+| `assemble_registry.py --check` | Writes nothing. Validates, and compares the public TSV files with the records: every `__Public/comparative-data/*.tsv` is named by the `Item encoded` of a record, and every record with an `Item encoded` has its TSV. A difference that is not listed in `public_tsv_known_differences.csv` is an error; a listed line that no longer applies is reported, to be deleted. |
 | `new_record.py` | Writes the record of a new item from its citation, DOI, item number and descriptive fields, and computes the two names by the rule. |
 | `apply_edits.py` | Applies a list of edits (item, field, new value; the format of the existing `registry_changes_*.csv` lists) to the records, all or nothing. |
 
 The assembler needs only the Python 3 standard library. `_tools/file_list.R` and `_tools/registry_apply.R` stop at
-a guard that names these tools: they would write into a generated file.
+a guard that names these tools: they wrote into the registry workbooks, which left the repository in step 52c.
 
 ## Procedure for one new item
 
 1. Freeze the evidence and write the item script as `_skills/build-dataset-item/SKILL.md` describes.
 2. Write the record with `new_record.py` (citation, DOI override if there is one, item number, descriptive fields).
-   Set `registry_table` to `main`, or to `addon` for an item of `__ReadMeAddON.xlsx`.
-3. Run `python3 _tools/registry/assemble_registry.py` in your working copy. It validates every record and then
-   regenerates the three views, which now include the new item. If it stops, correct the record: nothing was written.
-4. Build the item. The item script looks up `Item encoded` in the generated workbook by `Item name` and writes the
-   public TSV under that name.
+   Set `registry_table` to `main`, or to `addon` (the Nowak items are `addon`).
+3. Run `python3 _tools/registry/assemble_registry.py` in your working copy. It validates every record, the new one
+   among them, and writes nothing. If it stops, correct the record.
+4. Build the item. The item script gets `Item encoded` from the record through the helper (`evom1_item_encoded()`
+   of `_helpers/item_registry.R` or `_helpers/item_registry.py`) and writes the public TSV under that name.
 5. If the item has a redacted twin, or changes a disposition, do the steps of the two sections on the registers below.
-6. Commit the record with the item's files. **Do not commit a generated view**: restore the five before the
-   commit, and do not use `git add -A`. A pull request never contains them.
+6. Commit the record with the item's files. **Do not commit a generated view**: restore the two before the
+   commit, and do not use `git add -A`. A pull request never contains them. The reading workbook
+   `__Registry_view.xlsx` is ignored by git; never force it into a commit.
 
-       git restore -- __ReadMe.xlsx __ReadMeAddON.xlsx _checks/registry_snapshot.csv _SOURCE_DISPOSITION/verbatim_redaction_register.csv _SOURCE_DISPOSITION_REGISTER.md
+       git restore -- _SOURCE_DISPOSITION/verbatim_redaction_register.csv _SOURCE_DISPOSITION_REGISTER.md
 
-7. The owner's build on `main` (`build_views.py`, below) assembles the views; the owner commits them.
+7. The owner's build on `main` (`build_views.py`, below) checks the registry records and assembles the two views; the
+   owner commits the views.
 
 Two sessions that add different items write different record files, so they do not edit the same file.
 
@@ -291,16 +295,18 @@ owner. No document states a count of the manifest: `make_manifest.py --check` pr
 
 ## The owner's build (`build_views.py`)
 
-"The owner's build" in this file and in the other documents means one command for the five views of this repository.
+"The owner's build" in this file and in the other documents means one command: it checks the registry records, writes
+the two generated views of this repository and writes the reading workbook.
 The owner runs it on the branch `main`, after pull requests were merged:
 
     python3 _tools/registry/build_views.py --sources <folder of Evo-Trait-Data-sources>
 
 It runs these steps in this order and stops at the first that fails, after that step's own message:
 
-1. `assemble_registry.py`, `assemble_redaction_register.py` (with `--private <sources folder>` when `--sources` is
-   given) and `assemble_disposition_register.py`: the five views are written.
-2. The three `--check`s of these tools.
+1. `assemble_registry.py --export`, `assemble_redaction_register.py` (with `--private <sources folder>` when `--sources`
+   is given) and `assemble_disposition_register.py`: the registry records are validated, the reading workbook and the
+   two views are written.
+2. The three `--check`s of these tools (for the registry: the records again, and the public TSV files against the records).
 3. `_checks/check_no_publisher_files.py` (with `--private <sources folder>` when `--sources` is given).
 4. With `--sources`, when `make_manifest.py` of the sources folder has the option `--allow-pending`:
    `make_manifest.py --root <sources folder> --public <this repository> --check --allow-pending`.
@@ -313,14 +319,15 @@ owner commits the views on `main` after the build; no session and no pull reques
 
 `build_views.py --check` writes nothing and runs only the checks. In a git checkout the tool refuses to run on a
 branch other than `main`. A session that wants to see the views in its own working copy gives `--any-branch`; it
-restores the five generated files before its commit (the `git restore` line above) and never commits them.
-Between a merged pull request and the next build, `main` holds records whose rows are not in the views yet; the
-checks fail in that time, and the build ends it.
+restores the two generated views before its commit (the `git restore` line above) and never commits them.
+Between a merged pull request and the next build, `main` can hold redaction pieces and disposition records whose rows
+are not in the two views yet; the checks fail in that time, and the build ends it.
 
 ## What step 52 did not change
 
-- Item scripts still read `Item encoded` from `__ReadMe.xlsx` (`Sheet1`, matched on `Item name`). A later step
-  moves them to a shared helper.
+- Until step 52c item scripts read `Item encoded` from `__ReadMe.xlsx` (`Sheet1`, matched on `Item name`). Step 52c
+  moved them to the shared helper (`_helpers/item_registry.R`, `_helpers/item_registry.py`) and took both workbooks
+  out of the repository.
 - The existing `<Item>_registry_row.xlsx` files and `registry_changes_*.csv` lists are kept as records of earlier
   registrations. No new ones are needed.
 - `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` and `_SOURCE_DISPOSITION_REGISTER.md` were still edited by hand

@@ -8,7 +8,7 @@ The user supplied `observations.xlsx`, downloaded from AnimalTraits (https://ani
 
 ## Build and outputs
 
-Run `Rscript Herberstein_etal_2022/Herberstein_etal_2022_Observations.R` from the repository root. This writes `Herberstein_etal_2022_Observations.csv` and the public TSV named by exact Item name lookup in the live `__ReadMe.xlsx`. The registry already contains this item. The separate `Herberstein_etal_2022_Observations_registry_row.xlsx` proposes descriptive metadata for the owner to paste by header name and Item name. The live registry was not edited. Definitions are in `reference_tables/Herberstein_etal_2022_Observations_definitions.csv`.
+Run `Rscript Herberstein_etal_2022/Herberstein_etal_2022_Observations.R` from the repository root. This writes `Herberstein_etal_2022_Observations.csv` and the public TSV named by exact Item name lookup in the item registry. The registry already contains this item. The separate `Herberstein_etal_2022_Observations_registry_row.xlsx` proposes descriptive metadata for the owner to paste by header name and Item name. The live registry was not edited. Definitions are in `reference_tables/Herberstein_etal_2022_Observations_definitions.csv`.
 
 The full sheet contains 3,580 observations and 43 supplied columns, including 1,020 Mammalia observations. Preserve observation granularity: an observation can describe an individual or a group, and repeated species names are not duplicate records. No averaging or taxonomy replacement is applied. All 43 fields remain, and 11 columns are appended, giving 54 analysis columns. `Source_row` locates the supplied record; `Species_Herberstein2022` preserves its species label explicitly.
 

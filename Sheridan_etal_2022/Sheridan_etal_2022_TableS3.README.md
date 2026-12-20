@@ -2,7 +2,7 @@
 
 **Item name** `Sheridan_etal_2022_TableS3` · **Item encoded (expected after registration)** `10.1126%2Fsciadv.abn4316_TableS3`
 
-**Registration pending.** The item is not yet in `__ReadMe.xlsx`; the build writes the analysis CSV and
+**Registration pending.** The item is not yet in the item registry; the build writes the analysis CSV and
 prints `not yet registered - TSV skipped`. Paste `Sheridan_etal_2022_TableS3_registry_row.xlsx` (see its HOW_TO_PASTE sheet),
 run `_tools/file_list.R`, then re-run the build to write the public TSV
 `__Public/comparative-data/<Item encoded>.tsv`.
@@ -111,4 +111,4 @@ Table S3 prints no total or other self-checking relation, so no `table_checks` a
 
 Not yet recorded. A human still needs to lay the snapshot beside the page and read a few rows **across**,
 including some from the middle of the table, then record `DDMMYYYY_initials` in the
-`Human visual check of snapshot` column of `__ReadMe.xlsx`.
+`Human visual check of snapshot` column of the item registry.

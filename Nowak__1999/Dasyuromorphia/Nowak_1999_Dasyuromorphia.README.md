@@ -16,7 +16,7 @@ per-genus registry items: the verified live census of Dec 12, 2026
 (FILING_PLAN.md §0/§1) records none for Dasyuromorphia, and a column-J
 census of the AddON base on Dec 14, 2026 confirms that no
 Dasyuromorphia-genus row and no `Nowak__1999_Dasyuromorphia` row stands
-in `__ReadMeAddON.xlsx`. This item is a pure first registration of the
+in the item registry (AddON table). This item is a pure first registration of the
 current builds; no SUPERSEDED entry is recorded for this order.
 
 **Decisions applied.** The decided `GroupSize` → `SocialGroupSize`

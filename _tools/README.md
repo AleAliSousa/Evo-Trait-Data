@@ -64,8 +64,9 @@ nothing the second time. Two here are not, and are in `run_all_scripts_v2.R`'s
 ## `registry/` — the item registry (step 52)
 
 Since step 52 (17 December 2026) an item is registered by its record file,
-`<item directory>/reference_tables/<stem>_registry.csv`. `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and
-`_checks/registry_snapshot.csv` are generated views of the records and are never edited by hand. Since step 52b
+`<item directory>/reference_tables/<stem>_registry.csv`. Since step 52c the registry has no generated file in git:
+`__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` left the repository, and
+`registry/assemble_registry.py --export` writes a workbook to read (`__Registry_view.xlsx`, ignored by git). Since step 52b
 `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` and `_SOURCE_DISPOSITION_REGISTER.md` are generated views as well:
 their rows and entries are small files beside the items. Record format,
 tools and the procedure for one new item: [`registry/README.md`](registry/README.md).
@@ -102,8 +103,8 @@ The verifiers that check this work are in [`_checks/`](../_checks/README.md).
 
 ## Never address a Sheet1 row by number
 
-`__ReadMe.xlsx` Sheet1 **re-sorts itself** (since step 52 it is generated, sorted by Item name, so every new
-item shifts the rows below it). A hard-coded row number is therefore a
+The table of all items **re-sorts itself** (it is sorted by Item name, in `evom1_registry_items()` and in the reading
+workbook, so every new item shifts the rows below it). A hard-coded row number is therefore a
 time bomb, and one went off:
 
 `__register_cortical_layer_builds_20260815.R` writes Jacobs, Johnson and Peruffo
@@ -121,19 +122,20 @@ Find rows with `match()` on Item name, as `__update_remaining_builds_20260815.R`
 did. Since step 52 nothing appends a row to a sheet: a new item is a new record file
 ([`registry/README.md`](registry/README.md)).
 
-## Division of labour on `__ReadMe.xlsx`
+## Division of labour on the registry
 
-Since step 52 (17 December 2026) nothing writes the workbook except the assembler. `__ReadMe.xlsx`,
-`__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are generated views of the per-item registry records
-(`<item directory>/reference_tables/<stem>_registry.csv`). They are written whole by
-`registry/assemble_registry.py` and are never edited by hand: not in Excel, not by a script, not by a patch.
+Since step 52 (17 December 2026) the registry is the per-item registry records
+(`<item directory>/reference_tables/<stem>_registry.csv`). Since step 52c (December 2026) `__ReadMe.xlsx`,
+`__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are no longer in the repository. A workbook to read
+(`__Registry_view.xlsx`) is written whole by `registry/assemble_registry.py --export`; git ignores it and nobody commits it.
 `Item name` and `Item encoded` are stored in each record and enforced by the naming rule (the former `E:M`
 formulas): a record whose names differ from the rule stops the assembler before anything is written, unless the
 item is listed in `registry/legacy_name_rule_exceptions.csv` (the legacy names, which wait for the new naming rule).
 
 ```
-python3 _tools/registry/assemble_registry.py           # validates every record, then writes the three views
-python3 _tools/registry/assemble_registry.py --check   # writes nothing; non-zero if a view differs from the records
+python3 _tools/registry/assemble_registry.py           # validates every record; writes nothing
+python3 _tools/registry/assemble_registry.py --export  # the same, then writes the reading workbook __Registry_view.xlsx
+python3 _tools/registry/assemble_registry.py --check   # validates, and compares the public TSV files with the records
 Rscript _checks/check_item_name_resolution.R           # item names against the TSVs on disk
 ```
 

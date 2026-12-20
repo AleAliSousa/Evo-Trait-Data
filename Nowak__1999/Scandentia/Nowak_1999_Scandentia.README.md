@@ -18,8 +18,8 @@ per-genus registry item, recorded as SUPERSEDED in
 (Tree Shrews), pp. 244-246") — the row as it stands in the AddON on main
 after the owner's Dec 14, 2026 registry move (commit 80ac6e8 "updated
 registry" moved all 62 remaining live per-genus Nowak items out of
-`__ReadMe.xlsx` into `__ReadMeAddON.xlsx`; Tupaia's former
-`__ReadMe.xlsx` Sheet1 row was in the block removed by that move),
+the item registry (main table) into the item registry (AddON table); Tupaia's former
+The registry row was in the block removed by that move),
 verified Dec 14, 2026. **The live item was built from a different
 edition's text** (FILING_PLAN.md §0/§1: Tupaia is one of the nine
 confirmed wrong-edition genera that are actually live; the Tupaia v2

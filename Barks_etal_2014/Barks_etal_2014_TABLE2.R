@@ -12,7 +12,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder <- paper_dir <- dirname(.sp)                                  # this paper's folder
-item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches __ReadMe.xlsx)
+item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches the item registry)
 base <- dataset_root <- local({                                      # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -49,7 +49,7 @@ public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
 #
 # Expected public TSV output:
 #   dataset_root/__Public/comparative-data/<Item encoded>.tsv
-# where <Item encoded> is looked up from __ReadMe.xlsx using Item name ==
+# where <Item encoded> is looked up from the item registry using Item name ==
 # Barks_etal_2014_TABLE2.
 
 # Load the snapshot, skipping the printed table title row. The snapshot contains
@@ -124,7 +124,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
 item_encoded <- unname(evom1_item_encoded(table_name, must_exist = FALSE))
 
 if (is.na(item_encoded) || item_encoded == "") {
-  stop("No 'Item encoded' entry found in __ReadMe.xlsx for Item name: ", table_name)
+  stop("No 'Item encoded' entry found in the item registry for Item name: ", table_name)
 }
 
 # Local CSV (paper folder)

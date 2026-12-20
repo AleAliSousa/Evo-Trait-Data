@@ -1,7 +1,7 @@
 # Elia__1997_TABLE8
 
 **Item name** `Elia__1997_TABLE8` · **Item number** `TABLE 8` · **Item encoded** `ISBN%3A9780397587636_TABLE8` — *derived, awaiting registration*
-(not yet in `__ReadMe.xlsx`; code derived as the registry formula builds it with the ISBN override in column C — `ISBN:9780397587636` percent-encoded, `_`, item locus. Paste `Elia__1997_TABLE8_registry_row.xlsx`, run `_tools/file_list.R`, rename the TSV if the registry differs.)
+(not yet in the item registry; code derived as the registry formula builds it with the ISBN override in column C — `ISBN:9780397587636` percent-encoded, `_`, item locus. Paste `Elia__1997_TABLE8_registry_row.xlsx`, run `_tools/file_list.R`, rename the TSV if the registry differs.)
 
 Elia, M. (1997). Tissue distribution and energetics in weight loss and undernutrition. In J. M. Kinney & H. N. Tucker (Eds.), *Physiology, stress, and malnutrition: Functional correlates, nutritional intervention* (pp. 383-411). Lippincott-Raven. ISBN 0-397-58763-5 (ISBN-13 978-0-397-58763-6).
 

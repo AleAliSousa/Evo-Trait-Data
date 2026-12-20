@@ -30,7 +30,7 @@ size-regressed values are given.
   the committed CSV/TSV exactly.
 - **Definitions:** `reference_tables/Beatty_Laughlin_2006_Table1_definitions.csv`.
 - **Online database:** public TSV `10.1186%2F1471-2202-7-16_Table1.tsv`
-  in `__Public/comparative-data/`; registry row in `__ReadMe.xlsx`
+  in `__Public/comparative-data/`; registry row in the item registry
   (Item name `Beatty_Laughlin_2006_Table1`).
 
 ## Data role and caveats

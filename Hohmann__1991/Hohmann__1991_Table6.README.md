@@ -10,7 +10,7 @@ Table 6. Relative emission frequency. A=Presbytis johnii, B=Presbytis entellus; 
 
 Reader: `Hohmann__1991_Table6.R`. Numeric fields are derived explicitly; raw source cells remain available. Source_row links the analysis back to the snapshot. Published contextual information, if needed, is kept separately in reference_tables/Hohmann__1991_Table6_context.csv and joined by Source_row. No taxa are inferred from genus-only examples. Source-specific records must not be pooled as independent observations with reused compilations.
 
-Build uses Item name and Item encoded from the registry. During owner registration use DATASET_REGISTRY=ManyPrimates__2022/ManyPrimates_all_items_build_registry.xlsx. Routine registry insertion remains the owner's step. Public TSV is written only under __Public/comparative-data.
+Build uses Item name and Item encoded from the registry. Routine registry insertion remains the owner's step. Public TSV is written only under __Public/comparative-data.
 
 
 Table arithmetic audit: 46 checks; 0 printed mismatches retained. Checks do not alter source cells. Full diagnostics are in the restricted ManyPrimates_20261021 QA directory.

@@ -1,11 +1,11 @@
 # Melchionna et al. 2020: Supplementary Appendix S1, body mass, ECV and EQ of 317 primate species
 
-**Current build status (2026-11-23):** This item is registered in `__ReadMe.xlsx`. `Rscript --vanilla Melchionna_etal_2020/Melchionna_etal_2020_SupplementaryAppendix.R` ran successfully, reproduced the existing analysis CSV and public TSV byte for byte, and passed all eight required file/registry checks. Table checks: 320 pass. The priority 1 Püschel source trace is in the restricted comparison folder; it does not authorize a merge. Earlier preparation notes below describe the 2026-11-10 state.
+**Current build status (2026-11-23):** This item is registered in the item registry. `Rscript --vanilla Melchionna_etal_2020/Melchionna_etal_2020_SupplementaryAppendix.R` ran successfully, reproduced the existing analysis CSV and public TSV byte for byte, and passed all eight required file/registry checks. Table checks: 320 pass. The priority 1 Püschel source trace is in the restricted comparison folder; it does not authorize a merge. Earlier preparation notes below describe the 2026-11-10 state.
 
 
 Melchionna, M., Mondanaro, A., Serio, C., Castiglione, S., Di Febbraro, M., Rook, L., Diniz-Filho, J. A. F., Manzi, G., Profico, A., Sansalone, G., & Raia, P. (2020). Macroevolutionary trends of brain mass in Primates. *Biological Journal of the Linnean Society*, *129*(1), 14–25. https://doi.org/10.1093/biolinnean/blz161
 
-**Registry:** no row yet in `__ReadMe.xlsx`. Item number (col D) **Supplementary Appendix** → Item name **`Melchionna_etal_2020_SupplementaryAppendix`**, Item encoded **`10.1093%2Fbiolinnean%2Fblz161_SupplementaryAppendix`**. The row to paste is in `out/registry_rows_digital.json`; the script looks both names up live.
+**Registry:** no row yet in the item registry. Item number (col D) **Supplementary Appendix** → Item name **`Melchionna_etal_2020_SupplementaryAppendix`**, Item encoded **`10.1093%2Fbiolinnean%2Fblz161_SupplementaryAppendix`**. The row to paste is in `out/registry_rows_digital.json`; the script looks both names up live.
 
 ## Frozen source (born-digital, no derived snapshot)
 `blz161_suppl_supplementary_appendix.xlsx` is the untouched journal supplementary file (Supporting Information, Appendix S1), kept under its original name in `Melchionna_etal_2020/` (sha256 `980857464f6b453b0a02c762803012db5973fdea57e30714331e04e0c9491677`). This workbook is the frozen input. The R reader reads the named sheet directly with `readxl` (`col_types = "list"`, positional).
@@ -20,7 +20,7 @@ One row per species, 248 extant and 69 extinct (Palaeogene plesiadapiforms to ho
 ## Build
 `Melchionna_etal_2020_SupplementaryAppendix.R` (run: `Rscript Melchionna_etal_2020/Melchionna_etal_2020_SupplementaryAppendix.R`) reads the frozen file and writes:
 - `Melchionna_etal_2020_SupplementaryAppendix.csv`: 317 rows × 13 columns (UTF-8 with BOM, house C6).
-- the public TSV `__Public/comparative-data/10.1093%2Fbiolinnean%2Fblz161_SupplementaryAppendix.tsv`, after looking up *Item encoded* by *Item name* in `__ReadMe.xlsx` (it warns and writes no TSV while the registry row is missing). The mirror wrote it locally as `out/__Public_local/10.1093__biolinnean__blz161_SupplementaryAppendix.tsv` (`%2F` → `__`; see `out/tsv_manifest_digital.json`).
+- the public TSV `__Public/comparative-data/10.1093%2Fbiolinnean%2Fblz161_SupplementaryAppendix.tsv`, after looking up *Item encoded* by *Item name* in the item registry (it warns and writes no TSV while the registry row is missing). The mirror wrote it locally as `out/__Public_local/10.1093__biolinnean__blz161_SupplementaryAppendix.tsv` (`%2F` → `__`; see `out/tsv_manifest_digital.json`).
 
 Definitions: `reference_tables/Melchionna_etal_2020_SupplementaryAppendix_definitions.csv` (13 columns + 5 `Method:` rows; printed header and column letter in *Source Note*).
 

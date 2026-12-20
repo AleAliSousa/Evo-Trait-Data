@@ -13,7 +13,7 @@
 
 **Item name** `Frost_etal_2000_TABLE1` · **Item number** `TABLE 1` · **Item encoded**
 `10.1002%2F(SICI)1096-9861(20000522)421%3A1%3C29%3A%3AAID-CNE3%3E3.0.CO;2-9_TABLE1`
-(registry row found by Item name in `__ReadMe.xlsx`, re-read 2026-11-07; the TSV is named by this code).
+(registry row found by Item name in the item registry, re-read 2026-11-07; the TSV is named by this code).
 
 Frost, S. B., Milliken, G. W., Plautz, E. J., Masterton, R. B., & Nudo, R. J. (2000). Somatosensory and
 motor representations in cerebral cortex of a primitive mammal (*Monodelphis domestica*): a window into
@@ -310,4 +310,4 @@ superseded snapshot; the AI assistant re-checked the new one on 07112026; human 
 superseded layout. A person still needs to lay `Frost_etal_2000_TABLE1_snapshot.csv` beside PDF page 8,
 read a few rows **across** (including the middle case, 9321, its percentage line, and the Average and
 its percentage line), and record `DDMMYYYY_initials` in the `Human visual check of snapshot` column (AJ)
-of `__ReadMe.xlsx`.
+of the item registry.

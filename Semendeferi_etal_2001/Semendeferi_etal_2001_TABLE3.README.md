@@ -3,7 +3,7 @@
 Semendeferi K, Armstrong E, Schleicher A, Zilles K, Van Hoesen GW (2001). *Prefrontal Cortex in
 Humans and Apes: A Comparative Study of Area 10.* Am J Phys Anthropol 114(3):224-241.
 
-Full table title (for `__ReadMe.xlsx`): **"Table 3. Grey-level index in area 10"**
+Full table title (for the item registry): **"Table 3. Grey-level index in area 10"**
 
 ## Why this item exists
 Built during the `__merging_GLI` gap check: the paper's Table 3 GLI values were not previously

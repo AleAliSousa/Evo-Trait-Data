@@ -1,6 +1,6 @@
 # HerculanoHouzel_Kaas_2011_Table2
 
-Table 2 | Deviation from expected cellular composition of the cerebellum. Source: `Herculano-Houzel-2011-Gorilla and oranguta.pdf`, PDF page 4 (journal page 36), DOI in `__ReadMe.xlsx`.
+Table 2 | Deviation from expected cellular composition of the cerebellum. Source: `Herculano-Houzel-2011-Gorilla and oranguta.pdf`, PDF page 4 (journal page 36), DOI in the item registry.
 
 ## Build
 

@@ -40,7 +40,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 paper_dir   <- dirname(.sp)
-table_name  <- "Kazu_etal_2015_TABLE1"                               # must match __ReadMe.xlsx Item name
+table_name  <- "Kazu_etal_2015_TABLE1"                               # must match the item registry Item name
 dataset_root <- local({
   d <- paper_dir
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -265,7 +265,7 @@ if (!is.na(dataset_root) && file.exists(readme_xlsx)) {
   })
   item_encoded <- unname(evom1_item_encoded(table_name, must_exist = FALSE))
   if (is.na(item_encoded)) {
-    warning("No 'Item encoded' in __ReadMe.xlsx for Item name: ", table_name)
+    warning("No 'Item encoded' in the item registry for Item name: ", table_name)
   } else {
     dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
     write.table(out, file.path(public_tsv_dir, paste0(item_encoded, ".tsv")),

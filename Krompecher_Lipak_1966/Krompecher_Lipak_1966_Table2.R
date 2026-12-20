@@ -43,7 +43,7 @@ x$data_role <- ifelse(x$source_author == "Krompecher", "primary", "secondary")
 readr::write_csv(x, "Krompecher_Lipak_1966_Table2.csv", na = "")
 message(item_name, ": ", nrow(x), " rows written")
 
-## ---- public TSV: look up Item encoded from __ReadMe.xlsx ----
+## ---- public TSV: look up Item encoded from the item registry ----
 tsv_dir      <- file.path(base, "__Public", "comparative-data")
 item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -59,7 +59,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
 } else NA_character_
 
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

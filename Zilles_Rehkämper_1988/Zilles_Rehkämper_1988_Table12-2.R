@@ -39,7 +39,7 @@
 #
 # Input  : Zilles_Rehkämper_1988_Table12-2_snapshot.xlsx   sheet: Table12-2
 # Outputs: Zilles_Rehkämper_1988_Table12-2.csv             one row per structure (18)
-#          <DOI/PMID>.tsv in __Public/comparative-data/      named from __ReadMe.xlsx
+#          <DOI/PMID>.tsv in __Public/comparative-data/      named from the item registry
 
 suppressPackageStartupMessages({
   library(readxl); library(readr); library(dplyr); library(stringr)
@@ -56,7 +56,7 @@ suppressPackageStartupMessages({
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder    <- dirname(.sp)                                # this paper's folder
-item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches __ReadMe.xlsx
+item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches the item registry
 base      <- local({                                     # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -150,9 +150,9 @@ options(scipen = 999)
 
 ## ---- SAVE: local CSV + DOI/PMID-named TSV ----
 # The on-disk files follow the folder name (ASCII "Zilles__Rehkamper"); the
-# __ReadMe.xlsx registry Item name uses the umlaut + single underscore, so the
+# The item registry Item name uses the umlaut + single underscore, so the
 # registry key is set explicitly for the Item-encoded (DOI/ISBN) lookup (override).
-registry_item_name <- "Zilles_Rehkämper_1988_Table12-2"   # as printed in __ReadMe.xlsx (Item name)
+registry_item_name <- "Zilles_Rehkämper_1988_Table12-2"   # as printed in the item registry (Item name)
 write.csv(final.dataframe, file = paste0(item_name, ".csv"), row.names = FALSE)
 message("Wrote ", item_name, ".csv  (", nrow(final.dataframe), " rows)")
 
@@ -171,7 +171,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
   unname(evom1_item_encoded(registry_item_name, must_exist = FALSE))
 } else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' (DOI/ISBN) for '", registry_item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' (DOI/ISBN) for '", registry_item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

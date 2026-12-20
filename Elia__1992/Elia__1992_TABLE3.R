@@ -163,7 +163,7 @@ write.csv(final.dataframe, paste0(base, ".csv"), row.names = FALSE, na = "NA", f
 message(item_name, ": ", nrow(final.dataframe), " rows x ", ncol(final.dataframe), " cols written to ", base, ".csv")
 
 ## ---- public TSV ---------------------------------------------------------------
-## Item encoded is looked up in __ReadMe.xlsx by Item name. While the item is not yet registered, the code is
+## Item encoded is looked up in the item registry by Item name. While the item is not yet registered, the code is
 ## derived as the registry formula would build it (ISBN override in column C, "ISBN:<isbn-13>" percent-encoded,
 ## "_", item locus; the Baron_etal_1996 convention); the README says the item awaits registration.
 root <- folder
@@ -183,7 +183,7 @@ if (file.exists(file.path(root, "_PUBLIC_ROOT.md"))) {
 }
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded)) {
   item_encoded <- paste0("ISBN%3A", isbn, "_", locus)
-  message(item_name, ": not (yet) in __ReadMe.xlsx; public TSV named by the derived code ", item_encoded, " (awaiting registration)")
+  message(item_name, ": not (yet) in the item registry; public TSV named by the derived code ", item_encoded, " (awaiting registration)")
 }
 stopifnot(!grepl("_$", item_encoded))
 tsv_dir <- file.path(root, "__Public", "comparative-data")

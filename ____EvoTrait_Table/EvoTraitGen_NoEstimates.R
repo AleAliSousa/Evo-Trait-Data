@@ -1,12 +1,12 @@
 .evom1_repo <- local({                       # step 44: root of THIS checkout = EVOM1_REPO, else the nearest folder above the script
-  d <- Sys.getenv("EVOM1_REPO", "")   # that holds __ReadMe.xlsx; never a fixed path, and no silent fallback
+  d <- Sys.getenv("EVOM1_REPO", "")   # that holds _PUBLIC_ROOT.md; never a fixed path, and no silent fallback
   if (nzchar(d)) d <- path.expand(d) else {
     a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
     d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
     while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   }
   if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
-    stop("Cannot locate the Evo-Trait-Data checkout (no __ReadMe.xlsx at or above the script, or at EVOM1_REPO). ",
+    stop("Cannot locate the Evo-Trait-Data checkout (no _PUBLIC_ROOT.md at or above the script, or at EVOM1_REPO). ",
          "Run the script from inside the repository or set EVOM1_REPO.", call. = FALSE)
   normalizePath(d)
 })
@@ -46,10 +46,10 @@ tsv_data_list <- list()
 # Loop through item names, read tables from TSVs, and store as data frames in the list, row.names = NULL
 for (i in seq_along(item_name)) {
   if (is.na(item_name[i])) {
-    # This .tsv's encoded filename has no matching 'Item name' in __ReadMe.xlsx (e.g. a
+    # This .tsv's encoded filename has no matching 'Item name' in the item registry (e.g. a
     # stale/orphaned file left over from an earlier naming convention). Skip it instead of
     # crashing on a literal "NA.tsv" path.
-    warning("Skipping '", tsv_names[i], "': no matching 'Item name' found in __ReadMe.xlsx for its 'Item encoded'.")
+    warning("Skipping '", tsv_names[i], "': no matching 'Item name' found in the item registry for its 'Item encoded'.")
     next
   }
   cat("Processing item:", item_name[i], "\n")  # Print item name

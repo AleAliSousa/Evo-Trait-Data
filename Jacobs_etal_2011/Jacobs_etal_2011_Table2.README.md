@@ -2,7 +2,7 @@
 
 ## Status — built 2026-12-09; registration pending
 
-Frozen source, R reader, analysis CSV, definitions and proposed species key are present. Registry rows are supplied in `Jacobs_etal_2011_registry_rows.csv` (this folder); the item is not yet in `__ReadMe.xlsx`, so the reader withholds the public TSV until registration and Item encoded recalculation (expected Item encoded `10.1007%2Fs00429-010-0288-3_Table2`). Human visual check of snapshot: **Pending human RA** (transcribed by Buddy from the rendered page image, 2026-12-09; cross-checked against a second, 400 dpi rendering of printed p. 282 before the build was finalised).
+Frozen source, R reader, analysis CSV, definitions and proposed species key are present. Registry rows are supplied in `Jacobs_etal_2011_registry_rows.csv` (this folder); the item is not yet in the item registry, so the reader withholds the public TSV until registration and Item encoded recalculation (expected Item encoded `10.1007%2Fs00429-010-0288-3_Table2`). Human visual check of snapshot: **Pending human RA** (transcribed by Buddy from the rendered page image, 2026-12-09; cross-checked against a second, 400 dpi rendering of printed p. 282 before the build was finalised).
 
 ## Source → snapshot
 

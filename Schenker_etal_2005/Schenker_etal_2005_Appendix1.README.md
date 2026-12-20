@@ -4,7 +4,7 @@ Schenker NM, Desgouttes A-M, Semendeferi K (2005). *Neural connectivity and cort
 substrates of cognition in hominoids.* Journal of Human Evolution 49(5):547–569.
 doi:10.1016/j.jhevol.2005.06.004.
 
-Registry (`__ReadMe.xlsx`): Item name **`Schenker_etal_2005_Appendix1`**, encoded
+Registry: Item name **`Schenker_etal_2005_Appendix1`**, encoded
 `10.1016%2Fj.jhevol.2005.06.004_Appendix1`.
 
 ### What the data are

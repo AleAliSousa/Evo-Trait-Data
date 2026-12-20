@@ -1,6 +1,6 @@
 ## Jones et al. (2009), PanTHERIA 1.0
 ## Input: PanTHERIA_1-0_WR93_Aug2008.txt (original tab-delimited publication file; treated as frozen snapshot)
-## Output: Jones_etal_2009_PanTHERIA1-0WR93Aug2008.txt.csv and encoded public .tsv (byte-identical copy of the tab-delimited publication file) from __ReadMe.xlsx
+## Output: Jones_etal_2009_PanTHERIA1-0WR93Aug2008.txt.csv and encoded public .tsv (byte-identical copy of the tab-delimited publication file) from the item registry
 ## Missing-value sentinel -999 is preserved exactly as published.
 
 options(scipen = 999)

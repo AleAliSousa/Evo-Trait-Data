@@ -52,7 +52,7 @@ the citing table) · `Terminal_external` (identified, not in repo; primary statu
 |---|---|---|---|
 | **R** | root unresolved: orphan, ambiguous, cycle, cited source declared secondary | open the citing paper's reference list | **yes** — PDF prints an unresolvable/abbreviated citation → `publication_ambiguity` (status *proposed*); the PDF has the entry but the repo list lacks it → fix the item's build `.R`, `repo_transcription_error_fixed` (errata row is the changelog) |
 | **M** | repo match by surname+year or title only | confirm the folder | never — `match_confirmed` / `match_rejected` with `resolved_to = <folder or external key>`; the next run applies it as a matcher override |
-| **K** | chain ends at a repo item with blank/secondary registry role | set `Data role` in `__ReadMe.xlsx` | never — `registry_updated` |
+| **K** | chain ends at a repo item with blank/secondary registry role | set `Data role` in the item registry | never — `registry_updated` |
 
 Decisions go in `findings/REVIEW_QUEUE_resolutions.csv` (`queue_key, resolution, resolved_to,
 evidence, date`), joined back on every run. Vocabulary: `repo_transcription_error_fixed`,

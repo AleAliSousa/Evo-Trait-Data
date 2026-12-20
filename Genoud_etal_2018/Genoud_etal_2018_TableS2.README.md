@@ -3,7 +3,7 @@
 Genoud M, Isler K, Martin RD (2018). *Comparative analyses of basal rate of metabolism in mammals:
 data selection does matter.* Biological Reviews 93(1):404–438. doi:10.1111/brv.12350.
 
-Registry (`__ReadMe.xlsx`): Item name **`Genoud_etal_2018_TableS2`**, encoded
+Registry: Item name **`Genoud_etal_2018_TableS2`**, encoded
 `10.1111%2Fbrv.12350_TableS2`.
 
 ## What the data are
@@ -19,7 +19,7 @@ Every value is drawn from the primary source named in `Authors` (with `Cited_val
 compilation, built here for provenance and **not added to any merge**. Note also that **whole-body
 BMR is a separate measure class** from cerebral metabolic rate, so it does **not** belong in
 `__merging_cerebral_metabolic_rate` (it can inform `__energetics_comparison`). `Data role` in
-`__ReadMe.xlsx` should be set to **secondary** (currently "review").
+the item registry should be set to **secondary** (currently "review").
 
 ## Data-quality columns (keep, don't silently drop)
 The paper's whole point is that *data selection matters*, so the selection machinery is preserved:

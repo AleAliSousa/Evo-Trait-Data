@@ -14,7 +14,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder    <- dirname(.sp)                                # this paper's folder
-item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches __ReadMe.xlsx
+item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches the item registry
 base      <- local({                                     # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -60,7 +60,7 @@ if (is.na(base)) {
   item_encoded <- filecodes$"Item encoded"[match(norm_key(item_name), norm_key(filecodes$"Item name"))]
   
   if (is.na(item_encoded) || !nzchar(item_encoded)) {
-    warning("No 'Item encoded' (DOI) for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+    warning("No 'Item encoded' (DOI) for '", item_name, "' in the item registry; TSV skipped.")
   } else if (!dir.exists(tsv_dir)) {
     warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
   } else {

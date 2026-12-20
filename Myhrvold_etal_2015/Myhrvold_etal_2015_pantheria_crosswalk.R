@@ -43,7 +43,7 @@ options(stringsAsFactors = FALSE, scipen = 999)
 })
 folder <- dirname(.sp); item_name <- sub("\\.R$","",basename(.sp)); setwd(folder)
 base <- local({ d<-folder; while(dirname(d)!=d && !file.exists(file.path(d,"_PUBLIC_ROOT.md"))) d<-dirname(d); if(file.exists(file.path(d,"_PUBLIC_ROOT.md"))) d else NA_character_ })
-if (is.na(base)) stop("Repository root (__ReadMe.xlsx) not found; the PanTHERIA folder and _keys cannot be located.", call.=FALSE)
+if (is.na(base)) stop("Repository root (_PUBLIC_ROOT.md) not found; the PanTHERIA folder and _keys cannot be located.", call.=FALSE)
 
 ctype_ok <- tryCatch({ Sys.setlocale("LC_CTYPE", "en_US.UTF-8"); grepl("UTF-8", Sys.getlocale("LC_CTYPE"), fixed=TRUE) }, error=function(e) FALSE)
 if (!ctype_ok) ctype_ok <- tryCatch({ Sys.setlocale("LC_CTYPE", "C.UTF-8"); grepl("UTF-8", Sys.getlocale("LC_CTYPE"), fixed=TRUE) }, error=function(e) FALSE)

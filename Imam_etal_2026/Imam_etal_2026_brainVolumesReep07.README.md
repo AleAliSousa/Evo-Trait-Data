@@ -20,7 +20,7 @@ Outputs:
 
 Definitions: `reference_tables/Imam_etal_2026_brainVolumesReep07_definitions.csv` (10-column schema; Structure names from `_keys/anatomy_reference.csv`).
 
-**R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 8 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`. The public TSV name comes from `__ReadMe.xlsx`, or from `__ReadMeAddON.xlsx` while the row waits there.
+**R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 8 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`. The public TSV name comes from the item registry (main table), or from the item registry (AddON table) while the row waits there.
 
 **Columns.** `source_row`, `order_as_printed`, `family_as_printed`, `label_as_published` (column C whole), `common_name`, `specimen_number`, `species_as_published` (the binomial in parentheses), the 11 printed volume columns; then `value_flags`, `original_source` (`Reep_etal_2007`), `observation_level`, `source_locator`.
 

@@ -59,9 +59,9 @@ reference-column scopes are in `reference_tables/`.
 
 ## Registry and checks
 
-The main `__ReadMe.xlsx` has a citation-only placeholder at row 167. Because
+The item registry (main table) has a citation-only placeholder at row 167. Because
 the main workbook is occupied, the completed build metadata are in
-`__ReadMeAddON.xlsx` and in this folder's `_registry_row.xlsx`. When
+the item registry (AddON table) and in this folder's `_registry_row.xlsx`. When
 consolidating, **update the existing master row by Item name**; do not append
 a duplicate. The registry's `Item encoded` supplies the public TSV filename.
 The source is digital-native, so a human PDF-to-snapshot visual check is not

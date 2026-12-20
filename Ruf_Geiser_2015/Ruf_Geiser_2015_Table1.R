@@ -119,8 +119,8 @@ if (!is.na(dataset_root) && file.exists(readme_xlsx)) {
   })
   item_encoded <- unname(evom1_item_encoded(table_name, must_exist = FALSE))
   if (is.na(item_encoded)) {
-    warning("No 'Item encoded' found in __ReadMe.xlsx for Item name: ", table_name,
-            " -- add a row to __ReadMe.xlsx before final submission.")
+    warning("No 'Item encoded' found in the item registry for Item name: ", table_name,
+            " -- add a row to the item registry before final submission.")
   } else {
     dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
     write.table(

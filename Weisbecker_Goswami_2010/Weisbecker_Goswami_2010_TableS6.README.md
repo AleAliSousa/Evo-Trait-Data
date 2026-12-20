@@ -22,4 +22,4 @@ SI p.5 holds Table S6; `..._TableS6_snapshot.csv` is a **transcribed snapshot** 
 - Lewitus et al. 2014 (ref 38): comparable columns are `brain_mass_g`, `body_mass_with_brain_g`, `BMR_kJ_per_h`, `gestation_length_d`, `lactation_d`, `litter_size`. Placental equivalents are not in the SI.
 
 ## Build
-`Weisbecker_Goswami_2010_TableS6.R` -> `..._TableS6.csv` (52 rows). TSV skipped until the registry row (`..._TableS6_registry_row.xlsx`) is pasted into `__ReadMe.xlsx`. RA side-by-side check of render vs snapshot pending (52 x 8 values).
+`Weisbecker_Goswami_2010_TableS6.R` -> `..._TableS6.csv` (52 rows). TSV skipped until the registry row (`..._TableS6_registry_row.xlsx`) is pasted into the item registry. RA side-by-side check of render vs snapshot pending (52 x 8 values).

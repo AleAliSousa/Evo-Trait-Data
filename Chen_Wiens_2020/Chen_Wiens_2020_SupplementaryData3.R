@@ -71,7 +71,7 @@ write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")),
           row.names = FALSE, na = "", fileEncoding = "UTF-8")
 message(item_name, ": ", nrow(final.dataframe), " rows written")
 
-## ---- public TSV: Item encoded looked up by Item name in __ReadMe.xlsx ---------
+## ---- public TSV: Item encoded looked up by Item name in the item registry ---------
 tsv_dir <- file.path(base, "__Public", "comparative-data")
 item_encoded <- if (!is.na(base)) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -87,7 +87,7 @@ item_encoded <- if (!is.na(base)) {
 } else NA_character_
 
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(tsv_dir)) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

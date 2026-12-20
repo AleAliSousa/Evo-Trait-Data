@@ -26,7 +26,7 @@ file, extracts the mammal rows (1,684 species) to
 `Baker_etal_2025_b_SupplementaryData1.csv` and to the DOI-coded public
 TSV. See `Baker_etal_2025_b_SupplementaryData1.README.md` for the data
 role (secondary compilation), caveats and checks. Registry row in
-`__ReadMe.xlsx` added 2026-11-17 (item Baker_etal_2025_b_SupplementaryData1).
+the item registry added 2026-11-17 (item Baker_etal_2025_b_SupplementaryData1).
 
 Quality Notes:
 

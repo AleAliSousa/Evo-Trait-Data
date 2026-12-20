@@ -45,7 +45,7 @@ suppressPackageStartupMessages({
 })
 folder    <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))              # = "Mota_HerculanoHouzel_2015_TableS1"
-registry_item_name <- item_name         # filename now matches __ReadMe.xlsx Item name exactly; no override needed
+registry_item_name <- item_name         # filename now matches the item registry Item name exactly; no override needed
 base      <- local({
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -118,7 +118,7 @@ item_encoded <- if (!is.na(base)) {
   unname(evom1_item_encoded(registry_item_name, must_exist = FALSE))
 } else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' for '", registry_item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' for '", registry_item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

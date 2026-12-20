@@ -45,7 +45,7 @@
 root      <- local({                                   # step 44: <repo>/<Paper>/internal_checks/<this script>; no fixed path
   r <- dirname(dirname(dirname(.sp)))
   if (!file.exists(file.path(r, "_PUBLIC_ROOT.md")))
-    stop("Cannot locate the Evo-Trait-Data checkout above ", .sp, " (no __ReadMe.xlsx at ", r, ").", call. = FALSE)
+    stop("Cannot locate the Evo-Trait-Data checkout above ", .sp, " (no _PUBLIC_ROOT.md at ", r, ").", call. = FALSE)
   r
 })
 check_dir <- dirname(.sp)                              # <Paper>/internal_checks

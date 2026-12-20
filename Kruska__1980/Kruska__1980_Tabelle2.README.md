@@ -41,7 +41,7 @@ alpaca specimens (brain volume (180502 + 182432)/2 = 181467 mm³ =
 - **Definitions:** `reference_tables/Kruska__1980_Tabelle2_definitions.csv`.
 - **Online database:** public TSV
   `10.1111%2Fj.1439-0469.1980.tb00738.x_Tabelle2.tsv` in
-  `__Public/comparative-data/`; registry row in `__ReadMe.xlsx`
+  `__Public/comparative-data/`; registry row in the item registry
   (Item name `Kruska__1980_Tabelle2`).
 
 ## Table checks

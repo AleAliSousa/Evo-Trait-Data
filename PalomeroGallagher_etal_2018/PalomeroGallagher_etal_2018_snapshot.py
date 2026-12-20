@@ -74,7 +74,7 @@ def repo_root(start):
     while os.path.dirname(d) != d and not os.path.exists(os.path.join(d, "_PUBLIC_ROOT.md")):
         d = os.path.dirname(d)
     if not os.path.exists(os.path.join(d, "_PUBLIC_ROOT.md")):
-        sys.exit("__ReadMe.xlsx not found walking up from " + start)
+        sys.exit("_PUBLIC_ROOT.md not found walking up from " + start)
     return d
 
 root = repo_root(HERE)

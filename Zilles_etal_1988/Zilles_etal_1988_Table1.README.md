@@ -2,7 +2,7 @@
 
 ## Status — built 2026-12-09; registration pending
 
-Frozen source, R reader, analysis CSV, definitions and proposed species key are present. The registry row is supplied in `Zilles_etal_1988_registry_rows.csv` (this folder); the item is not yet in `__ReadMe.xlsx`, so the reader withholds the public TSV until registration and Item encoded recalculation (expected Item encoded `10.1007%2FBF00304699_Table1`). Human visual check of snapshot: **Pending human RA** (transcribed by Buddy from the rendered page image, 2026-12-09).
+Frozen source, R reader, analysis CSV, definitions and proposed species key are present. The registry row is supplied in `Zilles_etal_1988_registry_rows.csv` (this folder); the item is not yet in the item registry, so the reader withholds the public TSV until registration and Item encoded recalculation (expected Item encoded `10.1007%2FBF00304699_Table1`). Human visual check of snapshot: **Pending human RA** (transcribed by Buddy from the rendered page image, 2026-12-09).
 
 ## Source → snapshot
 

@@ -1,6 +1,6 @@
 # Current build status — 2026-10-25
 
-2 executable item(s) registered in `__ReadMe.xlsx`.
+2 executable item(s) registered in the item registry.
 
 - [Kerney_etal_2017_OnlineResource1](Kerney_etal_2017_OnlineResource1.README.md): `Kerney_etal_2017_OnlineResource1_snapshot.xls` → reader → CSV → public TSV.
 - [Kerney_etal_2017_OnlineResource2](Kerney_etal_2017_OnlineResource2.README.md): `Kerney_etal_2017_OnlineResource2_snapshot.xlsx` → reader → CSV → public TSV.

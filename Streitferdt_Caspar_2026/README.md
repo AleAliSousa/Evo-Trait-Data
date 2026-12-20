@@ -25,9 +25,9 @@ Built 8 Dec 2026 by the AI assistant (Copilot); R NOT RUN (Python parity). The r
 - `tanning.csv` repeats rows of the main file, and the `point` column of `point_area.csv` repeats its brightness values: do not pool these with the main item.
 
 ## Open checks (owner)
-- [ ] Run the three readers and the three internal checks on the Mac, then `_tools/file_list.R`. The readers take the Item encoded from `__ReadMe.xlsx`, or from `__ReadMeAddON.xlsx` while the rows wait there. `file_list.R` reports the TSVs as orphans until the rows are in `__ReadMe.xlsx`.
+- [ ] Run the three readers and the three internal checks on the Mac, then `_tools/file_list.R`. The readers take the Item encoded from the item registry (main table), or from the item registry (AddON table) while the rows wait there. `file_list.R` reports the TSVs as orphans until the rows are in the item registry (main table).
 - [ ] **Folder name:** the folder was created as `Streitferd_etal_2026`. The publication name is `Streitferdt_Caspar_2026` (two authors; `_tools/check_naming.py` requires the folder to match). A rename was requested in this build; if it did not go through, rename the folder before committing.
-- [ ] **Registry:** rows 7-9 of `__ReadMeAddON.xlsx`. Column C holds the OSF DOI (data deposit, as for Dryad items), so the TSVs are named `10.17605%2FOSF.IO%2FVMPYC_<Item>.tsv`. Move the rows to `__ReadMe.xlsx` when ready.
+- [ ] **Registry:** rows 7-9 of the item registry (AddON table). Column C holds the OSF DOI (data deposit, as for Dryad items), so the TSVs are named `10.17605%2FOSF.IO%2FVMPYC_<Item>.tsv`. Move the rows to the item registry (main table) when ready.
 - [ ] **Licence:** the DataCite records give none; check the OSF project page before the public TSVs are pushed.
 - [ ] **Species key:** adopt `reference_tables/Streitferdt_Caspar_2026_species_key_proposed.csv` into `_keys/General/species_key.csv`. Choose between *Equus quagga* and *E. burchelli* (the Stephan key uses *E. burchelli*); the key maps "elephant" to *Elephas maximus* for another source, but here it is *Loxodonta africana*.
 - [ ] **Caspar et al. 2023:** 45 photographs are noted "Caspar et al. (2023)"; that paper (scleral appearance in mammals) is not in the repository. Caspar et al. 2018 and 2022 are.

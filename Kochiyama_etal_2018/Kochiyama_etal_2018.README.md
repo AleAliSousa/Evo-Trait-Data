@@ -5,7 +5,7 @@ Scientific Reports 8:6296, DOI 10.1038/s41598-018-24331-0. Source PDFs (held in 
 `41598_2018_24331_MOESM1_ESM.pdf` (supplementary). NT = Neanderthal (n=4),
 EH = early *Homo sapiens* (n=4), MH = modern *Homo sapiens* (n=1185).
 
-## The five items (as listed in `__ReadMe.xlsx`)
+## The five items (as listed in the item registry)
 
 | Item | What it is | File(s) |
 |---|---|---|

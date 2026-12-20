@@ -31,7 +31,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder <- paper_dir <- dirname(.sp)                                   # this paper's folder
-item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches __ReadMe.xlsx)
+item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches the item registry)
 base <- dataset_root <- local({                                      # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -124,7 +124,7 @@ write.csv(df, "deSousa_etal_2010_SupTable2.csv", row.names = FALSE)
 
 ## 6. Also write the DOI/PMID-coded TSV to __Public/comparative-data/ -----------
 ## Mirrors the tail of deSousa_etal_2010_Table1.R: the encoded filename is looked up
-## from __ReadMe.xlsx ("Item name" -> "Item encoded"), so the shared snapshot of this
+## from the item registry ("Item name" -> "Item encoded"), so the shared snapshot of this
 ## table lives under __Public/comparative-data/<encoded>.tsv and downstream scripts
 ## (e.g. the DeCasien BrainRegion comparison) read it via that stable coded name
 ## instead of re-transcribing the species-mean values. These SupTable 2 means are the
@@ -132,7 +132,7 @@ write.csv(df, "deSousa_etal_2010_SupTable2.csv", row.names = FALSE)
 ## (Table 1 carries only per-specimen LEFT V1/LGN); keeping both items as Public TSVs
 ## lets the comparison attribute every deSousa-2010 cell to its correct source item.
 if (is.na(base) || !file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
-  warning("No repository root with __ReadMe.xlsx found; TSV skipped.")
+  warning("No repository root with _PUBLIC_ROOT.md found; TSV skipped.")
 } else {
   tsv_dir   <- file.path(base, "__Public/comparative-data")
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -147,7 +147,7 @@ if (is.na(base) || !file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   enc <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 
   if (is.na(enc) || !nzchar(enc)) {
-    warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+    warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
   } else if (!dir.exists(path.expand(tsv_dir))) {
     warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
   } else {

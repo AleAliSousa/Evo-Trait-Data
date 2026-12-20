@@ -46,7 +46,7 @@ kHz (limits), octaves (excess).
 | `Heffner_etal_2013_Table1_registry_row.xlsx` | registry row proposal (live 34-col Sheet1 header) |
 | `__Public/comparative-data/10.1016%2Fj.heares.2012.09.011_Table1.tsv` | public TSV (repo-level) |
 
-Human visual check of the snapshot: pending (record `DDMMYYYY_initials` in `__ReadMe.xlsx` column AH).
+Human visual check of the snapshot: pending (record `DDMMYYYY_initials` in the registry column AH).
 
 ## Snapshot layout check (2026-11-27)
 

@@ -13,7 +13,7 @@ filing is AddON-only, so this item is registered by a new row in
 per-genus registry items: the verified live census of Dec 12, 2026
 (FILING_PLAN.md §0/§1) records none, and a column-J census of the
 AddON base on Dec 14, 2026 confirms that no `Nowak__1999_Manis` row
-stands in `__ReadMeAddON.xlsx`. This item is a pure first registration
+stands in the item registry (AddON table). This item is a pure first registration
 of the current build; no SUPERSEDED entry is recorded for this order.
 (The Manis build README describes that build as a replacement for a
 "live PR #175 item"; worklist PR attributions are unreliable —

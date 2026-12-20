@@ -1,6 +1,6 @@
 # Hevner_etal_1995_Figure31
 
-**Item name** `Hevner_etal_1995_Figure31` · **Item number** `Fig. 31` · **Item encoded** `10.1016%2F0306-4522(94)00514-6_Figure31` (derived; the registry is the authority) — NOT yet registered in `__ReadMe.xlsx`; registry row to paste: `Hevner_etal_1995_Figure31_registry_row.xlsx`.
+**Item name** `Hevner_etal_1995_Figure31` · **Item number** `Fig. 31` · **Item encoded** `10.1016%2F0306-4522(94)00514-6_Figure31` (derived; the registry is the authority) — NOT yet registered in the item registry; registry row to paste: `Hevner_etal_1995_Figure31_registry_row.xlsx`.
 
 Hevner, R. F., Liu, S., & Wong-Riley, M. T. T. (1995). A metabolic map of cytochrome oxidase in the rat brain: histochemical, densitometric and biochemical studies. *Neuroscience*, 65(2), 313-342. <https://doi.org/10.1016/0306-4522(94)00514-6>
 

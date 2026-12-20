@@ -1,6 +1,6 @@
 ## Pirlot__1981_TABLEI
 ## Input : faithful TABLEI_snapshot.xlsx (two printed parts)
-## Output: Pirlot__1981_TABLEI.csv and DOI-coded public TSV from __ReadMe.xlsx
+## Output: Pirlot__1981_TABLEI.csv and DOI-coded public TSV from the item registry
 options(scipen=999)
 .sp <- local({
  for(fr in rev(sys.frames())) for(nm in c("ofile", "file")) {

@@ -48,5 +48,5 @@ thoracic and lumbar spinal cord, respectively (Table 2)", but Table 2 prints ste
 The CSV keeps the printed table values; candidate `publication_ambiguity` erratum (not filed — owner decision).
 
 ## Registry check
-The live `__ReadMe.xlsx` row and public TSV now use the article DOI
+The live registry row and public TSV now use the article DOI
 `10.1002/ar.23728` and encoded stem `10.1002%2Far.23728_TABLE2`.

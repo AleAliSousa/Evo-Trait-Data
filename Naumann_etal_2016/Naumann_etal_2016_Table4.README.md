@@ -19,6 +19,6 @@ Rscript --vanilla Naumann_etal_2016/Naumann_etal_2016_Table4_snapshot.R
 Rscript --vanilla Naumann_etal_2016/Naumann_etal_2016_Table4.R
 ```
 
-The first command reproduced the frozen snapshot identically on 2026-11-23. The second produced the five-row local CSV and the DOI-coded public TSV. `Item encoded` is looked up by `Item name`, preferring `__ReadMe.xlsx` and falling back to `__ReadMeAddON.xlsx` while the main workbook is occupied. Definitions describe every output column. Basic checks require the five printed rows, two parseable ± cells per row, numeric density values, and a unique species-key match. The table has no independent printed total to recompute.
+The first command reproduced the frozen snapshot identically on 2026-11-23. The second produced the five-row local CSV and the DOI-coded public TSV. `Item encoded` is looked up by `Item name`, preferring `__ReadMe.xlsx` and falling back to the item registry (AddON table) while the main workbook is occupied. Definitions describe every output column. Basic checks require the five printed rows, two parseable ± cells per row, numeric density values, and a unique species-key match. The table has no independent printed total to recompute.
 
 Codex compared the snapshot against the frozen XML table on 2026-11-23. Human visual signoff remains pending; AI review is not a human signature. No figure-derived dataset is made here, so a figure replot is not applicable.

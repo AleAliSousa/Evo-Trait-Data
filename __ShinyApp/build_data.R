@@ -66,7 +66,7 @@ if (length(dupes))
 
 # read_excel() surfaces a malformed workbook as a bare XML-parser message with no
 # file name (sweep 2026-09-25 halted on just "Error: expected ="). The trait
-# workbook (__ReadMe.xlsx) can briefly be a partial write or a cloud-only placeholder
+# workbook (the item registry) can briefly be a partial write or a cloud-only placeholder
 # on a OneDrive-synced folder. So: retry a few
 # times, then stop naming the workbook and the parser's own message.
 read_sheet_text <- function(path, sheet, tries = 3L, wait = 3) {
@@ -91,7 +91,7 @@ tsvs <- sort(list.files(pub, pattern = "\\.tsv$"))
 mds  <- list.files(pub, pattern = "\\.README\\.md$")
 message("source tables indexed (served from GitHub): ", length(tsvs))
 
-# ---- 4. build source_manifest.csv (filenames + citations from __ReadMe.xlsx) -
+# ---- 4. build source_manifest.csv (filenames + citations from the item registry) -
 if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(repo, "_helpers", "item_registry.R")))) source(file.path(repo, "_helpers", "item_registry.R"), local = FALSE)
 if (!exists("evom1_item_encoded", mode = "function")) local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)

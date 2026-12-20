@@ -6,7 +6,7 @@ Nemoto, E. M., Yao, L., Yonas, H., & Darby, J. (1994). Compartmentation of whole
 
 **Item full original title:** TABLE 2. Cerebral blood flow (CBF), cerebral metabolic rate of oxygen (CMRO2) and of glucose (CMRG) in six monkeys during the unanesthetized and thiopental-anesthetized states (isoelectric EEG) (values are X̄ ± SD)
 
-> **Not yet registered.** No `__ReadMe.xlsx` row exists for this item; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus) — the Mink_etal_1981 convention — and must be renamed if the registry resolves differently. Paste `Nemoto_etal_1994_TABLE2_registry_row.xlsx` to register.
+> **Not yet registered.** No registry row exists for this item; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus) — the Mink_etal_1981 convention — and must be renamed if the registry resolves differently. Paste `Nemoto_etal_1994_TABLE2_registry_row.xlsx` to register.
 
 ## Source
 

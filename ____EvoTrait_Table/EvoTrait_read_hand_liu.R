@@ -29,20 +29,20 @@
 
 library(readxl); library(writexl)
 .evom1_repo <- local({                       # step 44: root of THIS checkout = EVOM1_REPO, else the nearest folder above the script
-  d <- Sys.getenv("EVOM1_REPO", "")   # that holds __ReadMe.xlsx; never a fixed path, and no silent fallback
+  d <- Sys.getenv("EVOM1_REPO", "")   # that holds _PUBLIC_ROOT.md; never a fixed path, and no silent fallback
   if (nzchar(d)) d <- path.expand(d) else {
     a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
     d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
     while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   }
   if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
-    stop("Cannot locate the Evo-Trait-Data checkout (no __ReadMe.xlsx at or above the script, or at EVOM1_REPO). ",
+    stop("Cannot locate the Evo-Trait-Data checkout (no _PUBLIC_ROOT.md at or above the script, or at EVOM1_REPO). ",
          "Run the script from inside the repository or set EVOM1_REPO.", call. = FALSE)
   normalizePath(d)
 })
 setwd(.evom1_repo)
 folder_path <- "./____EvoTrait_Table/"
-item_name   <- "Liu_etal_2016_TableS1"                     # registered in __ReadMe.xlsx (Sheet1)
+item_name   <- "Liu_etal_2016_TableS1"                     # registered in the item registry (main table)
 
 # species resolver (single source of truth = _keys), identical to the sibling readers.
 # Only used as a FALLBACK -- see note (3) above.

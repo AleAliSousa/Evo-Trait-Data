@@ -26,7 +26,7 @@ con <- file(local_file, "wb"); writeBin(raw, con); close(con)
 stopifnot(identical(unname(tools::md5sum(snapshot)), unname(tools::md5sum(local_file))))
 
 if (is.na(base)) {
-  warning("Repository root containing __ReadMe.xlsx not found; public NEXUS skipped.")
+  warning("Repository root containing _PUBLIC_ROOT.md not found; public NEXUS skipped.")
 } else {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
   if (!exists("evom1_item_encoded", mode = "function")) local({
@@ -40,7 +40,7 @@ if (is.na(base)) {
   item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   out_dir <- file.path(base, "__Public", "comparative-data")
   if (is.na(item_encoded) || !nzchar(item_encoded)) {
-    warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; public NEXUS skipped.")
+    warning("No 'Item encoded' for '", item_name, "' in the item registry; public NEXUS skipped.")
   } else if (!dir.exists(out_dir)) {
     warning("Shared folder not found: ", out_dir, "; public NEXUS skipped.")
   } else {

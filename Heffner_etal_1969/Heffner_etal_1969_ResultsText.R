@@ -7,7 +7,7 @@
 ## journal never assigned Crossref DOIs, and it is not indexed in
 ## PubMed/Medline). Following this registry's precedent for DOI-less
 ## sources (e.g. PMID/ISBN/OCLC-style Alt identifiers used elsewhere in
-## __ReadMe.xlsx column I), this item uses the Alt identifier
+## The registry column I), this item uses the Alt identifier
 ## "JAudRes:9:12-18" (journal abbreviation:volume:pages).
 ##
 ## Source is a scanned (Acrobat "Paper Capture") PDF with no usable text
@@ -75,7 +75,7 @@ if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) ||
       grepl("_$", item_encoded))
-    stop("No usable 'Item encoded' in __ReadMe.xlsx for ", item_name,
+    stop("No usable 'Item encoded' in the item registry for ", item_name,
          " -- refusing to write NA.tsv.", call. = FALSE)
   write.table(final.dataframe, file.path(tsv_dir, paste0(item_encoded, ".tsv")),
               sep = "\t", row.names = FALSE, na = "")

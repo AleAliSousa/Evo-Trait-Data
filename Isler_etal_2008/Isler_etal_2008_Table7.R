@@ -8,7 +8,7 @@
 ## multirow headers, column names, quoting, blank cells, Unicode, and precision.
 ##
 ## Input : Isler_etal_2008_Table7_snapshot.tsv
-## Output: <Item encoded>.tsv in __Public/comparative-data/ (named from __ReadMe.xlsx)
+## Output: <Item encoded>.tsv in __Public/comparative-data/ (named from the item registry)
 
 .sp <- local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -41,7 +41,7 @@ stopifnot(identical(unname(tools::md5sum(snapshot)), unname(tools::md5sum(local_
 message(item_name, ": wrote byte-identical local CSV")
 
 if (is.na(base)) {
-  warning("Repository root containing __ReadMe.xlsx not found; public TSV skipped.")
+  warning("Repository root containing _PUBLIC_ROOT.md not found; public TSV skipped.")
 } else {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
   if (!exists("evom1_item_encoded", mode = "function")) local({
@@ -55,7 +55,7 @@ if (is.na(base)) {
   item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   tsv_dir <- file.path(base, "__Public", "comparative-data")
   if (is.na(item_encoded) || !nzchar(item_encoded)) {
-    warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; public TSV skipped.")
+    warning("No 'Item encoded' for '", item_name, "' in the item registry; public TSV skipped.")
   } else if (!dir.exists(tsv_dir)) {
     warning("Shared folder not found: ", tsv_dir, "; public TSV skipped.")
   } else {

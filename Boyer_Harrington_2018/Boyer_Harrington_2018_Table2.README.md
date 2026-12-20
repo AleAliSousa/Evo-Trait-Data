@@ -13,7 +13,7 @@ layer reads it as "m", hence the earlier note that the paper prints mmol/min: it
 
 Checked against the printed table (PDF page 5, printed page 89) on 4 December 2026; equal to the copy the fossil
 brain glucose merge kept in `__merging_fossil_brain_glucose/inputs/` (which wrote 60.40, 87.30 and 152.50 for the
-printed 60.4, 87.3 and 152.5). Not yet registered in `__ReadMe.xlsx` (the owner's file); until then it is read by
+printed 60.4, 87.3 and 152.5). Not yet registered in the item registry (the owner's file); until then it is read by
 path.
 
 Use: `_checks/check_fossil_bgu_constants.R` refits the least-squares model ln BGU = b0 + b1 ln ACA + b2 ln ECV on

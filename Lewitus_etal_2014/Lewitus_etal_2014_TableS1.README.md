@@ -22,8 +22,7 @@ worksheet cell. The build reads that frozen copy.
   underscored name kept as `Species`, accepted binomial added as `species_sci` via the project key),
   and writes:
   - `Lewitus_etal_2014_TableS1.csv` (analysis-ready, corrected names; 104 species)
-  - `__Public/comparative-data/10.1371%2Fjournal.pbio.1002000_TableS1.tsv` (via the
-    `__ReadMe.xlsx` Item name → Item encoded lookup)
+  - `__Public/comparative-data/10.1371%2Fjournal.pbio.1002000_TableS1.tsv` (via the item registry Item name → Item encoded lookup)
 
 The former snapshot had sorted most source species rows. The corrected snapshot
 is byte-identical to `pbio.1002000.s013.xlsx`. The 104-row analysis CSV and
@@ -54,4 +53,4 @@ not discussed in the Lewitus 2014 main text; they trace to Lewitus et al. 2012
 ## Data role
 `Body_weight`, `Brain_weight_g`, `Neonate_brain_weight_g` are **secondary** (compiled in the volume/
 cell-count merges). The GI, neocortex, density, and life-history/ecology variables are **primary**
-here. Registry: already in `__ReadMe.xlsx` as `Lewitus_etal_2014_TableS1`.
+here. Registry: already in the item registry as `Lewitus_etal_2014_TableS1`.

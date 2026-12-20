@@ -1,6 +1,6 @@
 # Current build status — 2026-10-25
 
-1 executable item(s) registered in `__ReadMe.xlsx`.
+1 executable item(s) registered in the item registry.
 
 - [RedinHurtado_etal_2023_Table1](RedinHurtado_etal_2023_Table1.README.md): `RedinHurtado_etal_2023_Table1_snapshot.csv` → reader → CSV → public TSV.
 

@@ -4,7 +4,7 @@
 # DIGITAL-NATIVE SOURCE (no derived snapshot; __HOWTO_build_a_dataset_file.md sec 0a invariant 1):
 #   sleep-data_Female.csv / sleep-data_Male.csv / sleep-data_Mixed.csv are the untouched
 #   downloads from the mammalian-sleep database cited by Capellini et al. (2008), pulled with
-#   the search term Sex = Female / Male / Mixed (see __ReadMe.xlsx "Note about item").
+#   the search term Sex = Female / Male / Mixed (see the item registry "Note about item").
 #   They are the frozen copies - never edit them; all cleaning happens here.
 #
 # One row per STUDY RECORD (reference x species x sex class), not per species. Several
@@ -181,7 +181,7 @@ for (sx in names(sexes)) {
     })
     item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
     if (is.na(item_encoded)) {
-      warning("No 'Item encoded' in __ReadMe.xlsx for Item name: ", item_name)
+      warning("No 'Item encoded' in the item registry for Item name: ", item_name)
     } else {
       dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
       write.table(out, file.path(public_tsv_dir, paste0(item_encoded, ".tsv")),

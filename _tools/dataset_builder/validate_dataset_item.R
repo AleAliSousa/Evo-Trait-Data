@@ -17,7 +17,7 @@ validate_dataset_item <- function(
     readme_file,
     definitions_file,
     frozen_source_file = NULL,   ## independently stored frozen representation
-    registry          = NULL,    ## data.frame already read from __ReadMe.xlsx
+    registry          = NULL,    ## data.frame already read from the item registry
     item_name         = NULL,    ## character — looked up by name, never row number
     item_encoded      = NULL,    ## character — expected TSV stem; also guards trailing _
     errata_file       = NULL     ## <Paper>/reference_tables/<Paper>_errata.csv; derived from csv_file when NULL
@@ -50,7 +50,7 @@ validate_dataset_item <- function(
 
   ## ---- invariant 7b: trailing-_ guard (empty col-D failure mode) ------------
   ## Item encoded values ending with "_" indicate a missing or blank source
-  ## column in __ReadMe.xlsx; the resulting TSV name would be malformed.
+  ## column in the item registry; the resulting TSV name would be malformed.
   check_no_trailing_underscore <- if (.scalar(item_encoded)) {
     !grepl("_$", item_encoded)
   } else {

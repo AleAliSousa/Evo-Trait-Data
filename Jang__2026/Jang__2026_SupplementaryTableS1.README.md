@@ -24,7 +24,7 @@ reconstructions of neocortical pyramidal neurons from the Jacobs laboratory arch
   second brain-mass source ("Nguyen et al. 2020", printed on a second line) joins its row.
 - **R NOT RUN.** On 3 Dec 2026 Microsoft Copilot (AI assistant) produced the committed files with a Python copy of the R scripts (same rules, same output format; the PDF words come from poppler, the library pdftools uses). Run the scripts once in R to confirm the output is unchanged. The extraction gave the same snapshot with exact, truncated and rounded word positions.
 - The AI assistant compared the snapshot with a render of PDF page 2, row by row. That is not the human visual check, which
-  is still pending (`Human visual check of snapshot` in `__ReadMe.xlsx`).
+  is still pending (`Human visual check of snapshot` in the item registry).
 
 ## Reader
 `Jang__2026_SupplementaryTableS1.R` → `Jang__2026_SupplementaryTableS1.csv` (25 rows) and the public TSV

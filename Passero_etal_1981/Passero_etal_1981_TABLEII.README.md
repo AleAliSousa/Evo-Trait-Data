@@ -1,7 +1,7 @@
 # Passero_etal_1981_TABLEII
 
 **Item name** `Passero_etal_1981_TABLEII` · **Item number** `TABLE II` · **Item encoded** `10.1016%2F0304-3940(81)90228-7_TABLEII` — *derived, awaiting registration*
-(the item is not yet in `__ReadMe.xlsx`; the code was derived as the registry formula would build it,
+(the item is not yet in the item registry; the code was derived as the registry formula would build it,
 DOI with `/` percent-encoded + `_` + item locus, the Mink_etal_1981 convention. Paste
 `Passero_etal_1981_TABLEII_registry_row.xlsx`, run `_tools/file_list.R`, and rename the TSV if the registry resolves a different code.)
 

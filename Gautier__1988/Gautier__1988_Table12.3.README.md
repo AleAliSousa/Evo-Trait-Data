@@ -14,7 +14,7 @@ and rebuilds the same 48 analysis rows. The duplicate scan is excluded.
 
 ## Build and observation level
 Run `Gautier__1988_Table12.3.R`. The reader loads the frozen snapshot, preserves printed labels and creates the analysis CSV and registry-coded public TSV. Observation level: character × phylogenetic hypothesis; methodological context. Data role: secondary.
-The optional DATASET_REGISTRY points to ManyPrimates__2022/ManyPrimates_Chivers_Gautier_build_registry.xlsx until the owner registers the supplied rows in __ReadMe.xlsx. The live registry is unchanged.
+The item is registered. The script reads its registry record.
 
 ## Table checks
 No printed additive relation applicable, except checks explicitly described below.

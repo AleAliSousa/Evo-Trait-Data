@@ -12,7 +12,7 @@ DeMay-Pouliot, L., Rothman, R. S., Mathew, V., McNamara, M., Berrios, A., Parks,
 | `DeMayPouliot_etal_2026_SupplementaryTable2.*` | cerebellar lobule volumes per specimen: R reader, CSV (103 rows), README |
 | `internal_checks/` | `DeMayPouliot_etal_2026_SupplementaryTable2_internal_check.R` and its `.csv`: Supplementary Table 1, Supplementary Figure 1 and the Abstract vs Table 2 (79/80) |
 | `reference_tables/` | definitions; proposed species-key rows for `_keys/Stephan/species_key.csv` |
-| `DeMayPouliot_etal_2026_registry_rows.csv` | the manual registry fields set on 4 Dec 2026 (row added to `__ReadMe.xlsx`) |
+| `DeMayPouliot_etal_2026_registry_rows.csv` | the manual registry fields set on 4 Dec 2026 (row added to the item registry) |
 
 Built 4 Dec 2026 by the AI assistant (Copilot); R run by the owner the same day (outputs byte-identical to the Python mirror). Registry row: "Supplementary Table 2".
 

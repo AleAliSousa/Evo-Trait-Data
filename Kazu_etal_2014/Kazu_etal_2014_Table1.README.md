@@ -13,7 +13,7 @@
 >
 > Cell-by-cell diff: `../Kazu_etal_2015/comparison/Kazu_etal_2015_TABLE1_vs_Kazu_2014_report.csv`.
 > This folder is kept as the historical printing. **Do not merge it** (`Flags active (skips)` is
-> set in `__ReadMe.xlsx`).
+> set in the item registry).
 
 
 Kazu RS, Maldonado J, Mota B, Manger PR, Herculano-Houzel S (2014). *Cellular scaling
@@ -156,7 +156,7 @@ neurons **4.8**-fold (not 5.0).
 
 1. **Do not add `Kazu_etal_2014_Table1` to `cell_counts_isotropic_fractionator_compiled.R` `item_name`.** Its
    whole-structure values are superseded and its species are already present.
-2. In `__ReadMe.xlsx` Sheet 1, keep `Data role = primary` (this is the primary study) and
+2. In the item registry Sheet 1, keep `Data role = primary` (this is the primary study) and
    set **`Flags active (skips)`** to something like *"EXCLUDED from merged cellcounts:
    2014 printing superseded by the 2015 corrigendum (10.3389/fnana.2015.00039); corrected
    values already enter via HerculanoHouzel_etal_2015 Tables 1–5"* — the same pattern
@@ -164,7 +164,7 @@ neurons **4.8**-fold (not 5.0).
 3. If the sub-structure coverage is wanted (**hippocampus, cortical grey matter,
    diencephalon + basal ganglia, mesencephalon, pons + medulla** — genuinely absent from
    the merge for these five species), build **`Kazu_etal_2015_`** (the corrigendum, already
-   registered in `__ReadMe.xlsx` with no `Item number`) from the corrigendum PDF and merge
+   registered in the item registry with no `Item number`) from the corrigendum PDF and merge
    *that*, not this table. Nine of those sub-structure cells changed in the corrigendum.
 
 ## Not done here (deliberately)

@@ -9,7 +9,7 @@
 #   1) file names, recursively
 #   2) contents of .R and .md files, recursively
 
-## project root = nearest ancestor containing __ReadMe.xlsx (works from _tools/ or root,
+## project root = nearest ancestor containing _PUBLIC_ROOT.md (works from _tools/ or root,
 ## and on any clone, via Rscript / source() / RStudio)
 .script_path <- local({
   argv <- commandArgs(FALSE)

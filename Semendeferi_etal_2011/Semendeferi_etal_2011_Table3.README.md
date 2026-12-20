@@ -1,6 +1,6 @@
 # Semendeferi_etal_2011_Table3
 
-Table 3 | GLR in all ROIs, averaged by species, including SD. Source: `Semendeferi-2011-Spatial organization of.pdf`, PDF page 5 (journal page 1489), DOI in `__ReadMe.xlsx`.
+Table 3 | GLR in all ROIs, averaged by species, including SD. Source: `Semendeferi-2011-Spatial organization of.pdf`, PDF page 5 (journal page 1489), DOI in the item registry.
 
 ## Build
 

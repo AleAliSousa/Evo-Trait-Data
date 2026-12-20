@@ -1,6 +1,6 @@
 # Sherwood_etal_2010_Table1
 
-Table 1 | Data used in this study. Source: `fulltext.html` (PMC author manuscript, PMC4676573), DOI in `__ReadMe.xlsx`.
+Table 1 | Data used in this study. Source: `fulltext.html` (PMC author manuscript, PMC4676573), DOI in the item registry.
 
 ## Build
 

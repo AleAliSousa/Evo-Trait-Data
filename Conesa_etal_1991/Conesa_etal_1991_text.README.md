@@ -10,7 +10,7 @@ Existing constructed snapshot retained byte-for-byte; checked against PDF text.
 
 ## Data readable → Online database
 
-Build `Conesa_etal_1991_Text.R` is self-locating and reads `Conesa_etal_1991_Text_snapshot.csv`; it does not embed or regenerate source values. Item name comes from the script filename; encoded public stem is resolved from `__ReadMe.xlsx`, Sheet1, by Item name. The registry workbook is not edited.
+Build `Conesa_etal_1991_Text.R` is self-locating and reads `Conesa_etal_1991_Text_snapshot.csv`; it does not embed or regenerate source values. Item name comes from the script filename; encoded public stem is resolved from the item registry (main table), by Item name. The registry workbook is not edited.
 
 Outputs: `Conesa_etal_1991_Text.csv` (6 rows × 11 columns) and `__Public/comparative-data/ARO%3A1991%3A83_Text.tsv`. Definitions: `reference_tables/Conesa_etal_1991_Text_definitions.csv` (fixed 10-column schema). Publication context not part of the printed table lives in item-scoped `reference_tables/*_context.csv`, where present. Printed species names are retained; species harmonisation is deferred to collection-scoped keys and not hardcoded.
 

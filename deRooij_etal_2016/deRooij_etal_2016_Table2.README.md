@@ -1,6 +1,6 @@
 # deRooij_etal_2016_Table2
 
-Source: `de Rooij-2016-Prenatal famine exposure has sex.pdf`. printed PDF Table 2; extracted with pdftotext by snapshot R. Registry item: `deRooij_etal_2016_Table2` in `__ReadMe.xlsx`.
+Source: `de Rooij-2016-Prenatal famine exposure has sex.pdf`. printed PDF Table 2; extracted with pdftotext by snapshot R. Registry item: `deRooij_etal_2016_Table2` in the item registry.
 
 ## Build
 

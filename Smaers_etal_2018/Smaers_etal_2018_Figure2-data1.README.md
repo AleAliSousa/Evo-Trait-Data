@@ -3,7 +3,7 @@
 Smaers JB, Turner AH, Gómez-Robles A, Sherwood CC (2018). *A cerebellar substrate for high-level
 cognition.* eLife 7:e35696. doi:10.7554/eLife.35696.
 
-Registry (`__ReadMe.xlsx`): Item name **`Smaers_etal_2018_Figure2-data1`**, encoded
+Registry: Item name **`Smaers_etal_2018_Figure2-data1`**, encoded
 `10.7554%2FeLife.35696_Figure2-data1`.
 
 ## What the data are

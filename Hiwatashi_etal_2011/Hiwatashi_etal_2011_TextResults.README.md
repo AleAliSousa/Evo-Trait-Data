@@ -8,7 +8,7 @@ Table S1 gives genetic sample sizes for the eight species in the 152-individual 
 
 The reader combines the sex counts from Table S1 with the main-text result. It adds numeric male, female and total counts, the counts carrying both standard genes and detected hybrid genes, and a row type identifying the pooled total. `Source_row` points to the physical CSV row, counting the header as row 1. The definitions file describes the analysis fields. [Reader](Hiwatashi_etal_2011_TextResults.R) · [Analysis CSV](Hiwatashi_etal_2011_TextResults.csv) · [Definitions](reference_tables/Hiwatashi_etal_2011_TextResults_definitions.csv)
 
-The reader uses the item name and encoded filename from the root registry and writes the public TSV under `__Public/comparative-data/`. It accepts a staging registry through `DATASET_REGISTRY`. The extraction and machine visual check were recorded on 2026-10-21. Owner visual review is pending.
+The reader uses the item name and encoded filename from the root registry and writes the public TSV under `__Public/comparative-data/`. The extraction and machine visual check were recorded on 2026-10-21. Owner visual review is pending.
 
 
 Table arithmetic audit: 2 checks; 0 printed mismatches retained. Checks do not alter source cells. Full diagnostics are in the restricted ManyPrimates_20261021 QA directory.

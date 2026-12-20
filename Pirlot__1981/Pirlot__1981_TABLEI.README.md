@@ -24,7 +24,7 @@ Run `Pirlot__1981_TABLEI.R` in a clean R session (Rscript, or Source in RStudio)
 3. retains the literal label in `species_as_printed` and expands only `idem` or `idem` with the printed `(x)` qualifier (with or without the intervening space) into the legacy `species` column, carrying the preceding species and qualifier; no taxonomy normalization is applied;
 4. parses body weights numerically in g; keeps `brain_weight_mg` as printed text, parses it separately for numeric checks, and flags `(2200)` with `brain_weight_parenthetical` without assigning a meaning to the parentheses;
 5. appends `specimen_number` and derives `source` and filenames from its own saved script filename;
-6. writes `Pirlot__1981_TABLEI.csv` and looks up `Item encoded` by exact `Item name` in `__ReadMe.xlsx` Sheet1. Registry value: `PMID%3A7280305_TABLEI`. If found, it writes `<Item encoded>.tsv` to `__Public/comparative-data/`; otherwise it only warns.
+6. writes `Pirlot__1981_TABLEI.csv` and looks up `Item encoded` by exact `Item name` in the item registry (main table). Registry value: `PMID%3A7280305_TABLEI`. If found, it writes `<Item encoded>.tsv` to `__Public/comparative-data/`; otherwise it only warns.
 
 All parsing and validation are in the R reader. Table I has no printed total/sum line: no total is invented and no Table II medulla correction is applied here. The added provenance/flag columns have blank `Measure` fields in the definitions and are not independent primary measurements.
 

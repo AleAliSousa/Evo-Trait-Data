@@ -10,4 +10,4 @@ Numeric derived fields accept only strict numeric scalars. Ranges, NI, NA, decim
 
 Numbered references are extracted only for keys cited by this item and stored in the item-scoped references CSV. Source fields remain unchanged; derived *_keys fields separate multi-citations with semicolons. The bibliography source is source_files/References.docx. Historical IUCN status and population trend are explicitly historical.
 
-The R script writes an analysis CSV and public TSV; all columns are documented. Registry-row workbook and source-specific merge mapping are generated with the full ManyPrimates batch. Until owner registry insertion, set DATASET_REGISTRY to the full-batch staging registry. Data role: secondary. Do not average repeated compilations with their primaries or interpret the record count as independent animals.
+The R script writes an analysis CSV and public TSV; all columns are documented. Registry-row workbook and source-specific merge mapping are generated with the full ManyPrimates batch. Data role: secondary. Do not average repeated compilations with their primaries or interpret the record count as independent animals.

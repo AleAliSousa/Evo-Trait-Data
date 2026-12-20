@@ -16,7 +16,7 @@ DeCasien AR, Higham JP (2019). *Primate mosaic brain evolution reflects selectio
 - **Reformat:** `DeCasien_Higham_2019_BrainRegionDatamm3.R` reads only this worksheet, removes only wholly empty formatting rows/columns, preserves source fields and writes:
   - `DeCasien_Higham_2019_BrainRegionDatamm3.csv`
   - `__Public/comparative-data/10.1038%2Fs41559-019-0969-0_BrainRegionDatamm3.tsv` when no registry encoding is available.
-- **Registry lookup:** if `__ReadMe.xlsx` contains an `Item encoded` value matching the script name, that value overrides the fallback public filename.
+- **Registry lookup:** if the item registry contains an `Item encoded` value matching the script name, that value overrides the fallback public filename.
 
 ## Data role
 

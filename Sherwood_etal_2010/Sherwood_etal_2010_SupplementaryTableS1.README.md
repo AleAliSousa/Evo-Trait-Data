@@ -1,6 +1,6 @@
 # Sherwood_etal_2010_SupplementaryTableS1
 
-Table S1 | SY-ir puncta density data used to calculate the asymmetry quotient (AQ). Source: `NIHMS741073-supplement-Supp_Materials.doc` (supplementary document attached to the PMC author manuscript, PMC4676573), DOI in `__ReadMe.xlsx`.
+Table S1 | SY-ir puncta density data used to calculate the asymmetry quotient (AQ). Source: `NIHMS741073-supplement-Supp_Materials.doc` (supplementary document attached to the PMC author manuscript, PMC4676573), DOI in the item registry.
 
 ## Build
 

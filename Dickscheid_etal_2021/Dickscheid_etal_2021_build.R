@@ -219,7 +219,7 @@ for (item_name in items) {
   options(scipen = 999)
   utils::write.csv(final.dataframe, final_csv, row.names = FALSE, na = "")
   item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
-  if (is.na(item_encoded)) stop("No 'Item encoded' in __ReadMe.xlsx for: ", item_name)
+  if (is.na(item_encoded)) stop("No 'Item encoded' in the item registry for: ", item_name)
   dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
   utils::write.table(final.dataframe, file.path(public_tsv_dir, paste0(item_encoded, ".tsv")),
                      sep = "\t", row.names = FALSE, na = "", quote = TRUE)

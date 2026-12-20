@@ -5,7 +5,7 @@
 PDF: `Barger-2014-Evidence for evoluti.pdf`; Adobe PDF→Excel export: `Barger-2014-Evidence for
 evoluti.xlsx`. Paper: Barger, N., Hanson, K. L., Teffer, K., Schenker-Ahmed, N. M., & Semendeferi,
 K. (2014). *Evidence for evolutionary specialization in human limbic structures.* Front Hum
-Neurosci, 8, 277. https://doi.org/10.3389/fnhum.2014.00277 (open access). `__ReadMe.xlsx` row:
+Neurosci, 8, 277. https://doi.org/10.3389/fnhum.2014.00277 (open access). The registry row:
 `Barger_etal_2014`, Item number "Table 1", encoded `10.3389%2Ffnhum.2014.00277_Table1`.
 
 Table 1 — stereological volumes (cubic centimetres, cc) of the amygdala (lateral, basal,

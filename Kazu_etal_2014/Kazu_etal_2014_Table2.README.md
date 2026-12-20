@@ -1,6 +1,6 @@
 # Kazu_etal_2014_Table2
 
-Table 2 | Cortical areas, volumes and folding index for artiodactyls. Source: `Kazu-2014-Cellular scaling rules for the brain.pdf`, PDF page 10, DOI in `__ReadMe.xlsx`.
+Table 2 | Cortical areas, volumes and folding index for artiodactyls. Source: `Kazu-2014-Cellular scaling rules for the brain.pdf`, PDF page 10, DOI in the item registry.
 
 ## Build
 

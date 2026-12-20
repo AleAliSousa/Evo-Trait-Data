@@ -24,7 +24,7 @@ base      <- item_name
 root <- local({
   d <- item_dir
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("No __ReadMe.xlsx found above ", item_dir, call. = FALSE)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("No _PUBLIC_ROOT.md found above ", item_dir, call. = FALSE)
   d
 })
 source(file.path(root, "_tools", "dataset_builder", "load_dataset_builder.R"))
@@ -103,7 +103,7 @@ filecodes$`Item name` <- nfc(as.character(filecodes$`Item name`))
 item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]
 tsv_path <- NA_character_
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded)) {
-  warning("No 'Item encoded' in __ReadMe.xlsx for ", item_name, " -- public TSV NOT written; check the registry row.", call. = FALSE)
+  warning("No 'Item encoded' in the item registry for ", item_name, " -- public TSV NOT written; check the registry row.", call. = FALSE)
 } else {
   tsv_path <- file.path(root, "__Public", "comparative-data", paste0(item_encoded, ".tsv"))
   utils::write.table(final.dataframe, tsv_path, sep = "\t", row.names = FALSE, na = "", fileEncoding = "UTF-8")

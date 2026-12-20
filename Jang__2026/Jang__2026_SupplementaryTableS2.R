@@ -6,7 +6,7 @@
 ## Input : Jang__2026_SupplementaryTableS2_snapshot.xlsx = the journal download 429_2026_3243_MOESM2_ESM.xlsx,
 ##         copy-renamed byte for byte (never opened and re-saved)
 ## Output: Jang__2026_SupplementaryTableS2.csv and __Public/comparative-data/<Item encoded>.tsv
-##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name).
+##         (Item encoded looked up in the item registry (main table) by Item name).
 ##
 ## What this reader changes (the snapshot keeps the printed layout):
 ##   - reads the sheet as text, finds the header row by its printed headings and keeps the

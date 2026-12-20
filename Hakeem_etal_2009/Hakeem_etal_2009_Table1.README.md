@@ -1,6 +1,6 @@
 # Hakeem et al. 2009 — Table 1 (VEN and neuron counts, area FI, African elephant)
 Hakeem AY, Sherwood CC, Bonar CJ, Butti C, Hof PR, Allman JM (2009). *Von Economo neurons in the elephant brain.* Anat Rec 292(2):242-248. doi:10.1002/ar.20829. PMID 19089889.
-Full title (`__ReadMe.xlsx`): **"Table 1. Results of stereological counts of VENs and total neurons in area FI of the left and right hemispheres of Elephant 1"**
+Full title (the item registry): **"Table 1. Results of stereological counts of VENs and total neurons in area FI of the left and right hemispheres of Elephant 1"**
 
 ## Source->Snapshot
 `..._Table1_snapshot.csv`: two rows as printed, one per hemisphere, eight columns, values verbatim including the thousands commas and the per cent signs. The first column has no header in the print and is left blank.

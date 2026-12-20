@@ -1,6 +1,6 @@
 # deAndrade_deSousa_2018_TABLE4
 
-**Item name** `deAndrade_deSousa_2018_TABLE4` · **Item number** `TABLE 4` · Item encoded: looked up live from `__ReadMe.xlsx`.
+**Item name** `deAndrade_deSousa_2018_TABLE4` · **Item number** `TABLE 4` · Item encoded: looked up live from the item registry.
 
 de Andrade, A. C., & de Sousa, A. B. (2018). Hand preferences and differences in extractive foraging in seven capuchin monkey species. American Journal of Primatology, 80(8), e22901. https://doi.org/10.1002/ajp.22901
 

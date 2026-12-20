@@ -25,7 +25,7 @@ options(scipen = 999)
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder    <- dirname(.sp)                                # this paper's folder
-item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches __ReadMe.xlsx
+item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches the item registry
 base      <- local({                                     # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -90,7 +90,7 @@ clean <- data.frame(
 write.csv(clean, file.path(folder, paste0(item_name, ".csv")), row.names = FALSE)
 message(item_name, " (", region, "): ", nrow(clean), " rows written to ", paste0(item_name, ".csv"))
 
-## ---- public TSV: look up the DOI/UMI code from __ReadMe.xlsx ----
+## ---- public TSV: look up the DOI/UMI code from the item registry ----
 tsv_dir <- file.path(base, "__Public", "comparative-data")
 item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -106,7 +106,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
 } else NA_character_
 
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

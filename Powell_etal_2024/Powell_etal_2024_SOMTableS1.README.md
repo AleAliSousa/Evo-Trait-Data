@@ -2,7 +2,7 @@
 
 Powell, V. C. R., Barr, W. A., Hammond, A. S., & Wood, B. A. (2024). Behavioral and phylogenetic correlates of limb length proportions in extant apes and monkeys: Implications for interpreting hominin fossils. *Journal of Human Evolution*, *190*, 103494. https://doi.org/10.1016/j.jhevol.2024.103494
 
-**Registry:** no row yet in `__ReadMe.xlsx`. Item number (col D) **SOM Table S1** → Item name **`Powell_etal_2024_SOMTableS1`**, Item encoded **`10.1016%2Fj.jhevol.2024.103494_SOMTableS1`**. The row to paste is in `out/registry_rows_digital.json`; the script looks both names up live.
+**Registry:** no row yet in the item registry. Item number (col D) **SOM Table S1** → Item name **`Powell_etal_2024_SOMTableS1`**, Item encoded **`10.1016%2Fj.jhevol.2024.103494_SOMTableS1`**. The row to paste is in `out/registry_rows_digital.json`; the script looks both names up live.
 
 ## Frozen source (born-digital, no derived snapshot)
 `1-s2.0-S0047248424000022-mmc2.xlsx` is the untouched journal SOM workbook (Elsevier mmc2; SOM text = 1-s2.0-S0047248424000022-mmc1.pdf), kept under its original name in `Powell_etal_2024/` (sha256 `29cfee08092ac440661962f1dbd7ae19231b063be0b48592d6fc06ca7b9b647f`). This workbook is the frozen input. The R reader reads the named sheet directly with `readxl` (`col_types = "list"`, positional).
@@ -17,7 +17,7 @@ One row per adult specimen: genus, species, collection, locality, ID, sex, super
 ## Build
 `Powell_etal_2024_SOMTableS1.R` (run: `Rscript Powell_etal_2024/Powell_etal_2024_SOMTableS1.R`) reads the frozen file and writes:
 - `Powell_etal_2024_SOMTableS1.csv`: 1825 rows × 26 columns (UTF-8 with BOM, house C6).
-- the public TSV `__Public/comparative-data/10.1016%2Fj.jhevol.2024.103494_SOMTableS1.tsv`, after looking up *Item encoded* by *Item name* in `__ReadMe.xlsx` (it warns and writes no TSV while the registry row is missing). The mirror wrote it locally as `out/__Public_local/10.1016__j.jhevol.2024.103494_SOMTableS1.tsv` (`%2F` → `__`; see `out/tsv_manifest_digital.json`).
+- the public TSV `__Public/comparative-data/10.1016%2Fj.jhevol.2024.103494_SOMTableS1.tsv`, after looking up *Item encoded* by *Item name* in the item registry (it warns and writes no TSV while the registry row is missing). The mirror wrote it locally as `out/__Public_local/10.1016__j.jhevol.2024.103494_SOMTableS1.tsv` (`%2F` → `__`; see `out/tsv_manifest_digital.json`).
 
 Definitions: `reference_tables/Powell_etal_2024_SOMTableS1_definitions.csv` (26 columns + 5 `Method:` rows; printed header and column letter in *Source Note*).
 

@@ -473,12 +473,12 @@ if (!is.na(dataset_root)) {
     message("Wrote public TSV: ", public_tsv)
   } else {
     warning(
-      "No matching 'Item encoded' entry found in __ReadMe.xlsx for Item name '",
+      "No matching 'Item encoded' entry found in the item registry for Item name '",
       table_name,
       "'. Wrote local CSV only.",
       call. = FALSE
     )
   }
 } else {
-  message("No __ReadMe.xlsx found above this folder; wrote local CSV only.")
+  message("No _PUBLIC_ROOT.md found above this folder; wrote local CSV only.")
 }

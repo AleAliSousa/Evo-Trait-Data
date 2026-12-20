@@ -128,7 +128,7 @@ SKIP_PATTERNS <- c(
   ## deliberately from their own folder, never in a sweep. (Added 2026-09-18.)
   "^vertebrate_opsin_explorer/" =
     "contributed Shiny app + its data setup; needs ggtree/rtrees/piggyback and runs from its own folder",
-  ## DESTRUCTIVE ON RE-RUN. It writes Jacobs/Johnson/Peruffo into __ReadMe.xlsx rows
+  ## DESTRUCTIVE ON RE-RUN. It writes Jacobs/Johnson/Peruffo into the registry rows
   ## 299, 300 and 301 by HARD-CODED number, and Sheet1 re-sorts itself -- so on any
   ## sweep after a re-sort it overwrites whatever three sources have landed there.
   ## It also writes only its own field list, so a column it does not name (e.g. C,

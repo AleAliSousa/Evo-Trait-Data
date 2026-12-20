@@ -72,7 +72,7 @@ cat("Table 2:", nrow(out), "analysis-ready rows\n")
 
 
 ## ---- public TSV (database online copy) ----
-## Written into <repo-root>/__Public/comparative-data when run inside the repo (root = has __ReadMe.xlsx).
+## Written into <repo-root>/__Public/comparative-data when run inside the repo (root = has _PUBLIC_ROOT.md).
 .tsv_base <- local({ d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_ })

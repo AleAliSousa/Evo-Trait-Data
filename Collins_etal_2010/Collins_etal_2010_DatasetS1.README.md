@@ -3,7 +3,7 @@
 Collins CE, Airey DC, Young NA, Leitch DB, Kaas JH (2010). *Neuron densities vary across and within
 cortical areas in primates.* PNAS 107(36):15927–15932. doi:10.1073/pnas.1010356107 · Team **Kaas**.
 
-Registry (`__ReadMe.xlsx`): Item name **`Collins_etal_2010_DatasetS1`**, encoded
+Registry: Item name **`Collins_etal_2010_DatasetS1`**, encoded
 `10.1073%2Fpnas.1010356107_DatasetS1`; primary; method = isotropic fractionator.
 
 **Status: wired 2026-11-24** into `__merging_cell_counts_isotropic_fractionator` (team Kaas; dataset `Cell counts`; owner decisions of that day). Served: the named areas of galago 08-07 and owl monkey 07-78 (V1, V2, dV3, vV3, S1, M1, A1, MT, DL), and the whole neocortex of all five cases as the sum of this table's pieces (a sum made by the project; whether a case's sum is served is a recorded decision per case, `__merging_cell_counts_isotropic_fractionator/Collins_etal_2010_case_decisions.csv`). The galago's whole-neocortex cells and neurons are the mean of cases 08-07 and 07-104. One-hemisphere weights and numbers are served as the 2 × estimate (marked) and as measured (`_right_` / `_left_` by case; `_unilateral_` for the two-case galago mean, a right and a left hemisphere). Animals shared with Young et al. 2013 are counted once. Not served: the weight of galago 07-104 and any density from it (see **Internal check**); the whole-hemisphere figures of the paper's text for galago 07-104 and macaque 08-59, which disagree with this table (registered). The merge takes the side of baboon 09-27 (right) from the paper's Fig. 3 legend and Young et al. 2013b Table S1; this table's `hemisphere` column still has none for it. Details: `__merging_cell_counts_isotropic_fractionator/README__merging.md`, **Step 7b** and **Step 7c**.

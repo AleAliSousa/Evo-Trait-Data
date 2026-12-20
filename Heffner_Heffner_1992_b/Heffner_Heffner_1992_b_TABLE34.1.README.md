@@ -17,7 +17,7 @@ Heffner, R. S., & Heffner, H. E. (1992). Evolution of sound localization in mamm
 1. **Source:** `heffner_heffner_1992_bookchapter.pdf` (scanned book chapter; OCR text layer garbles the header — "~sec", "900", "100").
 2. **Snapshot:** `Heffner_Heffner_1992_b_TABLE34.1_snapshot.csv` — transcribed by an AI assistant on 2026-10-28 from a 250-dpi render of PDF page 2 (journal p. 692); every cell re-read on the image. Layout as printed: three header rows (group heading / "Azimuth" / "Animal (in mm) 90° 10° 90° 30°"), four data rows in printed order, the footnote as the last row. Cell strings as printed (`3,200`, `12.700`).
 3. **Data readable:** `Heffner_Heffner_1992_b_TABLE34.1.R` reads the snapshot positionally (skip = 3), strips the thousands separator, runs the table checks below, reshapes long (one row per animal × quantity × azimuth = 16 rows) and resolves species through `_keys/General/species_key.csv` (`source_publication = Heffner_Heffner_1992_b`; the script stops if that filter returns zero rows). Printed animal name kept in `animal_as_printed`; printed cell kept in `value_as_printed`.
-4. **Online database:** public TSV written by the same script (Item encoded looked up by Item name in `__ReadMe.xlsx`).
+4. **Online database:** public TSV written by the same script (Item encoded looked up by Item name in the item registry).
 
 Run 2026-10-28: `Rscript --vanilla Heffner_Heffner_1992_b_TABLE34.1.R` in conda env `evom1-r` (R 4.5.3) — completed, 16 rows × 11 columns.
 

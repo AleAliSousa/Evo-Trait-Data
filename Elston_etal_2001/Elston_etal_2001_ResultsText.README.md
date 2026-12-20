@@ -1,7 +1,7 @@
 # Elston_etal_2001_ResultsText
 
 **Item name** `Elston_etal_2001_ResultsText` · **Item number** `Results Text` · **Item encoded** `10.1523%2FJNEUROSCI.21-17-j0002.2001_ResultsText` — *derived, awaiting registration*
-(the item is not yet in `__ReadMe.xlsx`; the code was derived as the registry formula would build it,
+(the item is not yet in the item registry; the code was derived as the registry formula would build it,
 DOI with `/` percent-encoded + `_` + item locus. Paste `Elston_etal_2001_ResultsText_registry_row.xlsx`,
 run `_tools/file_list.R`, and rename the TSV if the registry resolves a different code.)
 

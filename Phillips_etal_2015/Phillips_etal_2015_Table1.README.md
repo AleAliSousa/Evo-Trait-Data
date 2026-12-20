@@ -2,7 +2,7 @@
 
 ## Status — built 2026-12-09; registration pending
 
-Frozen source, R reader, analysis CSV, definitions and proposed species key are present. Registry rows are supplied in `Phillips_etal_2015_registry_rows.csv` (this folder); the item is not yet in `__ReadMe.xlsx`, so the reader withholds the public TSV until registration and Item encoded recalculation (expected Item encoded `10.1098%2Frspb.2015.1535_Table1`). Human visual check of snapshot: **Pending human RA** (transcribed by Buddy from the rendered page image, 2026-12-09).
+Frozen source, R reader, analysis CSV, definitions and proposed species key are present. Registry rows are supplied in `Phillips_etal_2015_registry_rows.csv` (this folder); the item is not yet in the item registry, so the reader withholds the public TSV until registration and Item encoded recalculation (expected Item encoded `10.1098%2Frspb.2015.1535_Table1`). Human visual check of snapshot: **Pending human RA** (transcribed by Buddy from the rendered page image, 2026-12-09).
 
 ## Source → snapshot
 

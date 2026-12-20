@@ -10,7 +10,7 @@ Isler K, Kirk EC, Miller JMA, Albrecht GA, Gelvin BR, Martin RD (2008). *Endocra
 
 ### Build
 
-`Isler_etal_2008_Tree.nex.R` copies the frozen NEXUS bytes to `Isler_etal_2008_Tree.nex`, then looks up `Isler_etal_2008_Tree.nex` in `__ReadMe.xlsx` and writes the encoded `.nex` file to `__Public/comparative-data/`, with byte-identity checks.
+`Isler_etal_2008_Tree.nex.R` copies the frozen NEXUS bytes to `Isler_etal_2008_Tree.nex`, then looks up `Isler_etal_2008_Tree.nex` in the item registry and writes the encoded `.nex` file to `__Public/comparative-data/`, with byte-identity checks.
 
 ### Expected public name
 

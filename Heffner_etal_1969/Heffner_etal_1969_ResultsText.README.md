@@ -69,7 +69,7 @@ printed journal).
   and was never assigned Crossref DOIs; this article is also not indexed in
   PubMed/Medline (no PMID found). Following this registry's existing
   precedent for DOI-less sources (PMID/ISBN/OCLC-style Alt identifiers seen
-  elsewhere in column I of `__ReadMe.xlsx`), this entry uses the Alt
+  elsewhere in column I of the item registry), this entry uses the Alt
   identifier `JAudRes:9:12-18` (percent-encoded as
   `JAudRes%3A9%3A12-18`) in place of a DOI.
 - The paper reports a real best-frequency discrepancy between its two

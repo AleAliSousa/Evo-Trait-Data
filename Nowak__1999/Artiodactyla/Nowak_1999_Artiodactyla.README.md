@@ -20,7 +20,7 @@ per-genus registry items, recorded as SUPERSEDED in
 Hamilton-Smith, 1827 (Asian Water Buffalo, Tamaraw, and Anoas),
 pp. 1147-1151") and Nowak__1999_Tragulus (Sheet1 row 1018; "Nowak (1999)
 Genus TRAGULUS Brisson, 1762 (Asiatic Chevrotains, or Asiatic Mouse
-Deer), pp. 1082-1084") — rows as they stand in `__ReadMe.xlsx` on main
+Deer), pp. 1082-1084") — rows as they stand in the item registry on main
 after the Dec 13, 2026 Diprotodontia merge (PR #1), verified Dec 14,
 2026. **Both live items were built from a different edition's text**
 (FILING_PLAN.md §0/§1: Bubalus and Tragulus are two of the nine

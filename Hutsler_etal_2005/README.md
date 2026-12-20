@@ -56,7 +56,7 @@ The build does not choose silently among mutually inconsistent statements:
    but panel A's axis is absolute µm and panel B's bars match supragranular proportions. The build
    follows the axes and bar reconciliation, and records the caption error on every row.
 
-Because these conflicts require curatorial sign-off, no rows were added to `__ReadMe.xlsx` and no
+Because these conflicts require curatorial sign-off, no rows were added to the item registry and no
 public DOI-named TSVs were created. The local build is complete and reproducible.
 
 ## Methods and comparability

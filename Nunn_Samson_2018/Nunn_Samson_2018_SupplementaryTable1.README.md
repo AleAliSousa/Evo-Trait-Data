@@ -19,7 +19,7 @@ Mapped to source-specific variables in `__merging_supplementary/supplementary_so
 Live registry insertion is pending. `Nunn_Samson_2018_SupplementaryTable1_registry_row.xlsx` follows the live 34-column registry layout and contains owner paste instructions. The explicit staging identities used for this build are in `ManyPrimates__2022/ManyPrimates_supplements_build_registry.xlsx`. Before owner insertion, run from the repo root:
 
 ```sh
-DATASET_REGISTRY=ManyPrimates__2022/ManyPrimates_supplements_build_registry.xlsx Rscript Nunn_Samson_2018/Nunn_Samson_2018_SupplementaryTable1.R
+Rscript Nunn_Samson_2018/Nunn_Samson_2018_SupplementaryTable1.R
 ```
 
 After registration, run the same R script without the environment variable. The live registry determines the public TSV name. The supplementary merge reads the explicit local CSV path and therefore does not depend on insertion timing.

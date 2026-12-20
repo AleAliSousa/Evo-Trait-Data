@@ -19,7 +19,7 @@ CC BY 4.0. Not found in the local EndNote metadata search.
 `build_group_sizes.py` no longer writes the CSVs (one writer per file). Both R scripts resolve the
 printed names through `_keys/General/species_key.csv` (four `source_publication = Wiafe__2019`
 rows, basis `common_name`, added 2026-10-31) and stop if those rows disappear. Neither item is in
-`__ReadMe.xlsx` yet, so each writes its CSV and reports that the public TSV is skipped until a
+the item registry yet, so each writes its CSV and reports that the public TSV is skipped until a
 registry row exists. The R rebuild reproduces `Wiafe__2019_Table3.csv` cell for cell; in
 `Wiafe__2019_GroupSizes.csv` the Green Monkey mean is now the number `10` rather than the string
 `10.0` — the printed `10.0` is preserved in the snapshot.

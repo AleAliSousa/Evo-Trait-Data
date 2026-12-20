@@ -46,7 +46,7 @@ folder    <- dirname(.sp)
 item_name <- tools::file_path_sans_ext(basename(.sp))        # DeMayPouliot_etal_2026_SupplementaryTable2
 base <- local({ d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("No __ReadMe.xlsx found above ", folder, call. = FALSE)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("No _PUBLIC_ROOT.md found above ", folder, call. = FALSE)
   d })
 frozen <- file.path(folder, "Supplementary material-SI_Table_2.xlsx")
 if (!file.exists(frozen)) stop("Frozen journal workbook missing: ", frozen,
@@ -179,7 +179,7 @@ final.dataframe$source_locator    <- paste0("Supplementary material-SI_Table_2.x
 write.csv(final.dataframe, file.path(folder, paste0(item_name, ".csv")), row.names = FALSE, na = "",
           fileEncoding = "UTF-8")
 
-## ---- 5. Public TSV: Item encoded looked up by Item name in __ReadMe.xlsx ----
+## ---- 5. Public TSV: Item encoded looked up by Item name in the item registry ----
 if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
 if (!exists("evom1_item_encoded", mode = "function")) local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -194,7 +194,7 @@ item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)
 tsv_path <- NA_character_
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$|\\s", item_encoded)) {
   ## CONVENTION-OK: no TSV under a guessed name. Expected: 10.1159%2Fbbe%2Fabqag001_SupplementaryTable2
-  warning("No 'Item encoded' in __ReadMe.xlsx for ", item_name, " -- public TSV NOT written.", call. = FALSE)
+  warning("No 'Item encoded' in the item registry for ", item_name, " -- public TSV NOT written.", call. = FALSE)
 } else {
   tsv_path <- file.path(base, "__Public", "comparative-data", paste0(item_encoded, ".tsv"))
   utils::write.table(final.dataframe, tsv_path, sep = "\t", row.names = FALSE, na = "", fileEncoding = "UTF-8")

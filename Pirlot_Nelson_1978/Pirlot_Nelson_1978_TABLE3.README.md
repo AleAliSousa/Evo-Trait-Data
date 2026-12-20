@@ -28,7 +28,7 @@ Source format: library-supplied scan (600 ppi, 1-bit) with an Adobe Paper Captur
 
 Unit line: the table prints the absolute volumes as `mm²`. The superscripts are hard to read on this scan: the PLATYPUS and OPOSSUM ones read `mm²`, the ECHIDNA one looks like `mm³`, and the snapshot keeps them as read. These are volumes (caption, Methods), so the owner decided on 15 Oct 2026 that the unit must be mm³: the values are read as mm³ with no conversion, and the printed unit is flagged as erratum **E001** (see *Flags*). The comparison with other data confirms mm³.
 
-Who and when: an AI assistant re-laid the snapshot out on 2026-10-15. The 66 numbers are those of the previous snapshot (unchanged); the caption, headings, unit line, total row and footnote were added from the page, and every cell was compared with the scan of PDF page 6 (SHA-256 `a64f1685be99f13843c975a12a923231e8dbd1479142b57ce87b66afff8b8f34`). This is not a human visual check: the `Human visual check of snapshot` column in `__ReadMe.xlsx` stays blank until a person has compared it. The original transcriber of the 66 numbers is not recorded.
+Who and when: an AI assistant re-laid the snapshot out on 2026-10-15. The 66 numbers are those of the previous snapshot (unchanged); the caption, headings, unit line, total row and footnote were added from the page, and every cell was compared with the scan of PDF page 6 (SHA-256 `a64f1685be99f13843c975a12a923231e8dbd1479142b57ce87b66afff8b8f34`). This is not a human visual check: the `Human visual check of snapshot` column in the item registry stays blank until a person has compared it. The original transcriber of the 66 numbers is not recorded.
 
 View the CSV on GitHub or in a text editor. Do not open and re-save it in Excel: that would drop trailing zeros (`5.90`) and the reader uses the printed decimals for its checks.
 
@@ -136,6 +136,6 @@ Expected analysis rows: **36**. Definitions: `reference_tables/Pirlot_Nelson_197
 Pending:
 - **run `Pirlot_Nelson_1978_TABLE3.R`** in R (it rewrites the CSV and the public TSV) and compare its `table_checks` with the table above;
 - run `render_errata("Pirlot_Nelson_1978")`, and the cross-publication check in the restricted repository;
-- human visual check of the snapshot against PDF page 6, including the ECHIDNA unit superscript (then fill in the last column of `__ReadMe.xlsx`);
+- human visual check of the snapshot against PDF page 6, including the ECHIDNA unit superscript (then fill in the last column of the item registry);
 - confirm or withdraw E002–E008;
 - de-duplicate the opossum against Pirlot 1981.

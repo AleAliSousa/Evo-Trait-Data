@@ -93,6 +93,6 @@ the authority and was followed, but the inconsistency is flagged for the owner.
 - `Myhrvold_etal_2015_AmnioteSparseTableAug2015<Part>.R`: build script, one per part (AvesNonPasseriformes, AvesPasseriformes, Mammalia, Reptilia)
 - `Myhrvold_etal_2015_AmnioteSparseTableAug2015<Part>.csv`: analysis CSV, 15 columns
 - `reference_tables/Myhrvold_etal_2015_AmnioteSparseTableAug2015<Part>_definitions.csv`
-- `__Public/comparative-data/10.1890%2F15-0846r.1_AmnioteSparseTableAug2015<Part>.tsv` (written only when the part item is registered in `__ReadMe.xlsx`; none is registered yet, 14 Dec 2026)
+- `__Public/comparative-data/10.1890%2F15-0846r.1_AmnioteSparseTableAug2015<Part>.tsv` (written only when the part item is registered in the item registry; none is registered yet, 14 Dec 2026)
 - the whole download is not in this repository: it is held in the private sources repository, `Myhrvold_etal_2015/Data_Files/Amniote_Sparse_Table_Aug_2015.csv`; the four parts rebuild it byte for byte
 - retired single item (step 45, 14 Dec 2026): its script, its README and its definitions are in `archive/`; its CSV (`...csv.csv`), TSV (`...csv.tsv`) and whole snapshot are removed (Git history keeps them)

@@ -7,7 +7,7 @@
 ##   - an accepted row lacks decided_by or a review_id, or cites a review that is not an accepted
 ##     row of expert_reviews.csv; a date is not YYYY-MM-DD;
 ##   - an exclude or off_by_default row has no reason or no evidence.
-## Warns (does not fail) when an item_name is not in __ReadMe.xlsx Sheet1 (needs readxl; skipped
+## Warns (does not fail) when an item_name is not in the item registry (main table) (needs readxl; skipped
 ## without it) -- items can be pending registration.
 ## Report: _checks/check_cell_count_methods_report.csv (one row per finding; empty = clean).
 ## Update procedure for experts: _keys/cell_count_methods/README.md.
@@ -27,7 +27,7 @@
 root <- local({
   d <- if (file.exists(.script_path)) dirname(.script_path) else normalizePath(getwd())
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("Repository root (folder with __ReadMe.xlsx) not found.")
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("Repository root (folder with _PUBLIC_ROOT.md) not found.")
   d
 })
 key_dir <- file.path(root, "_keys", "cell_count_methods")
@@ -147,7 +147,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
   items <- tryCatch(evom1_registry_items(root, table = "main")[["Item name"]], error = function(e) NULL)
   if (!is.null(items)) {
     unknown <- setdiff(unique(sources$item_name), items)
-    for (u in unknown) add("warning", "source_methods.csv", match(u, sources$item_name) + 1L, u, "item_name not found in __ReadMe.xlsx Sheet1")
+    for (u in unknown) add("warning", "source_methods.csv", match(u, sources$item_name) + 1L, u, "item_name not found in the item registry (main table)")
   }
 }
 

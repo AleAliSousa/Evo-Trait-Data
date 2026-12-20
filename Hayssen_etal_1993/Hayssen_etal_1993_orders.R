@@ -1,7 +1,7 @@
 ## =============================================================================
 ## Hayssen et al. (1993), Asdell's Patterns of Mammalian Reproduction
 ## -- step 3 of the transcription plan: one dataset item per ORDER (and one for the
-##    Literature Cited), each registered in __ReadMe.xlsx and published as a TSV.
+##    Literature Cited), each registered in the item registry and published as a TSV.
 ## =============================================================================
 ## Inputs (this folder; read only)
 ##   Hayssen_etal_1993_contents.csv                        orders and their families (TOC)
@@ -51,7 +51,7 @@ folder <- dirname(.sp); setwd(folder)
 root <- local({
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("No __ReadMe.xlsx found above ", folder, call. = FALSE)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("No _PUBLIC_ROOT.md found above ", folder, call. = FALSE)
   d
 })
 source(file.path(root, "_tools", "dataset_builder", "load_dataset_builder.R"))
@@ -88,7 +88,7 @@ filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)
 nfc <- function(x) if (requireNamespace("stringi", quietly = TRUE)) stringi::stri_trans_nfc(x) else x
 item_encoded_of <- function(item_name) {
   e <- filecodes$`Item encoded`[match(nfc(item_name), nfc(filecodes$`Item name`))]
-  if (length(e) != 1L || is.na(e) || !nzchar(e) || grepl("_$", e)) stop("No usable 'Item encoded' in __ReadMe.xlsx for ", item_name, " -- register the item first (see ", paper, "_registry_rows.xlsx)", call. = FALSE)
+  if (length(e) != 1L || is.na(e) || !nzchar(e) || grepl("_$", e)) stop("No usable 'Item encoded' in the item registry for ", item_name, " -- register the item first (see ", paper, "_registry_rows.xlsx)", call. = FALSE)
   e
 }
 tsv_dir <- file.path(root, "__Public", "comparative-data")
@@ -100,7 +100,7 @@ for (f in c(readme_file, definitions_file)) if (!file.exists(f)) stop("Missing: 
 ## items that are registered now; the others are reported and skipped (the owner pastes their rows, then re-runs)
 items <- c(paste0(paper, "_", ord_rows$name), paste0(paper, "_LiteratureCited"))
 registered <- items[nfc(items) %in% nfc(filecodes$`Item name`)]
-cat("items:", length(items), " registered in __ReadMe.xlsx:", length(registered), "\n")
+cat("items:", length(items), " registered in the item registry:", length(registered), "\n")
 if (length(setdiff(items, registered))) cat("  NOT registered (skipped):", paste(sub(paste0("^", paper, "_"), "", setdiff(items, registered)), collapse = ", "), "\n")   ## CONVENTION-OK: the missing registry row is reported, not invented
 
 ## ---- one item per order ---------------------------------------------------------------------------------

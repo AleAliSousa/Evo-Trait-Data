@@ -15,13 +15,15 @@
 ##   evom1_registry_items()            the table of all items (data frame, every column text)
 ##
 ## LOADING LINES for a script (the script does not need to know the root; they work with Rscript, with source(),
-## and when the path holds a space):
+## when the path holds a space, and after a setwd() to a folder of this repository; the line with getwd() was added in
+## step 52c part 3 for that last case, and scripts without it keep working when they load the helper before a setwd()):
 ##
 ##   if (!exists("evom1_item_encoded", mode = "function")) local({
 ##     a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
 ##     o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
 ##     d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
 ##     while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+##     if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) { d <- getwd(); while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d) }
 ##     if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
 ##     source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
 ##   })

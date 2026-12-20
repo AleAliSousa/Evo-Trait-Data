@@ -1,7 +1,7 @@
 # Wegiel_etal_2014_Table2
 
 **Item name** `Wegiel_etal_2014_Table2` · **Item number** `Table 2` · **Item encoded** not yet registered (paste
-`Wegiel_etal_2014_Table2_registry_row.xlsx` into `__ReadMe.xlsx` Sheet1, then run `_tools/file_list.R`)
+`Wegiel_etal_2014_Table2_registry_row.xlsx` into the item registry (main table), then run `_tools/file_list.R`)
 
 Wegiel, J., Flory, M., Kuchna, I., Nowicki, K., Ma, S. Y., Imaki, H., Wegiel, J., Cohen, I. L., London, E.,
 Wisniewski, T., & Brown, W. T. (2014). Stereological study of the neuronal number and volume of 38 brain
@@ -108,7 +108,7 @@ Checks applied:
 4. **The table's own arithmetic** (see *Table checks*).
 
 A human RA still needs to do the side-by-side check and record `DDMMYYYY_initials` in the
-`Human visual check of snapshot` column of `__ReadMe.xlsx`.
+`Human visual check of snapshot` column of the item registry.
 
 ## Table checks
 

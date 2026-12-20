@@ -18,7 +18,7 @@ raw → snapshot → R script → usable csv/tsv.
 | `pbio.1002000.s021.doc` | **Raw** journal supplement (Word 97–2003, 24 pp.; citations are EndNote fields). Kept for provenance; not read by the script. |
 | `Lewitus_etal_2014_ExternalDatabaseS1references_snapshot.xlsx` | **Snapshot** (sheet `References`). |
 | `Lewitus_etal_2014_ExternalDatabaseS1references.R` | Preparation → `Lewitus_etal_2014_ExternalDatabaseS1references.csv` (+ DOI-named TSV). Reads only the snapshot. |
-| `../__Public/comparative-data/10.1371%2Fjournal.pbio.1002000_ExternalDatabaseS1references.tsv` | Public TSV, named from `__ReadMe.xlsx` (Item name → Item encoded). |
+| `../__Public/comparative-data/10.1371%2Fjournal.pbio.1002000_ExternalDatabaseS1references.tsv` | Public TSV, named from the item registry (Item name → Item encoded). |
 
 ## Why a snapshot (not digital-native)
 
@@ -48,7 +48,7 @@ to the earlier `textutil` extraction of the same document.
 
 ## Names
 
-Registered in `__ReadMe.xlsx` as Item number `External Database S1 _references` → Item name
+Registered in the item registry as Item number `External Database S1 _references` → Item name
 `Lewitus_etal_2014_ExternalDatabaseS1references`; the registry formula drops spaces and underscores.
 On 2026-09-28 the files were renamed from `Lewitus_etal_2014_ExternalDatabaseS1_references.*` (and
 the CSV moved up from `reference_tables/`) so that snapshot, script, CSV and TSV share the Item name

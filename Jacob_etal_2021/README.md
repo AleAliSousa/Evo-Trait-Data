@@ -2,7 +2,7 @@
 
 Jacob, J., Kent, M., Benson-Amram, S., Herculano-Houzel, S., Raghanti, M. A., et al. (2021). Cytoarchitectural characteristics associated with cognitive flexibility in raccoons. *Journal of Comparative Neurology*, 529(14), 3375–3388. DOI: 10.1002/cne.25197. Single species (*Procyon lotor*, n = 18 zoo-sourced individuals); all items are **group means across three problem-solving performance groups** (intraspecific) — pool across groups before any species-level use.
 
-## Items (all registered in `__ReadMe.xlsx`; item names use the printed uppercase loci)
+## Items (all registered in the item registry; item names use the printed uppercase loci)
 
 | Item | Locus (PDF p.) | Content | Files |
 |---|---|---|---|
@@ -11,7 +11,7 @@ Jacob, J., Kent, M., Benson-Amram, S., Herculano-Houzel, S., Raghanti, M. A., et
 | `Jacob_etal_2021_TABLE3` | TABLE 3 (p. 11) | dentate-gyrus-hilus cell-profile densities incl. fusiform neurons, 3 groups | snapshot + R + csv + ReadMe + definitions |
 | `Jacob_etal_2021_FIGURE4` | FIGURE 4 (p. 8) | isotropic-fractionation hippocampal nuclei counts (constructed snapshot from Results §3.1 text + caption) | snapshot + R + csv + ReadMe + definitions |
 
-Snapshots are produced by one `Jacob_etal_2021_<ITEM>_snapshot.R` per item (TABLE1, TABLE2, TABLE3, FIGURE4; PDF text layer → frozen `_snapshot.csv`; extract-then-freeze, no values typed — it refuses to overwrite a differing frozen copy). The per-item `.R` scripts read the frozen snapshots and build CSV + TSV. Public TSVs: `__Public/comparative-data/10.1002%2Fcne.25197_<LOCUS>.tsv`. After (re)building, the owner reruns `_tools/file_list.R` so column L of `__ReadMe.xlsx` picks up the TSV matches.
+Snapshots are produced by one `Jacob_etal_2021_<ITEM>_snapshot.R` per item (TABLE1, TABLE2, TABLE3, FIGURE4; PDF text layer → frozen `_snapshot.csv`; extract-then-freeze, no values typed — it refuses to overwrite a differing frozen copy). The per-item `.R` scripts read the frozen snapshots and build CSV + TSV. Public TSVs: `__Public/comparative-data/10.1002%2Fcne.25197_<LOCUS>.tsv`. After (re)building, the owner reruns `_tools/file_list.R` so column L of the item registry picks up the TSV matches.
 
 ## Where the numbers come from (honest provenance)
 

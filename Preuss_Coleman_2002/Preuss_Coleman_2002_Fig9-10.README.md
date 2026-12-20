@@ -31,7 +31,7 @@ Printed names are kept (`taxon_as_printed`, `taxon_in_methods`); accepted names 
 
 ## Build
 
-`Preuss_Coleman_2002_Fig9-10.R` reads the snapshot, checks its columns, row count (3) and coding vocabulary, resolves names through the species key, codes each feature to a trait, and writes the analysis CSV and the public TSV `__Public/comparative-data/10.1093%2Fcercor%2F12.7.671_Fig9-10.tsv` (Item encoded looked up from `__ReadMe.xlsx` by Item name), then runs `validate_dataset_item()`.
+`Preuss_Coleman_2002_Fig9-10.R` reads the snapshot, checks its columns, row count (3) and coding vocabulary, resolves names through the species key, codes each feature to a trait, and writes the analysis CSV and the public TSV `__Public/comparative-data/10.1093%2Fcercor%2F12.7.671_Fig9-10.tsv` (Item encoded looked up from the item registry by Item name), then runs `validate_dataset_item()`.
 
 **R NOT RUN.** There is no R in this workspace: the CSV and TSV were written by a Python mirror of the R logic (same rows, columns, quoting and blanks as `write.csv` / `write.table`). Rerun the R script to confirm; it stops if the analysis row count is not 3.
 

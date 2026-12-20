@@ -30,7 +30,7 @@ Reads **only** the snapshot. One row per species (76), 12 columns:
 
 Only obvious in-place fixes: footnote digits dropped; Baron's three abbreviations completed (`semispin.`->semispinosus, `madagascar.`->madagascariensis, `Avahi l.`->Avahi laniger); values parsed to numbers (dashes/blanks -> `NA`); the `*`/`+` markers split into `n_note`/`volume_note`. `Species_former_synonym` translates the superscript footnote into the former Stephan-1981a name — that is information printed in the paper's own Table 1 legend, so it still counts as coming from the paper. The current/MDD species name is **not** included here (it would come from the crosswalk); taxonomy is handled later.
 
-On save it writes the CSV next to the script and a tab-separated copy named by the item's encoded DOI (from `__ReadMe.xlsx`) into the shared `__Public/comparative-data/` folder; if the DOI or folder is missing the TSV is skipped with a warning.
+On save it writes the CSV next to the script and a tab-separated copy named by the item's encoded DOI (from the item registry) into the shared `__Public/comparative-data/` folder; if the DOI or folder is missing the TSV is skipped with a warning.
 
 ## 2. Checking — `comparison/Baron_etal_1983_Table1_compare_to_Baron_1983_csv.R`
 

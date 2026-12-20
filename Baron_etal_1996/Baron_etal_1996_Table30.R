@@ -59,7 +59,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
 })
 item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded)) {
-  stop("No cached Item encoded value for ", item_name, " in __ReadMe.xlsx")
+  stop("No cached Item encoded value for ", item_name, " in the item registry")
 }
 public_tsv <- file.path(root_dir, "__Public", "comparative-data", paste0(item_encoded, ".tsv"))
 write.table(final.dataframe, public_tsv, sep = "\t", row.names = FALSE, quote = FALSE, na = "")

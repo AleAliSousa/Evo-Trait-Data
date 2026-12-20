@@ -3,7 +3,7 @@
 Semendeferi K, Armstrong E, Schleicher A, Zilles K, Van Hoesen GW (1998). *Limbic Frontal Cortex in
 Hominoids: A Comparative Study of Area 13.* Am J Phys Anthropol 106(2):129-155.
 
-Full table title (for `__ReadMe.xlsx`): **"Table 2. Volumes of the brain and area 13 in all hominoids"**
+Full table title (for the item registry): **"Table 2. Volumes of the brain and area 13 in all hominoids"**
 
 ## Source -> Snapshot
 PDF p. 15 (text layer, clean). `Semendeferi_etal_1998_Table2_snapshot.csv` faithful to print

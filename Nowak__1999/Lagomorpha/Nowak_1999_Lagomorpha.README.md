@@ -20,7 +20,7 @@ of Dec 12, 2026 (FILING_PLAN.md §0/§1) records none for Lagomorpha,
 and a column-J census of the AddON base on Dec 14, 2026 confirms that
 no Lagomorpha-genus row (all thirteen candidate genus names checked,
 including Caprolagus and Poelagus) and no `Nowak__1999_Lagomorpha`
-row other than this item's stands in `__ReadMeAddON.xlsx`. The two
+row other than this item's stands in the item registry (AddON table). The two
 new builds were never registered as per-genus items, so nothing is
 superseded by folding them in; the revision is recorded as a new
 decision-history entry (2026-12-17) in

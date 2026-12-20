@@ -2,7 +2,7 @@
 
 **Item name** `Hodel_etal_2015_InlineSupplementaryTable3` · **Item encoded (expected after registration)** `10.1016%2Fj.neuroimage.2014.10.020_InlineSupplementaryTable3`
 
-**Registration pending.** The item is not yet in `__ReadMe.xlsx`; the build writes the analysis CSV and
+**Registration pending.** The item is not yet in the item registry; the build writes the analysis CSV and
 prints `not yet registered - TSV skipped`. Paste `Hodel_etal_2015_InlineSupplementaryTable3_registry_row.xlsx` (see its HOW_TO_PASTE sheet),
 run `_tools/file_list.R`, then re-run the build to write the public TSV
 `__Public/comparative-data/<Item encoded>.tsv`.

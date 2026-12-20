@@ -204,7 +204,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
 item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) ||
     grepl("_$", item_encoded))
-  stop("No usable 'Item encoded' in __ReadMe.xlsx for ", item_name, call. = FALSE)
+  stop("No usable 'Item encoded' in the item registry for ", item_name, call. = FALSE)
 if (dir.exists(tsv_dir)) {
   write_tsv(final.dataframe, file.path(tsv_dir, paste0(item_encoded, ".tsv")), na = "")
 } else warning("__Public not mounted; TSV not written -- copy later")

@@ -1,6 +1,6 @@
 # ClippertonAllen_etal_2019_Figure1
 
-Source: `Clipperton-Alle-2019-Pten haploinsufficiency d.pdf`. PDF Figure 1 panels a-b; 300 dpi manual bar/cap digitization. Registry item: `ClippertonAllen_etal_2019_Figure1` in `__ReadMe.xlsx`.
+Source: `Clipperton-Alle-2019-Pten haploinsufficiency d.pdf`. PDF Figure 1 panels a-b; 300 dpi manual bar/cap digitization. Registry item: `ClippertonAllen_etal_2019_Figure1` in the item registry.
 
 ## Build
 

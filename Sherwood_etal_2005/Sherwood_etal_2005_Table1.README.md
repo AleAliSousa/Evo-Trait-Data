@@ -1,7 +1,7 @@
 # Sherwood et al. 2005 - Table 1 (medulla + orofacial motor nuclei volumes)
 Sherwood CC, Holloway RL, Erwin JM, Schleicher A, Zilles K, Hof PR (2005).
 *Cortical orofacial motor representation in Old World monkeys, great apes, and humans.* J Hum Evol 48(1):45-84 (doi:10.1016/j.jhevol.2004.10.003).
-Full table title (for `__ReadMe.xlsx`): **"Table 1. Species means and standard deviations for volumes of medulla and orofacial motor nuclei (left side only) (mm3)"**
+Full table title (for the item registry): **"Table 1. Species means and standard deviations for volumes of medulla and orofacial motor nuclei (left side only) (mm3)"**
 
 ## Source -> Snapshot
 PDF p.6 (text layer, clean). `Sherwood_etal_2005_Table1_snapshot.csv` = 47 species x N + Mean/SD for

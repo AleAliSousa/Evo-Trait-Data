@@ -212,10 +212,10 @@ As for TABLES 1 and 2: `species_as_published` = "rabbit (race X)" (the paper's t
 
 ## Registry
 
-Row 997 of `__ReadMe.xlsx` (read 2026-11-07) was added by the owner: column A (the citation, ending with a single `https://doi.org/10.1002/cne.901030307`), D (`TABLE 5`) and M. Its formulas (E–L) resolve Item name `Latimer_Sawin_1955_TABLE5` and Item encoded `10.1002%2Fcne.901030307_TABLE5`, the name under which the public TSV was uploaded; L (Public TSV match) reads `notfound` until `_tools/file_list.R` is run. **Column M reads "... in 30 normal and in 80 dwarf female rabbits"** — the OCR text layer's reading. The page prints **20** (read at 4×; TABLE 1 Panel C prints "20 DWARF"; 30 + 20 = 50). The registry was not edited and the paste file keeps the owner's M verbatim; correct it by hand if wished.
+Row 997 of the item registry (read 2026-11-07) was added by the owner: column A (the citation, ending with a single `https://doi.org/10.1002/cne.901030307`), D (`TABLE 5`) and M. Its formulas (E–L) resolve Item name `Latimer_Sawin_1955_TABLE5` and Item encoded `10.1002%2Fcne.901030307_TABLE5`, the name under which the public TSV was uploaded; L (Public TSV match) reads `notfound` until `_tools/file_list.R` is run. **Column M reads "... in 30 normal and in 80 dwarf female rabbits"** — the OCR text layer's reading. The page prints **20** (read at 4×; TABLE 1 Panel C prints "20 DWARF"; 30 + 20 = 50). The registry was not edited and the paste file keeps the owner's M verbatim; correct it by hand if wished.
 
 * Columns N–AJ of the row still hold the owner's template copy of the TABLE 2 row. Paste N–AJ from `Latimer_Sawin_1955_TABLE4-7_registry_rows.xlsx` (find the row by Item name; HOW_TO_PASTE sheet). Never paste over E–L (formulas).
-* `__ReadMe.xlsx` was not edited.
+* The item registry was not edited.
 
 ## Human visual check of snapshot
 

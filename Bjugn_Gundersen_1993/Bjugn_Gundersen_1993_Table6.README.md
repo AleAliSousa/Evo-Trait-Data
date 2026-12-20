@@ -8,4 +8,4 @@ The exact source PDF held in the private source repository: `Bjugn_Gundersen_199
 
 ## Build and validation
 
-From repository root run `Rscript --vanilla Bjugn_Gundersen_1993/Bjugn_Gundersen_1993_Table6.R`. The reader uses only this item’s frozen snapshot and writes its analysis CSV and the public TSV named by the `__ReadMeAddON.xlsx` registry row. 3 compartment rows with volume, three cell counts and category percentages. Numeric cells remain as printed; no figures were extracted in this item, so no figure replot applies. The source PDF and snapshot still need human visual signoff before downstream merge.
+From repository root run `Rscript --vanilla Bjugn_Gundersen_1993/Bjugn_Gundersen_1993_Table6.R`. The reader uses only this item’s frozen snapshot and writes its analysis CSV and the public TSV named by the AddON item registry row. 3 compartment rows with volume, three cell counts and category percentages. Numeric cells remain as printed; no figures were extracted in this item, so no figure replot applies. The source PDF and snapshot still need human visual signoff before downstream merge.

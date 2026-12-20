@@ -62,7 +62,7 @@ mammals). Note the shared author (Granatosky) but the datasets are independent m
 treat Wimberly's as secondary when both are present.
 
 ## Registry (added 2026-07-19)
-Row added to `__ReadMe.xlsx` -> `Sheet1` (surgical XML edit; shared formulas extended to the new row):
+Row added to the item registry -> `Sheet1` (surgical XML edit; shared formulas extended to the new row):
 
 | column | value |
 |---|---|

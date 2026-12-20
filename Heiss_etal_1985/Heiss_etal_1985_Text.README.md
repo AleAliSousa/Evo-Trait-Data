@@ -1,7 +1,7 @@
 # Heiss_etal_1985_Text
 
 **Item name** `Heiss_etal_1985_Text` · **Item number** `data from text` · **Item encoded** `10.1016%2F0006-8993(85)91537-9_Text` — *derived, awaiting registration*
-(the item is not yet in `__ReadMe.xlsx`; the code was derived as the registry formula would build it,
+(the item is not yet in the item registry; the code was derived as the registry formula would build it,
 DOI with `/` percent-encoded + `_` + item locus, the Mink_etal_1981 convention. Paste
 `Heiss_etal_1985_Text_registry_row.xlsx`, run `_tools/file_list.R`, and rename the TSV if the registry resolves a different code.)
 

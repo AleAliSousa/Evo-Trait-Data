@@ -25,7 +25,7 @@ Both items are **R run 2026-12-05**: their outputs were written by a Python pari
 ## Open checks
 - [ ] Human visual check of both snapshots. Table 2 was transcribed from the rendered page because the text layer garbles ±.
 - [ ] Run both readers in R, then run `_tools/file_list.R`.
-- [ ] Register the items in `__ReadMe.xlsx` (`Gatome_etal_2010_c_registry_rows.csv`; Item encoded = `10.1159%2F000320210_<Item number>`).
+- [ ] Register the items in the item registry (`Gatome_etal_2010_c_registry_rows.csv`; Item encoded = `10.1159%2F000320210_<Item number>`).
 - [ ] Add the species-key row in `reference_tables/Gatome_etal_2010_c_species_key_proposed.csv`.
 - [x] Run `internal_checks/Gatome_etal_2010_c_Table1_internal_check.R` (R run 2026-12-05)
 - [x] Run `internal_checks/Gatome_etal_2010_c_Table2_internal_check.R` (R run 2026-12-05)

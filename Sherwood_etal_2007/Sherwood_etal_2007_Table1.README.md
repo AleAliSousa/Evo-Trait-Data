@@ -1,6 +1,6 @@
 # Sherwood_etal_2007_Table1
 
-Table 1 | Individual Subject Data. Source: `fulltext.html` (PMC author manuscript, PMC2680156), DOI in `__ReadMe.xlsx`.
+Table 1 | Individual Subject Data. Source: `fulltext.html` (PMC author manuscript, PMC2680156), DOI in the item registry.
 
 ## Build
 

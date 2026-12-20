@@ -153,7 +153,7 @@ message(item_name, ": ", nrow(final.dataframe), " rows x ", ncol(final.dataframe
         " cols written to ", base, ".csv")
 
 ## ---- public TSV ---------------------------------------------------------------
-## Item encoded is looked up in __ReadMe.xlsx by Item name (never by row). The
+## Item encoded is looked up in the item registry by Item name (never by row). The
 ## TSV is written ONLY when the item is registered; until the owner pastes the
 ## registry row, no TSV is written anywhere.
 root <- folder

@@ -1,6 +1,6 @@
 # HerculanoHouzel_etal_2014_Table1
 
-Table 1 | Cellular composition of the African elephant brain. Source: `Herculano-Houze-2014-The elephant brain in num.pdf`, PDF page 2, DOI in `__ReadMe.xlsx`.
+Table 1 | Cellular composition of the African elephant brain. Source: `Herculano-Houze-2014-The elephant brain in num.pdf`, PDF page 2, DOI in the item registry.
 
 ## Build
 

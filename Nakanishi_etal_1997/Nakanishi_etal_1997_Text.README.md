@@ -6,7 +6,7 @@ Nakanishi, O., Ishikawa, T., Imamura, Y., & Hirakawa, T. (1997). Inhibition of c
 
 **Item full original title:** values printed in running text (Abstract p. 1008, Results p. 1010, Discussion p. 1012)
 
-> **Not yet registered.** No `__ReadMe.xlsx` row exists; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus), the Mink_etal_1981 convention. Paste `Nakanishi_etal_1997_Text_registry_row.xlsx` to register.
+> **Not yet registered.** No registry row exists; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus), the Mink_etal_1981 convention. Paste `Nakanishi_etal_1997_Text_registry_row.xlsx` to register.
 
 ## Source
 

@@ -1,6 +1,6 @@
 # Baldoni_etal_2025_Table1
 
-Source: `Baldoni-2025-Programmed-seasonal-brain-shrinka.pdf`. printed PDF Table 1; extracted with pdftotext by snapshot R. Registry item: `Baldoni_etal_2025_Table1` in `__ReadMe.xlsx`.
+Source: `Baldoni-2025-Programmed-seasonal-brain-shrinka.pdf`. printed PDF Table 1; extracted with pdftotext by snapshot R. Registry item: `Baldoni_etal_2025_Table1` in the item registry.
 
 ## Build
 

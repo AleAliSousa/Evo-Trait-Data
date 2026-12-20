@@ -10,7 +10,7 @@ The two previously documented printed-mean mismatches remain. Independent
 human source signoff is separate.
 
 **Item name** `Karlsen_etal_2014_Table1` · **Item number** `Table 1` · **Item encoded** *not yet registered* — paste
-`Karlsen_etal_2014_Table1_registry_row.xlsx` into `__ReadMe.xlsx` Sheet1, run `_tools/file_list.R`, then re-run the build to
+`Karlsen_etal_2014_Table1_registry_row.xlsx` into the item registry (main table), run `_tools/file_list.R`, then re-run the build to
 write the public TSV (the build prints `not yet registered - TSV skipped` until then).
 
 Karlsen, A. S., Korbo, S., Uylings, H. B. M., & Pakkenberg, B. (2014). A stereological study of the mediodorsal thalamic nucleus in Down syndrome. *Neuroscience*, 279, 253–259. <https://doi.org/10.1016/j.neuroscience.2014.08.046>

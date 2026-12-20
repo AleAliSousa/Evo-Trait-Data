@@ -43,7 +43,7 @@ dataset_root  <- local({
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
-if (is.na(dataset_root)) stop("__ReadMe.xlsx not found walking up from ", folder)
+if (is.na(dataset_root)) stop("_PUBLIC_ROOT.md not found walking up from ", folder)
 setwd(folder)
 public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
 metadata_csv   <- file.path(folder, "reference_tables", paste0(series_name, "_dataset_metadata.csv"))
@@ -99,7 +99,7 @@ for (i in seq_len(nrow(series))) {
   item_name    <- series$`Item name`[i]
   item_encoded <- series$`Item encoded`[i]
   if (is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded))
-    stop("Bad 'Item encoded' in __ReadMe.xlsx for: ", item_name)
+    stop("Bad 'Item encoded' in the item registry for: ", item_name)
   snapshot_tsv <- file.path(folder, paste0(item_name, "_snapshot.tsv"))
   final_csv    <- file.path(folder, paste0(item_name, ".csv"))
   if (!file.exists(snapshot_tsv)) stop("Snapshot missing (run the snapshot script first): ", basename(snapshot_tsv))

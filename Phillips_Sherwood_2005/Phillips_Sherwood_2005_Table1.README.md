@@ -1,6 +1,6 @@
 # Phillips_Sherwood_2005_Table1
 
-Table 1 | Simple Reaching Handedness Index (HI), Tube Task Mean HI, and Asymmetry Quotients (AQ) for Central Sulcus Depth for Each Monkey. Source: `Phillips-2005-Primary-motor-cortex-asymmetry-i.pdf`, PDF page 3 (journal page 1703), DOI in `__ReadMe.xlsx`.
+Table 1 | Simple Reaching Handedness Index (HI), Tube Task Mean HI, and Asymmetry Quotients (AQ) for Central Sulcus Depth for Each Monkey. Source: `Phillips-2005-Primary-motor-cortex-asymmetry-i.pdf`, PDF page 3 (journal page 1703), DOI in the item registry.
 
 ## Build
 

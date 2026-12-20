@@ -37,7 +37,7 @@ base <- local({
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
-    stop("No __ReadMe.xlsx found above ", folder, call. = FALSE)
+    stop("No _PUBLIC_ROOT.md found above ", folder, call. = FALSE)
   d
 })
 snapshot_file <- file.path(folder, paste0(item_name, "_snapshot.csv"))
@@ -229,7 +229,7 @@ csv_path <- file.path(folder, paste0(item_name, ".csv"))
 .con <- file(csv_path, open = "wb")
 writeBin(as.raw(c(0xEF, 0xBB, 0xBF)), .con); writeBin(charToRaw(.csv_txt), .con); close(.con)
 
-## ---- 6. Public TSV: Item encoded looked up in __ReadMe.xlsx by Item name ----
+## ---- 6. Public TSV: Item encoded looked up in the item registry by Item name ----
 if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
 if (!exists("evom1_item_encoded", mode = "function")) local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -245,7 +245,7 @@ tsv_dir  <- file.path(base, "__Public", "comparative-data")
 tsv_path <- NA_character_
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded)) {
   ## CONVENTION-OK: no TSV under a guessed name. Expected: 10.1006%2Fjhev.1995.1019_Table1
-  warning("No 'Item encoded' in __ReadMe.xlsx for ", item_name,
+  warning("No 'Item encoded' in the item registry for ", item_name,
           " -- public TSV NOT written; paste the registry row first.", call. = FALSE)
 } else if (!dir.exists(tsv_dir)) {
   warning("__Public/comparative-data not found under ", base, " -- public TSV NOT written.", call. = FALSE)

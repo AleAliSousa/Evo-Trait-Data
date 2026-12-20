@@ -12,7 +12,7 @@ Isler K, Kirk EC, Miller JMA, Albrecht GA, Gelvin BR, Martin RD (2008). *Endocra
 
 ### Build
 
-`Isler_etal_2008_TableS2.R` copies the frozen bytes to `Isler_etal_2008_TableS2.csv` (local working copy, CSV), then looks up `Isler_etal_2008_TableS2` in `__ReadMe.xlsx`, reformats the CSV to tab-delimited (quoting fields only where RFC4180 requires it), and writes the DOI-coded `.tsv` file to `__Public/comparative-data/`. The script verifies byte identity of the local CSV copy after each write. It does not harmonise taxonomy or replace blanks with `NA`.
+`Isler_etal_2008_TableS2.R` copies the frozen bytes to `Isler_etal_2008_TableS2.csv` (local working copy, CSV), then looks up `Isler_etal_2008_TableS2` in the item registry, reformats the CSV to tab-delimited (quoting fields only where RFC4180 requires it), and writes the DOI-coded `.tsv` file to `__Public/comparative-data/`. The script verifies byte identity of the local CSV copy after each write. It does not harmonise taxonomy or replace blanks with `NA`.
 
 ### Expected public name
 

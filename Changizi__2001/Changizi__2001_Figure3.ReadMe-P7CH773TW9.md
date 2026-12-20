@@ -3,7 +3,7 @@
 Changizi MA (2001). *Principles underlying mammalian neocortical scaling.* Biol Cybern 82(3):207–215.
 doi:10.1007/s004220000205
 
-Figure 3 title (see `__ReadMe.xlsx`): **log10(number of cortical areas) vs log10(neocortical grey-matter volume)**
+Figure 3 title (see the item registry): **log10(number of cortical areas) vs log10(neocortical grey-matter volume)**
 
 ## Source → Snapshot
 The 12 (x, y) points are given only in the **Fig. 3 caption**, not as a printed table, so they were

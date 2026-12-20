@@ -131,7 +131,7 @@ to `_keys/General/species_key.csv`.
 ## Registration
 
 The item is **not yet registered**. The build writes the CSV and prints `not yet registered - TSV skipped`
-until the owner pastes `Holmes_etal_2024_SupplementaryTable2_registry_row.xlsx` into `__ReadMe.xlsx` and
+until the owner pastes `Holmes_etal_2024_SupplementaryTable2_registry_row.xlsx` into the item registry and
 runs `_tools/file_list.R`. After that, the next build writes the public TSV.
 
 ## Errata

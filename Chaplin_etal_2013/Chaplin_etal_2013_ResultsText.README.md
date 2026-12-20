@@ -4,7 +4,7 @@ Chaplin TA, Yu HH, Soares JGM, Gattass R, Rosa MGP (2013). *A conserved pattern 
 expansion of cortical areas in simian primates.* J Neurosci 33(38):15120–15125.
 doi:10.1523/JNEUROSCI.2909-13.2013 · Teams **Rosa** (Monash) + **Gattass** (UFRJ).
 
-Registry (`__ReadMe.xlsx`): row already repointed to this DOI (2026-08-31, owner); **Item number
+Registry: row already repointed to this DOI (2026-08-31, owner); **Item number
 (col D) still blank** — set it to `ResultsText` so the key becomes `Chaplin_etal_2013_ResultsText`
 / encoded `10.1523%2FJNEUROSCI.2909-13.2013_ResultsText` (precedent:
 `Kochiyama_etal_2018_FossilSpecimensText`). Products here and the public TSV already carry that name.

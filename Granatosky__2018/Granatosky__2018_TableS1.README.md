@@ -40,7 +40,7 @@ their cleaned printed binomial).
 merged from here.
 
 ## Registry (action needed)
-Add one row to `__ReadMe.xlsx` → `Sheet1` (fill only the descriptive columns; the `Item name` /
+Add one row to the item registry → `Sheet1` (fill only the descriptive columns; the `Item name` /
 `Item encoded` formulas fill themselves):
 
 | column | value |

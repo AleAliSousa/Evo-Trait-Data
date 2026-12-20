@@ -73,7 +73,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
   source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
 })
 item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
-if (is.na(item_encoded)) stop("No 'Item encoded' in __ReadMe.xlsx for: ", item_name,
+if (is.na(item_encoded)) stop("No 'Item encoded' in the item registry for: ", item_name,
                               " (set Item number = 'Table 2' on the Semendeferi & Damasio 2000 row)")
 dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
 write.table(out, file.path(public_tsv_dir, paste0(item_encoded, ".tsv")),

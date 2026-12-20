@@ -34,4 +34,4 @@ Constructed text snapshot (snapshot HOWTO, prose): one record per statement, in 
 Staged as a DOI-coded TSV in `__Public/comparative-data/`:
 
 - `10.1002%2Far.21431_TEXT.tsv` <-- ONLINE COPY (read by the merge pipeline)
-- Code registered in `__ReadMe.xlsx` (Item name `Maseko_etal_2011_TEXT` → Item encoded `10.1002%2Far.21431_TEXT`).
+- Code registered in the item registry (Item name `Maseko_etal_2011_TEXT` → Item encoded `10.1002%2Far.21431_TEXT`).

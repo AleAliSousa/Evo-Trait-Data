@@ -15,7 +15,7 @@ options(scipen = 999)
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder    <- dirname(.sp)                                # this paper's folder
-item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches __ReadMe.xlsx
+item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches the item registry
 base      <- local({                                     # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -58,18 +58,18 @@ message(
 )
 
 # ------------------------------------------------------------
-# Public TSV: look up encoded item name from __ReadMe.xlsx
+# Public TSV: look up encoded item name from the item registry
 # ------------------------------------------------------------
 
 if (!file.exists(readme_xlsx)) {
-  warning("__ReadMe.xlsx not found: ", readme_xlsx, "; TSV skipped.")
+  warning("_PUBLIC_ROOT.md not found: ", readme_xlsx, "; TSV skipped.")
   
 } else if (!dir.exists(tsv_dir)) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
   
 } else {
   if (!requireNamespace("readxl", quietly = TRUE)) {
-    stop("Package 'readxl' is required to read __ReadMe.xlsx.")
+    stop("Package 'readxl' is required to read the item registry.")
   }
   
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -90,7 +90,7 @@ if (!file.exists(readme_xlsx)) {
     warning(
       "No 'Item encoded' for '",
       item_name,
-      "' in __ReadMe.xlsx; TSV skipped."
+      "' in the item registry; TSV skipped."
     )
     
   } else {

@@ -5,7 +5,7 @@
 ##
 ## Input : Elston_etal_1999_TABLE5_snapshot.csv
 ## Output: Elston_etal_1999_TABLE5.csv and __Public/comparative-data/<Item encoded>.tsv
-##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name).
+##         (Item encoded looked up in the item registry (main table) by Item name).
 ##
 ## Cross-sectional areas of layer III pyramidal somata (tangential plane) by case
 ## (animal) and visual area, in µm² as printed.

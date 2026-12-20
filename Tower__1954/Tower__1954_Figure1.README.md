@@ -2,7 +2,7 @@
 
 ## Status — built 2026-12-09; registration pending
 
-Constructed snapshot (script + frozen CSV), R reader, analysis CSV, replot, definitions and proposed species key are present. The registry row is supplied in `Tower__1954_registry_rows.csv` (this folder); the item is not yet in `__ReadMe.xlsx`, so the reader withholds the public TSV until registration and Item encoded recalculation (expected Item encoded `10.1002%2Fcne.901010103_Figure1`). Human visual check of snapshot: **Pending human RA** (digitised by Buddy from the native bitmap, 2026-12-09).
+Constructed snapshot (script + frozen CSV), R reader, analysis CSV, replot, definitions and proposed species key are present. The registry row is supplied in `Tower__1954_registry_rows.csv` (this folder); the item is not yet in the item registry, so the reader withholds the public TSV until registration and Item encoded recalculation (expected Item encoded `10.1002%2Fcne.901010103_Figure1`). Human visual check of snapshot: **Pending human RA** (digitised by Buddy from the native bitmap, 2026-12-09).
 
 ## Source → snapshot
 

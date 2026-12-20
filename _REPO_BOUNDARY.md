@@ -403,7 +403,7 @@ and `_SOURCE_DISPOSITION/verbatim_redaction_register.csv`. Nobody edits it by ha
   Scripts that only pass a wording column through (Hayssen order scripts, item readers) run on the twin and write the redacted form.
 - `_checks/check_no_publisher_files.py`: R9 (a twin has the registered sha256), R10 (a registered redacted column holds only
   tokens), R11 (no Nowak transcription or Literature Cited file is tracked or addable); `--private DIR` also verifies the private copies.
-- `__ReadMe.xlsx` (the `Hayssen_etal_1993_*` rows) and `__ReadMeAddON.xlsx` (the `Nowak_1999_*` rows) hold item names and file types,
+- The item registry (main table) (the `Hayssen_etal_1993_*` rows) and `__ReadMeAddON.xlsx` (the `Nowak_1999_*` rows) hold item names and file types,
   not the text; their rows point to the register above (the workbooks themselves are not edited by this step).
   Since step 52 (17 December 2026) these rows are kept as per-item registry records with the same cells, and the two
   workbooks are generated from them (`_tools/registry/README.md`).

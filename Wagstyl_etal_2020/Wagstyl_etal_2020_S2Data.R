@@ -121,7 +121,7 @@ stopifnot(identical(as.numeric(out_write$value), final.dataframe$value))
 readr::write_csv(out_write, paste0(item_name, ".csv"), na = "")
 message(item_name, ": ", nrow(final.dataframe), " rows written (", length(unique(final.dataframe$area_as_published)), " areas x 16 source columns)")
 
-## ---- public TSV: look up Item encoded from __ReadMe.xlsx ----
+## ---- public TSV: look up Item encoded from the item registry ----
 tsv_dir      <- file.path(base, "__Public", "comparative-data")
 item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -142,7 +142,7 @@ if (length(item_encoded) == 0 || is.na(item_encoded) || !nzchar(item_encoded)) {
   ## after pasting the row and running _tools/file_list.R, confirm col K equals this stem or rename the TSV.
   doi_encoded  <- "10.1371%2Fjournal.pbio.3000678"
   item_encoded <- paste0(doi_encoded, "_", sub(paste0("^", basename(folder), "_"), "", item_name))
-  warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx yet; using the expected stem '",
+  warning("No 'Item encoded' for '", item_name, "' in the item registry yet; using the expected stem '",
           item_encoded, "'. Paste ", item_name, "_registry_row.xlsx, run _tools/file_list.R and verify col K.")
 }
 if (!dir.exists(path.expand(tsv_dir))) {

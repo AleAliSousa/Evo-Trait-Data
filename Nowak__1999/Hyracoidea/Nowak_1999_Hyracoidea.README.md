@@ -19,7 +19,7 @@ census of the AddON base on Dec 14, 2026 confirms that no
 `Nowak__1999_Procavia`, `Nowak__1999_Heterohyrax` or
 `Nowak__1999_Dendrohyrax` item (all three candidate genus names
 checked) and no `Nowak__1999_Hyracoidea` row stands in
-`__ReadMeAddON.xlsx`. This item is a pure first registration of the
+the item registry (AddON table). This item is a pure first registration of the
 current builds; no SUPERSEDED entry is recorded for this order.
 
 **Decisions applied.** The decided `GroupSize` → `SocialGroupSize`

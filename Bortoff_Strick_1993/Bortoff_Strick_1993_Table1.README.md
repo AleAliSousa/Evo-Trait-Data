@@ -99,7 +99,7 @@ Rscript __ShinyApp/build_data.R
 
 Outputs: the snapshot, `Bortoff_Strick_1993_Table1.csv`, and
 `__Public/comparative-data/10.1523%2FJNEUROSCI.13-12-05105.1993_Table1.tsv` (filename looked up from
-`__ReadMe.xlsx`, invariant 2). The trait-table feed
+the item registry, invariant 2). The trait-table feed
 `____EvoTrait_Table/corticospinal_terminations.xlsx` is **not** written by this script — like
 every other trait table it has its own reader, which reads the public TSV.
 

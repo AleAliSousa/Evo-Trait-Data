@@ -276,7 +276,7 @@ message("Wrote ", file.path(folder, output_file))
 
 ## ---- also write the DOI/PMID-coded TSV to __Public/comparative-data/ ---------
 if (is.na(base) || !file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
-  warning("No repository root with __ReadMe.xlsx found; TSV skipped.")
+  warning("No repository root with _PUBLIC_ROOT.md found; TSV skipped.")
 } else {
   tsv_dir <- file.path(base, "__Public/comparative-data")
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -291,7 +291,7 @@ if (is.na(base) || !file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   enc <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 
   if (is.na(enc) || !nzchar(enc)) {
-    warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+    warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
   } else if (!dir.exists(path.expand(tsv_dir))) {
     warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
   } else {

@@ -76,8 +76,8 @@ in the app.
 (compiled elsewhere) and is retained in the full CSV/TSV but not carried into the trait table.
 
 ## Registry (action needed)
-Add one row to `__ReadMe.xlsx` → `Sheet1` (fill only the descriptive columns; the `Item name` /
-`Item encoded` formulas fill themselves). `__ReadMe.xlsx` can't be edited programmatically here
+Add one row to the item registry → `Sheet1` (fill only the descriptive columns; the `Item name` /
+`Item encoded` formulas fill themselves). The item registry can't be edited programmatically here
 (embedded drawings break openpyxl, and a resave would strip cached formula values), so edit it in Excel:
 
 | column | value |

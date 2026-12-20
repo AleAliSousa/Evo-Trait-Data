@@ -9,7 +9,7 @@
 ## Frozen source -- CONSTRUCTED SNAPSHOT (snapshot HOWTO, "When there is no table"):
 ##   Preuss_etal_1999_Fig5_snapshot.csv holds one row per printed statement or diagram element (4 rows).
 ##   Transcribed on 5 Nov 2026 by the AI assistant (Copilot) from the PDF text layer and, for
-##   diagram labels, from page images; human check pending (__ReadMe.xlsx, column AJ).
+##   diagram labels, from page images; human check pending (item registry, field 'Human visual check of snapshot').
 ##   printed_wording is the short verbatim phrase at the locus; taxon, feature and state_as_read
 ##   are our reading of it and are what the human check confirms. This script only reads the
 ##   snapshot: it holds no data values, only the coding vocabulary below.
@@ -51,7 +51,7 @@ root <- local({
   d <- item_dir
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
-    stop("No __ReadMe.xlsx found above ", item_dir, call. = FALSE)
+    stop("No _PUBLIC_ROOT.md found above ", item_dir, call. = FALSE)
   d
 })
 source(file.path(root, "_tools", "dataset_builder", "load_dataset_builder.R"))
@@ -288,7 +288,7 @@ if (any(table_checks$status %in% c("mismatch", "not found")))
 csv_path <- file.path(item_dir, paste0(item_name, ".csv"))
 utils::write.csv(final.dataframe, csv_path, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 
-## ---- 7. Public TSV: look up Item encoded from __ReadMe.xlsx by Item name, write TSV ----
+## ---- 7. Public TSV: look up Item encoded from the item registry by Item name, write TSV ----
 if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
 if (!exists("evom1_item_encoded", mode = "function")) local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -304,7 +304,7 @@ tsv_dir  <- file.path(root, "__Public", "comparative-data")
 tsv_path <- NA_character_
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded)) {
   ## CONVENTION-OK: no TSV under a guessed name. Expected: 10.1073%2Fpnas.96.20.11601_Fig5
-  warning("No 'Item encoded' in __ReadMe.xlsx for ", item_name, " -- public TSV NOT written; check the registry row.", call. = FALSE)
+  warning("No 'Item encoded' in the item registry for ", item_name, " -- public TSV NOT written; check the registry row.", call. = FALSE)
 } else {
   tsv_path <- file.path(tsv_dir, paste0(item_encoded, ".tsv"))
   utils::write.table(final.dataframe, tsv_path, sep = "\t", row.names = FALSE, na = "", fileEncoding = "UTF-8")

@@ -2,7 +2,7 @@
 
 Assaf, Y., Bouznach, A., Zomet, O., Marom, A., & Yovel, Y. (2020). Conservation of brain connectivity and wiring across the mammalian class. *Nature Neuroscience, 23*, 805–808. https://doi.org/10.1038/s41593-020-0641-7
 
-Registry (`__ReadMeAddON.xlsx`): Item name **`Assaf_etal_2020_SupplementaryTable1`**, encoded `10.1038%2Fs41593-020-0641-7_SupplementaryTable1`.
+Registry: Item name **`Assaf_etal_2020_SupplementaryTable1`**, encoded `10.1038%2Fs41593-020-0641-7_SupplementaryTable1`.
 
 ## What the data are
 

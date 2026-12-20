@@ -134,7 +134,7 @@ for (wb in c("main", "addon")) {
 }
 }
 if (is.null(reg)) {
-  warning(item_name, ": not found in __ReadMe.xlsx / __ReadMeAddON.xlsx Sheet1 (Item encoded). ",
+  warning(item_name, ": not found in the item registry Sheet1 (Item encoded). ",
           "Public TSV withheld until the item is registered. Expected Item encoded: 10.1038%2Fncomms8717_Figure1")
 } else {
   pub_dir <- file.path(root, "__Public", "comparative-data")

@@ -4,7 +4,7 @@
 ## Build step only: frozen snapshot -> clean analysis CSV -> DOI/PMID-coded public TSV.
 ## Input : <script stem>_snapshot.xlsx
 ## Output: <script stem>.csv
-##         <Item encoded>.tsv in __Public/comparative-data/ (named from __ReadMe.xlsx)
+##         <Item encoded>.tsv in __Public/comparative-data/ (named from the item registry)
 
 options(scipen = 999)
 suppressPackageStartupMessages({
@@ -78,7 +78,7 @@ if (any(clean$ASG_percent_ASV <= 0 | clean$ASG_percent_ASV > 100, na.rm = TRUE))
 }
 write.csv(clean, output_csv, row.names = FALSE)
 
-## ---- public TSV: look up the DOI/PMID code from __ReadMe.xlsx ----
+## ---- public TSV: look up the DOI/PMID code from the item registry ----
 tsv_dir <- file.path(base, "__Public/comparative-data")
 item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -94,7 +94,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
 } else NA_character_
 
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

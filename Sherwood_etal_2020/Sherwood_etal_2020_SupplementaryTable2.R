@@ -27,7 +27,7 @@ write.csv(out, file.path(folder, 'Sherwood_etal_2020_SupplementaryTable2.csv'), 
 name <- 'Sherwood_etal_2020_SupplementaryTable2'
 data <- out
 
-# Public TSV. `Item encoded` is looked up in __ReadMe.xlsx BY ITEM NAME -- the registry is the
+# Public TSV. `Item encoded` is looked up in the item registry BY ITEM NAME -- the registry is the
 # authority for the filename. Warns rather than guessing if the lookup fails.
 root <- folder
 while (dirname(root) != root && !file.exists(file.path(root, "_PUBLIC_ROOT.md"))) root <- dirname(root)
@@ -50,7 +50,7 @@ if (file.exists(file.path(root, "_PUBLIC_ROOT.md")) && requireNamespace('readxl'
                 row.names = FALSE, quote = TRUE, na = '', fileEncoding = 'UTF-8')
     message(name, ': public TSV ', item_encoded, '.tsv')
   } else {
-    warning(name, ": no usable 'Item encoded' for this Item name in __ReadMe.xlsx; ",
+    warning(name, ": no usable 'Item encoded' for this Item name in the item registry; ",
             'rerun _tools/file_list.R (or reopen the workbook so the formula recalculates), ',
             'then rerun this script. Public TSV not written.')
   }

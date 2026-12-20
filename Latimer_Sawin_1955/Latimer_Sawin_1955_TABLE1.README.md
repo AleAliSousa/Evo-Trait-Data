@@ -185,7 +185,7 @@ NCBI taxid 9986). **No `_keys/` file was edited**; adopting the row changes noth
 `10.1002%2Fcne.901030307_TABLE1` and `_TABLE2`, the names of the public TSVs, and N–AJ hold the pasted values. The rest of
 this section records the state on 2026-11-06.
 
-Rows 994 (TABLE 1) and 995 (TABLE 2) of `__ReadMe.xlsx` were added by the owner. Their column A ends
+Rows 994 (TABLE 1) and 995 (TABLE 2) of the item registry were added by the owner. Their column A ends
 `https://doi.org/https://doi.org/10.1002/cne.901030307 ` — a duplicated prefix and a trailing space — so the registry
 formulas resolve DOI (or Alt) to `https%3A%2F%2Fdoi.org%2F10.1002%2Fcne.901030307 ` and **Item encoded** to
 `https%3A%2F%2Fdoi.org%2F10.1002%2Fcne.901030307 _TABLE1`.
@@ -195,7 +195,7 @@ formulas resolve DOI (or Alt) to `https%3A%2F%2Fdoi.org%2F10.1002%2Fcne.90103030
   which the public TSV has already been written to `__Public/comparative-data/`.
 * Until then `Latimer_Sawin_1955_TABLE1.R` writes the analysis CSV and then **stops**, with a message naming the fix, rather than write
   a misnamed TSV: it refuses any Item encoded that contains whitespace or "https" (the `Munger_etal_2022` guard).
-* `__ReadMe.xlsx` was not edited. Paste-ready values for columns A, D and N–AJ of both rows, with a HOW_TO_PASTE sheet,
+* The item registry was not edited. Paste-ready values for columns A, D and N–AJ of both rows, with a HOW_TO_PASTE sheet,
   are in `Latimer_Sawin_1955_registry_rows.xlsx`.
 * Column M of row 994 is truncated after "in panel A."; the printed caption continues "Panels B and C show similar data
   for the normal and dwarf males and females".

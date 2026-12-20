@@ -27,7 +27,7 @@ script_path <- local({
   normalizePath(getwd())
 })
 
-## project root = nearest ancestor containing __ReadMe.xlsx (works whether this
+## project root = nearest ancestor containing _PUBLIC_ROOT.md (works whether this
 ## script sits at the project root or in a subfolder such as _tools/)
 project_root <- local({
   d <- if (file.exists(script_path)) dirname(script_path) else normalizePath(getwd())

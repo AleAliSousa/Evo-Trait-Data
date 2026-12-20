@@ -34,7 +34,7 @@ The five coded traits vary among the specimens with explicit states. They are ne
 
 ## Registry status
 
-`Buchanan_Johnson_2011_ResultsText_registry_row.xlsx` is a paste-ready candidate for the live `__ReadMe.xlsx` Sheet1 registry, following `_skills/build-dataset-item/SKILL.md`. The live workbook is deliberately untouched by this build. The DOI-coded TSV is provisionally named for the expected `ResultsText` item and should be confirmed after registry insertion. No morphology merge currently exists; the public TSV is source-level comparative data.
+`Buchanan_Johnson_2011_ResultsText_registry_row.xlsx` is a paste-ready candidate for the live item registry, following `_skills/build-dataset-item/SKILL.md`. The live workbook is deliberately untouched by this build. The DOI-coded TSV is provisionally named for the expected `ResultsText` item and should be confirmed after registry insertion. No morphology merge currently exists; the public TSV is source-level comparative data.
 
 ## Verification
 

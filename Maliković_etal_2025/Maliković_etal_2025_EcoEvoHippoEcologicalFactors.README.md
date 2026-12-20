@@ -4,7 +4,7 @@ Maliković, J., Cantalapiedra, J. L., Vinciguerra, L., Schönbächler, K., Destr
 
 Data: Dryad, https://doi.org/10.5061/dryad.kd51c5bht (CC0). The folder's `README.md` is the Dryad README.
 
-**Registry:** `__ReadMe.xlsx` Sheet1, Item number **EcoEvoHippo Ecological Factors** (column C holds the Dryad DOI) → Item name **`Maliković_etal_2025_EcoEvoHippoEcologicalFactors`**, Item encoded **`10.5061%2Fdryad.kd51c5bht_EcoEvoHippoEcologicalFactors`**.
+**Registry:** The item registry (main table), Item number **EcoEvoHippo Ecological Factors** (column C holds the Dryad DOI) → Item name **`Maliković_etal_2025_EcoEvoHippoEcologicalFactors`**, Item encoded **`10.5061%2Fdryad.kd51c5bht_EcoEvoHippoEcologicalFactors`**.
 
 ## Frozen source (born-digital, no derived snapshot)
 `EcoEvoHippo_Ecological_Factors.xlsx` is the untouched Dryad file (36,576 bytes, sha256 `2b6f74b713186dfd3679e6a98fb21285313f4704c7ddae27e66921a455302083`), saved in this folder by the owner on 4 Dec 2026 and kept under its original name (build HOWTO §0a, form b). The reader never writes it. Sheets:

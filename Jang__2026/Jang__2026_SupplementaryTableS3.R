@@ -5,7 +5,7 @@
 ##
 ## Input : Jang__2026_SupplementaryTableS3_snapshot.csv (written by Jang__2026_SupplementaryTableS3_snapshot.R)
 ## Output: Jang__2026_SupplementaryTableS3.csv and __Public/comparative-data/<Item encoded>.tsv
-##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name).
+##         (Item encoded looked up in the item registry (main table) by Item name).
 ##
 ## What this reader changes (the snapshot keeps the printed layout):
 ##   - drops the caption, the two header tiers (printed on both pages) and the continuation

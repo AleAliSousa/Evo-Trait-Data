@@ -29,4 +29,4 @@ The extraction is from the born-digital journal PDF text (verified); the printed
 
 ## Registry note
 
-This table is **not currently in `__ReadMe.xlsx`**. It was found while mining the paper for additional real data. To finish the pipeline, add a registry row (proposed `Item name` `Balzeau_etal_2012_Table2`, `Item encoded` `10.1016%2Fj.jhevol.2012.03.007_Table2`) — see the proposed-registry xlsx in the delivery folder. Until then the `.R` writes the local CSV and skips the TSV with a warning.
+This table is **not currently in the item registry**. It was found while mining the paper for additional real data. To finish the pipeline, add a registry row (proposed `Item name` `Balzeau_etal_2012_Table2`, `Item encoded` `10.1016%2Fj.jhevol.2012.03.007_Table2`) — see the proposed-registry xlsx in the delivery folder. Until then the `.R` writes the local CSV and skips the TSV with a warning.

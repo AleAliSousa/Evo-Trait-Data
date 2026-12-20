@@ -26,7 +26,7 @@ No published arithmetic relation recomputable from these cells; not assessed.
 
 ## Online database
 
-Registered by item name in `__ReadMe.xlsx`; public TSV: `10.1038%2Fncomms5747_Figure1.tsv`. All columns have item-scoped definitions. Source database/catalog intake only; aggregate merge pipelines are unchanged.
+Registered by item name in the item registry; public TSV: `10.1038%2Fncomms5747_Figure1.tsv`. All columns have item-scoped definitions. Source database/catalog intake only; aggregate merge pipelines are unchanged.
 
 ## Source audit continuation (2026-11-30; Burkart_etal_2014_Figure1)
 

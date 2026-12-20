@@ -101,7 +101,7 @@ per-region coverage audit exist; renaming first would only move the ambiguity.
 
 ## Registry-to-public-TSV naming contract
 
-`__ReadMe.xlsx` is not merely a bibliography. Its `Sheet1` table is the naming registry that links a
+The item registry is not merely a bibliography. Its `Sheet1` table is the naming registry that links a
 source citation and table number to the stable names used by source folders, reader scripts, and
 public TSVs. This extends the convention established by
 [`r03ert0/comparative-data`](https://github.com/r03ert0/comparative-data): a public table is a TSV
@@ -220,8 +220,7 @@ were checked against the frozen source PDFs and READMEs in their repository fold
 # PART 2 — Candidate papers and active dataset builds
 
 A literature scout (2026-07-31) for **new comparative data that would extend the existing merges**,
-not a duplicate hunt. Every candidate was checked against the source list in `__ReadMe.xlsx`
-(Sheet1) so none duplicates a registered item.
+not a duplicate hunt. Every candidate was checked against the source list in the item registry (main table) so none duplicates a registered item.
 
 Scope reminder (see Part 3 and `_keys/species_reference.csv`): the dataset began with **primary
 motor cortex (M1) evolution** and its correlates (dexterity, corticospinal tract, hand morphology,
@@ -231,7 +230,7 @@ Insectivora/Scandentia set + Rodentia, Carnivora, Chiroptera, Afrosoricida, etc.
 
 ## Non-mammal policy (owner decision, 2026-08-12)
 
-**Register them; don't compile them.** Non-mammal sources **keep their `__ReadMe.xlsx` rows** and may
+**Register them; don't compile them.** Non-mammal sources **keep their registry rows** and may
 be built to snapshot → CSV → public TSV like any other source. They are **excluded from the
 compilations** (`__merging_*`) for now. Registry ≠ merge.
 
@@ -386,7 +385,7 @@ figures.
 
 ### Remaining administration and wiring
 
-- Registry rows for `Heuer_etal_2023_Data` and the CST compilation were added to `__ReadMe.xlsx` on
+- Registry rows for `Heuer_etal_2023_Data` and the CST compilation were added to the item registry on
   2026-08-15, and the Shiny source manifest was rebuilt with both public tables.
 - `Baron_etal_1996_Table10` and `Baron_etal_1996_Table32` are built and public. Their reproducible
   overlap/taxonomy audit is complete: 259 source concepts, zero current core overlap, and seven
@@ -411,7 +410,7 @@ figures.
    **Scaffold deleted 2026-08-04** (`Heuer_etal_2018/` and
    `__merging_volumes/standardized_term_by_reference/Heuer_etal_2018_SupplementaryData_standardized_terms.csv`,
    whose nine "high-confidence" structure columns were guessed, never read from any SI). Verified
-   clean: no row in `__ReadMe.xlsx`, no `__Public` TSV, no item in `volumes_compiled.R`. **Heuer et
+   clean: no row in the item registry, no `__Public` TSV, no item in `volumes_compiled.R`. **Heuer et
    al. 2019 (neocortical folding) is a real, separate paper and is unaffected.**
 2. **EXCLUDE Navarrete 2018 — identity pinned.** The owner's flag (values depart from expectations,
    inter-observer differences, first author unreachable) applies to the **2018 volumetric-MRI**
@@ -435,7 +434,7 @@ figures.
    (eLife 12:e85907) is IN and was **built 2026-08-15** from the open author release. It now has a
    dedicated merge and appears in the Shiny app.
    - **Built and registered:** `Heuer_etal_2023/` contains the frozen evidence, canonical R
-     builder, 56-species analysis/public tables, definitions, and README. Its `__ReadMe.xlsx` row
+     builder, 56-species analysis/public tables, definitions, and README. Its registry row
      exists (Excel row 138, `Heuer_etal_2023_Data`, public TSV matched in column M).
    - **⚠️ Do NOT combine with Ashwell 2020 — different method (owner, 2026-08-12).** `Ashwell__2020`
      does carry **`foliation_index`, `cb_ext_surface_esa_mm2`, `cb_pial_surface_psa_mm2` for 150
@@ -734,7 +733,7 @@ each folder's README:
    Olkowicz, and Medina-González (confirmed 2026-09, from the Wiley online supplement) headers are
    confirmed. Audit any remaining Capellini derivation markers before merge wiring.
 3. Write the **DOI-coded public TSV** into `__Public/comparative-data/`.
-4. **Register** in `__ReadMe.xlsx` (Item name → Item encoded) with the row given in the README.
+4. **Register** in the item registry (Item name → Item encoded) with the row given in the README.
 5. **Wire the merge** (add to the `item_name` vector / add `grab()`+`META`+`TEAM` / add
    standardized-term rows) — only after the source file exists, or the merge errors.
 6. Re-run the merge's compile script and check species resolve and no double-counting.
@@ -794,7 +793,7 @@ PDF, no action taken pending owner direction. Folders with **no registry row** (
 `SOURCE_DISPOSITION_REGISTER.md`; `Mota_HerculanoHouzel_2015` is the row-330 breakage above (folder is
 fine, only the live formula output is wrong); but **`Hutsler_etal_2005`** (23 files), **`Jacobs_etal_1997`**,
 and **`Jacobs_etal_2018`** are genuine gaps — `Jacobs_etal_2018` in particular is documented elsewhere
-in this file (Tier 3, candidate #9) as "✅ SNAPSHOTS BUILT" but has no `__ReadMe.xlsx` row at all under
+in this file (Tier 3, candidate #9) as "✅ SNAPSHOTS BUILT" but has no registry row at all under
 any name. Worth a registration pass.
 
 **Other data-quality anomalies surfaced by this audit (pre-existing, not caused by this session's
@@ -817,8 +816,7 @@ edits) — flagged for curator attention, not yet touched:**
 
 Following the 2026-09-26 audit above, the owner supplied source PDFs for 5 of the 7 unbuilt
 registry rows. All 5 are now fully built (snapshot, analysis CSV, definitions, README, R script),
-verified, and uploaded — **but registry rows could not be written this session** (see the
-`__ReadMe.xlsx` write-lock note below); the exact rows to paste in are documented per-item below.
+verified, and uploaded — **but registry rows could not be written this session** (see the item registry write-lock note below); the exact rows to paste in are documented per-item below.
 
 | Item | Status | Verification |
 |---|---|---|
@@ -831,7 +829,7 @@ verified, and uploaded — **but registry rows could not be written this session
 | `Kaskan_etal_2005_Figure3` | ✅ Built (owner-requested exception) | **Digitized, not transcribed** — pixel-calibrated coordinates read off the published scatter plot (Figure 3 panels a/b), since this is the one Kaskan figure that plots actual per-species points rather than only fitted contrast lines. ±0.05–0.1 log-unit precision; diurnal (8/8) and monotremata (2/2) counts matched the paper exactly, nocturnal undercounted (13–16/20) due to visual overlap. 4 species individually identified by their printed arrow-labels (*Aotus trivirgatus*, *Callithrix jacchus*, *Galago senegalensis*, *Saimiri sciureus*); the rest are `unidentified_NN` placeholders pending a follow-up cross-reference against `Kaskan_etal_2005_TableS1`'s species roster |
 | `Ridgway__1990`, `Tschudin__1998` | ⏳ Still empty | Folders created, awaiting source PDF |
 
-**Registry write-lock (unresolved as of 2026-09-26):** `__ReadMe.xlsx` has rejected every write
+**Registry write-lock (unresolved as of 2026-09-26):** The item registry has rejected every write
 attempt for an extended period this session — confirmed not to be a local file-sync issue (the
 owner paused OneDrive sync and later restarted entirely; neither changed anything), and not
 specific to one row (an unrelated scratch cell elsewhere in the sheet also silently rejects
@@ -904,7 +902,7 @@ actually locked; every "FINISHED" flip and formula fix described as pending abov
   further this pass — flagged for owner triage.
 - **Built-but-unregistered folders — genuine gaps, not documented skips.** Three folders have real,
   substantial builds (confirmed via file listing — snapshot/analysis-CSV/R/README sets, all present)
-  but **no `__ReadMe.xlsx` row at all**:
+  but **no registry row at all**:
   - `Hutsler_etal_2005` — 4 sub-items built (`Figure3`, `Figure6`, `ReportedValues`, `Table1`), each
     with a full snapshot/CSV/R/README set.
   - `Jacobs_etal_1997` — 2 sub-items built (`Table1`, `Table2`).
@@ -1413,7 +1411,7 @@ was built.)
 
 **Rule:** check every scouted citation against EndNote or the publisher record **before** naming a
 folder after it — the folder name propagates into definitions CSVs, standardized-term templates,
-`__ReadMe.xlsx` rows, reader scripts and merge wiring, so an unverified name spreads. Search three
+The registry rows, reader scripts and merge wiring, so an unverified name spreads. Search three
 ways (author, journal+year, title) before concluding a paper is present or absent. And where a note
 claims a previous decision was mistaken, re-derive the fact from a source — a confident retraction
 can itself be the error.
@@ -1422,7 +1420,7 @@ can itself be the error.
 
 - Org network policy denied publishers / Dryad / Zenodo at the egress proxy (`connect_rejected 403`).
 - No R runtime — merges could not be run or verified.
-- `__ReadMe.xlsx` (binary master) was **not** edited from that environment on purpose; each README
+- The item registry (binary master) was **not** edited from that environment on purpose; each README
   gives the row to add so the owner keeps control of the master file.
 - DOIs marked *(verify)* in the original scouting notes were read from search metadata, not from the
   publisher page (Karger/Zenodo block automated fetches) — confirm before registering.

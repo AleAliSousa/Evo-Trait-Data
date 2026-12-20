@@ -35,7 +35,7 @@ Digitised letters compared with values stated in the text (observed = digitised,
 - [ ] Human visual check of the four figure snapshots against the PDF pages. Use `reference_tables/*_digitisation_check.png`.
 - [ ] Human visual check of the Table I snapshot.
 - [ ] Run the five readers and the four replot scripts in R, then run `_tools/file_list.R`.
-- [ ] Register the items in `__ReadMe.xlsx`. Item encoded = `10.1121%2F1.385213_<Item number>`.
+- [ ] Register the items in the item registry. Item encoded = `10.1121%2F1.385213_<Item number>`.
 - [ ] Add the species-key rows in `reference_tables/Heffner_Masterton_1980_species_key_proposed.csv`.
 - [ ] Mouse 91 kHz: the text says A and B responded at 58 dB SPL; the letters read 56.2 dB (within the 2-dB tolerance, but low).
 - [ ] Cotton rat 8 kHz: only letters A and F are visible. The text's average of −6 dB SPL implies a third, hidden threshold near −8 dB.

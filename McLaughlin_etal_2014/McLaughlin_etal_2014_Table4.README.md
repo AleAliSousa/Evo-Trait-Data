@@ -2,7 +2,7 @@
 
 **Item name** `McLaughlin_etal_2014_Table4` · **Item encoded (expected after registration)** `10.1016%2Fj.biopsych.2013.08.016_Table4`
 
-**Registration pending.** The item is not yet in `__ReadMe.xlsx`; the build writes the analysis CSV and
+**Registration pending.** The item is not yet in the item registry; the build writes the analysis CSV and
 prints `not yet registered - TSV skipped`. Paste `McLaughlin_etal_2014_Table4_registry_row.xlsx` (see its HOW_TO_PASTE sheet),
 run `_tools/file_list.R`, then re-run the build to write the public TSV
 `__Public/comparative-data/<Item encoded>.tsv`.
@@ -104,7 +104,7 @@ rounding of F). This is the evidence for E001.
 
 Not yet recorded. A human still needs to lay the snapshot beside the page and read a few rows **across**,
 including some from the middle of the table, then record `DDMMYYYY_initials` in the
-`Human visual check of snapshot` column of `__ReadMe.xlsx`.
+`Human visual check of snapshot` column of the item registry.
 
 <!-- errata:begin -->
 ## Errata

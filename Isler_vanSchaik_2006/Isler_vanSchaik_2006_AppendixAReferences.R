@@ -16,7 +16,7 @@
 # rows (ref_key set, and citation text after whitespace normalisation) and
 # warns on any difference; the frozen snapshot governs.
 #
-# Registry: the paper's __ReadMe.xlsx row (Isler & van Schaik 2006) carries
+# Registry: the paper's registry row (Isler & van Schaik 2006) carries
 # no Item number yet. Until it is given the locus "AppendixAReferences",
 # this reader falls back to the derived item code
 # 10.1098%2Frsbl.2006.0538_AppendixAReferences and says so.

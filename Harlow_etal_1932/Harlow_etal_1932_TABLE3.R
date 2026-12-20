@@ -33,7 +33,7 @@ base <- local({
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
-if (is.na(base)) stop("Repository root (__ReadMe.xlsx) not found above ", folder, call. = FALSE)
+if (is.na(base)) stop("Repository root (_PUBLIC_ROOT.md) not found above ", folder, call. = FALSE)
 source(file.path(base, "_keys", "resolve_species.R"))
 
 ## numbers as printed -> numeric; blanks and the printed non-numeric tokens stay NA

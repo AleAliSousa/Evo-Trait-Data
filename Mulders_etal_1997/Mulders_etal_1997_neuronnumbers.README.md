@@ -144,7 +144,7 @@ released) and registry_row (not yet registered) — the expected
 pre-registration profile; errata_file_valid SKIP.
 
 The reader withholds the public TSV until the item is registered in
-`__ReadMe.xlsx` (or `__ReadMeAddON.xlsx`) and the registry has generated
+the item registry) and the registry has generated
 its Item encoded value; on registration, re-run the reader to release
 the TSV. The registry's encoded identifier for this DOI (which contains
 parentheses, colons and angle brackets) is whatever the registry formula

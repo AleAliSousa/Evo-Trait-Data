@@ -21,7 +21,7 @@ census of the AddON base on Dec 14, 2026 confirms that no
 `Nowak__1999_Rhynchocyon`, `Nowak__1999_Petrodromus`,
 `Nowak__1999_Macroscelides` or `Nowak__1999_Elephantulus` item (all
 four candidate genus names checked) and no
-`Nowak__1999_Macroscelidea` row stands in `__ReadMeAddON.xlsx`. This
+`Nowak__1999_Macroscelidea` row stands in the item registry (AddON table). This
 item is a pure first registration of the current builds; no
 SUPERSEDED entry is recorded for this order.
 

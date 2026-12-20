@@ -4,7 +4,7 @@ Young NA, Szabo CA, Phelix CF, Flaherty DK, Balaram P, Foust-Yeoman KB, Collins 
 *Epileptic baboons have lower numbers of neurons in specific areas of cortex.* PNAS
 110(47):19107–19112. doi:10.1073/pnas.1318894110 · Team **Kaas** · flow/isotropic fractionator.
 
-Registry (`__ReadMe.xlsx`): Item name **`Young_etal_2013_Table1`** (⚠️ shared with the M1 paper in
+Registry: Item name **`Young_etal_2013_Table1`** (⚠️ shared with the M1 paper in
 folder `Young_etal_2013`; disambiguated by DOI), encoded `10.1073%2Fpnas.1318894110_Table1`.
 Local files use `Young_etal_2013_b_Table1` to stay unambiguous.
 

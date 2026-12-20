@@ -13,7 +13,7 @@ Jones KE et al. (2009). *PanTHERIA: a species-level database of life history, ec
 
 ## Build
 
-`Jones_etal_2009_PanTHERIA1-0WR05Aug2008.txt.R` reads the original TXT without converting `-999` to `NA`, checks the published dimensions, writes `Jones_etal_2009_PanTHERIA1-0WR05Aug2008.txt.csv`, then looks up `Jones_etal_2009_PanTHERIA1-0WR05Aug2008.txt` in `__ReadMe.xlsx`. The encoded public `.txt` is copied byte-for-byte from the frozen source and verified by checksum.
+`Jones_etal_2009_PanTHERIA1-0WR05Aug2008.txt.R` reads the original TXT without converting `-999` to `NA`, checks the published dimensions, writes `Jones_etal_2009_PanTHERIA1-0WR05Aug2008.txt.csv`, then looks up `Jones_etal_2009_PanTHERIA1-0WR05Aug2008.txt` in the item registry. The encoded public `.txt` is copied byte-for-byte from the frozen source and verified by checksum.
 
 The full variable definitions are provided in the accompanying publication metadata rather than duplicated or paraphrased here.
 

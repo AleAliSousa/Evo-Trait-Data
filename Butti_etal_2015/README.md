@@ -24,7 +24,7 @@ Figures (Sholl analyses, species comparisons) and the ANCOVA results.
 - [ ] Human visual check of the snapshot against PDF pp. 10–11. The table is printed landscape.
 - [ ] Decide how to treat the duplicated dolphin visual aspiny "Multipolar" row and the two oversized dispersions.
 - [ ] Run the reader in R, then run `_tools/file_list.R`.
-- [ ] Register in `__ReadMe.xlsx` (`Butti_etal_2015_registry_rows.csv`; Item encoded = `10.1007%2Fs00429-014-0860-3_Table1`).
+- [ ] Register in the item registry (`Butti_etal_2015_registry_rows.csv`; Item encoded = `10.1007%2Fs00429-014-0860-3_Table1`).
 - [ ] Add the species-key rows in `reference_tables/Butti_etal_2015_species_key_proposed.csv`.
 - [x] Run `internal_checks/Butti_etal_2015_Table1_internal_check.R` (R run 2026-12-05)
 - [ ] Delete the superseded `reference_tables/Butti_etal_2015_Table1_checks.csv` (checks are no longer written to the paper folder)

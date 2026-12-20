@@ -1,6 +1,6 @@
 # Titova_etal_2013_Figure2
 
-Source: `Titova-2013-Anorexia nervosa is linked to redu.pdf`. PDF Figure 2 forest plot; printed numeric labels transcribed. Registry item: `Titova_etal_2013_Figure2` in `__ReadMe.xlsx`.
+Source: `Titova-2013-Anorexia nervosa is linked to redu.pdf`. PDF Figure 2 forest plot; printed numeric labels transcribed. Registry item: `Titova_etal_2013_Figure2` in the item registry.
 
 ## Build
 

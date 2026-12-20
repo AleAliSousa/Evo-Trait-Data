@@ -31,7 +31,7 @@ table at 400-600 dpi with the column rules visible and read every row left to ri
 transcription.
 
 **A human side-by-side check is still outstanding.** Record it in the `Human visual check of
-snapshot` column of `__ReadMe.xlsx` (`DDMMYYYY_initials`) once done. Read *along rows*, and dwell
+snapshot` column of the item registry (`DDMMYYYY_initials`) once done. Read *along rows*, and dwell
 on the places flagged under "What to look at first" below.
 
 
@@ -119,7 +119,7 @@ All kept as printed.
 
 ## Registry
 
-`__ReadMe.xlsx` column A for this paper carries trailing whitespace, so the formula-built
+The registry column A for this paper carries trailing whitespace, so the formula-built
 `Item encoded` currently reads `10.1159%2F000125804 _TableII` — with a stray space. The owner has trimmed column A but Excel has not recalculated, so the cached value is
 still the old one. The build script therefore strips **every** space (including NBSP) from
 `Item encoded` before using it as a filename; the public TSV is written as

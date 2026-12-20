@@ -3,7 +3,7 @@
 MacLeod CE, Zilles K, Schleicher A, Rilling JK, Gibson KR (2003). *Expansion of the neocerebellum
 in Hominoidea.* J Hum Evol 44(4):401–429. doi:10.1016/S0047-2484(03)00028-9 · PMID 12727461
 
-Full table title (see `__ReadMe.xlsx`): **"Table 1. Volumetric data from the Yerkes sample"**
+Full table title (see the item registry): **"Table 1. Volumetric data from the Yerkes sample"**
 
 ## Source → Snapshot
 PDF p. 409, extracted from the text layer with `pymupdf` and written verbatim to

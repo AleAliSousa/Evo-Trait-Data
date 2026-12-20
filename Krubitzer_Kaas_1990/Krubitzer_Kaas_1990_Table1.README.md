@@ -3,7 +3,7 @@
 Krubitzer LA, Kaas JH (1990). *Cortical connections of MT in four species of primates: areal, modular,
 and retinotopic patterns.* Vis Neurosci 5(2):165–204. doi:10.1017/s0952523800000213 · Team **Kaas**.
 
-Registry (`__ReadMe.xlsx`): Item **`Krubitzer_Kaas_1990_Table1`**, encoded
+Registry: Item **`Krubitzer_Kaas_1990_Table1`**, encoded
 `10.1017%2Fs0952523800000213_Table1`. Full title: *"Surface areas of cortical fields as a percentage
 of the total surface of neocortex (See Fig. 1 for visual areas)."*
 

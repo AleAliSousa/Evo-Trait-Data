@@ -44,7 +44,7 @@ the doubling is a deliberate, argued estimator and the values are used exactly a
 registered in `../__merging_volumes/laterality_known.csv` as `doubling = by_source` and surfaces as
 `published_bilateral_estimate` in `volumes_flags.csv` — never as an `action = skip` veto.
 
-### Error in the published table (flagged in `__ReadMe.xlsx`)
+### Error in the published table (flagged in the item registry)
 - **Value error (neocortex).** The **Neocortex ("Neo. vol.") values for the 17 strepsirrhine + tarsier
   (prosimian) species** were mis-copied from Stephan et al. (1981, 1988). **13 of the 17 exceed the
   whole-brain volume of the same species — impossible** (e.g. *Tarsius syrichta* Neo 23.1 vs brain 3.5;

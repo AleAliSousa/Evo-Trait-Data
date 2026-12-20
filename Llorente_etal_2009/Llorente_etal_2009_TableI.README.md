@@ -1,6 +1,6 @@
 # Llorente_etal_2009_TableI
 
-**Item name** `Llorente_etal_2009_TableI` · **Item number** `Table I` · Item encoded: looked up live from `__ReadMe.xlsx`.
+**Item name** `Llorente_etal_2009_TableI` · **Item number** `Table I` · Item encoded: looked up live from the item registry.
 
 Llorente, M., Mosquera, M., & Fabré, M. (2009). Manual laterality for simple reaching and bimanual coordinated task in naturalistic housed Pan troglodytes. International Journal of Primatology, 30(1), 183–197. https://doi.org/10.1007/s10764-009-9338-1
 

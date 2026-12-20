@@ -2,7 +2,7 @@
 
 **Item name** `Poulsen_etal_1997_Table2` · **Item number** `Table 2` · **Item encoded**
 `10.1016%2FS0165-0270(97)00127-1_Table2` — *derived, awaiting registration* (not yet in
-`__ReadMe.xlsx`; the code is what the registry formula builds from the DOI and `Item number`). Until the
+the item registry; the code is what the registry formula builds from the DOI and `Item number`). Until the
 owner pastes `Poulsen_etal_1997_Table2_registry_row.xlsx` the build writes only the analysis CSV and
 prints `not yet registered - TSV skipped`.
 
@@ -174,7 +174,7 @@ Assessed against `__merging_cerebral_metabolic_rate/README__merging.md` ("Primar
 `audit_dataset_item()` on the paper folder: snapshot, csv, readme, definitions all **PASS**, orphan_tsv
 **PASS** (no TSV in the folder). `validate_dataset_item()`: csv, readme, definitions, frozen_source and
 errata_file_valid **PASS**; **registry_row FAIL** and **tsv FAIL** (expected: the item is not yet in
-`__ReadMe.xlsx`, so no public TSV is written); tsv_name_match and no_trailing_underscore **SKIP** (no
+the item registry, so no public TSV is written); tsv_name_match and no_trailing_underscore **SKIP** (no
 `Item encoded` yet). `build_dataset_item()` stops with "not found in registry" for the same reason.
 All four will pass once the owner pastes the registry row, runs `_tools/file_list.R` and re-runs the
 build script.

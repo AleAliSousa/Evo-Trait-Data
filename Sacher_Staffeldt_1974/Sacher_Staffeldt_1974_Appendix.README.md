@@ -15,7 +15,7 @@ PDF `Sacher_Staffeldt_1974.pdf` (copied from the owner's EndNote library, record
 - Ref 11 prints as "(citation missing)" in the paper.
 
 ## Build
-`Sacher_Staffeldt_1974_Appendix.R` -> `..._Appendix.csv` (species sentence-cased; `species_as_printed` kept; asterisk -> `excluded_from_analysis`). Public TSV is written once the registry row is pasted into `__ReadMe.xlsx` (`Item encoded`).
+`Sacher_Staffeldt_1974_Appendix.R` -> `..._Appendix.csv` (species sentence-cased; `species_as_printed` kept; asterisk -> `excluded_from_analysis`). Public TSV is written once the registry row is pasted into the item registry (`Item encoded`).
 
 ## Notes for use
 - Gestation is "active fetal development" (delayed implantation excluded).

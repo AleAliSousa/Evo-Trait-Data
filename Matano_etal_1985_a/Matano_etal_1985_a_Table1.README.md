@@ -8,7 +8,7 @@ PDF: `Matano-1985-Volume comparisons i 2.pdf` (held in the private source reposi
 
 ## Folder ↔ registry (now consistent)
 
-This folder is registry **sequence a** = the cerebellar-nuclei paper (DOI 10.1159/000156212), and the data token is **Matano1985a** throughout (comparison CSV, `_keys/Stephan/species_key.csv`, `anatomy_key.csv`). The TSV is named by the standard Item-name lookup → `10.1159%2F000156212_Table1.tsv`. *(This folder previously held the ventral-pons paper; the a/b labels were flipped to match `__ReadMe.xlsx`.)*
+This folder is registry **sequence a** = the cerebellar-nuclei paper (DOI 10.1159/000156212), and the data token is **Matano1985a** throughout (comparison CSV, `_keys/Stephan/species_key.csv`, `anatomy_key.csv`). The TSV is named by the standard Item-name lookup → `10.1159%2F000156212_Table1.tsv`. *(This folder previously held the ventral-pons paper; the a/b labels were flipped to match the item registry.)*
 
 ## Pipeline
 

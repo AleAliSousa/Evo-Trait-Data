@@ -53,7 +53,7 @@ Manual work: 91 sites hand-added (Fig 6: 20, Fig 7: 43, Fig 11: 10, Fig 12: 18),
 - [ ] 14–89: five sites are grey Xs in 7B (no ST movement) but carry numeric ratio colours in 7D, not burgundy (S07, S24, S30, S35, S67).
 - [ ] Fig 6 caption's "one site shown in green (LT > ST)" is probably 6E_28, recorded as 'between 0.5 and 1'.
 - [ ] Threshold circles are recorded as nearest legend reference plus an interval between labelled legend sizes. Do not convert them to exact µA. Six overlapping circles in Fig 11 are flagged.
-- [ ] Run the four readers and four replot scripts in R, then `_tools/file_list.R`. Register the items in `__ReadMe.xlsx` (Item encoded `10.1093%2Fcercor%2Fbhv329_Figure6`, `_Figure7`, `_Figure11`, `_Figure12`; registry rows in `Baldwin_etal_2017_figures_registry_rows.csv`). The Python-parity public TSVs were uploaded to `__Public/comparative-data/` on 3 Dec 2026; the R readers overwrite them when run.
+- [ ] Run the four readers and four replot scripts in R, then `_tools/file_list.R`. Register the items in the item registry (Item encoded `10.1093%2Fcercor%2Fbhv329_Figure6`, `_Figure7`, `_Figure11`, `_Figure12`; registry rows in `Baldwin_etal_2017_figures_registry_rows.csv`). The Python-parity public TSVs were uploaded to `__Public/comparative-data/` on 3 Dec 2026; the R readers overwrite them when run.
 - [x] Run `internal_checks/Baldwin_etal_2017_Figure6_internal_check.R` (R run 2026-12-05)
 - [x] Run `internal_checks/Baldwin_etal_2017_Figure7_internal_check.R` (R run 2026-12-05)
 - [x] Run `internal_checks/Baldwin_etal_2017_Figure11_internal_check.R` (R run 2026-12-05)

@@ -395,7 +395,7 @@ pairs its duplicate keys sequentially in built order.
 
 This item supersedes the 52 live per-genus Primates items — every
 remaining live per-genus Nowak item in the registry — whose
-registrations stand in `__ReadMeAddON.xlsx` where the owner moved
+registrations stand in the item registry (AddON table) where the owner moved
 them on 2026-12-14 (commit 80ac6e8). All 52 were built from the
 correct edition. Their files and public TSVs remain in place; the
 disposition register carries the SUPERSEDED entries.

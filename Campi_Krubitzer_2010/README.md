@@ -49,7 +49,7 @@ Both items are **R run 2026-12-05**: their CSVs, checks and public TSVs were wri
   - the 14 N/A cells;
   - the empty 19 (OT) column for both rat groups.
 - [ ] **Move the PDF.** Move `Campi-2010-Comparative studies.pdf` from the repo root into `Campi_Krubitzer_2010/`.
-- [ ] **Register the items.** Paste `Campi_Krubitzer_2010_registry_rows.csv` into `__ReadMe.xlsx` (Item encoded = `10.1002%2Fcne.22466_Table3` and `10.1002%2Fcne.22466_Table2`). The R scripts stop without it.
+- [ ] **Register the items.** Paste `Campi_Krubitzer_2010_registry_rows.csv` into the item registry (Item encoded = `10.1002%2Fcne.22466_Table3` and `10.1002%2Fcne.22466_Table2`). The R scripts stop without it.
 - [ ] **Run the R scripts.** Run `Campi_Krubitzer_2010_Table3.R` and `Campi_Krubitzer_2010_Table2.R`, then `_tools/file_list.R`.
 - [x] **Decide: the 06–134 LM, 19 (OT) "0.00".** Decided 2026-12-05 (owner): keep the correction — it is read as not measured (NA; a flagged correction in R), with "0.00" preserved in `value_as_printed`. The printed mean (4.81), SEM (0.44) and Table 4 df (1,7) all leave it out; keeping 0 would make those checks mismatch.
 - [ ] **Decide: laboratory vs wild-caught Norway rats.** Both are *Rattus norvegicus*; the `population` column keeps them apart. Decide whether the compile pools them or keeps them as two populations. They differ in S1 and A1 + AAF size and in brain-to-body ratio.

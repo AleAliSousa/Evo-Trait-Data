@@ -18,7 +18,7 @@ with the literature sources for each row named in `References`.
   Dryad download is kept verbatim in this folder under its original
   name (`Gonzalez-Voyer_et_al_Evolution_Brain_Data.csv`), is listed
   in the registry (the item's "Snapshot filename" field in
-  `__ReadMe.xlsx`), and the build script reads it directly. Nothing
+the item registry), and the build script reads it directly. Nothing
   was re-saved or converted. The package's own README PDF is held in the private source repository:
   `GonzalezVoyer_etal_2016/README_for_Gonzalez-Voyer_et_al_Evolution_Brain_Data.pdf` as provenance; it holds the reference list that the
   data file's `References` keys (e.g. `1|2`) point into.
@@ -31,7 +31,7 @@ with the literature sources for each row named in `References`.
   committed CSV/TSV exactly.
 - **Definitions:** `reference_tables/GonzalezVoyer_etal_2016_BrainData_definitions.csv`.
 - **Online database:** public TSV `10.1111%2Fevo.12943_BrainData.tsv`
-  in `__Public/comparative-data/`; registry row in `__ReadMe.xlsx`
+  in `__Public/comparative-data/`; registry row in the item registry
   (Item name `GonzalezVoyer_etal_2016_BrainData`).
 
 ## Data role and caveats

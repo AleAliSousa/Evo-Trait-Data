@@ -94,7 +94,7 @@ if (!is.na(base)) {
   })
   item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded)) {
-    stop("Registry item missing or uncached in __ReadMe.xlsx: ", item_name, call. = FALSE)
+    stop("Registry item missing or uncached in the item registry: ", item_name, call. = FALSE)
   }
   expected <- "10.1159%2F000101491_Table1"
   if (!identical(item_encoded, expected)) {

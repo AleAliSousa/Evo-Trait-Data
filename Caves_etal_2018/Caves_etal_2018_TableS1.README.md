@@ -56,4 +56,4 @@
 The public TSV `__Public/comparative-data/10.1016%2Fj.tree.2018.03.001_TableS1.tsv`
 is present (DOI-encoded name `10.1016%2Fj.tree.2018.03.001_TableS1`).
 
-- **Maintainer follow-up:** add the matching row to `__ReadMe.xlsx` (`Item name = Caves_etal_2018_TableS1`; `Item encoded = 10.1016%2Fj.tree.2018.03.001_TableS1`) so a future re-run of `Caves_etal_2018_TableS1.R` regenerates the TSV in place instead of warning and skipping.
+- **Maintainer follow-up:** add the matching row to the item registry (`Item name = Caves_etal_2018_TableS1`; `Item encoded = 10.1016%2Fj.tree.2018.03.001_TableS1`) so a future re-run of `Caves_etal_2018_TableS1.R` regenerates the TSV in place instead of warning and skipping.

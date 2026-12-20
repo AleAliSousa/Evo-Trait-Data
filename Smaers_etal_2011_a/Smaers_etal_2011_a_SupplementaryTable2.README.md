@@ -2,7 +2,7 @@
 
 Smaers JB, Steele J, Case CR, Cowper A, Amunts K, Zilles K (2011). Brain Behav Evol 77(2):67-78. doi:10.1159/000323671
 
-Full title (`__ReadMe.xlsx`): **"Supplementary Table 2. Volumes (cm3) of white and grey matter in left
+Full title (the item registry): **"Supplementary Table 2. Volumes (cm3) of white and grey matter in left
 and right hemispheres up to the 5th section of the anterior frontal (data in Figures 2, 4 and 5)."**
 
 ## Source -> Snapshot (traceable)

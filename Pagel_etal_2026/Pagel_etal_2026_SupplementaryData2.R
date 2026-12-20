@@ -18,7 +18,7 @@
 #          (byte-identical copy of the journal download 41467_2026_78289_MOESM6_ESM.xlsx)
 # Outputs: Pagel_etal_2026_SupplementaryData2.csv             one row per species (21,374)
 #          reference_tables/Pagel_etal_2026_SupplementaryData2_references.csv  (35 cited works)
-#          <DOI>_SupplementaryData2.tsv in __Public/comparative-data/  (named from __ReadMe.xlsx)
+#          <DOI>_SupplementaryData2.tsv in __Public/comparative-data/  (named from the item registry)
 
 suppressPackageStartupMessages({
   library(readxl); library(readr); library(dplyr); library(stringr)
@@ -38,18 +38,18 @@ suppressPackageStartupMessages({
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder    <- dirname(.sp)                                # this paper's folder
-item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches __ReadMe.xlsx
+item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches the item registry
 base      <- local({                                     # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   if (file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d else NA_character_
 })
 setwd(folder)
-## step 44: the repository root (for __ReadMe.xlsx and the DOI-coded TSV) comes from this script's own place (`base`, above)
+## step 44: the repository root (for _PUBLIC_ROOT.md and the DOI-coded TSV) comes from this script's own place (`base`, above)
 ## or from EVOM1_REPO -- never from a fixed path. Stop here, before anything is written.
 repo_dir <- if (nzchar(Sys.getenv("EVOM1_REPO", ""))) path.expand(Sys.getenv("EVOM1_REPO")) else base
 if (is.na(repo_dir) || !file.exists(file.path(repo_dir, "_PUBLIC_ROOT.md")))
-  stop("Cannot locate the Evo-Trait-Data checkout (no __ReadMe.xlsx above ", folder, ", EVOM1_REPO not set). ",
+  stop("Cannot locate the Evo-Trait-Data checkout (no _PUBLIC_ROOT.md above ", folder, ", EVOM1_REPO not set). ",
        "Run this script from inside the repository. Nothing was written.", call. = FALSE)
 
 snapshot_file  <- paste0(item_name, "_snapshot.xlsx")
@@ -96,7 +96,7 @@ write.csv(refs, file = refs_file, row.names = FALSE)
 
 options(scipen = 999)
 
-## ---- SAVE: local CSV + DOI-named TSV (named from __ReadMe.xlsx 'Item encoded') ----
+## ---- SAVE: local CSV + DOI-named TSV (named from the item registry 'Item encoded') ----
 ## item_name already resolved above (self-contained path block) -- matches this file's name.
 write.csv(final.dataframe, file = paste0(item_name, ".csv"), row.names = FALSE)
 message("Wrote ", item_name, ".csv  (", nrow(final.dataframe), " rows)")
@@ -115,7 +115,7 @@ filecodes    <- evom1_registry_items(table = "main", na_empty = TRUE)
 norm_key     <- function(x) tolower(gsub("[ _]", "", as.character(x)))
 item_encoded <- filecodes$"Item encoded"[match(norm_key(item_name), norm_key(filecodes$"Item name"))]
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

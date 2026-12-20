@@ -21,7 +21,7 @@ Role: **secondary**. Hofman compiled Table I from refs 1-12 (Elias & Schwartz 19
 - Cortex here = iso-, schizo-, palaeocortex (hippocampus and primary olfactory cortex excluded), i.e. not the same as total pallium.
 
 ## Build
-`Hofman__1985_TableI.R` -> `Hofman__1985_TableI.csv` (44 rows). Public TSV is written once the registry row is pasted into `__ReadMe.xlsx`.
+`Hofman__1985_TableI.R` -> `Hofman__1985_TableI.csv` (44 rows). Public TSV is written once the registry row is pasted into the item registry.
 
 ## Snapshot layout audit (2026-11-27)
 

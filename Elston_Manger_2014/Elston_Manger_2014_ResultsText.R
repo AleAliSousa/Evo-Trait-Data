@@ -5,7 +5,7 @@
 ##
 ## Input : Elston_Manger_2014_ResultsText_snapshot.csv
 ## Output: Elston_Manger_2014_ResultsText.csv and __Public/comparative-data/<Item encoded>.tsv
-##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name).
+##         (Item encoded looked up in the item registry (main table) by Item name).
 ##
 ## Constructed text snapshot: one row per value stated in the Methods or Results,
 ## with the source sentence, page and section. Hand transcription by the AI assistant

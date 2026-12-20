@@ -4,7 +4,7 @@ Stephan H, Pirlot P (1970). *Volumetric comparisons of brain structures in bats.
 Evolutionsforsch 8(1):200–236. doi:10.1111/j.1439-0469.1970.tb00876.x · Team **Stephan** (MPI
 Frankfurt) + Pirlot (Montréal).
 
-Registry (`__ReadMe.xlsx`): Item **`Stephan_Pirlot_1970_Table1`**, encoded
+Registry: Item **`Stephan_Pirlot_1970_Table1`**, encoded
 `10.1111%2Fj.1439-0469.1970.tb00876.x_Table1`, stage VERIFIED → set to Data readable/FINISHED
 after R rerun. ⚠ The row's note says "one brain each except Asellia tridens" — **Methods p. 206
 names TWO n=2 species: Asellia tridens AND Glossophaga soricina**; update the note.

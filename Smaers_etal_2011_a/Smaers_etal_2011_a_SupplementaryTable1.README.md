@@ -4,7 +4,7 @@ Smaers JB, Steele J, Case CR, Cowper A, Amunts K, Zilles K (2011). *Primate pref
 evolution: human brains are the extreme of a lateralized ape trend.* Brain Behav Evol 77(2):67-78.
 doi:10.1159/000323671
 
-Full title (`__ReadMe.xlsx`): **"Supplementary Table 1. Volumes (cm3) of frontal white matter and frontal
+Full title (the item registry): **"Supplementary Table 1. Volumes (cm3) of frontal white matter and frontal
 grey matter in left and right hemispheres, and total brain volume. Numbers after species names refer to
 catalogue numbers in the collection."**
 

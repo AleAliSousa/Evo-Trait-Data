@@ -22,7 +22,7 @@ DOI 10.1242/jeb.124826. Item name `Seymour_etal_2015_TableS1`.
   - `Seymour_etal_2015_TableS1.csv` — one row per species (60).
   - `Seymour_etal_2015_TableS1_references.csv` — body-mass reference key (1–12).
   - `10.1242%2Fjeb.124826_TableS1.tsv` in `__Public/comparative-data/` (name looked
-    up from `__ReadMe.xlsx`).
+    up from the item registry).
 - **Units:** body mass g (source already g); brain volume ml (as printed); radii cm;
   shear stress dyne cm⁻²; flow cm³ s⁻¹. Brain mass g = Vbr × 1.036 is a documented
   derivation (see definitions), not a snapshot column.
@@ -53,4 +53,4 @@ validate this table.
 ## Data role
 
 `secondary`/blood-flow morphometrics (metabolic lineage) — built fully for provenance;
-see `__ReadMe.xlsx` for the merge flag.
+see the item registry for the merge flag.

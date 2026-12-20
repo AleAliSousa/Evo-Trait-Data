@@ -49,4 +49,4 @@ The reader recomputes, in memory, the cerebellar quotient of all 46 individual r
 Staged as a DOI-coded TSV in `__Public/comparative-data/`:
 
 - `10.1002%2Far.22425_TABLE1.tsv` <-- ONLINE COPY (read by the merge pipeline)
-- Code registered in `__ReadMe.xlsx` (Item name `Maseko_etal_2012_TABLE1` → Item encoded `10.1002%2Far.22425_TABLE1`).
+- Code registered in the item registry (Item name `Maseko_etal_2012_TABLE1` → Item encoded `10.1002%2Far.22425_TABLE1`).

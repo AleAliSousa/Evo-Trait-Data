@@ -45,7 +45,7 @@ audit is wanted later.
 ## Data role
 
 Fossil-hominin blood-flow morphometrics (metabolic lineage). Set the `Data role` flag in
-`__ReadMe.xlsx`; fossil single-specimen estimates are typically not merged into the
+the item registry; fossil single-specimen estimates are typically not merged into the
 comparative species means.
 
 ## Snapshot package repair (2026-11-28)

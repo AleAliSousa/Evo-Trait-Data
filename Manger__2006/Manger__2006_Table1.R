@@ -25,7 +25,7 @@
 ##
 ## SECONDARY DATA. Every brain and body mass in this table is taken from another
 ## paper - the Source column keys into the caption's list of ten references, and
-## the caption says so. Set Data role = secondary in __ReadMe.xlsx and keep this
+## the caption says so. Set Data role = secondary in the item registry and keep this
 ## item out of the merges; the primaries are in
 ## reference_tables/Manger__2006_Table1_references.csv.
 
@@ -125,7 +125,7 @@ stopifnot(sum(clean$suborder == "Odontocete") == 29L,
 
 write.csv(clean, output_csv, row.names = FALSE)
 
-## ---- public TSV: look up the DOI/PMID code from __ReadMe.xlsx (don't hardcode) ----
+## ---- public TSV: look up the DOI/PMID code from the item registry (don't hardcode) ----
 tsv_dir      <- file.path(base, "__Public/comparative-data/")
 item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -140,7 +140,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
   unname(evom1_item_encoded(item_name, must_exist = FALSE))
 } else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' (DOI) for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' (DOI) for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

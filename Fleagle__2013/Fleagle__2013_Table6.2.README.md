@@ -17,7 +17,7 @@ book stay blank and are preserved in the `BodyMass_*_as_printed` columns.
 - `Fleagle__2013_Table6.2.csv` — analysis output.
 - Public TSV: `__Public/comparative-data/ISBN%3A9780123786326_Table6.2.tsv`.
 
-**Registration.** `__ReadMeAddON.xlsx` (new lines go in the AddON register).
+**Registration.** The item registry (AddON table) (new lines go in the AddON register).
 
 **Original file.** The publisher's chapter PDF (owner's copy) is held in the
 private Evo-Trait-Data-sources repository under `Fleagle__2013/`.

@@ -91,6 +91,6 @@ registry is the authority and was followed, but the inconsistency is flagged for
 - `Myhrvold_etal_2015_AmnioteDatabaseReferencesAug2015<Class>.R`: build script, one per class (Aves, Mammalia, Reptilia)
 - `Myhrvold_etal_2015_AmnioteDatabaseReferencesAug2015<Class>.csv`: analysis CSV, 14 columns
 - `reference_tables/Myhrvold_etal_2015_AmnioteDatabaseReferencesAug2015<Class>_definitions.csv`
-- `__Public/comparative-data/10.1890%2F15-0846r.1_AmnioteDatabaseReferencesAug2015<Class>.tsv` (written only when the class item is registered in `__ReadMe.xlsx`; none is registered yet, 14 Dec 2026)
+- `__Public/comparative-data/10.1890%2F15-0846r.1_AmnioteDatabaseReferencesAug2015<Class>.tsv` (written only when the class item is registered in the item registry; none is registered yet, 14 Dec 2026)
 - `internal_checks/Myhrvold_etal_2015_AmnioteDatabaseReferencesAug2015.csv_internal_check.R`: alignment of the two snapshots (unchanged; it checks the shared snapshot)
 - retired single item (step 45, 14 Dec 2026): its script, its README and its definitions are in `archive/`; its CSV (`...csv.csv`) and TSV (`...csv.tsv`) are removed (Git history keeps them)

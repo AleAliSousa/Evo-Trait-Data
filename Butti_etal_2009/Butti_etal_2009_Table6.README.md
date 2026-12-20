@@ -1,6 +1,6 @@
 # Butti et al. 2009 — Table 6 (VEN, pyramidal and fusiform soma volumes)
 Butti C, Sherwood CC, Hakeem AY, Allman JM, Hof PR (2009). *Total number and volume of Von Economo neurons in the cerebral cortex of cetaceans.* J Comp Neurol 515(2):243-259. doi:10.1002/cne.22055. PMID 19412956.
-Full title (`__ReadMe.xlsx`): **"Table 6. Volume of Layer V VENs and Pyramidal Cell and Fusiform Cells of Layer VI"**
+Full title (the item registry): **"Table 6. Volume of Layer V VENs and Pyramidal Cell and Fusiform Cells of Layer VI"**
 
 ## Source->Snapshot
 `..._Table6_snapshot.csv`: 4 rows as printed, each cell verbatim as `mean ± SD` with the thousands commas. Hand transcription, as for Tables 1 and 5.

@@ -4,7 +4,7 @@ de Sousa AA, Todorov OS, Proulx MJ (2022). *A natural history of vertebrate visi
 from mammalian vision for human visual function.* Neurosci Biobehav Rev 134:104550.
 doi:10.1016/j.neubiorev.2022.104550.
 
-Registry (`__ReadMe.xlsx`): Item **`deSousa_etal_2022_acuityblind.csv`**, encoded
+Registry: Item **`deSousa_etal_2022_acuityblind.csv`**, encoded
 `10.1016%2Fj.neubiorev.2022.104550_acuityblind.csv`. Progress stage / Snapshot cells to set:
 Snapshot = "none - digital-native (acuityblind.csv; SHA-256
 33ca27b69ae20b99950f762c16b37b84e98867d04a9b1659e2d7cb7dd7359baa)".

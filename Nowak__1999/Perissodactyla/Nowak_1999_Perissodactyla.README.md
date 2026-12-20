@@ -15,7 +15,7 @@ per-genus registry items: the verified live census of Dec 12, 2026
 AddON base on Dec 14, 2026 confirms that no `Nowak__1999_Equus`,
 `Nowak__1999_Tapirus`, `Nowak__1999_Dicerorhinus`,
 `Nowak__1999_Rhinoceros`, `Nowak__1999_Diceros` or
-`Nowak__1999_Ceratotherium` row stands in `__ReadMeAddON.xlsx`. This
+`Nowak__1999_Ceratotherium` row stands in the item registry (AddON table). This
 item is a pure first registration of the six current builds; no
 SUPERSEDED entry is recorded for this order. (The Dicerorhinus build
 README describes that build as a replacement for a "live PR #164

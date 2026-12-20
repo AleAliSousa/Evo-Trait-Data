@@ -21,7 +21,7 @@
 #
 # Outputs
 #   Seymour_etal_2017_TableS1.csv                  one row per specimen (30)
-#   <DOI>.tsv in __Public/comparative-data/        named from __ReadMe.xlsx
+#   <DOI>.tsv in __Public/comparative-data/        named from the item registry
 #
 # Cleaning
 #   - Data rows are those whose "Original (O) / Cast (C)" cell is O or C.
@@ -108,7 +108,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
   unname(evom1_item_encoded(item_name, must_exist = FALSE))
 } else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' (DOI) for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' (DOI) for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

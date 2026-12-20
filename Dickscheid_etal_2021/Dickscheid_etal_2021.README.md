@@ -94,7 +94,7 @@ Totals: 122 patches, 572 795 cell bodies counted in layers I–VI.
   and writes **`<Item name>.csv`** (long, 7 rows: Species, Species_Dickscheid2021, specimen, structure,
   structure_bucket, layer, cell_density, cell_density_sd, density_unit_as_published, layer_thickness,
   layer_thickness_sd, thickness_unit, n_patches, n_sections, n_cells, dataset_doi, kg_dataset_version) and the public
-  TSV `__Public/comparative-data/<Item encoded>.tsv` (Item encoded looked up in `__ReadMe.xlsx` by Item name). Column
+  TSV `__Public/comparative-data/<Item encoded>.tsv` (Item encoded looked up in the item registry by Item name). Column
   meanings: `reference_tables/Dickscheid_etal_2021_definitions.csv` (one file for the series; `Reference` =
   `Dickscheid_etal_2021`). No thin per-item `.R` wrappers were needed: items are validated one by one with
   `validate_dataset_item()` (see below); `build_dataset_item()` would run only the first `.R` of the folder and is

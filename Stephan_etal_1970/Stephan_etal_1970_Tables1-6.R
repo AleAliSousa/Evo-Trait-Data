@@ -22,7 +22,7 @@ library(tidyverse)
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder    <- dirname(.sp)                                # this paper's folder
-item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches __ReadMe.xlsx
+item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches the item registry
 base      <- local({                                     # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -48,7 +48,7 @@ clean <- t13 %>%
 
 write_csv(clean, file.path(folder, "Stephan_etal_1970_Tables1-6.csv"))
 
-## --- public TSV for the volume merge (ISBN-encoded; matches __ReadMe.xlsx + volumes_compiled.R; skipped if shared repo absent) ---
+## --- public TSV for the volume merge (ISBN-encoded; matches the item registry + volumes_compiled.R; skipped if shared repo absent) ---
 item_encoded <- "ISBN%3A0390672505_Tables1-6"
 if (!is.na(public_tsv_dir)) {
   dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)

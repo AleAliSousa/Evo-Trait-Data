@@ -37,7 +37,7 @@
 ## Outputs (house pattern):
 ##   * HerculanoHouzel_etal_2011_Table1.csv  -- in this folder
 ##   * <Item encoded>.tsv                    -- in __Public/comparative-data/
-##     (the "Item encoded" value is resolved from __ReadMe.xlsx Sheet1;
+##     (the "Item encoded" value is resolved from the item registry (main table);
 ##      if the registry row is absent the script warns and skips the TSV)
 ##
 ## Table checks (HOWTO section 7a) are left in `table_checks`: the
@@ -243,7 +243,7 @@ if (!is.null(reg) && requireNamespace("readxl", quietly = TRUE)) {
   }
 }
 if (is.null(item_encoded) || is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("Item encoded not resolved from __ReadMe.xlsx for ", source_name,
+  warning("Item encoded not resolved from the item registry for ", source_name,
           " -- public TSV not written.")
 } else {
   tsv_file <- file.path(dirname(reg), "__Public", "comparative-data",

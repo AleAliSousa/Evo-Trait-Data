@@ -13,7 +13,7 @@ by `Jaeggi_etal_2020_Populations.R` (frozen workbook -> 245 population rows) and
 `Jaeggi_etal_2020_SocialStates.R` (those rows -> 100 species state sets, run second). The python no
 longer writes the two CSVs, so each file has one writer. The R rebuild reproduces them cell for cell
 except that `primary_paper_verified` now prints R's `FALSE` instead of python's `False`. Neither item is
-in `__ReadMe.xlsx`, so each script writes its CSV and reports that the public TSV is skipped until a
+in the item registry, so each script writes its CSV and reports that the public TSV is skipped until a
 registry row exists. Source input is unchanged. Definitions and the supplementary source mapping specify the app label and secondary role.
 
 Source integrity: local Office copies acquired added custom metadata without changes to worksheet/document content. Authoritative original bytes are preserved inside ZIP archives (held in the private source repository: `Jaeggi_etal_2020/source/author_workbook_original.zip`); the rebuild reads the frozen workbook snapshot, which holds the same worksheets as the archived workbook. source_manifest.csv hashes the archives and other non-Office evidence, not mutable display copies.

@@ -107,7 +107,7 @@ message(item_name, ": ", nrow(final.dataframe), " rows x ", ncol(final.dataframe
         " cols written to ", base, ".csv")
 
 ## ---- public TSV ---------------------------------------------------------------
-## Item encoded is looked up in __ReadMe.xlsx by Item name. While the item is not
+## Item encoded is looked up in the item registry by Item name. While the item is not
 ## yet registered, the code is derived the way the registry formula builds it from
 ## column C (no DOI exists for this publication: chapter in a Ross Laboratories conference report, pp. 88-92): alt code with ":" and
 ## "/" percent-encoded, "_", item locus. The registry stays the authority.
@@ -129,7 +129,7 @@ if (file.exists(file.path(root, "_PUBLIC_ROOT.md"))) {
 }
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded)) {
   item_encoded <- paste0(utils::URLencode(alt_code, reserved = TRUE), "_", locus)
-  message(item_name, ": not (yet) in __ReadMe.xlsx; public TSV named by the derived code ",
+  message(item_name, ": not (yet) in the item registry; public TSV named by the derived code ",
           item_encoded, " (awaiting registration)")
 }
 stopifnot(!grepl("_$", item_encoded))

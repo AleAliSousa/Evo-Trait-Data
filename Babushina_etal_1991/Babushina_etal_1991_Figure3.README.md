@@ -113,7 +113,7 @@ Frequency as plotted, lg f with f in kHz.
 | `Babushina_etal_1991_Figure3.R`, `Babushina_etal_1991_Figure3.csv`, public TSV, `reference_tables/Babushina_etal_1991_Figure3_definitions.csv` | built 2026-10-30 (see Build) |
 
 Human visual check of the snapshot: pending. The digitisation was done and
-checked by an AI assistant only; record the person and date in `__ReadMe.xlsx`
+checked by an AI assistant only; record the person and date in the item registry
 when checked.
 
 ## Build (2026-10-30)

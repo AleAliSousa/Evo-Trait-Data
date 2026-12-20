@@ -21,7 +21,7 @@ The item is **R run 2026-12-05** (outputs byte-identical to the Python mirror). 
 
 ## Open checks
 - [ ] Human visual check of `Piguet_etal_2018_Table2_snapshot.csv` against p. 2124, especially Elr layer II soma size ("1.915") and the Elc layer II neuron SD (593).
-- [ ] Paste `Piguet_etal_2018_registry_rows.csv` into `__ReadMe.xlsx`. Item encoded = `10.1002%2Fcne.24496_Table2`. The R script stops without it.
+- [ ] Paste `Piguet_etal_2018_registry_rows.csv` into the item registry. Item encoded = `10.1002%2Fcne.24496_Table2`. The R script stops without it.
 - [ ] Run `Piguet_etal_2018_Table2.R`, then `_tools/file_list.R`.
 - [ ] Decide whether the Elc layer II SD of 593 should stay as printed (it may be 5,930).
 - [x] Run `internal_checks/Piguet_etal_2018_Table2_internal_check.R` (R run 2026-12-05).

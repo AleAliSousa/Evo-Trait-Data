@@ -2,7 +2,7 @@
 
 Boussaoud D, Ungerleider LG, Desimone R. Pathways for motion analysis: cortical connections of the medial superior temporal and fundus of the superior temporal visual areas in the macaque. *Journal of Comparative Neurology* 296, 462–495 (1990). [Original paper](https://doi.org/10.1002/cne.902960311)
 
-Registry (`__ReadMe.xlsx`): Item name **`Boussaoud_etal_1990_TABLE2`**, encoded `10.1002%2Fcne.902960311_TABLE2`.
+Registry: Item name **`Boussaoud_etal_1990_TABLE2`**, encoded `10.1002%2Fcne.902960311_TABLE2`.
 
 ## Source and frozen evidence
 

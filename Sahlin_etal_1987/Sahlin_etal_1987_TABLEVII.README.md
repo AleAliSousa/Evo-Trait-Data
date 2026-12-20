@@ -6,7 +6,7 @@ Sahlin, C., Brismar, J., Delgado, T., Owman, C., Salford, L. G., & Svendgaard, N
 
 **Item full original title:** TABLE VII — Effect of intravenous nimodipine infusion (0.5 µg/kg/min) on CBF autoregulation and CMRO2 during angiotensin-induced hypertension at the MABP levels indicated, before and after experimental SAH
 
-> **Not yet registered.** No `__ReadMe.xlsx` row exists for this item; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus) — the Mink_etal_1981 convention — and must be renamed if the registry resolves differently. Paste `Sahlin_etal_1987_TABLEVII_registry_row.xlsx` to register.
+> **Not yet registered.** No registry row exists for this item; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus) — the Mink_etal_1981 convention — and must be renamed if the registry resolves differently. Paste `Sahlin_etal_1987_TABLEVII_registry_row.xlsx` to register.
 
 ## Source
 

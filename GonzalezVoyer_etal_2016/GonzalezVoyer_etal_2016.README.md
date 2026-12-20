@@ -20,7 +20,7 @@ adds species_sci, and writes `GonzalezVoyer_etal_2016_BrainData.csv`
 and the DOI-coded public TSV. See
 `GonzalezVoyer_etal_2016_BrainData.README.md` for the data role
 (secondary compilation), the relation to González-Lagos et al. 2010,
-and caveats. Registry row in `__ReadMe.xlsx` added 2026-11-18.
+and caveats. Registry row in the item registry added 2026-11-18.
 
 Quality Notes:
 

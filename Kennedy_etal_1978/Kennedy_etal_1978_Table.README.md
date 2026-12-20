@@ -1,6 +1,6 @@
 # Kennedy_etal_1978_Table
 
-**Item name** `Kennedy_etal_1978_Table` · **Item number** `Table (unnumbered)` · **Item encoded** `10.1002%2Fana.410040402_Table` — registered in `__ReadMe.xlsx`.
+**Item name** `Kennedy_etal_1978_Table` · **Item number** `Table (unnumbered)` · **Item encoded** `10.1002%2Fana.410040402_Table` — registered in the item registry.
 
 Kennedy, C., Sakurada, O., Shinohara, M., Jehle, J., & Sokoloff, L. (1978). Local cerebral glucose utilization in the normal conscious macaque monkey. *Annals of Neurology*, 4(4), 293-301. <https://doi.org/10.1002/ana.410040402>
 

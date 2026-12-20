@@ -82,7 +82,7 @@ out_path <- file.path(folder, paste0(item_name, ".csv"))
 write_csv(result, out_path)
 message("Wrote ", nrow(result), " rows to ", out_path)
 
-## Public TSV. `Item encoded` is read from __ReadMe.xlsx BY ITEM NAME -- the registry is the
+## Public TSV. `Item encoded` is read from the item registry BY ITEM NAME -- the registry is the
 ## authority for the filename. file_list.R only INDEXES existing TSVs; it never writes one, so
 ## the earlier note deferring this to that pipeline meant the item never got a public copy.
 root <- folder
@@ -106,7 +106,7 @@ if (file.exists(file.path(root, "_PUBLIC_ROOT.md")) && requireNamespace("readxl"
                 row.names = FALSE, quote = TRUE, na = "", fileEncoding = "UTF-8")
     message(item_name, ": public TSV ", item_encoded, ".tsv")
   } else {
-    warning(item_name, ": no usable 'Item encoded' in __ReadMe.xlsx; run _tools/file_list.R first. ",
+    warning(item_name, ": no usable 'Item encoded' in the item registry; run _tools/file_list.R first. ",
             "Public TSV not written.")
   }
 }

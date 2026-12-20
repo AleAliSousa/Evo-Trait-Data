@@ -43,7 +43,7 @@ no forward-fill/inference (never silently corrected).
 
 ## What got built
 
-Registered in `__ReadMe.xlsx` as three parallel items (`Data role = both`), matching the paper's own
+Registered in the item registry as three parallel items (`Data role = both`), matching the paper's own
 Supplementary File numbering:
 
 | file | Item name | role | output |

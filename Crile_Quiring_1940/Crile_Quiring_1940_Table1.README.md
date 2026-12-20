@@ -33,7 +33,7 @@ One long table (journal pp. 221-259; PDF pp. 3-41) of **per-lot records**: one r
 Lewitus cites this paper for 3 values; the comparable quantities are **brain_g** and **body_weight_kg** (adult rows) in this item. Which lot Lewitus used is not stated.
 
 ## Build
-`Crile_Quiring_1940_Table1.R` -> `..._Table1.csv` (453 rows) and `..._exact_duplicates.csv`. A "TSV skipped" warning is expected until the registry row is pasted into `__ReadMe.xlsx`. Registry row: `Crile_Quiring_1940_Table1_registry_row.xlsx`.
+`Crile_Quiring_1940_Table1.R` -> `..._Table1.csv` (453 rows) and `..._exact_duplicates.csv`. A "TSV skipped" warning is expected until the registry row is pasted into the item registry. Registry row: `Crile_Quiring_1940_Table1_registry_row.xlsx`.
 
 ## Tables not built
 - Non-mammal sections (invertebrates, amphibia, birds, fishes, reptiles): outside the owner's mammal scope.

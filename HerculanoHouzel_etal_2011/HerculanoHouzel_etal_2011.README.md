@@ -25,7 +25,7 @@ writes `HerculanoHouzel_etal_2011_Table1.csv` and the DOI-coded
 public TSV. See `HerculanoHouzel_etal_2011_Table1.README.md` for the
 data role (primary source for the Glires rows re-reported by
 Herculano-Houzel et al. 2015), the fidelity checks and the caveats.
-Registry row in `__ReadMe.xlsx` added 2026-11-20 via
+Registry row in the item registry added 2026-11-20 via
 `_tools/registry_apply.R`.
 
 Quality Notes:

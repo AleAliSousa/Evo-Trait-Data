@@ -13,7 +13,7 @@ DOWNLOAD / INVENTORY script for the series folder.  It writes ONLY provenance fi
   reference_tables/Dickscheid_etal_2021_datasets.csv            Item name <-> dataset DOI, KG dataset version, bucket
                                                                 folder, Julich-Brain area, number of sections/patches
 
-Which rows are the series: the registry (__ReadMe.xlsx, Sheet1) rows whose citation (column A) starts with the
+Which rows are the series: the registry rows whose citation (column A) starts with the
 series citation below; Item name (col J), Item number (col D), dataset DOI (col C) and the KG dataset-version
 uuid (in the N.B. column) are read from those rows -- the registry is the authority, nothing is retyped here.
 

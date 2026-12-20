@@ -44,13 +44,13 @@ root <- local({
   d <- item_dir
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
-    stop("No __ReadMe.xlsx found above ", item_dir, call. = FALSE)
+    stop("No _PUBLIC_ROOT.md found above ", item_dir, call. = FALSE)
   d
 })
 source(file.path(root, "_tools", "dataset_builder", "load_dataset_builder.R"))
 
 folder    <- basename(item_dir)
-item_name <- sub("\\.R$", "", basename(.sp))     # "Ricklefs__2010_Appendix6" = __ReadMe.xlsx "Item name"
+item_name <- sub("\\.R$", "", basename(.sp))     # "Ricklefs__2010_Appendix6" = "Item name" in the item registry
 frozen    <- file.path(item_dir, paste0(item_name, "_snapshot.csv"))
 pdf_file  <- evom1_source_file("Ricklefs__2010", "sapp.pdf")
 
@@ -117,7 +117,7 @@ write.csv(references, file.path(item_dir, "reference_tables", paste0(item_name, 
 csv_path <- file.path(item_dir, paste0(item_name, ".csv"))
 write.csv(final.dataframe, csv_path, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 
-# ---- Public TSV: look up Item encoded from __ReadMe.xlsx by Item name, write TSV ----
+# ---- Public TSV: look up Item encoded from the item registry by Item name, write TSV ----
 if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
 if (!exists("evom1_item_encoded", mode = "function")) local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -131,7 +131,7 @@ filecodes    <- evom1_registry_items(table = "main", na_empty = TRUE)
 nfc <- function(x) if (requireNamespace("stringi", quietly = TRUE)) stringi::stri_trans_nfc(x) else x
 item_encoded <- filecodes$`Item encoded`[match(nfc(item_name), nfc(filecodes$`Item name`))]
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded))
-  stop("No usable 'Item encoded' in __ReadMe.xlsx for ", item_name, " -- refusing to write NA.tsv", call. = FALSE)
+  stop("No usable 'Item encoded' in the item registry for ", item_name, " -- refusing to write NA.tsv", call. = FALSE)
 tsv_dir  <- file.path(root, "__Public", "comparative-data")
 tsv_path <- file.path(tsv_dir, paste0(item_encoded, ".tsv"))
 write.table(final.dataframe, tsv_path, sep = "\t", row.names = FALSE, na = "", fileEncoding = "UTF-8")

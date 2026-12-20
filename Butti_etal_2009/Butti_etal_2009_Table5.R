@@ -91,7 +91,7 @@ stopifnot(all(odontocetes %in% sp))
 key_path <- if (!is.na(base)) file.path(base, "_keys", "Hof", "species_key.csv") else NA_character_
 if (is.na(key_path) || !file.exists(key_path)) {
   stop("Species key not found. Run this script from inside a clone of the ",
-       "repository, so this folder sits under the one holding __ReadMe.xlsx.",
+       "repository, so this folder sits under the one holding _PUBLIC_ROOT.md.",
        call. = FALSE)
 }
 key <- read.csv(key_path, stringsAsFactors = FALSE)
@@ -124,7 +124,7 @@ stopifnot(sum(clean$ce > 0.1) == 3L)             # the caption flags CE > 0.1 as
 
 write.csv(clean, output_csv, row.names = FALSE)
 
-## ---- public TSV: look up the DOI/PMID code from __ReadMe.xlsx (don't hardcode) ----
+## ---- public TSV: look up the DOI/PMID code from the item registry (don't hardcode) ----
 tsv_dir      <- file.path(base, "__Public/comparative-data/")
 item_encoded <- if (file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -139,7 +139,7 @@ item_encoded <- if (file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   unname(evom1_item_encoded(item_name, must_exist = FALSE))
 } else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' (DOI) for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' (DOI) for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

@@ -86,5 +86,5 @@ the argument, no value in any regression.
 
 ## Public export
 
-Not generated yet. Add the `__ReadMe.xlsx` row (`Item name = Taniguchi_etal_2022_Findings`,
+Not generated yet. Add the registry row (`Item name = Taniguchi_etal_2022_Findings`,
 `Item encoded` derived from DOI `10.1371/journal.pone.0274170`) and re-run the `.R`.

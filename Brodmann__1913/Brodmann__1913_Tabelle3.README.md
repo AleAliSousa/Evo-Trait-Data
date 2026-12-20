@@ -2,7 +2,7 @@
 
 Brodmann K (1913). *Neue Forschungsergebnisse der Großhirnrindenanatomie mit besonderer Berücksichtigung anthropologischer Fragen.* Verhandlungen der Gesellschaft Deutscher Naturforscher und Ärzte, 85(1), 200–240. The held `Brodmann_1913_Verhandlungen.pdf` carries Tabelle 3 on printed p. 219 (PDF p. 25): *Flächeninhalt des Stirnlappens (Regio praefrontalis und Regio praecentralis) und sein Verhältnis (%) zur Gesamtrindenfläche bei verschiedenen Säugetieren.* No DOI is assigned; the public file uses the source-specific alternate ID `Verhandlungen:85:200-240`.
 
-Registry (`__ReadMeAddON.xlsx`): Item name **`Brodmann__1913_Tabelle3`**, encoded `Verhandlungen%3A85%3A200-240_Tabelle3`.
+Registry: Item name **`Brodmann__1913_Tabelle3`**, encoded `Verhandlungen%3A85%3A200-240_Tabelle3`.
 
 ## What the data are
 

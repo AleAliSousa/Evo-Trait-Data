@@ -48,7 +48,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder <- paper_dir <- dirname(.sp)                                   # this paper's folder
-item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))   # = file name (matches __ReadMe.xlsx)
+item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))   # = file name (matches the item registry)
 base <- dataset_root <- local({                                       # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -172,7 +172,7 @@ if (!is.na(dataset_root) && requireNamespace("readxl", quietly = TRUE)) {
   })
   item_encoded <- unname(evom1_item_encoded(table_name, must_exist = FALSE))
   if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded)) {
-    warning("No 'Item encoded' found for '", table_name, "' in __ReadMe.xlsx; TSV copy skipped.")
+    warning("No 'Item encoded' found for '", table_name, "' in the item registry; TSV copy skipped.")
   } else {
     dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
     tsv_path <- file.path(public_tsv_dir, paste0(item_encoded, ".tsv"))
@@ -180,5 +180,5 @@ if (!is.na(dataset_root) && requireNamespace("readxl", quietly = TRUE)) {
     message("Wrote ", tsv_path)
   }
 } else {
-  warning("Repo root / readxl unavailable; public TSV skipped (registry lookup needs __ReadMe.xlsx).")
+  warning("Repo root / readxl unavailable; public TSV skipped (registry lookup needs the item registry).")
 }

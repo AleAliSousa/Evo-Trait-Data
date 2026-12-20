@@ -1,6 +1,6 @@
 # HerculanoHouzel_etal_2007_Table1
 
-Table 1 | Comparative cellular composition of the brain of the tree shrew and six primate species. Source: `HerculanoHouzel_etal_2007.pdf`, PDF page 2 (journal p.3563), DOI in `__ReadMe.xlsx`.
+Table 1 | Comparative cellular composition of the brain of the tree shrew and six primate species. Source: `HerculanoHouzel_etal_2007.pdf`, PDF page 2 (journal p.3563), DOI in the item registry.
 
 ## Build
 

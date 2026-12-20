@@ -21,7 +21,7 @@ Brain volumes and body weights are attributed in the table notes to Stephan et a
 
 ## Build
 
-The R script checks for 37 unique genus rows, converts measurement fields to numeric, appends the source identifier, writes the local CSV, and writes the encoded public TSV via `__ReadMe.xlsx`.
+The R script checks for 37 unique genus rows, converts measurement fields to numeric, appends the source identifier, writes the local CSV, and writes the encoded public TSV via the item registry.
 
 ## Snapshot layout audit (2026-11-27)
 

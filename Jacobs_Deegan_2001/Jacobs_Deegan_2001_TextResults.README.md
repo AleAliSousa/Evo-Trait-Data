@@ -8,4 +8,4 @@ The 47 *Ateles* include two named species and 17 animals from a hybrid colony wh
 
 The reader retains the captured fields and adds numeric value, SD and sample-size columns. `Source_row` points to the physical CSV row, counting the header as row 1. The definitions file describes the analysis fields. [Reader](Jacobs_Deegan_2001_TextResults.R) · [Analysis CSV](Jacobs_Deegan_2001_TextResults.csv) · [Definitions](reference_tables/Jacobs_Deegan_2001_TextResults_definitions.csv)
 
-The reader uses the item name and encoded filename from the root registry and writes the public TSV under `__Public/comparative-data/`. It accepts a staging registry through `DATASET_REGISTRY`. The extraction and machine visual check were recorded on 2026-10-21. Owner visual review is pending.
+The reader uses the item name and encoded filename from the root registry and writes the public TSV under `__Public/comparative-data/`. The extraction and machine visual check were recorded on 2026-10-21. Owner visual review is pending.

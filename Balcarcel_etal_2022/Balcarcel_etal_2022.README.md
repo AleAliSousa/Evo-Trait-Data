@@ -20,7 +20,7 @@ listed in the registry under its original name and
 `Balcarcel_etal_2022_SD1.csv` and the DOI-coded public TSV. See
 `Balcarcel_etal_2022_SD1.README.md` for the data role (primary
 measurements; the endocranial volumes are model estimates), caveats
-and table checks. Registry row in `__ReadMe.xlsx` added 2026-11-18.
+and table checks. Registry row in the item registry added 2026-11-18.
 
 Quality Notes:
 

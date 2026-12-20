@@ -3,7 +3,7 @@
 Smaers JB, Gomez-Robles A, Parks AN, Sherwood CC (2017). *Exceptional Evolutionary Expansion of
 Prefrontal Cortex in Great Apes and Humans.* Current Biology 27(5):714-720.
 
-Full title (for `__ReadMe.xlsx`): **"Table S1. Overview of data. Related to Figure 1. (Smaers data:
+Full title (for the item registry): **"Table S1. Overview of data. Related to Figure 1. (Smaers data:
 gray & white matter volumes)"**  (from supplement `mmc1`)
 
 ## Source -> Snapshot

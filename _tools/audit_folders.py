@@ -2,7 +2,7 @@
 """Audit paper folders in Evo-Trait-Data:
    1) lacks a PDF of the paper
    2) lacks the frozen source data in the folder (any format; URL in registry excuses it)
-   3) lacks a row in __ReadMe.xlsx Sheet1
+   3) lacks a row in the item registry (main table)
 
 Step 50: every folder and file name is written to _checks/folder_audit.csv in Unicode NFC, whatever form the
 file system returns (macOS may hand back NFD), rows are sorted by the NFC name, and the CSV is written as UTF-8
@@ -140,7 +140,7 @@ show('2b) DERIVED DATA BUT NO FROZEN SOURCE (invariant-1 risk)',
      [r for r in rows if not r['frozen'] and r['derived']],
      lambda r: 'derived=%s' % r['derived'])
 
-show('3) NO ROW IN __ReadMe.xlsx Sheet1',
+show('3) NO ROW IN the item registry (main table)',
      [r for r in rows if r['nreg'] == 0],
      lambda r: 'paper_pdf=%d frozen=%d derived=%d' % (r['paper_pdf'], len(r['frozen']), len(r['derived'])))
 

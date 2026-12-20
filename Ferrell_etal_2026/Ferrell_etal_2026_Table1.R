@@ -31,7 +31,7 @@ root <- local({
   d <- item_dir
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
-    stop("No __ReadMe.xlsx found above ", item_dir, call. = FALSE)
+    stop("No _PUBLIC_ROOT.md found above ", item_dir, call. = FALSE)
   d
 })
 source(file.path(root, "_tools", "dataset_builder", "load_dataset_builder.R"))
@@ -78,7 +78,7 @@ final.dataframe <- data.frame(
 csv_path <- file.path(item_dir, paste0(item_name, ".csv"))
 write.csv(final.dataframe, csv_path, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 
-# ---- 5. Public TSV: look up Item encoded from __ReadMe.xlsx by Item name, write TSV ----
+# ---- 5. Public TSV: look up Item encoded from the item registry by Item name, write TSV ----
 if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
 if (!exists("evom1_item_encoded", mode = "function")) local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -96,7 +96,7 @@ tsv_path <- NA_character_
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded)) {
   ## CONVENTION-OK: unregistered item -- the owner pastes Ferrell_etal_2026_Table1_registry_row.xlsx
   ## into Sheet1 and reruns this script; no TSV is written under a guessed name.
-  warning("No 'Item encoded' in __ReadMe.xlsx for ", item_name,
+  warning("No 'Item encoded' in the item registry for ", item_name,
           " (not yet registered) -- public TSV NOT written; paste the registry row and rerun.", call. = FALSE)
 } else {
   tsv_path <- file.path(tsv_dir, paste0(item_encoded, ".tsv"))

@@ -67,5 +67,5 @@ Species: *Xiphias gladius*, *Thunnus albacares*, *Thunnus obesus*.
 
 ## Public export
 
-Add the row to `__ReadMe.xlsx` (`Item name = Fritsches_etal_2005_Fig2` plus the derived `Item
+Add the row to the item registry (`Item name = Fritsches_etal_2005_Fig2` plus the derived `Item
 encoded`) and run the `.R`, which writes `__Public/comparative-data/<Item encoded>.tsv`.

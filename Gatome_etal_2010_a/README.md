@@ -29,7 +29,7 @@ The candidate list proposed the item name `Gatome_etal_2010_a_MEClayerIIproporti
 - [x] Springer PDF added (3 Dec 2026). The snapshots were re-checked against it: all values are identical, and Table 2 was re-laid out to match the published table.
 - [ ] Human visual check of both snapshots.
 - [ ] Run both readers in R, then run `_tools/file_list.R`.
-- [ ] Register the items in `__ReadMe.xlsx` (`Gatome_etal_2010_a_registry_rows.csv`; Item encoded = `10.1007%2Fs00429-010-0239-z_<Item number>`).
+- [ ] Register the items in the item registry (`Gatome_etal_2010_a_registry_rows.csv`; Item encoded = `10.1007%2Fs00429-010-0239-z_<Item number>`).
 - [ ] Add the species-key rows in `reference_tables/Gatome_etal_2010_a_species_key_proposed.csv`.
 - [x] Run `internal_checks/Gatome_etal_2010_a_Table1_internal_check.R` (R run 2026-12-05)
 - [x] Run `internal_checks/Gatome_etal_2010_a_Table2_internal_check.R` (R run 2026-12-05)

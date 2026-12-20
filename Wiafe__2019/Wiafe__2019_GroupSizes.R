@@ -32,7 +32,7 @@ item_dir <- dirname(.sp)
 root <- local({
   d <- item_dir
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
-  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("No __ReadMe.xlsx found above ", item_dir, call. = FALSE)
+  if (!file.exists(file.path(d, "_PUBLIC_ROOT.md"))) stop("No _PUBLIC_ROOT.md found above ", item_dir, call. = FALSE)
   d
 })
 source(file.path(root, "_keys", "resolve_species.R"))
@@ -108,7 +108,7 @@ final.dataframe <- data.frame(
 ## ---- 4. Write the analysis CSV ----
 utils::write.csv(final.dataframe, csv_path, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 
-## ---- 5. Public TSV: Item encoded from the live __ReadMe.xlsx by Item name ----
+## ---- 5. Public TSV: Item encoded from the item registry by Item name ----
 ## Not registered yet; CSV is built regardless and the TSV waits for a registry row.
 if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
 if (!exists("evom1_item_encoded", mode = "function")) local({
@@ -122,7 +122,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
 nfc <- function(x) if (requireNamespace("stringi", quietly = TRUE)) stringi::stri_trans_nfc(x) else x
 item_encoded <- unname(evom1_item_encoded(nfc(item_name), must_exist = FALSE))
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded)) {
-  message("No 'Item encoded' in __ReadMe.xlsx for ", item_name, " -- CSV written, public TSV skipped.")
+  message("No 'Item encoded' in the item registry for ", item_name, " -- CSV written, public TSV skipped.")
 } else {
   tsv_path <- file.path(root, "__Public", "comparative-data", paste0(item_encoded, ".tsv"))
   utils::write.table(final.dataframe, tsv_path, sep = "\t", row.names = FALSE, na = "", fileEncoding = "UTF-8")

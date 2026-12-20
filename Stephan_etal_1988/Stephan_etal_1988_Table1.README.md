@@ -5,7 +5,7 @@
 PDF: `stephan_etal_1988.pdf`; Adobe PDF→Excel export: `stephan_etal_1988.xlsx`. Chapter:
 Stephan, H., Baron, G., & Frahm, H. D. (1988). *Comparative size of brains and brain
 components.* In H. D. Steklis & J. Erwin (Eds.), **Comparative Primate Biology, Vol. 4:
-Neurosciences** (pp. 1–38). New York: Alan R. Liss. (`__ReadMe.xlsx` row: `Stephan_etal_1988`,
+Neurosciences** (pp. 1–38). New York: Alan R. Liss. (registry row: `Stephan_etal_1988`,
 Item number "TABLE 1", identifier `ISBN:0845140000`.)
 
 Table 1 — Body Weights (BoW, g), Brain Weights (BrW, mg) and Encephalization Indexes (EI) of
@@ -23,7 +23,7 @@ primates). The chapter has many other tables (Table 3 = per-structure size index
 | `Stephan_etal_1988_TABLE1_snapshot.xlsx` | **Snapshot** (sheet `Table1`): Table 1 reproduced journal-style — caption; tier-1 header (BoW \| BrW \| EI \| Ecoethological characteristics); tier-2 ((g)\|(mg)\|(1)–(4)); grade rows (Tenrecinae/Scandentia/Prosimians/Simians) and species (`<code> <binomial>`); two footnote rows. Values transcribed from the **printed PDF page** (thousands commas kept). |
 | `Stephan_etal_1988_TABLE1.R` | Reformat → `Stephan_etal_1988_TABLE1.csv` (+ identifier-named TSV). Reads only the snapshot. |
 | `reference_tables/Stephan_etal_1988_TABLE1_definitions.csv` | Data dictionary (10-column schema). |
-| `__Public/comparative-data/ISBN%3A0845140000_TABLE1.tsv` | Shared public copy (named from `__ReadMe.xlsx` Item encoded). |
+| `__Public/comparative-data/ISBN%3A0845140000_TABLE1.tsv` | Shared public copy (named from the item registry Item encoded). |
 
 ## Snapshot fidelity notes
 

@@ -1,7 +1,7 @@
 # Meguro_etal_1999_Table2
 
 **Item name** `Meguro_etal_1999_Table2` · **Item number** `Table 2` · **Item encoded** `10.1093%2Fbrain%2F122.8.1519_Table2` — *derived, awaiting registration*
-(not yet in `__ReadMe.xlsx`; code derived as the registry formula builds it: DOI percent-encoded + `_` + locus, the
+(not yet in the item registry; code derived as the registry formula builds it: DOI percent-encoded + `_` + locus, the
 Mink_etal_1981 convention. Paste `Meguro_etal_1999_Table2_registry_row.xlsx`, run `_tools/file_list.R`, rename the TSV if the registry differs.)
 
 Meguro, K., Blaizot, X., Kondoh, Y., Le Mestric, C., Baron, J.-C., & Chavoix, C. (1999). Neocortical and hippocampal glucose hypometabolism following neurotoxic lesions of the entorhinal and perirhinal cortices in the non-human primate as shown by PET: implications for Alzheimer's disease. *Brain*, 122(8), 1519-1531. <https://doi.org/10.1093/brain/122.8.1519>
@@ -72,7 +72,7 @@ Both compilations used the PRE-SURGERY BASELINE column of Table 2; neither used 
 
 ## Human visual check of snapshot
 
-Pending human RA (record `DDMMYYYY_initials` in `__ReadMe.xlsx`).
+Pending human RA (record `DDMMYYYY_initials` in the item registry).
 
 <!-- errata:begin -->
 ## Errata

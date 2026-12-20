@@ -5,7 +5,7 @@
 ##
 ## Input : Elston_etal_1999_TABLE4_snapshot.csv
 ## Output: Elston_etal_1999_TABLE4.csv and __Public/comparative-data/<Item encoded>.tsv
-##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name).
+##         (Item encoded looked up in the item registry (main table) by Item name).
 ##
 ## Total number of basal dendritic branches relative to other areas (ratios of the
 ## areas under the Sholl curves, averaged across cases), printed as a lower triangle;

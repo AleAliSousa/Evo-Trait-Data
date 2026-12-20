@@ -23,7 +23,7 @@ transposes the printed layout (features in rows) to species in rows. The `source
 paper token `Sherwood_etal_2004_I`, as in the committed CSV/TSV. `GLI_M1.csv` is a pre-existing convenience file joining Table 4 (layer GLI) and Table 5
 (profile moments) by species.
 
-## Note on __ReadMe.xlsx
+## Note on the item registry
 `__ReadMe.xlsx` already lists `Sherwood_etal_2004_I_Table4`/`_Table5` (encoding 10.1159%2F000075672).
 Those rows are for the GLI/cytoarchitecture data type, not the volume merge.
 

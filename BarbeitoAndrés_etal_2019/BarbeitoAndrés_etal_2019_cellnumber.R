@@ -14,7 +14,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder <- paper_dir <- dirname(.sp)                                   # this paper's folder
-item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches __ReadMe.xlsx)
+item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches the item registry)
 base <- dataset_root <- local({                                      # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -78,7 +78,7 @@ publish <- function(df, item) {
   enc     <- unname(evom1_item_encoded(item, must_exist = FALSE))
   tsv_dir <- file.path(base, "__Public", "comparative-data")
   if (is.na(enc) || !nzchar(enc)) {
-    warning("No 'Item encoded' for '", item, "' in __ReadMe.xlsx; public TSV skipped.")
+    warning("No 'Item encoded' for '", item, "' in the item registry; public TSV skipped.")
   } else if (!dir.exists(path.expand(tsv_dir))) {
     warning("Shared folder not found: ", tsv_dir, "; public TSV skipped.")
   } else {

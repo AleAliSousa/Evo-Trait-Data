@@ -20,7 +20,7 @@ Outputs:
 
 Definitions: `reference_tables/Imam_etal_2026_brainVolumesStephan91Insectivora_definitions.csv` (10-column schema; Structure names from `_keys/anatomy_reference.csv`).
 
-**R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 8 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`. The public TSV name comes from `__ReadMe.xlsx`, or from `__ReadMeAddON.xlsx` while the row waits there.
+**R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 8 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`. The public TSV name comes from the item registry (main table), or from the item registry (AddON table) while the row waits there.
 
 **Columns.** `source_row`, `species_as_published`, the 14 printed columns (spaces -> `_`): `Medulla_oblongata`, `Mesencephalon`, `Cerebellum`, `Diencephalon`, `Telencephalon`, `Bulbus_Olfactorius`, `Paleocortex`, `Striatum`, `Septum`, `Amygdala`, `Hippocampus`, `Schizocortex`, `Neocortex`, `Total_Brain`; then `value_flags`, `original_source` (`Stephan_etal_1991`), `observation_level`, `source_locator`.
 

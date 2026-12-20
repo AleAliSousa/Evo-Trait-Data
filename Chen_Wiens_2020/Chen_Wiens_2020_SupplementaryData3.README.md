@@ -33,7 +33,7 @@ Rebuild (2026-09-28, AI assistant session; species-column fix)
   `41467_2020_14356_MOESM6_ESM.xlsx` (sha256 9b803880...44694; the two files differ in Office label metadata). The original download is held in the private source repository: `Chen_Wiens_2020/41467_2020_14356_MOESM6_ESM.xlsx`.
 - Build: `Chen_Wiens_2020_SupplementaryData3.R` reads sheet "Supplementary Data_3" and writes
   `Chen_Wiens_2020_SupplementaryData3.csv` + `__Public/comparative-data/<Item encoded>.tsv`
-  (Item encoded looked up by Item name in `__ReadMe.xlsx`). 1799 rows.
+  (Item encoded looked up by Item name in the item registry). 1799 rows.
 - Why: the earlier public TSV (step 2-3 above, Numbers export) carried a "Table 1" title line and
   parsed as a single column. The Numbers export subfolder `41467_2020_14356_MOESM6_ESM/` is left
   in place as provenance of that earlier copy; it is no longer used.

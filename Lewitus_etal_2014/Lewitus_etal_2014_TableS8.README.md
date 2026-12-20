@@ -22,8 +22,7 @@ would add nothing. The build reads the source **directly** and all cleaning is r
 - **Reformat:** `Lewitus_etal_2014_TableS8.R` reads the source directly, drops the trailing blank
   rows, keeps neuron counts as **full-precision integers**, harmonises species, and writes:
   - `Lewitus_etal_2014_TableS8.csv` (analysis-ready, 25 species)
-  - `__Public/comparative-data/10.1371%2Fjournal.pbio.1002000_TableS8.tsv` (via the
-    `__ReadMe.xlsx` Item name → Item encoded lookup)
+  - `__Public/comparative-data/10.1371%2Fjournal.pbio.1002000_TableS8.tsv` (via the item registry Item name → Item encoded lookup)
 
 > The earlier build made a `Lewitus_etal_2014_TableS8_snapshot.xlsx`; under the current
 > digital-native convention that snapshot is **retired / no longer read** by the build (kept only

@@ -10,7 +10,7 @@ Perissodactyla, Artiodactyla, Cetacea). **No primates appear in this table** —
 primate GI scaling is presented in Figure 2, not Table 1.
 
 ## Why this was built
-The paper was present in the repo as **PDF only** and registered in `__ReadMe.xlsx` as
+The paper was present in the repo as **PDF only** and registered in the item registry as
 `Zilles_etal_2013_Table1`, but had no snapshot, no reformat script, and no CSV/TSV — so its GI
 values were not usable in the merge. This build adds the full house pipeline.
 
@@ -52,7 +52,7 @@ species key (`_keys/Stephan/species_key.csv`, rows for `Zilles_etal_2013`).
 `GI` is **secondary**: every value is taken from another work, named per row in `Ref` (corrected
 25 November 2026; this README earlier called it primary). `Brain_size` is **secondary/context** (a
 mixed, unstandardised figure; the harmonised brain volumes are served elsewhere). Registry: in
-`__ReadMe.xlsx` as `Zilles_etal_2013_Table1` (its data role there is blank).
+the item registry as `Zilles_etal_2013_Table1` (its data role there is blank).
 
 ## Provenance / independence
 The GI values come from four works, per the paper's reference list (corrected 25 November 2026;

@@ -3,7 +3,7 @@
 Heffner RS, Masterton RB (1983). *The role of the corticospinal tract in the evolution of
 human digital dexterity.* Brain Behav Evol 23(3–4):165–183. doi:10.1159/000121494
 
-Full table title (see `__ReadMe.xlsx`): **"Table I. Animals and descriptive data on which all
+Full table title (see the item registry): **"Table I. Animals and descriptive data on which all
 correlations are based."** 21 species rows. This is the smaller successor sample to
 Heffner & Masterton 1975 Table I (`compare to 1975`).
 

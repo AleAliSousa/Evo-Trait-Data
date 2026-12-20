@@ -1,7 +1,7 @@
 # Heiss_etal_1984_TABLE4
 
 **Item name** `Heiss_etal_1984_TABLE4` · **Item number** `Table 4` · **Item encoded** `10.1038%2Fjcbfm.1984.30_TABLE4` — *derived, awaiting registration*
-(the item is not yet in `__ReadMe.xlsx`; the code was derived as the registry formula would build it,
+(the item is not yet in the item registry; the code was derived as the registry formula would build it,
 DOI with `/` percent-encoded + `_` + item locus. Apply `registry_changes_heiss1984.csv` with
 `_tools/registry_apply.R`, run `_tools/file_list.R`, and rename the TSV if the registry resolves a different code.)
 

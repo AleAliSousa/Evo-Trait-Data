@@ -29,7 +29,7 @@ Run `Pirlot_Jiao_1985_Table1.R` with `Rscript` or RStudio's Source button in a c
 3. reshapes each component's percentage/volume pair into the existing wide analysis columns, excluding only the Total pair;
 4. adds `source`;
 5. writes `Pirlot_Jiao_1985_Table1.csv`;
-6. looks up `Item encoded` by exact `Item name` in the current `__ReadMe.xlsx` and writes its TSV to `__Public/comparative-data/` if the lookup succeeds.
+6. looks up `Item encoded` by exact `Item name` in the item registry and writes its TSV to `__Public/comparative-data/` if the lookup succeeds.
 
 The R script changes layout, not measured values: it neither recomputes percentages nor balances component volumes to the printed totals.
 

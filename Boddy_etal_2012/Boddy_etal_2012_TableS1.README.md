@@ -7,7 +7,7 @@ The Excel workbook is already a well-tabulated supplementary table and serves as
 
 Outputs:
 - Boddy_etal_2012_TableS1.csv
-- DOI-coded public TSV from __ReadMe.xlsx
+- DOI-coded public TSV from the item registry
 
 No additional snapshot file is required.
 

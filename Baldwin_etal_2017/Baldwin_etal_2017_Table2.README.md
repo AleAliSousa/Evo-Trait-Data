@@ -25,4 +25,4 @@ From the repository root, run:
 Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Table2.R
 ```
 
-The script reads only its own snapshot for measurements, writes the local CSV and DOI-coded public TSV, and looks up its name in `__ReadMe.xlsx` with `__ReadMeAddON.xlsx` as the temporary fallback. Definitions are in `reference_tables`. Codex compared the snapshot with the rendered source table on 2026-11-23; human visual signoff remains pending. Table 2 is tabulated, so the figure-replot rule does not apply to this item.
+The script reads only its own snapshot for measurements, writes the local CSV and DOI-coded public TSV, and looks up its name in the item registry (main table) with the item registry (AddON table) as the temporary fallback. Definitions are in `reference_tables`. Codex compared the snapshot with the rendered source table on 2026-11-23; human visual signoff remains pending. Table 2 is tabulated, so the figure-replot rule does not apply to this item.

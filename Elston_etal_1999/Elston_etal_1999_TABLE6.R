@@ -5,7 +5,7 @@
 ##
 ## Input : Elston_etal_1999_TABLE6_snapshot.csv
 ## Output: Elston_etal_1999_TABLE6.csv and __Public/comparative-data/<Item encoded>.tsv
-##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name).
+##         (Item encoded looked up in the item registry (main table) by Item name).
 ##
 ## Surface area of five visual areas, average dendritic field area and the share of the
 ## area sampled by one neurone, with receptive-field areas. Surface and receptive-field

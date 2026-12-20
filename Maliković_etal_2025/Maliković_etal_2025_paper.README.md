@@ -15,7 +15,7 @@ Maliković, J., Cantalapiedra, J. L., Vinciguerra, L., Schönbächler, K., Destr
 | `internal_checks/Maliković_etal_2025_EcoEvoHippoNeuronNumbers_internal_check.R` (+ `.csv`) | the neuron-number workbook vs the article text: sample sizes, Methods grand mean, Results correlations (13/13) |
 | `internal_checks/Maliković_etal_2025_EcoEvoHippoEcologicalFactors_internal_check.R` (+ `.csv`) | the two workbooks agree on the 65 species, orders and families (133/133); the ecological workbook vs the article text: species, orders, home-range sets, diet-breadth range (5/5) |
 | `reference_tables/` | definitions, reference lookups, proposed species-key rows |
-| `Maliković_etal_2025_registry_rows.csv` | the manual registry fields set on 4 Dec 2026 (rows already in `__ReadMe.xlsx`) |
+| `Maliković_etal_2025_registry_rows.csv` | the manual registry fields set on 4 Dec 2026 (rows already in the item registry) |
 
 Built 4 Dec 2026 by the AI assistant (Copilot); R run 2026-12-05 (outputs byte-identical to the Python mirror). Registry rows: "EcoEvoHippo Neuron Numbers" and "EcoEvoHippo Ecological Factors".
 

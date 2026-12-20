@@ -44,7 +44,7 @@
 # Input  : Lewitus_etal_2014_ExternalDatabaseS1sources_snapshot.xlsx   sheet: Table
 #          Lewitus_etal_2014_ExternalDatabaseS1references.csv                  (built first)
 # Outputs: Lewitus_etal_2014_ExternalDatabaseS1sources.csv             one row per item (19)
-#          <Item encoded>.tsv in __Public/comparative-data/                    named from __ReadMe.xlsx
+#          <Item encoded>.tsv in __Public/comparative-data/                    named from the item registry
 # Checks : restricted repo, restricted_checks/Lewitus_etal_2014/comparison/ (the item-level
 #          provenance and the neocortex attribution are kept there).
 
@@ -63,7 +63,7 @@ options(scipen = 999)
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder    <- dirname(.sp)                                # this paper's folder
-item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches __ReadMe.xlsx
+item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches the item registry
 base      <- local({                                     # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -193,7 +193,7 @@ item_encoded <- if (!is.na(base)) {
   unname(evom1_item_encoded(item_name, must_exist = FALSE))
 } else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
 } else if (is.na(tsv_dir) || !dir.exists(tsv_dir)) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

@@ -20,7 +20,7 @@
 # Checked by: the same session, by re-rendering each table at 400 dpi with the
 # column rules visible and reading every row left-to-right against the block
 # below.  A human side-by-side check is still outstanding -- see each item
-# README and the `Human visual check of snapshot` column of __ReadMe.xlsx.
+# README and the `Human visual check of snapshot` column of the item registry.
 #
 # Rules obeyed (see _skills/build-dataset-item/references/__HOWTO_make_a_snapshot.md):
 #   * one snapshot row per printed row, in printed order, blanks and section

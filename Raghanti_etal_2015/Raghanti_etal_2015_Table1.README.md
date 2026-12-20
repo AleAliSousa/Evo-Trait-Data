@@ -1,6 +1,6 @@
 # Raghanti et al. 2015 — Table 1 (% VENs and fork cells, layer V, 4 regions, 8 species)
 Raghanti MA, Spurlock LB, Treichler FR, Weigel SE, Stimmelmayr R, Butti C, Thewissen JGM, Hof PR (2015). *An analysis of von Economo neurons in the cerebral cortex of cetaceans, artiodactyls, and perissodactyls.* Brain Struct Funct 220(4):2303-2314. doi:10.1007/s00429-014-0792-y. PMID 24852852.
-Full title (`__ReadMe.xlsx`): **"Table 1. Percentage of VENs and fork cells in layer V of each cortical region"**
+Full title (the item registry): **"Table 1. Percentage of VENs and fork cells in layer V of each cortical region"**
 
 ## Source->Snapshot
 Publisher HTML table page, `https://link.springer.com/article/10.1007/s00429-014-0792-y/tables/1` (snapshot HOWTO method 2) -> `..._Table1_snapshot.xlsx` (sheet `Table1`): two header rows, then eight species, row order kept.

@@ -20,7 +20,7 @@ Outputs:
 
 Definitions: `reference_tables/Imam_etal_2026_brainVolumesBaron96_definitions.csv` (10-column schema; Structure names from `_keys/anatomy_reference.csv`).
 
-**R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 8 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`. The public TSV name comes from `__ReadMe.xlsx`, or from `__ReadMeAddON.xlsx` while the row waits there.
+**R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 8 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`. The public TSV name comes from the item registry (main table), or from the item registry (AddON table) while the row waits there.
 
 **Columns.** `source_row`, `family_as_printed`, `species_as_published` (label without the footnote mark), `printed_mark` ('§)' on 6 labels), the 13 printed volume columns under their printed names; then `value_flags`, `original_source` (`Baron_etal_1996`), `observation_level`, `source_locator`.
 

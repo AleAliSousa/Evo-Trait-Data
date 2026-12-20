@@ -1,6 +1,6 @@
 # Stacho_etal_2024_Table2
 
-Table 2 | Overview of postmortem non-human primate brains. Source: `fulltext.html` (PubMed Central, PMC10976583), DOI in `__ReadMe.xlsx`.
+Table 2 | Overview of postmortem non-human primate brains. Source: `fulltext.html` (PubMed Central, PMC10976583), DOI in the item registry.
 
 ## Build
 

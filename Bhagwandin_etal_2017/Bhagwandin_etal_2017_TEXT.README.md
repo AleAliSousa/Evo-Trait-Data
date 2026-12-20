@@ -46,4 +46,4 @@ The reader recomputes, in memory, the two relations the paper itself supplies in
 Staged as a DOI-coded TSV in `__Public/comparative-data/`:
 
 - `10.3389%2Ffnana.2017.00074_TEXT.tsv` <-- ONLINE COPY (read by the merge pipeline)
-- Code registered in `__ReadMe.xlsx` (Item name `Bhagwandin_etal_2017_TEXT` → Item encoded `10.3389%2Ffnana.2017.00074_TEXT`).
+- Code registered in the item registry (Item name `Bhagwandin_etal_2017_TEXT` → Item encoded `10.3389%2Ffnana.2017.00074_TEXT`).

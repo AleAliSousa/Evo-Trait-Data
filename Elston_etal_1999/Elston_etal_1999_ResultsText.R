@@ -5,7 +5,7 @@
 ##
 ## Input : Elston_etal_1999_ResultsText_snapshot.csv
 ## Output: Elston_etal_1999_ResultsText.csv and __Public/comparative-data/<Item encoded>.tsv
-##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name).
+##         (Item encoded looked up in the item registry (main table) by Item name).
 ##
 ## Constructed text snapshot: one row per value stated in the Methods or Results
 ## that no table prints (peak intersections, peak spine densities, spine totals),

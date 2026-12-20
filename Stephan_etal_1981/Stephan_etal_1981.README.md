@@ -67,6 +67,6 @@ identically in the original source data (not a split artifact; 1981 reports pala
 as a separate structure-group).
 
 ## Registry / encoding note
-The `__ReadMe.xlsx` rows for Tables VIII / IX / X carry drifted DOI encodings
+The registry rows for Tables VIII / IX / X carry drifted DOI encodings
 (000155964/5/6). All 16 items are pinned to the correct single paper DOI 10.1159/000155963 via
 `enc_override` in `volumes_compiled.R`, so resolution is correct regardless of those cells.

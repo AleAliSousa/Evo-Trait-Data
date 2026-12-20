@@ -3,7 +3,7 @@
 Heffner R, Masterton B (1975). *Variation in form of the pyramidal tract and its relationship to
 digital dexterity.* Brain Behav Evol 12(3):161–200. doi:10.1159/000124401
 
-Full table title (see `__ReadMe.xlsx`): **"Table I"** — animals, pyramidal-tract morphometry and
+Full table title (see the item registry): **"Table I"** — animals, pyramidal-tract morphometry and
 digital dexterity. 69 animal rows spanning mammals. Superseded by the smaller
 Heffner & Masterton 1983 Table I sample (`compare to 1983`).
 

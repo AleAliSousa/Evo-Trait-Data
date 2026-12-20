@@ -48,7 +48,7 @@ folder <- paper_dir <- dirname(.sp)
 item_name <- table_name <-
   tools::file_path_sans_ext(basename(.sp))
 
-# Locate repository root using __ReadMe.xlsx
+# Locate repository root using the item registry
 base <- dataset_root <- local({
   d <- folder
   
@@ -262,7 +262,7 @@ item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 
 if (length(item_encoded) != 1 || is.na(item_encoded) || !nzchar(item_encoded)) {
   stop(
-    "No Item encoded value found in __ReadMe.xlsx for: ",
+    "No Item encoded value found in the item registry for: ",
     item_name,
     call. = FALSE
   )

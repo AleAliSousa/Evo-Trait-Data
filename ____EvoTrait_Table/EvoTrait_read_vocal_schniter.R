@@ -5,20 +5,20 @@
 #   vocal_repertoire_size_updated (contemporary update; per-species reference)
 library(readxl); library(writexl)
 .evom1_repo <- local({                       # step 44: root of THIS checkout = EVOM1_REPO, else the nearest folder above the script
-  d <- Sys.getenv("EVOM1_REPO", "")   # that holds __ReadMe.xlsx; never a fixed path, and no silent fallback
+  d <- Sys.getenv("EVOM1_REPO", "")   # that holds _PUBLIC_ROOT.md; never a fixed path, and no silent fallback
   if (nzchar(d)) d <- path.expand(d) else {
     a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
     d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
     while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   }
   if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
-    stop("Cannot locate the Evo-Trait-Data checkout (no __ReadMe.xlsx at or above the script, or at EVOM1_REPO). ",
+    stop("Cannot locate the Evo-Trait-Data checkout (no _PUBLIC_ROOT.md at or above the script, or at EVOM1_REPO). ",
          "Run the script from inside the repository or set EVOM1_REPO.", call. = FALSE)
   normalizePath(d)
 })
 setwd(.evom1_repo)
 folder_path <- "./____EvoTrait_Table/"
-## Registry Item name. Column F of __ReadMe.xlsx now strips hyphens from the second
+## Registry Item name. Column F of the item registry now strips hyphens from the second
 ## author, so the name is PenaherreraAguirre (was "Schniter_Penaherrera-Aguirre_2026_data").
 item_name   <- "Schniter_PenaherreraAguirre_2026_data"
 MS_REF <- "McComb, K., & Semple, S. (2005). Coevolution of vocal communication and sociality in primates. Biology Letters, 1(4), 381-385."
@@ -45,7 +45,7 @@ item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 ## Without this guard an unmatched name read __Public/comparative-data/NA.tsv -- an
 ## unrelated stale table -- and failed later with "differing number of rows: 0, 1".
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded))
-  stop("No 'Item encoded' in __ReadMe.xlsx for Item name '", item_name, "'", call. = FALSE)
+  stop("No 'Item encoded' in the item registry for Item name '", item_name, "'", call. = FALSE)
 d <- read.table(paste0("./__Public/comparative-data/", item_encoded, ".tsv"),
                 header = TRUE, sep = "\t", stringsAsFactors = FALSE, check.names = FALSE)
 

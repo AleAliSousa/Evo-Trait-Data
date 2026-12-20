@@ -33,7 +33,7 @@ Kaufman__2004_TableAxx.csv               ← use this
 __Public/comparative-data/UMI%3A3147447_TableAxx.tsv   ← DOI/UMI-named public copy
 ```
 
-Each table's `.R` derives its own name from the filename and matches `__ReadMe.xlsx`.
+Each table's `.R` derives its own name from the filename and matches the item registry.
 The A1–A14 scripts read their snapshots plus the shared correction overlay and citation
 map. Column meanings and units are in
 `reference_tables/Kaufman__2004_definitions.csv`.
@@ -83,8 +83,7 @@ map. Column meanings and units are in
 ### ⚠ A12 / A13 numbering — please confirm
 
 The **dissertation itself prints A12 = _Sensorimotor Cortex_ and A13 = _Cingulate
-Cortex_**, and the tables are built and named accordingly here. In the current
-`__ReadMe.xlsx` the *Item full original title* cells for these two items are **swapped**
+Cortex_**, and the tables are built and named accordingly here. In the item registry the *Item full original title* cells for these two items are **swapped**
 (`TableA12` is labelled "A13. Cingulate", `TableA13` is labelled "A12. Sensorimotor").
 I have aligned the titles to the dissertation (see "ReadMe.xlsx updates" below); if you
 deliberately intended the opposite item→region mapping, flip the two `_snapshot.csv` /
@@ -149,7 +148,7 @@ bibliography, without treating that source-local ID as a globally unique work ID
 matched bibliography entry and remains an unresolved table citation.
 
 The bibliography is paper-wide supporting metadata, not a separate public measurement item in
-`__ReadMe.xlsx` (the pilot file register `pipeline_files.csv` that listed it was retired in step 30).
+the item registry (the pilot file register `pipeline_files.csv` that listed it was retired in step 30).
 
 The 2026-11-17 snapshot review checked the mapped citation corrections in A1–A14
 against the page images and restored the printed spelling and spacing in the snapshots.

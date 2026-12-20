@@ -51,4 +51,4 @@ The reader recomputes, in memory, every relation the table itself supplies: each
 Staged as a DOI-coded TSV in `__Public/comparative-data/`:
 
 - `10.1007%2Fs00429-024-02789-1_TABLE1.tsv` <-- ONLINE COPY (read by the merge pipeline)
-- Code registered in `__ReadMe.xlsx` (Item name `AvelinodeSouza_etal_2024_TABLE1` → Item encoded `10.1007%2Fs00429-024-02789-1_TABLE1`).
+- Code registered in the item registry (Item name `AvelinodeSouza_etal_2024_TABLE1` → Item encoded `10.1007%2Fs00429-024-02789-1_TABLE1`).

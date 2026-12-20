@@ -12,7 +12,7 @@ human RA.**
 
 **Live items superseded.** This item supersedes the order's five live
 per-genus registry items, which are retired **by removal** from
-`__ReadMe.xlsx` Sheet1 in the same PR (mechanism decided Dec 12, 2026,
+the item registry (main table) in the same PR (mechanism decided Dec 12, 2026,
 §6.1), each retirement logged in `_SOURCE_DISPOSITION_REGISTER.md`:
 Nowak__1999_Dendrolagus (Sheet1 row 981), Nowak__1999_Macropus (row
 999), Nowak__1999_Petaurus (row 1010), Nowak__1999_Phalanger (row

@@ -20,7 +20,7 @@
 #   - re-runs the one additive relation the table carries into `table_checks`:
 #     printed structure total neurons = sum of its printed subdivisions;
 #   - writes the analysis CSV, and the public TSV only once the item is
-#     registered in __ReadMe.xlsx.
+#     registered in the item registry.
 # UNITS: neuron number = count per region in ONE hemisphere (side not stated);
 # numerical density = neurons per mm3 of PROCESSED tissue (as printed, N/mm3).
 # No unit conversion is needed. Values are NOT doubled to whole-brain here.

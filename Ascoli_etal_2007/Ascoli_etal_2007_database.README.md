@@ -21,7 +21,7 @@ Pipeline: Source (online database) ✅ → Snapshot ⏳ (download pending) → D
    - If it stops, run it again. Finished requests are kept in R's user cache folder (`tools::R_user_dir("EvoM1", "cache")`, outside the repo) and deleted once the snapshot is written.
    - If neuromorpho.org does not answer, set `api_base` to the documented alternative `http://cngpro.gmu.edu:8080/api` and run again. When Copilot checked on 3 Dec 2026, neuromorpho.org pages showed the title "Service Interruption Notice".
    - Before running, you can type the release shown on neuromorpho.org into `release_seen`.
-3. **Build.** Run `Rscript Ascoli_etal_2007/Ascoli_etal_2007_database.R`, or the sweep (`bash _run_all_scripts.sh --list Ascoli_etal_2007`, then the same command without `--list`). This writes `Ascoli_etal_2007_database.csv` and the public TSV `10.1523%2FJNEUROSCI.2055-07.2007_database.tsv`. It also prints the table checks, any columns left out because they are empty, and any snapshot fields it does not use.
+3. **Build.** Run `Rscript Ascoli_etal_2007/Ascoli_etal_2007_database.R`, or the sweep for this item (`EVOM1_ONLY='Ascoli_etal_2007' Rscript _run_all_scripts_v2.R`). This writes `Ascoli_etal_2007_database.csv` and the public TSV `10.1523%2FJNEUROSCI.2055-07.2007_database.tsv`. It also prints the table checks, any columns left out because they are empty, and any snapshot fields it does not use.
 4. **Cross-check (restricted repo).** Run `restricted_checks/_cross_table/Ascoli_etal_2007_database_vs_Jang__2026/Ascoli_etal_2007_database_vs_Jang__2026.R`.
 5. **Registry.** Run `_tools/file_list.R` so column L fills. Then set column S (frozen date = download date) and column T (`Frozen`).
 

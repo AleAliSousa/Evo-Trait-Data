@@ -3,7 +3,7 @@
 # Frozen source (digital-native, no derived snapshot): the untouched Wiley online-article download
 # "jez70069-sup-0001-supplementary_file_1.xlsx".
 #
-# Registered in __ReadMe.xlsx as its own item (Item name = MedinaGonzález__2026_SupplementaryFile1,
+# Registered in the item registry as its own item (Item name = MedinaGonzález__2026_SupplementaryFile1,
 # Data role = both) -- built as a full table like Files 2/3, even though its main value is
 # provenance documentation (per-row source citations), because the registry now expects a public
 # TSV for it. 182 rows / 77 species, but its row order does NOT align with Supplementary Files
@@ -30,14 +30,14 @@ invisible(suppressWarnings(Sys.setlocale("LC_CTYPE", "en_US.UTF-8")))  # non-ASC
 library(readxl)
 
 repo <- local({                       # step 44: root of THIS checkout = EVOM1_REPO, else the nearest folder above the script
-  d <- Sys.getenv("EVOM1_REPO", "")   # that holds __ReadMe.xlsx; never a fixed path, and no silent fallback
+  d <- Sys.getenv("EVOM1_REPO", "")   # that holds _PUBLIC_ROOT.md; never a fixed path, and no silent fallback
   if (nzchar(d)) d <- path.expand(d) else {
     a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
     d <- if (length(a)) dirname(normalizePath(sub("^--file=", "", a[1]), mustWork = FALSE)) else getwd()
     while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   }
   if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
-    stop("Cannot locate the Evo-Trait-Data checkout (no __ReadMe.xlsx at or above the script, or at EVOM1_REPO). ",
+    stop("Cannot locate the Evo-Trait-Data checkout (no _PUBLIC_ROOT.md at or above the script, or at EVOM1_REPO). ",
          "Run the script from inside the repository or set EVOM1_REPO.", call. = FALSE)
   normalizePath(d)
 })
@@ -76,7 +76,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
 item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 if (length(item_encoded) == 0 || is.na(item_encoded)) {
   item_encoded <- "10.1002%2Fjez.70069_SupplementaryFile1"  # fallback matching __ReadMe.xlsx row 258
-  warning("Item not yet resolved from __ReadMe.xlsx cache; using known encoded name.")
+  warning("Item not yet resolved from the item registry cache; using known encoded name.")
 }
 tsv_dir <- "__Public/comparative-data/"
 if (dir.exists(tsv_dir))

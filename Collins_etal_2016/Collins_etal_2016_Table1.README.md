@@ -4,7 +4,7 @@ Collins CE, Turner EC, Sawyer EK, Reed JL, Young NA, Flaherty DK, Kaas JH (2016)
 neuron density estimates in one chimpanzee hemisphere.* PNAS 113(3):740–745.
 doi:10.1073/pnas.1524208113 · Team **Kaas** (Vanderbilt) · isotropic/flow fractionator.
 
-Registry (`__ReadMe.xlsx`): Item **`Collins_etal_2016_Table1`**, encoded
+Registry: Item **`Collins_etal_2016_Table1`**, encoded
 `10.1073%2Fpnas.1524208113_Table1`.
 
 ## What the data are

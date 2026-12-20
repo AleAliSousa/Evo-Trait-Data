@@ -1,6 +1,6 @@
 # Current build status — 2026-10-25
 
-1 executable item(s) registered in `__ReadMe.xlsx`.
+1 executable item(s) registered in the item registry.
 
 - [Smaers_etal_2013_Table1](Smaers_etal_2013_Table1.README.md): `Smaers_etal_2013_Table1_snapshot.csv` → reader → CSV → public TSV.
 

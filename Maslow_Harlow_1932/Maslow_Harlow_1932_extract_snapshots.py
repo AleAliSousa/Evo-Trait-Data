@@ -16,7 +16,7 @@ Transcribed by: AI assistant (Claude), 2026-10-31.
 Checked by: the same session, re-reading every row left-to-right against
 magnified crops of the two halves of each table.  A human side-by-side check
 is still outstanding (see the item READMEs and `Human visual check of
-snapshot` in __ReadMe.xlsx).
+snapshot` in the item registry).
 
 Printed page numbers: TABLE 1 p.99, TABLE 2 p.106 (PDF pages 3 and 10).
 

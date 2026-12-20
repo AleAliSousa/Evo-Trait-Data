@@ -39,7 +39,7 @@ measurement procedures. The Shiny app loads this as its own **Cerebellar folding
 
 ## Registry status
 
-`Heuer_etal_2023_Data` is registered in `__ReadMe.xlsx` with the stable DOI-coded public filename,
+`Heuer_etal_2023_Data` is registered in the item registry with the stable DOI-coded public filename,
 and the Shiny source manifest includes the 56-species table.
 
 # Chimpanzee specimen provenance (2026-11-25)

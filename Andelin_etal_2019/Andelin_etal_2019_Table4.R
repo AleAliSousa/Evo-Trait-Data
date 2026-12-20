@@ -12,7 +12,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder <- paper_dir <- dirname(.sp)                                   # this paper's folder
-item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches __ReadMe.xlsx)
+item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches the item registry)
 base <- dataset_root <- local({                                      # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -67,7 +67,7 @@ final.dataframe <- df_snapshot %>%
 ## 5. SAVE OUTPUTS -------------------------------------------------
 options(scipen = 999)
 write.csv(final.dataframe, final_csv, row.names = FALSE)
-# Public TSV is named with the DOI-encoded code, looked up in __ReadMe.xlsx
+# Public TSV is named with the DOI-encoded code, looked up in the item registry
 # (match this table_name in "Item name" -> use its "Item encoded").
 # e.g. Andelin_etal_2019_Table4 -> 10.1093%2Fcercor%2Fbhy315_Table4
 if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(dataset_root, "_helpers", "item_registry.R")))) source(file.path(dataset_root, "_helpers", "item_registry.R"), local = FALSE)
@@ -81,7 +81,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
 })
 item_encoded <- unname(evom1_item_encoded(table_name, must_exist = FALSE))
 if (is.na(item_encoded)) {
-  stop("No 'Item encoded' found in __ReadMe.xlsx for Item name: ", table_name)
+  stop("No 'Item encoded' found in the item registry for Item name: ", table_name)
 }
 dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
 write.table(

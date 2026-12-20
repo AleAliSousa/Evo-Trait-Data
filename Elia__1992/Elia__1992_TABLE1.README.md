@@ -1,7 +1,7 @@
 # Elia__1992_TABLE1
 
 **Item name** `Elia__1992_TABLE1` · **Item number** `TABLE 1` · **Item encoded** `ISBN%3A9780881678710_TABLE1` — *derived, awaiting registration*
-(the item is not yet in `__ReadMe.xlsx`; the code was derived as the registry formula would build it with an ISBN override in column C — `ISBN:9780881678710` percent-encoded, `_`, item locus, the Baron_etal_1996 convention. Paste `Elia__1992_TABLE1_registry_row.xlsx`, run `_tools/file_list.R`, and rename the TSV if the registry resolves a different code.)
+(the item is not yet in the item registry; the code was derived as the registry formula would build it with an ISBN override in column C — `ISBN:9780881678710` percent-encoded, `_`, item locus, the Baron_etal_1996 convention. Paste `Elia__1992_TABLE1_registry_row.xlsx`, run `_tools/file_list.R`, and rename the TSV if the registry resolves a different code.)
 
 Elia, M. (1992). Organ and tissue contribution to metabolic rate. In J. M. Kinney & H. N. Tucker (Eds.), *Energy metabolism: Tissue determinants and cellular corollaries* (pp. 61-79). Raven Press. ISBN 0-88167-871-6 (ISBN-13 978-0-88167-871-0).
 

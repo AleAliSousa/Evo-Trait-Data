@@ -1,6 +1,6 @@
 # Sherwood_etal_2007_Table2
 
-Table 2 | Population-level asymmetries (mean AQ, SD, t, P). Source: `fulltext.html` (PMC author manuscript, PMC2680156), DOI in `__ReadMe.xlsx`.
+Table 2 | Population-level asymmetries (mean AQ, SD, t, P). Source: `fulltext.html` (PMC author manuscript, PMC2680156), DOI in the item registry.
 
 ## Build
 

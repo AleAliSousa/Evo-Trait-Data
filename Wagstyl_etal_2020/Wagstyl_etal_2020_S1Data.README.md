@@ -7,7 +7,7 @@ gradients diverge in sensory and motor cortices. *PLoS Biology, 18*(4), e3000678
 
 **Item:** Item number `S1 Data`; Item name `Wagstyl_etal_2020_S1Data`; expected Item encoded
 `10.1371%2Fjournal.pbio.3000678_S1Data` (public TSV `__Public/comparative-data/10.1371%2Fjournal.pbio.3000678_S1Data.tsv`).
-Registry row: `Wagstyl_etal_2020_S1Data_registry_row.xlsx` (not yet pasted into `__ReadMe.xlsx` — see Status). Collection
+Registry row: `Wagstyl_etal_2020_S1Data_registry_row.xlsx` (not yet pasted into the item registry — see Status). Collection
 token `Zilles` (BigBrain physical collection); Data role `primary`.
 
 ## Files
@@ -85,8 +85,8 @@ None: the table prints no totals or other checkable relation (HOWTO §7a).
 ## Status
 - Built: snapshot, build R, analysis CSV (720 × 15), definitions, this README, registry row, public TSV
   (`10.1371%2Fjournal.pbio.3000678_S1Data.tsv`, written with the *expected* Item encoded because the registry row is not
-  yet in `__ReadMe.xlsx`; the script warns about this).
+  yet in the item registry; the script warns about this).
 - **Owner to do:** paste `Wagstyl_etal_2020_S1Data_registry_row.xlsx` row 2 as values into the first empty Sheet1 row of
-  `__ReadMe.xlsx`, run `_tools/file_list.R`, confirm J = `Wagstyl_etal_2020_S1Data` and K =
+the item registry, run `_tools/file_list.R`, confirm J = `Wagstyl_etal_2020_S1Data` and K =
   `10.1371%2Fjournal.pbio.3000678_S1Data` (rename the TSV if K differs), then re-run the build so
   `build_dataset_item()` can validate `registry_row` (the only invariant that cannot pass before the paste).

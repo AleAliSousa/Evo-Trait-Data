@@ -5,7 +5,7 @@
 ##
 ## Input : Elston_Manger_2014_Table1_snapshot.csv, reference_tables/Elston_Manger_2014_Table1_context.csv
 ## Output: Elston_Manger_2014_Table1.csv and __Public/comparative-data/<Item encoded>.tsv
-##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name).
+##         (Item encoded looked up in the item registry (main table) by Item name).
 ##
 ## Table 1 prints 11 species rows: 3 rodents from this study (footnote a = primary)
 ## and 8 species compiled from earlier papers (footnotes b-j = secondary). Each

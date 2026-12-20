@@ -4,7 +4,7 @@ Herculano-Houzel S, Watson C, Paxinos G (2013). *Distribution of neurons in func
 mouse cerebral cortex reveals quantitatively different cortical zones.* Front. Neuroanat. 7:35.
 doi:10.3389/fnana.2013.00035.
 
-Registry (`__ReadMe.xlsx`): Table 1 is split into two items —
+Registry: Table 1 is split into two items —
 **`HerculanoHouzel_etal_2013_Table1-a`** (`10.3389%2Ffnana.2013.00035_Table1-a`) and
 **`HerculanoHouzel_etal_2013_Table1-b`** (`…_Table1-b`).
 

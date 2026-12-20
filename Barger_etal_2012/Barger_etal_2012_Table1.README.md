@@ -2,7 +2,7 @@
 
 Barger N, Stefanacci L, Schumann CM, Sherwood CC, Annese J, Allman JM, Buckwalter JA, Hof PR, Semendeferi K (2012). *Neuronal populations in the basolateral nuclei of the amygdala are differentially increased in humans compared with apes: A stereological study.* Journal of Comparative Neurology 520(13):3035–3054. doi:10.1002/cne.23118.
 
-Registry (`__ReadMe.xlsx`): Item name **Barger_etal_2012_Table1**; Item number **Table 1**. The public TSV name must be resolved from `Item encoded` in the live registry.
+Registry: Item name **Barger_etal_2012_Table1**; Item number **Table 1**. The public TSV name must be resolved from `Item encoded` in the live registry.
 
 ### What the data are
 

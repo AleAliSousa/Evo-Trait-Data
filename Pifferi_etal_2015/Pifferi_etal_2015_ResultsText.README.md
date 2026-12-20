@@ -1,7 +1,7 @@
 # Pifferi_etal_2015_ResultsText
 
 **Item name** `Pifferi_etal_2015_ResultsText` · **Item number** `Results Text` · **Item encoded**
-`10.1194%2Fjlr.M058933_ResultsText` — *derived, awaiting registration* (not yet in `__ReadMe.xlsx`;
+`10.1194%2Fjlr.M058933_ResultsText` — *derived, awaiting registration* (not yet in the item registry;
 the code is what the registry formula builds from the DOI and `Item number`, following the
 `Results Text` → `ResultsText` convention of the existing rows). Until the owner pastes
 `Pifferi_etal_2015_ResultsText_registry_row.xlsx` the build writes only the analysis CSV and prints
@@ -134,7 +134,7 @@ Assessed against `__merging_cerebral_metabolic_rate/README__merging.md` ("Primar
 `audit_dataset_item()` on the paper folder: snapshot, csv, readme, definitions all **PASS**, orphan_tsv
 **PASS** (no TSV in the folder). `validate_dataset_item()`: csv, readme, definitions, frozen_source and
 errata_file_valid **PASS**; **registry_row FAIL** and **tsv FAIL** (expected: the item is not yet in
-`__ReadMe.xlsx`, so no public TSV is written); tsv_name_match and no_trailing_underscore **SKIP** (no
+the item registry, so no public TSV is written); tsv_name_match and no_trailing_underscore **SKIP** (no
 `Item encoded` yet). `build_dataset_item()` stops with "not found in registry" for the same reason.
 All four will pass once the owner pastes the registry row, runs `_tools/file_list.R` and re-runs the
 build script.

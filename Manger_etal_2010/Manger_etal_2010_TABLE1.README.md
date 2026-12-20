@@ -58,4 +58,4 @@ The reader recomputes every printed CCA:Bm ratio from the table's own printed br
 Staged as a DOI-coded TSV in `__Public/comparative-data/`:
 
 - `10.1016%2Fj.neuroscience.2010.02.066_TABLE1.tsv` <-- ONLINE COPY (read by the merge pipeline)
-- Code registered in `__ReadMe.xlsx` (Item name `Manger_etal_2010_TABLE1` → Item encoded `10.1016%2Fj.neuroscience.2010.02.066_TABLE1`).
+- Code registered in the item registry (Item name `Manger_etal_2010_TABLE1` → Item encoded `10.1016%2Fj.neuroscience.2010.02.066_TABLE1`).

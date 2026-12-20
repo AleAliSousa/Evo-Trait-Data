@@ -11,7 +11,7 @@
 #         <species>" summary rows and subdivision labels preserved; multi-references
 #         already joined with "; ").
 # Output: Karbowski__2007_TableS5.csv  (local, "use this")
-#         __Public/comparative-data/<Item encoded>.tsv  (code from __ReadMe.xlsx)
+#         __Public/comparative-data/<Item encoded>.tsv  (code from the item registry)
 #
 # Long schema: table, source_snapshot_row, structure, subregion, species_printed,
 #              species, is_average, measure, value, value_printed, sd,

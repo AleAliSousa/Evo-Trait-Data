@@ -18,5 +18,5 @@ PDF p.5 (journal p.535). Transcribed from a render; the table is printed as two 
 Run `Rscript Lewitus_etal_2012_a/Lewitus_etal_2012_a_Table1.R` from the
 repository root. The 71-row analysis CSV matched the prior version cell for
 cell after the 2026-11-27 layout correction. TSV skipped until the registry
-row is pasted into `__ReadMe.xlsx`. Independent human source comparison is
+row is pasted into the item registry. Independent human source comparison is
 separate.

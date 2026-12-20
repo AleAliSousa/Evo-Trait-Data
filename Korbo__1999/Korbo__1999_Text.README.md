@@ -73,7 +73,7 @@ counting method should also be recorded in `_keys/cell_count_methods/source_meth
 
 ## Registration
 
-Not yet in `__ReadMe.xlsx`. The proposed Sheet1 row is `Korbo__1999_Text_registry_row.xlsx` in this folder
+Not yet in the item registry. The proposed Sheet1 row is `Korbo__1999_Text_registry_row.xlsx` in this folder
 (see its HOW_TO_PASTE sheet). Until the owner pastes it and runs `_tools/file_list.R`, the build
 writes the CSV only and prints `not yet registered - TSV skipped`; once `Item encoded` resolves,
 the same script writes `__Public/comparative-data/<Item encoded>.tsv`.

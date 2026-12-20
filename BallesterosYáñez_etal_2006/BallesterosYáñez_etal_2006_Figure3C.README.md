@@ -10,7 +10,7 @@ Existing constructed CSV retained byte-for-byte. All six numeric labels independ
 
 ## Data readable → Online database
 
-Build `BallesterosYáñez_etal_2006_Figure3C.R` is self-locating and reads `BallesterosYáñez_etal_2006_Figure3C_snapshot.csv`; it does not embed or regenerate source values. Item name comes from the script filename; encoded public stem is resolved from `__ReadMe.xlsx`, Sheet1, by Item name. The registry workbook is not edited.
+Build `BallesterosYáñez_etal_2006_Figure3C.R` is self-locating and reads `BallesterosYáñez_etal_2006_Figure3C_snapshot.csv`; it does not embed or regenerate source values. Item name comes from the script filename; encoded public stem is resolved from the item registry (main table), by Item name. The registry workbook is not edited.
 
 Outputs: `BallesterosYáñez_etal_2006_Figure3C.csv` (6 rows × 11 columns) and `__Public/comparative-data/10.1016%2Fj.neuroscience.2005.11.038_Figure3C.tsv`. Definitions: `reference_tables/BallesterosYáñez_etal_2006_Figure3C_definitions.csv` (fixed 10-column schema). Publication context not part of the printed table lives in item-scoped `reference_tables/*_context.csv`, where present. Printed species names are retained; species harmonisation is deferred to collection-scoped keys and not hardcoded.
 

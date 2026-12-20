@@ -11,7 +11,7 @@
 | `Haug__1987_TABLE2.csv` | analysis table — **42 rows** |
 | `reference_tables/Haug__1987_TABLE2_definitions.csv` | data dictionary |
 | `PROPOSED_species_key_rows.csv` | 37 staged species-key rows (nothing merged into `_keys/`) |
-| `Haug__1987_TABLE2_registry_row.xlsx` | registry row for the owner to paste into `__ReadMe.xlsx` |
+| `Haug__1987_TABLE2_registry_row.xlsx` | registry row for the owner to paste into the item registry |
 
 Registry: `Item name = Haug__1987_TABLE2`, expected `Item encoded = 10.1002%2Faja.1001800203_TABLE2`. **Not yet
 registered, so the public TSV has not been written** — the `.R` writes it once the row is pasted and

@@ -9,7 +9,7 @@ separately in Figure 1 and the human/ferret bookkeeping differs). Figure 1 is a 
 same species that codes two extra variables by colour and marker.
 
 ## This is play data
-Tagged `behavioural (play vocalisations)` in `__ReadMe.xlsx`. It is the project's second play
+Tagged `behavioural (play vocalisations)` in the item registry. It is the project's second play
 source alongside Iwaniuk et al. 2001 (play scores). Different measure: this is about the *acoustic
 form* of play calls, not play frequency/complexity.
 

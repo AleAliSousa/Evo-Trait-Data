@@ -20,7 +20,7 @@ weigh that before merging them with extant-species data.
 - `Fleagle__2013_Table4.6.csv` — analysis output.
 - Public TSV: `__Public/comparative-data/ISBN%3A9780123786326_Table4.6.tsv`.
 
-**Registration.** `__ReadMeAddON.xlsx` (new lines go in the AddON register).
+**Registration.** The item registry (AddON table) (new lines go in the AddON register).
 
 **Original file.** The publisher's chapter PDF is held in the private
 Evo-Trait-Data-sources repository under `Fleagle__2013/`

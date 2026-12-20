@@ -35,7 +35,7 @@ clean$source <- "Lewitus_etal_2013"
 write.csv(clean, paste0(item_name, ".csv"), row.names=FALSE, na="NA")
 message(item_name, ": ", nrow(clean), " rows written")
 if (is.na(base)) {
-  warning("Repository root containing __ReadMe.xlsx not found; TSV skipped.")
+  warning("Repository root containing _PUBLIC_ROOT.md not found; TSV skipped.")
 } else {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
   if (!exists("evom1_item_encoded", mode = "function")) local({

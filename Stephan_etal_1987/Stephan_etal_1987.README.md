@@ -5,7 +5,7 @@ Primates. VII. Amygdaloid Components.* Journal für Hirnforschung 28(5):571–58
 Part **VII** of the Stephan/Frahm/Baron series; same brain collection and methods as Stephan et al.
 1981, 1982, 1984; Frahm et al. 1982, 1984; Baron et al. 1983, 1987.
 
-Full table titles (for `__ReadMe.xlsx`):
+Full table titles (for the item registry):
 
 - **Table 1** — "Volumes and indices of the amygdala (AMY) and amygdaloid components (LAM, MCB, MAM,
   NTO) in Macroscelidea, Insectivora and Scandentia"

@@ -6,6 +6,6 @@ The frozen snapshot preserves 26 source-order subjects and the printed summary r
 
 Layout edit: restored the printed table caption and spanning measurement heading above the
 column labels. The R reader skips these source rows; the 26-row analysis CSV rebuilt byte for
-byte with the command below. Registry lookup now uses the current `__ReadMe.xlsx` entry.
+byte with the command below. Registry lookup now uses the current the registry entry.
 
 Run from repo root: `Rscript --vanilla Giannaris_Rosene_2012/Giannaris_Rosene_2012_Table4.R`. The script reads only its frozen CSV and writes the analysis CSV and DOI-coded public TSV. The Table 5 reader checks each printed total against the three laminar counts. Snapshot compared with PDF text and page layout by AI on 2026-11-24; human visual signoff remains pending. No figure-derived dataset or replot was created.

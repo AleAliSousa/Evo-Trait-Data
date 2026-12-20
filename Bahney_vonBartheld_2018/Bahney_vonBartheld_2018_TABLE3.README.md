@@ -59,5 +59,5 @@ Printed Latin names kept in `species_as_published` (parentheses included); harmo
 Not assessed: the table has no printed totals or additive relation (ratios are not additive).
 
 ## Registry check
-The live `__ReadMe.xlsx` row and public TSV now use the article DOI
+The live registry row and public TSV now use the article DOI
 `10.1002/ar.23728` and encoded stem `10.1002%2Far.23728_TABLE3`.

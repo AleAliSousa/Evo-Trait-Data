@@ -69,7 +69,7 @@ folder    <- dirname(.sp)
 paper_dir <- dirname(folder)                 # step 44: <repo>/<Paper>/internal_checks/<this script>; no fixed path
 base <- dataset_root <- dirname(paper_dir)
 if (!file.exists(file.path(base, "_PUBLIC_ROOT.md")))
-  stop("Cannot locate the Evo-Trait-Data checkout above ", .sp, " (no __ReadMe.xlsx at ", base, ").", call. = FALSE)
+  stop("Cannot locate the Evo-Trait-Data checkout above ", .sp, " (no _PUBLIC_ROOT.md at ", base, ").", call. = FALSE)
 setwd(folder)
 
 library(readr); library(readxl); library(dplyr); library(tidyr); library(stringr)

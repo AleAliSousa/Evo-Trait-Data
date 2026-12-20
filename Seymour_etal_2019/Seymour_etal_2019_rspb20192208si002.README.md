@@ -45,4 +45,4 @@ comparison script** (its absence is not a defect, per the guide).
 ## Data role
 
 Great-ape / hominin foramen morphometrics (metabolic/blood-flow lineage), per individual.
-Set the `Data role` flag in `__ReadMe.xlsx`.
+Set the `Data role` flag in the item registry.

@@ -3,7 +3,7 @@
 Dunbar RIM, Bever J (1998). *Neocortex size predicts group size in carnivores and some insectivores.* Ethology 104(8):695-708. doi:10.1111/j.1439-0310.1998.tb00103.x
 
 ## Source -> snapshot -> CSV
-`Dunbar_Bever_1998.pdf` (EndNote 2154), Table 3 on PDF p.5. Text layer is scrambled, so `..._Table3_snapshot.csv` is a **constructed snapshot** read by eye from a 2.2x render: 25 rows, order and numeric formatting as printed, footnote digits kept on names/headers. `..._Table3.R` -> `..._Table3.csv` (volumes mm3 as printed). TSV skipped until the registry row is pasted into `__ReadMe.xlsx`.
+`Dunbar_Bever_1998.pdf` (EndNote 2154), Table 3 on PDF p.5. Text layer is scrambled, so `..._Table3_snapshot.csv` is a **constructed snapshot** read by eye from a 2.2x render: 25 rows, order and numeric formatting as printed, footnote digits kept on names/headers. `..._Table3.R` -> `..._Table3.csv` (volumes mm3 as printed). TSV skipped until the registry row is pasted into the item registry.
 
 ## Fidelity checks
 - Row count 25 genera. CR re-computed from the printed means: matches within 0.006 for 24 of 25 (*Suncus*: 0.151 vs 0.160); CR is stated to be averaged over species so small deviations are expected.

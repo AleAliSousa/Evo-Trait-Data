@@ -22,7 +22,7 @@ library(tidyverse)
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder    <- dirname(.sp)                                # this paper's folder
-item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches __ReadMe.xlsx
+item_name <- tools::file_path_sans_ext(basename(.sp))    # = file name, matches the item registry
 base      <- local({                                     # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -59,7 +59,7 @@ clean <- tibble(
 write_csv(clean, file.path(folder, "Sherwood_etal_2005_Table1.csv"))
 message("Sherwood 2005 Table 1: ", nrow(clean), " species written.")
 
-## ---- TSV for the merge: look up the DOI/PMID code from __ReadMe.xlsx (don't hardcode) ----
+## ---- TSV for the merge: look up the DOI/PMID code from the item registry (don't hardcode) ----
 item_name    <- "Sherwood_etal_2005_Table1"
 tsv_dir      <- file.path(base, "__Public/comparative-data/")
 item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
@@ -75,7 +75,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
   unname(evom1_item_encoded(item_name, must_exist = FALSE))
 } else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' (DOI) for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' (DOI) for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

@@ -90,7 +90,7 @@ if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {
   item_encoded <- if (length(hits)) filecodes$`Item encoded`[hits[1]] else NA_character_
   if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) ||
       grepl("_$", item_encoded))
-    stop("No usable 'Item encoded' in __ReadMe.xlsx for ",
+    stop("No usable 'Item encoded' in the item registry for ",
          paste(registry_item_names, collapse = " or "),
          " -- refusing to write NA.tsv.", call. = FALSE)
   write.table(final.dataframe, file.path(tsv_dir, paste0(item_encoded, ".tsv")),

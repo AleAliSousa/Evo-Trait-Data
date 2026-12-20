@@ -10,7 +10,7 @@ Existing constructed snapshot retained byte-for-byte; checked against PDF text.
 
 ## Data readable → Online database
 
-Build `Dooley_etal_2012_ResultsText.R` is self-locating and reads `Dooley_etal_2012_ResultsText_snapshot.csv`; it does not embed or regenerate source values. Item name comes from the script filename; encoded public stem is resolved from `__ReadMe.xlsx`, Sheet1, by Item name. The registry workbook is not edited.
+Build `Dooley_etal_2012_ResultsText.R` is self-locating and reads `Dooley_etal_2012_ResultsText_snapshot.csv`; it does not embed or regenerate source values. Item name comes from the script filename; encoded public stem is resolved from the item registry (main table), by Item name. The registry workbook is not edited.
 
 Outputs: `Dooley_etal_2012_ResultsText.csv` (1 rows × 18 columns) and `__Public/comparative-data/10.1016%2Fj.neuroscience.2012.07.065_ResultsText.tsv`. Definitions: `reference_tables/Dooley_etal_2012_ResultsText_definitions.csv` (fixed 10-column schema). Publication context not part of the printed table lives in item-scoped `reference_tables/*_context.csv`, where present. Printed species names are retained; species harmonisation is deferred to collection-scoped keys and not hardcoded.
 

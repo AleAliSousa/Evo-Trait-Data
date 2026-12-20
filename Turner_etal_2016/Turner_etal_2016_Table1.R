@@ -113,7 +113,7 @@ csv_file <- file.path(folder, paste0(item_name, ".csv"))
 write.csv(clean, csv_file, row.names = FALSE)
 message(item_name, ": ", nrow(clean), " case rows written")
 
-## ---- public TSV, named by `Item encoded` looked up in __ReadMe.xlsx (invariant 2, §4) ----
+## ---- public TSV, named by `Item encoded` looked up in the item registry (invariant 2, §4) ----
 if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
   if (!exists("evom1_item_encoded", mode = "function")) local({

@@ -83,5 +83,5 @@ regression (Fig. 2) and that water temperatures were derived from the data compi
 
 ## Public export
 
-Add the row to `__ReadMe.xlsx` (`Item name = Manger__2006_Table1` plus the derived `Item encoded`)
+Add the row to the item registry (`Item name = Manger__2006_Table1` plus the derived `Item encoded`)
 and run the `.R`, which writes `__Public/comparative-data/<Item encoded>.tsv`.

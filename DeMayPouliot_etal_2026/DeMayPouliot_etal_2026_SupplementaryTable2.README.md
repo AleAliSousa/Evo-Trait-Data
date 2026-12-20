@@ -4,7 +4,7 @@ DeMay-Pouliot, L., Rothman, R. S., Mathew, V., McNamara, M., Berrios, A., Parks,
 
 Supplement: Karger figshare, https://doi.org/10.6084/m9.figshare.33143711 (CC BY 4.0; posted 3 Aug 2026). The article was published online on 30 Jul 2026 (no volume or pages yet); it is not in this folder.
 
-**Registry:** `__ReadMe.xlsx` Sheet1, Item number **Supplementary Table 2** → Item name **`DeMayPouliot_etal_2026_SupplementaryTable2`**, Item encoded **`10.1159%2Fbbe%2Fabqag001_SupplementaryTable2`**.
+**Registry:** The item registry (main table), Item number **Supplementary Table 2** → Item name **`DeMayPouliot_etal_2026_SupplementaryTable2`**, Item encoded **`10.1159%2Fbbe%2Fabqag001_SupplementaryTable2`**.
 
 ## Frozen source (born-digital, no derived snapshot)
 `Supplementary material-SI_Table_2.xlsx` is the untouched journal file (26,592 bytes, sha256 `23aa0824b5ff998a70b431aefcbf0c3b9c0f723624a720974bb15479f02c0065`), added to this folder by the owner on 4 Dec 2026 and kept under its original name (build HOWTO §0a, form b: the supplement is public at the figshare DOI). The reader reads it with `readxl` (`col_types = "list"`, positional) and never writes it. One sheet, `Sheet1`: A1 the caption "Supplementary Table2: Volumetric estimations of all individuals for all brain regions considered" (printed without a space before "2"); row 2 the header (Species, Specimen, whole cerebellum, Anterior, Vermal VI-IX, HVI, CI, CII-HVIIb, HVIII-IX); rows 3-105 one specimen each. No formulas, blanks or footnotes.
@@ -21,7 +21,7 @@ One row is one specimen (one brain): the volume of the whole cerebellum and of s
 ## Build
 `DeMayPouliot_etal_2026_SupplementaryTable2.R` (run: `Rscript DeMayPouliot_etal_2026/DeMayPouliot_etal_2026_SupplementaryTable2.R`, or Source it in RStudio) reads the frozen workbook and writes:
 - `DeMayPouliot_etal_2026_SupplementaryTable2.csv`: 103 rows x 13 columns.
-- the public TSV `__Public/comparative-data/10.1159%2Fbbe%2Fabqag001_SupplementaryTable2.tsv` (Item encoded looked up by Item name in `__ReadMe.xlsx`).
+- the public TSV `__Public/comparative-data/10.1159%2Fbbe%2Fabqag001_SupplementaryTable2.tsv` (Item encoded looked up by Item name in the item registry).
 
 Definitions: `reference_tables/DeMayPouliot_etal_2026_SupplementaryTable2_definitions.csv` (13 columns + 8 `Method:` rows). The lobule structure names (`Cerebellum_anterior_lobe`, `Cerebellar_vermis_VI_IX`, `Cerebellum_lobule_HVI`, `Cerebellum_CrusI`, `Cerebellum_CrusII_HVIIb`, `Cerebellum_lobules_HVIII_IX`) are proposed; `_keys/anatomy_reference.csv` has only `Cerebellum`.
 

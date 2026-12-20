@@ -105,6 +105,6 @@ Ratio-class tallies (no table equivalent; reported only, `not_evaluable`):
 
 ## Status
 - **R run 2026-12-05 (outputs byte-identical to the Python mirror).** `Baldwin_etal_2017_Figure6.csv`, the TSV and `Baldwin_etal_2017_Figure6_replot.png` were written by `python_parity/parity_reader.py` and `python_parity/parity_replot.py`, which mirror `Baldwin_etal_2017_Figure6.R` and `Baldwin_etal_2017_Figure6_replot.R` (Cowork has no R). Run `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure6.R` and `Rscript --vanilla Baldwin_etal_2017/Baldwin_etal_2017_Figure6_replot.R` in the repository, then `_tools/file_list.R`.
-- The reader needs `__ReadMe.xlsx` (or `__ReadMeAddON.xlsx`) to list `Baldwin_etal_2017_Figure6` with Item encoded `10.1093%2Fcercor%2Fbhv329_Figure6`; it refuses to write a TSV otherwise. Species comes from `_keys/General/species_key.csv` (variant 'tree shrews'), as in the Table 2 reader.
+- The reader needs the item registry) to list `Baldwin_etal_2017_Figure6` with Item encoded `10.1093%2Fcercor%2Fbhv329_Figure6`; it refuses to write a TSV otherwise. Species comes from `_keys/General/species_key.csv` (variant 'tree shrews'), as in the Table 2 reader.
 - The replot was inspected against the source panels (positions, colours, stripes, B/R, ratio and circle sizes agree).
 - **Human visual check of snapshot: pending.** Compare `reference_tables/Baldwin_etal_2017_Figure6_digitisation_check.png` with PDF p. 7; start with the `unclear` rows and the manual additions.

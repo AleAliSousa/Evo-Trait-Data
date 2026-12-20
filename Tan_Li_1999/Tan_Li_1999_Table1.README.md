@@ -15,7 +15,7 @@ Layout audit: restored the printed `Samples` and `Alleles` spanning header row a
 the physical source row after the two header rows. From the repository root run
 `Rscript Tan_Li_1999/Tan_Li_1999_Table1.R`; 20 species rows and both arithmetic checks pass.
 
-Build uses Item name and Item encoded from the registry. During owner registration use DATASET_REGISTRY=ManyPrimates__2022/ManyPrimates_all_items_build_registry.xlsx. Routine registry insertion remains the owner's step. Public TSV is written only under __Public/comparative-data.
+Build uses Item name and Item encoded from the registry. Routine registry insertion remains the owner's step. Public TSV is written only under __Public/comparative-data.
 
 
 Table arithmetic audit: 2 checks; 0 printed mismatches retained. Checks do not alter source cells. Full diagnostics are in the restricted ManyPrimates_20261021 QA directory.

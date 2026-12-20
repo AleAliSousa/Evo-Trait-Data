@@ -49,4 +49,4 @@ For the five specimens the authors measured in both tables, the reader checks ve
 Staged as a DOI-coded TSV in `__Public/comparative-data/`:
 
 - `10.1002%2Far.22425_TABLE2.tsv` <-- ONLINE COPY (read by the merge pipeline)
-- Code registered in `__ReadMe.xlsx` (Item name `Maseko_etal_2012_TABLE2` → Item encoded `10.1002%2Far.22425_TABLE2`).
+- Code registered in the item registry (Item name `Maseko_etal_2012_TABLE2` → Item encoded `10.1002%2Far.22425_TABLE2`).

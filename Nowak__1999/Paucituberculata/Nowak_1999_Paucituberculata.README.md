@@ -18,7 +18,7 @@ per-genus registry items: the verified live census of Dec 12, 2026
 census of the AddON base on Dec 14, 2026 confirms that no
 `Nowak__1999_Caenolestes` or `Nowak__1999_Rhyncholestes` item (both
 candidate genus names checked) and no `Nowak__1999_Paucituberculata`
-row stands in `__ReadMeAddON.xlsx`. This item is a pure first
+row stands in the item registry (AddON table). This item is a pure first
 registration of the current builds; no SUPERSEDED entry is recorded
 for this order.
 

@@ -21,7 +21,7 @@ endocranial volume estimated from the braincase dimensions.
   supporting information for doi:10.1002/jez.b.23105).
 - **Snapshot:** none — the file is digital-native. It is kept verbatim
   in this folder under its original name, is listed in the registry
-  (the item's "Snapshot filename" field in `__ReadMe.xlsx`), and the
+  (the item's "Snapshot filename" field in the item registry), and the
   build script reads it directly. Nothing was re-saved or converted.
 - **Data readable:** `Balcarcel_etal_2022_SD1.R` reads **only** that
   file (the measurements are stored as text in it and are typed by
@@ -30,7 +30,7 @@ endocranial volume estimated from the braincase dimensions.
   `Balcarcel_etal_2022_SD1.csv` (253 rows) and the public TSV.
 - **Definitions:** `reference_tables/Balcarcel_etal_2022_SD1_definitions.csv`.
 - **Online database:** public TSV `10.1002%2Fjez.b.23105_SD1.tsv` in
-  `__Public/comparative-data/`; registry row in `__ReadMe.xlsx`
+  `__Public/comparative-data/`; registry row in the item registry
   (Item name `Balcarcel_etal_2022_SD1`).
 
 ## Table checks

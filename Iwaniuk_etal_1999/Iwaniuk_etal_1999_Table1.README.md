@@ -4,7 +4,7 @@ Iwaniuk AN, Pellis SM, Whishaw IQ (1999). *Is digital dexterity really related t
 projections?: a re-analysis of the Heffner and Masterton data set using modern comparative
 statistics.* Behav Brain Res 101(2):173–187. doi:10.1016/s0166-4328(98)00151-x
 
-Full table title (see `__ReadMe.xlsx`): **"Table 1. The anatomical and behavioural traits used
+Full table title (see the item registry): **"Table 1. The anatomical and behavioural traits used
 in the comparative analysis."** 25 species.
 
 ## Overlap with Heffner & Masterton

@@ -21,4 +21,4 @@ Reep RL, O'Shea TJ (1990). *Regional brain morphometry and lissencephaly in the 
 Comparable quantities: `brain_weight_g` (392, 346, 455, 385 g), `pct_telencephalon_cortex` (neocortex fraction) and `cortex_pct_of_telencephalon`; Table 3 GI (1.06) is the lissencephaly measure.
 
 ## Build
-`Reep_OShea_1990_Table1.R` -> `..._Table1.csv`. TSV skipped until the registry row is pasted into `__ReadMe.xlsx`. RA side-by-side check pending.
+`Reep_OShea_1990_Table1.R` -> `..._Table1.csv`. TSV skipped until the registry row is pasted into the item registry. RA side-by-side check pending.

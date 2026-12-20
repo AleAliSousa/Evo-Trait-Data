@@ -31,7 +31,7 @@ compilation-level agreement into traceable provenance.
   species-account transcription (see "Species accounts (step 2)").
 - one `Hayssen_etal_1993_<Order>.R` per item → `Hayssen_etal_1993_<Order>.csv` (20 orders) and `Hayssen_etal_1993_LiteratureCited.csv` —
   the dataset items: each order's family tables bound in the book's order, plus the references table; the public TSV
-  of every item registered in `__ReadMe.xlsx` is written to `__Public/comparative-data/<Item encoded>.tsv`.
+  of every item registered in the item registry is written to `__Public/comparative-data/<Item encoded>.tsv`.
 - `Hayssen_etal_1993_registry_rows.R` → `Hayssen_etal_1993_registry_rows.xlsx` — the 21 registry rows (one per order +
   Literature Cited) against the live Sheet1 header, for the owner to paste (sheet HOW_TO_PASTE).
 
@@ -59,7 +59,7 @@ and the trailing `2940` is the Literature Cited number. Abbreviations are define
    printed page, PDF slice + page. Start with the topics that map onto PanTHERIA's in-depth variables
    (neonatal mass, litter size, gestation, lactation/weaning, interlitter interval, sexual maturity) and the
    orders with Evo Trait brain data (Primates, Chiroptera, Carnivora, Rodentia, Insectivora, Artiodactyla).
-3. Register each per-order table in `__ReadMe.xlsx` as its own item (`build-dataset-item` conventions) and add
+3. Register each per-order table in the item registry as its own item (`build-dataset-item` conventions) and add
    the folder to the `pantheria_refs_check` source specs; the species-level `cited_by_pantheria_for_species`
    test then becomes a value-level test.
 
@@ -90,7 +90,7 @@ One item per order (Item number = the order as the slice files name it: `Monotre
 `Insectivora`, `Scandentia`, `Dermoptera`, `Chiroptera`, `Primates`, `Carnivora`, `Cetacea`, `Sirenia`, `Proboscidea`,
 `Perissodactyla`, `Hyracoidea`, `Tubulidentata`, `Artiodactyla`, `Pholidota`, `Rodentia`, `Lagomorpha`, `Macroscelidea`)
 plus `LiteratureCited`; Item name = `Hayssen_etal_1993_<Item number>`, Item encoded = `ISBN%3A9780801417535_<Item number>`
-(column C carries the ISBN override). As of 2026-10-24 only `Hayssen_etal_1993_Primates` is registered in `__ReadMe.xlsx`;
+(column C carries the ISBN override). As of 2026-10-24 only `Hayssen_etal_1993_Primates` is registered in the item registry;
 the other 20 rows are prepared in `Hayssen_etal_1993_registry_rows.xlsx` and the per-order `Hayssen_etal_1993_<Order>.R` scripts write their
 public TSVs as soon as their rows are in the registry (it reports and skips unregistered items). The frozen source of each
 order item is its PDF slice in `pdf_by_order/` (SHA-256 in the slice map); the frozen source of the Literature Cited item

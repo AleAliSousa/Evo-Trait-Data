@@ -8,4 +8,4 @@ The two animals are a male and a female *Hylobates lar*. The 530 and 563 nm inpu
 
 The reader retains the captured fields and adds numeric value, SD and sample-size columns. `Source_row` points to the physical CSV row, counting the header as row 1. The definitions file describes the analysis fields. [Reader](Deegan_Jacobs_2001_TextResults.R) · [Analysis CSV](Deegan_Jacobs_2001_TextResults.csv) · [Definitions](reference_tables/Deegan_Jacobs_2001_TextResults_definitions.csv)
 
-The reader uses the item name and encoded filename from the root registry and writes the public TSV under `__Public/comparative-data/`. It accepts a staging registry through `DATASET_REGISTRY`. The extraction and machine visual check were recorded on 2026-10-21. Owner visual review is pending.
+The reader uses the item name and encoded filename from the root registry and writes the public TSV under `__Public/comparative-data/`. The extraction and machine visual check were recorded on 2026-10-21. Owner visual review is pending.

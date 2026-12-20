@@ -14,7 +14,7 @@ Added 2026-10-21 because Lewitus et al. 2014 (ref 28) cites it for 12 species' r
 - Units: months for gestation/weaning, VO2 ml/h for RMR (convert to the merge unit downstream).
 
 ## Build
-`Barrickman_Lin_2010_Table1.R` -> `..._Table1.csv`. TSV is written once the registry row is pasted into `__ReadMe.xlsx`.
+`Barrickman_Lin_2010_Table1.R` -> `..._Table1.csv`. TSV is written once the registry row is pasted into the item registry.
 
 ## RA check still to do
 Side-by-side read of the render against the snapshot (26 rows x 10 columns); no automated cross-check exists for this table (the table has 26 species; the paper's regressions report d.f. = 26 for fits that include extra points, so row count is not a check).

@@ -3,7 +3,7 @@
 Home paper: Zilles K, Palomero-Gallagher N (2017). *Multiple Transmitter Receptors in Regions and Layers of
 the Human Cerebral Cortex.* Front. Neuroanat. 11:78. doi:10.3389/fnana.2017.00078.
 
-Registry (`__ReadMe.xlsx`): **registered.** Item name **`Zilles_PalomeroGallagher_2017_EBRAINSFingerprints`**
+Registry: **registered.** Item name **`Zilles_PalomeroGallagher_2017_EBRAINSFingerprints`**
 (Item number "EBRAINS Fingerprints"; the registry formula strips spaces and underscores from the Item
 number, so the name `..._EBRAINS_fingerprints` used in the build brief cannot be produced by the workbook
 and `EBRAINSFingerprints` is used instead). The registered encoded name is `10.3389%2Ffnana.2017.00078_EBRAINSFingerprints`.

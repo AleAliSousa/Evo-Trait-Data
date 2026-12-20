@@ -26,7 +26,7 @@ Both items are **R run 2026-12-05** (outputs byte-identical to the Python mirror
 ## Open checks
 - [ ] Download the corrigendum PDF (*Hippocampus* 8:426) from Wiley into this folder, then compare `West_Slomianka_1998_CorrigendumTable1_snapshot.csv` with it (layout and values).
 - [ ] Human visual check of `West_Slomianka_1998_Table1_snapshot.csv` (p. 70) and of the superseded Table 3 reference snapshot (p. 80).
-- [ ] Paste `West_Slomianka_1998_registry_rows.csv` into `__ReadMe.xlsx`. The corrigendum row carries the corrigendum DOI in column C, so its Item encoded uses that DOI. The R scripts stop without the rows.
+- [ ] Paste `West_Slomianka_1998_registry_rows.csv` into the item registry. The corrigendum row carries the corrigendum DOI in column C, so its Item encoded uses that DOI. The R scripts stop without the rows.
 - [ ] Run both R scripts, then `_tools/file_list.R`.
 - [x] Run `internal_checks/West_Slomianka_1998_Table1_internal_check.R` (R run 2026-12-05).
 - [x] Run `internal_checks/West_Slomianka_1998_CorrigendumTable1_internal_check.R` (R run 2026-12-05).

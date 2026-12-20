@@ -1,6 +1,6 @@
 # ClippertonAllen_etal_2019_TableS1
 
-Source: `41398_2019_656_MOESM10_ESM.xlsx`. born-digital supplementary XLSX; byte-identical frozen copy. Registry item: `ClippertonAllen_etal_2019_TableS1` in `__ReadMe.xlsx`.
+Source: `41398_2019_656_MOESM10_ESM.xlsx`. born-digital supplementary XLSX; byte-identical frozen copy. Registry item: `ClippertonAllen_etal_2019_TableS1` in the item registry.
 
 ## Build
 

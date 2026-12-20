@@ -1,6 +1,6 @@
 # Ribeiro_etal_2014_Table1
 
-Table 1 | Cellular composition of the olfactory bulb. Source: `Ribeiro-2014-Greater addition of neurons to th.pdf`, PDF page 4, DOI in `__ReadMe.xlsx`.
+Table 1 | Cellular composition of the olfactory bulb. Source: `Ribeiro-2014-Greater addition of neurons to th.pdf`, PDF page 4, DOI in the item registry.
 
 ## Build
 

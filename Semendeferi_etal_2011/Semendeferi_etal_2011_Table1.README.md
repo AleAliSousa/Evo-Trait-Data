@@ -1,6 +1,6 @@
 # Semendeferi_etal_2011_Table1
 
-Table 1 | Specimens. Source: `Semendeferi-2011-Spatial organization of.pdf`, PDF page 3 (journal page 1486), DOI in `__ReadMe.xlsx`.
+Table 1 | Specimens. Source: `Semendeferi-2011-Spatial organization of.pdf`, PDF page 3 (journal page 1486), DOI in the item registry.
 
 ## Build
 

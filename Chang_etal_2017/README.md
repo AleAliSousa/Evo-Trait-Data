@@ -1,6 +1,6 @@
 # Current build status — 2026-10-25
 
-2 executable item(s) registered in `__ReadMe.xlsx`.
+2 executable item(s) registered in the item registry.
 
 - [Chang_etal_2017_Table1](Chang_etal_2017_Table1.README.md): `Chang_etal_2017_Table1_snapshot.csv` → reader → CSV → public TSV.
 - [Chang_etal_2017_Figure2](Chang_etal_2017_Figure2.README.md): `Chang_etal_2017_Figure2_snapshot.csv` → reader → CSV → public TSV.
@@ -67,6 +67,6 @@ Item verification does not establish unique new observations. Indirect coverage 
 
 Check the available full text and resolve compilation coverage before extraction. Keep published tables faithful in a snapshot; if values come from prose or figures, document a constructed snapshot and its exact source locations. Source availability is documented above. No frozen snapshot, extracted data or public TSV has been created.
 
-The accompanying Chang_etal_2017_registry_rows.xlsx contains a candidate row and paste instructions. Main __ReadMe.xlsx is unchanged; registration follows the repository owner-paste workflow.
+The accompanying Chang_etal_2017_registry_rows.xlsx contains a candidate row and paste instructions. The item registry (main table) is unchanged; registration follows the repository owner-paste workflow.
 
 Verified item numbers do not clear the ingestion hold. Figures and compilation tables may represent the same measurements; shared observations must count once.

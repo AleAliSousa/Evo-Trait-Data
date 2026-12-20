@@ -11,7 +11,7 @@
 ## high-resolution render of the scanned page and validated by CBLM/PCF = CBLM/PCF
 ## for every row.
 ##
-## NOTE: not yet in __ReadMe.xlsx; TSV lookup warns/skips until a registry row +
+## NOTE: not yet in the item registry; TSV lookup warns/skips until a registry row +
 ## Item encoded is added (proposed: UMI%3A3017523_TableA-11).
 
 options(scipen = 999)
@@ -82,7 +82,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
 } else NA_character_
 
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped ",
+  warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped ",
           "(add a registry row: proposed code UMI%3A3017523_TableA-11).")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")

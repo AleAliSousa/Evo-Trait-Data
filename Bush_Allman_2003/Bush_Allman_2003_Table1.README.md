@@ -1,6 +1,6 @@
 # Bush & Allman 2003 — Table 1 (neocortex + cerebellum GM/WM, 45 mammals)
 Bush EC, Allman JM (2003). *The scaling of white matter to gray matter in cerebellum and neocortex.* Brain Behav Evol 61(1):1-5.
-Full title (`__ReadMe.xlsx`): **"Table 1. White matter and gray matter volumes (cm3) for neocortex and cerebellum for 45 mammals"**
+Full title (the item registry): **"Table 1. White matter and gray matter volumes (cm3) for neocortex and cerebellum for 45 mammals"**
 ## Source->Snapshot
 PDF p.2 (text layer). `..._Table1_snapshot.csv` = faithful (group headers kept). 45 species: Cer White, Cer Gray, Neo White, Neo Gray (cm3).
 ## Data readable

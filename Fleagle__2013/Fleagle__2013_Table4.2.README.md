@@ -22,7 +22,7 @@ for it and flags the row in Notes.
 - `Fleagle__2013_Table4.2.csv` — analysis output.
 - Public TSV: `__Public/comparative-data/ISBN%3A9780123786326_Table4.2.tsv`.
 
-**Registration.** `__ReadMeAddON.xlsx` (new lines go in the AddON register).
+**Registration.** The item registry (AddON table) (new lines go in the AddON register).
 
 **Original file.** The publisher's chapter PDF is held in the private
 Evo-Trait-Data-sources repository under `Fleagle__2013/`

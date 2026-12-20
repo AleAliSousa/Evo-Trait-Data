@@ -33,4 +33,4 @@ No table checks apply inside this item (its snapshot holds statements, not a tab
 Will be staged as a DOI-coded TSV in `__Public/comparative-data/` on registration:
 
 - `10.1159%2F000113587_TEXT.tsv` <-- ONLINE COPY (read by the merge pipeline)
-- Code to be registered in `__ReadMe.xlsx` (Item name `Tarpley_Ridgway_1994_TEXT` → Item encoded `10.1159%2F000113587_TEXT`).
+- Code to be registered in the item registry (Item name `Tarpley_Ridgway_1994_TEXT` → Item encoded `10.1159%2F000113587_TEXT`).

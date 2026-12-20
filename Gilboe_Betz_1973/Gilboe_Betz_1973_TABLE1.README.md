@@ -6,7 +6,7 @@ Gilboe, D. D., & Betz, A. L. (1973). Oxygen uptake in the isolated canine brain.
 
 **Item full original title:** TABLE 1. Conditions during perfusion of isolated brain
 
-> **Not yet registered.** No `__ReadMe.xlsx` row exists for this item; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus) — the Mink_etal_1981 convention — and must be renamed if the registry resolves differently. Paste `Gilboe_Betz_1973_TABLE1_registry_row.xlsx` to register.
+> **Not yet registered.** No registry row exists for this item; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus) — the Mink_etal_1981 convention — and must be renamed if the registry resolves differently. Paste `Gilboe_Betz_1973_TABLE1_registry_row.xlsx` to register.
 
 ## Source
 

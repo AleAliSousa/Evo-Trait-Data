@@ -1,7 +1,7 @@
 # Grande__1980_Table1
 
 **Item name** `Grande__1980_Table1` · **Item number** `Table 1` · **Item encoded** `AssessEnergyMetab%3A1980%3A88-92_Table1` — *derived, awaiting registration*
-(not yet in `__ReadMe.xlsx` — checked by Item name on 2026-11-03; code derived as the registry formula builds it from column C: no DOI exists, so the alternate code `AssessEnergyMetab:1980:88-92` is percent-encoded + `_` + locus, the `Babushina_etal_1991` / `Brodmann__1913` convention. Paste `Grande__1980_Table1_registry_row.xlsx` (sets column C to the alternate code), run `_tools/file_list.R`, rename the TSV if the registry differs.)
+(not yet in the item registry — checked by Item name on 2026-11-03; code derived as the registry formula builds it from column C: no DOI exists, so the alternate code `AssessEnergyMetab:1980:88-92` is percent-encoded + `_` + locus, the `Babushina_etal_1991` / `Brodmann__1913` convention. Paste `Grande__1980_Table1_registry_row.xlsx` (sets column C to the alternate code), run `_tools/file_list.R`, rename the TSV if the registry differs.)
 
 Grande, F. (1980). Energy expenditure of organs and tissues. In *Assessment of energy metabolism in health and disease: Report of the First Ross Conference on Medical Research* (pp. 88-92). Columbus, Ohio: Ross Laboratories. No DOI. (Editor not printed on the supplied pages.)
 
@@ -61,7 +61,7 @@ Compared with the five-estimate list in `classic_energetics_compilations/CLASSIC
 
 ## Human visual check of snapshot
 
-Pending human RA (record `DDMMYYYY_initials` in `__ReadMe.xlsx`).
+Pending human RA (record `DDMMYYYY_initials` in the item registry).
 
 <!-- errata:begin -->
 <!-- errata:end -->

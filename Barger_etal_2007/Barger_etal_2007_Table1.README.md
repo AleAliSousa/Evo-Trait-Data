@@ -5,7 +5,7 @@ complex and basolateral division in the human and ape brain.* American Journal o
 Anthropology 134(3):392–403. doi:10.1002/ajpa.20684
 (Semendeferi-lab paper — consistent with the Semendeferi/Zilles shared collection.)
 
-Full table title (for `__ReadMe.xlsx`): **"Table 1. Volumetric estimates of the amygdaloid complex
+Full table title (for the item registry): **"Table 1. Volumetric estimates of the amygdaloid complex
 and the basolateral division"**
 
 ## Source → Snapshot

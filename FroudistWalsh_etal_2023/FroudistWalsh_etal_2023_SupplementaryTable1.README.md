@@ -2,7 +2,7 @@
 
 Froudist-Walsh S, Xu T, Niu M, Rapan L, Zhao L, Margulies DS, Zilles K, Wang X-J, Palomero-Gallagher N (2023). *Gradients of neurotransmitter receptor expression in the macaque cortex.* Nat Neurosci 26:1281–1294. doi:10.1038/s41593-023-01351-2.
 
-Registry (`__ReadMe.xlsx`): Item name **`FroudistWalsh_etal_2023_SupplementaryTable1`** (owner-registered row, Item number
+Registry: Item name **`FroudistWalsh_etal_2023_SupplementaryTable1`** (owner-registered row, Item number
 "Supplementary Table 1"), encoded `10.1038%2Fs41593-023-01351-2_SupplementaryTable1`. The item name has no hyphen
 although the folder (`Froudist-Walsh_etal_2023`) does; the registry is the authority, so every file here uses the
 unhyphenated item name.

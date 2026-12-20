@@ -41,13 +41,13 @@ root <- local({
   d <- item_dir
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
   if (!file.exists(file.path(d, "_PUBLIC_ROOT.md")))
-    stop("No __ReadMe.xlsx found above ", item_dir, call. = FALSE)
+    stop("No _PUBLIC_ROOT.md found above ", item_dir, call. = FALSE)
   d
 })
 source(file.path(root, "_tools", "dataset_builder", "load_dataset_builder.R"))
 
 ## The folder and item names carry an umlaut: compare them in Unicode NFC so a decomposed file
-## name (macOS) still matches the composed spelling in __ReadMe.xlsx and the species key.
+## name (macOS) still matches the composed spelling in the item registry and the species key.
 nfc <- function(x) if (requireNamespace("stringi", quietly = TRUE)) stringi::stri_trans_nfc(enc2utf8(x)) else enc2utf8(x)
 
 folder    <- nfc(basename(item_dir))                    # "Püschel_etal_2026" = species_key source_publication
@@ -236,7 +236,7 @@ csv_path <- file.path(item_dir, paste0(item_name, ".csv"))
 .con <- file(csv_path, open = "wb")
 writeBin(as.raw(c(0xEF, 0xBB, 0xBF)), .con); writeBin(charToRaw(.csv_txt), .con); close(.con)
 
-## ---- 7. Public TSV: look up Item encoded from __ReadMe.xlsx by Item name, write TSV ----
+## ---- 7. Public TSV: look up Item encoded from the item registry by Item name, write TSV ----
 if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
 if (!exists("evom1_item_encoded", mode = "function")) local({
   a <- grep("^--file=", commandArgs(FALSE), value = TRUE)
@@ -253,7 +253,7 @@ tsv_dir  <- file.path(root, "__Public", "comparative-data")
 tsv_path <- NA_character_
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded)) {
   ## CONVENTION-OK: no TSV under a guessed name. Expected: 10.1371%2Fjournal.pbio.3003771_S1Data
-  warning("No 'Item encoded' in __ReadMe.xlsx for ", item_name,
+  warning("No 'Item encoded' in the item registry for ", item_name,
           " -- public TSV NOT written; check the registry row (citation must start 'P\u00fcschel').", call. = FALSE)
 } else {
   tsv_path <- file.path(tsv_dir, paste0(item_encoded, ".tsv"))

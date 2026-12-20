@@ -1,6 +1,6 @@
 # Plavcan et al. 1995: Table 1, behavioural classifications and residual maxillary canine crown height (94 primate species × 2 sexes)
 
-**Current build status (2026-11-23):** This item is registered in `__ReadMe.xlsx`. `Rscript --vanilla Plavcan_etal_1995/Plavcan_etal_1995_Table1.R` ran successfully, reproduced the existing analysis CSV and public TSV byte for byte, and passed all eight required file/registry checks. Table checks: 31 pass, 5 printed mismatches. The priority 1 Püschel source trace is in the restricted comparison folder; it does not authorize a merge. Earlier preparation notes below describe the 2026-11-10 state.
+**Current build status (2026-11-23):** This item is registered in the item registry. `Rscript --vanilla Plavcan_etal_1995/Plavcan_etal_1995_Table1.R` ran successfully, reproduced the existing analysis CSV and public TSV byte for byte, and passed all eight required file/registry checks. Table checks: 31 pass, 5 printed mismatches. The priority 1 Püschel source trace is in the restricted comparison folder; it does not authorize a merge. Earlier preparation notes below describe the 2026-11-10 state.
 
 
 Plavcan, J. M., van Schaik, C. P., & Kappeler, P. M. (1995). Competition, coalitions and canine size in primates. *Journal of Human Evolution*, 28(3), 245–276. https://doi.org/10.1006/jhev.1995.1019
@@ -9,7 +9,7 @@ Plavcan, J. M., van Schaik, C. P., & Kappeler, P. M. (1995). Competition, coalit
 - Item name **`Plavcan_etal_1995_Table1`**, Item number **`Table 1`**.
 - Item encoded **`10.1006%2Fjhev.1995.1019_Table1`**, from the registry's I/K formulas.
 
-The R script looks up the Item encoded in `__ReadMe.xlsx` by Item name. Paste the row first. Without it, the script warns and does not write the public TSV.
+The R script looks up the Item encoded in the item registry by Item name. Paste the row first. Without it, the script warns and does not write the public TSV.
 
 ## What the item is
 Table 1 is captioned "Behavioral classifications and residual maxillary canine crown height". It runs over four printed pages, all printed sideways: Table 1 on p. 252, then three pages headed "Table 1 Continued" on pp. 253–255 (PDF pages 8–11). It lists 94 non-human primate species under three printed group headings: 49 catarrhines, 17 platyrrhines and 28 prosimians. "Dental metric data were gathered for 94 species" (p. 249).
@@ -90,7 +90,7 @@ Both sexes' residuals are taken from one isometric line, so the male and female 
 7. **`table_checks`** (section 4) are kept in the R object and never written to the CSV or TSV.
 8. **Write the outputs.**
    - `Plavcan_etal_1995_Table1.csv`: 188 rows × 20 columns, UTF-8 with a BOM.
-   - The public TSV `__Public/comparative-data/<Item encoded>.tsv`, with the Item encoded looked up in `__ReadMe.xlsx`.
+   - The public TSV `__Public/comparative-data/<Item encoded>.tsv`, with the Item encoded looked up in the item registry.
    - It then runs `validate_dataset_item()` if the loader exists.
 
 Columns: `table_order, printed_page, snapshot_row, group, species_as_published, Species, species_footnote, sex, coalitions, intensity, frequency, classified, figure3_class, residual_canine_crown_height, residual_as_printed, classification_note, references, observation_level, source_locator, data_role`.

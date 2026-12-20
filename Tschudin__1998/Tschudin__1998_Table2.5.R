@@ -120,7 +120,7 @@ stopifnot(all(chk$ratio_diff < 0.03))
 write_csv(result, out_path)
 message("Wrote ", nrow(result), " rows to ", out_path)
 
-## ---- public TSV: look up the DOI/CorpusID code from __ReadMe.xlsx ----
+## ---- public TSV: look up the DOI/CorpusID code from the item registry ----
 tsv_dir <- file.path(base, "__Public/comparative-data/")
 if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -140,5 +140,5 @@ if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
     warning("No 'Item encoded' for '", item_name, "' or __Public not mounted; TSV skipped.")
   }
 } else {
-  warning("__ReadMe.xlsx not found from this folder; TSV skipped.")
+  warning("_PUBLIC_ROOT.md not found from this folder; TSV skipped.")
 }

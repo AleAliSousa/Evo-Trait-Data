@@ -3,7 +3,7 @@
 Demirci N, Hoffman ME, Holland MA (2023). *Systematic cortical thickness and curvature patterns in
 primates.* NeuroImage 278:120283. doi:10.1016/j.neuroimage.2023.120283.
 
-Registry (`__ReadMe.xlsx`): Item **`Demirci_etal_2023_Fig.1`**, encoded
+Registry: Item **`Demirci_etal_2023_Fig.1`**, encoded
 `10.1016%2Fj.neuroimage.2023.120283_Fig.1`. Progress stage / Snapshot cells still blank — set on
 next registry sitting.
 

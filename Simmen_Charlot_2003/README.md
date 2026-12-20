@@ -1,6 +1,6 @@
 # Current build status — 2026-10-25
 
-2 executable item(s) registered in `__ReadMe.xlsx`.
+2 executable item(s) registered in the item registry.
 
 - [Simmen_Charlot_2003_Figure1](Simmen_Charlot_2003_Figure1.README.md): `Simmen_Charlot_2003_Figure1_snapshot.csv` → reader → CSV → public TSV.
 - [Simmen_Charlot_2003_Figure2](Simmen_Charlot_2003_Figure2.README.md): `Simmen_Charlot_2003_Figure2_snapshot.csv` → reader → CSV → public TSV.

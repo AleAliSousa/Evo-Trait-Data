@@ -28,7 +28,7 @@ Both items are **R run 2026-12-05**: their CSVs, checks and public TSVs were wri
 - [x] PDF added by the owner (3 Dec 2026). Snapshots re-checked against its text layer: Table 2 (36 row blocks) and Table 5 (12 rows) match.
 - [ ] Human visual check of both snapshots against PDF pp. 9–10 and 14.
 - [ ] Run both readers in R, then run `_tools/file_list.R`.
-- [ ] Register the items in `__ReadMe.xlsx` (rows in `Sherwood_etal_2007_a_registry_rows.csv`; Item encoded = `10.1159%2F000096986_<Item number>`).
+- [ ] Register the items in the item registry (rows in `Sherwood_etal_2007_a_registry_rows.csv`; Item encoded = `10.1159%2F000096986_<Item number>`).
 - [ ] Add the species-key rows in `reference_tables/Sherwood_etal_2007_a_species_key_proposed.csv`.
 - [ ] Specimen overlap with other Sherwood/Hof interneuron datasets: check before pooling.
 - [x] Run `internal_checks/Sherwood_etal_2007_a_Table2_internal_check.R` (R run 2026-12-05)

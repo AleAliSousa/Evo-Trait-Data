@@ -1,6 +1,6 @@
 # Current build status — 2026-10-25
 
-1 executable item(s) registered in `__ReadMe.xlsx`.
+1 executable item(s) registered in the item registry.
 
 - [Laska_etal_2008_Figure5](Laska_etal_2008_Figure5.README.md): `Laska_etal_2008_Figure5_snapshot.csv` → reader → CSV → public TSV.
 

@@ -7,7 +7,7 @@
 ## Input : Ascoli_etal_2007_database_snapshot.csv, written once from the API by
 ##         Ascoli_etal_2007_database_snapshot.R (frozen; digital download, so no visual check applies)
 ## Output: Ascoli_etal_2007_database.csv and __Public/comparative-data/<Item encoded>.tsv
-##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name). A file over 100 MiB goes to the
+##         (Item encoded looked up in the item registry (main table) by Item name). A file over 100 MiB goes to the
 ##         OneDrive large-file folder instead, with <file>.OUTSIDE_REPO.txt left in the repo (AGENTS.md,
 ##         "File size and GitHub"); about 2 MiB each is expected for the Jacobs archive.
 ##

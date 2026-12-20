@@ -20,7 +20,7 @@ Microsoft Copilot (AI assistant) read the figure on 2026-12-05. The embedded ima
 
 ## Snapshot to analysis data
 
-`Kooijmans_etal_2020_Figure3.R` reads only the snapshot and writes `Kooijmans_etal_2020_Figure3.csv` and the public TSV (Item encoded looked up by Item name in `__ReadMe.xlsx`): printed donut and class labels, Species binomial, specimen, normalised cell class (as in the text item: PV only, CB only, CR only, CB+PV, CB+CR, CR+PV, CB+CR+PV), slice percentage, reading half-width and bounds (`reading_low`/`reading_high`, not confidence limits), detection limit for slices not visible, printed label, observation level. Figure 3 plots no uncertainty. Definitions: `reference_tables/..._definitions.csv` (10-column schema, with `Method:observation_level` and `Method:digitisation`).
+`Kooijmans_etal_2020_Figure3.R` reads only the snapshot and writes `Kooijmans_etal_2020_Figure3.csv` and the public TSV (Item encoded looked up by Item name in the item registry): printed donut and class labels, Species binomial, specimen, normalised cell class (as in the text item: PV only, CB only, CR only, CB+PV, CB+CR, CR+PV, CB+CR+PV), slice percentage, reading half-width and bounds (`reading_low`/`reading_high`, not confidence limits), detection limit for slices not visible, printed label, observation level. Figure 3 plots no uncertainty. Definitions: `reference_tables/..._definitions.csv` (10-column schema, with `Method:observation_level` and `Method:digitisation`).
 
 ## Table checks
 

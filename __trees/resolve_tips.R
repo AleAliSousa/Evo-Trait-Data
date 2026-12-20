@@ -196,7 +196,7 @@ evom1_paths <- function() {
     } else if (basename(getwd()) == "__trees" && file.exists(file.path(dirname(getwd()), "_PUBLIC_ROOT.md"))) {
       dirname(getwd())
     } else {
-      stop("Cannot locate the Evo-Trait-Data checkout: no __trees/ next to __ReadMe.xlsx at the script or the working ",
+      stop("Cannot locate the Evo-Trait-Data checkout: no __trees/ next to the item registry at the script or the working ",
            "directory. Run the build from inside the repository or set EVOM1_REPO.", call. = FALSE)
     }
   }

@@ -37,4 +37,4 @@ Reader checks (all pass on the staged build): the snapshot yields exactly the fi
 
 ## Validation
 
-Pre-registration profile expected: csv, readme, definitions and frozen source pass; the public TSV does not exist yet and no registry was passed (registry row SKIP) — see the build report. Registration (adding the rows of `Heffner__1983_registry_rows.csv` to `__ReadMe.xlsx` and releasing the TSV) is a separate step, not done here.
+Pre-registration profile expected: csv, readme, definitions and frozen source pass; the public TSV does not exist yet and no registry was passed (registry row SKIP) — see the build report. Registration (adding the rows of `Heffner__1983_registry_rows.csv` to the item registry and releasing the TSV) is a separate step, not done here.

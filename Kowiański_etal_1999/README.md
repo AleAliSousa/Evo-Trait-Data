@@ -1,6 +1,6 @@
 # Current build status — 2026-10-25
 
-2 executable item(s) registered in `__ReadMe.xlsx`.
+2 executable item(s) registered in the item registry.
 
 - [Kowiański_etal_1999_Table1](Kowiański_etal_1999_Table1.README.md): `Kowiański_etal_1999_Table1_snapshot.csv` → reader → CSV → public TSV.
 - [Kowiański_etal_1999_Table2](Kowiański_etal_1999_Table2.README.md): `Kowiański_etal_1999_Table2_snapshot.csv` → reader → CSV → public TSV.

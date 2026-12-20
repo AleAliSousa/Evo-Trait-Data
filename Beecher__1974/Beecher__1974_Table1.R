@@ -81,7 +81,7 @@ Beecher__1974_Table1 <- function(dir = ".") {
       message("registry: openxlsx not available; skipping registry lookup")
     }
   } else {
-    message("registry: __ReadMe.xlsx not found above the item folder; skipping")
+    message("registry: _PUBLIC_ROOT.md not found above the item folder; skipping")
   }
 
   ## ---- per-row provenance (from the citations printed in the table) ---------

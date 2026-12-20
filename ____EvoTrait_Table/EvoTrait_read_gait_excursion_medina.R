@@ -32,7 +32,7 @@ library(readxl); library(writexl)
 setwd(dirname(dirname(.sp)))          # repo root (this file lives in ____EvoTrait_Table/)
 folder_path <- "./____EvoTrait_Table/"
 
-item_name   <- "MedinaGonzález__2026_SupplementaryFile3"     # registered in __ReadMe.xlsx (Sheet1)
+item_name   <- "MedinaGonzález__2026_SupplementaryFile3"     # registered in the item registry (main table)
 data_dir    <- list.files(".", pattern = "^MedinaGonz.*lez__2026$", full.names = TRUE)
 if (length(data_dir) != 1L)
   stop("MedinaGonzález__2026/ folder not found at repo root.", call. = FALSE)

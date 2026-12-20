@@ -1,6 +1,6 @@
 # Current build status — 2026-10-25
 
-1 executable item(s) registered in `__ReadMe.xlsx`.
+1 executable item(s) registered in the item registry.
 
 - [Lindenfors_etal_2007_AdditionalFile1](Lindenfors_etal_2007_AdditionalFile1.README.md): `Lindenfors_etal_2007_AdditionalFile1_snapshot.csv` → reader → CSV → public TSV.
 

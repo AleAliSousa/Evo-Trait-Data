@@ -13,7 +13,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder <- paper_dir <- dirname(.sp)                                   # this paper's folder
-item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches __ReadMe.xlsx)
+item_name <- table_name <- tools::file_path_sans_ext(basename(.sp))  # = file name (matches the item registry)
 base <- dataset_root <- local({                                      # repo root; NA if run as a lone folder
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)
@@ -58,7 +58,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
   source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
 })
 item_encoded <- unname(evom1_item_encoded(table_name, must_exist = FALSE))
-if (is.na(item_encoded)) stop("No 'Item encoded' in __ReadMe.xlsx for: ", table_name)
+if (is.na(item_encoded)) stop("No 'Item encoded' in the item registry for: ", table_name)
 write.csv(final.dataframe, final_csv, row.names = FALSE)
 dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
 write.table(

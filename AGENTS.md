@@ -50,9 +50,11 @@ Decisions to skip, supersede or exclude a source or an item are read in `_SOURCE
 search it before you add or remove a source). A new decision is one record written with
 `_tools/registry/new_disposition_record.py`; never edit the register itself. Write a history note only when a disposition changes.
 
-Five files are generated views: `__ReadMe.xlsx`, `__ReadMeAddON.xlsx`, `_checks/registry_snapshot.csv`,
-`_SOURCE_DISPOSITION/verbatim_redaction_register.csv` and `_SOURCE_DISPOSITION_REGISTER.md`. Only the owner commits them, on `main`,
-after the owner's build (`python3 _tools/registry/build_views.py`); a pull request never contains them. Records, pieces, tools and
+Two files are generated views: `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` and `_SOURCE_DISPOSITION_REGISTER.md`.
+Only the owner commits them, on `main`, after the owner's build (`python3 _tools/registry/build_views.py`); a pull request never
+contains them. The item registry has no generated file (step 52c): scripts read the registry records through
+`_helpers/item_registry.R` and `_helpers/item_registry.py`, and `__Registry_view.xlsx` (written by
+`python3 _tools/registry/assemble_registry.py --export`) is a copy to read that git ignores and nobody commits. Records, pieces, tools and
 the steps for one new item: `_tools/registry/README.md`.
 
 The item reader builds the analysis CSV/TSV from the frozen evidence. Give

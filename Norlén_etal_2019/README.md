@@ -1,6 +1,6 @@
 # Current build status — 2026-11-26
 
-4 executable item(s) registered in `__ReadMe.xlsx`.
+4 executable item(s) registered in the item registry.
 
 - [Norlén_etal_2019_Table1](Norlén_etal_2019_Table1.README.md): `Norlén_etal_2019_Table1_snapshot.csv` → reader → CSV → public TSV.
 - [Norlén_etal_2019_Figure3](Norlén_etal_2019_Figure3.README.md): `Norlén_etal_2019_Figure3_snapshot.csv` → reader → CSV → public TSV.

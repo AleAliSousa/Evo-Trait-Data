@@ -1,14 +1,14 @@
 # ---- step 52 (17 December 2026): RETIRED. DEPRECATED tombstone: the sweep skips it --------------------------------------------------------------------
-# __ReadMe.xlsx and __ReadMeAddON.xlsx are now GENERATED views of the per-item registry records
-# (<item directory>/reference_tables/<stem>_registry.csv). This script would write into a generated file, so it
-# stops here. Use instead:
-#   python3 _tools/registry/assemble_registry.py   writes both workbooks (with the public-TSV list and the
-#                                                  'Public TSV match' column) and _checks/registry_snapshot.csv
+# __ReadMe.xlsx and __ReadMeAddON.xlsx were the registry workbooks. Since step 52 the registry is the per-item
+# registry records (<item directory>/reference_tables/<stem>_registry.csv), and in step 52c (December 2026) both
+# workbooks left the repository. This script wrote into __ReadMe.xlsx, so it stops here. Use instead:
+#   python3 _tools/registry/assemble_registry.py   validates the records (--check also compares the public TSV
+#                                                  files with the records; --export writes a workbook to read)
 #   python3 _tools/registry/new_record.py          registers a new item (computes Item name and Item encoded)
 #   python3 _tools/registry/apply_edits.py         applies a list of edits to the records
 # The code below is kept unchanged: it is the record of the naming rule that the new tools follow.
-stop("_tools/file_list.R is retired (step 52): __ReadMe.xlsx is generated from the per-item registry records. ",
-     "Run: python3 _tools/registry/assemble_registry.py  (new item: python3 _tools/registry/new_record.py; ",
+stop("_tools/file_list.R is retired (step 52): the registry is the per-item registry records, and __ReadMe.xlsx left ",
+     "the repository in step 52c. Run: python3 _tools/registry/assemble_registry.py  (new item: python3 _tools/registry/new_record.py; ",
      "edits: python3 _tools/registry/apply_edits.py).", call. = FALSE)
 # ---------------------------------------------------------------------------------------------------------------
 # file_list.R

@@ -27,4 +27,4 @@ This folder traces every value to its **primary** source and verifies it.
    compare. NB: 2011 reports total frontal + section-interval bootstrapping, so the prefrontal/motor
    split must be reconstructed before a cell-by-cell check.
 3. Record diffs; where the secondary mis-transcribes the primary, prefer the primary (per
-   `__ReadMe.xlsx` Conflicts sheet ordering).
+the item registry Conflicts sheet ordering).

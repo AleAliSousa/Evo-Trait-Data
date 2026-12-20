@@ -116,7 +116,7 @@ been added to `_keys/General/species_key.csv`.
 ## Registration
 
 The item is **not yet registered**. The build prints `not yet registered - TSV skipped` until the owner
-pastes `Varnäs_etal_2020_Table1_registry_row.xlsx` into `__ReadMe.xlsx` and runs `_tools/file_list.R`.
+pastes `Varnäs_etal_2020_Table1_registry_row.xlsx` into the item registry and runs `_tools/file_list.R`.
 
 ## Errata
 

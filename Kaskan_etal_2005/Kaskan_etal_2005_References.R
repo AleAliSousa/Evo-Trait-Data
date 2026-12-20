@@ -6,7 +6,7 @@ stopifnot(nrow(snap)==20L,identical(snap$ref,letters[1:20]),all(nzchar(snap$full
 write.csv(snap,"Kaskan_etal_2005_References.csv",row.names=FALSE,na="NA")
 message("Kaskan_etal_2005_References: 20 keyed references written")
 
-## Public TSV. `Item encoded` is read from __ReadMe.xlsx BY ITEM NAME -- the registry is the
+## Public TSV. `Item encoded` is read from the item registry BY ITEM NAME -- the registry is the
 ## authority for the filename. file_list.R only INDEXES existing TSVs; it never writes one, so
 ## the earlier note deferring this to that pipeline meant the item never got a public copy.
 root <- folder
@@ -30,7 +30,7 @@ if (file.exists(file.path(root, "_PUBLIC_ROOT.md")) && requireNamespace("readxl"
                 row.names = FALSE, quote = TRUE, na = "", fileEncoding = "UTF-8")
     message("Kaskan_etal_2005_References", ": public TSV ", item_encoded, ".tsv")
   } else {
-    warning("Kaskan_etal_2005_References", ": no usable 'Item encoded' in __ReadMe.xlsx; run _tools/file_list.R first. ",
+    warning("Kaskan_etal_2005_References", ": no usable 'Item encoded' in the item registry; run _tools/file_list.R first. ",
             "Public TSV not written.")
   }
 }

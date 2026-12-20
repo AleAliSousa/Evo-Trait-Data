@@ -399,7 +399,7 @@ The ReadMe follows the team pipeline:
 `Source → Snapshot → Data readable → (Transpose / Variables / Species notes) →
 Online database`. The full, authoritative sequence — and what happens to the
 snapshot after this guide — is in **`__HOWTO_build_a_dataset_file.md`** (the old
-`Pipeline` sheet in `__ReadMe.xlsx` has been retired in favour of that file).
+`Pipeline` sheet in the item registry has been retired in favour of that file).
 Copy the format of any existing `*.README.md`.
 
 ## Quick self-check for a printed table

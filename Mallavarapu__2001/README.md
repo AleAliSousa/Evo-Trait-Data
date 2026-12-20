@@ -1,6 +1,6 @@
 # Current build status — 2026-10-25
 
-1 executable item(s) registered in `__ReadMe.xlsx`.
+1 executable item(s) registered in the item registry.
 
 - [Mallavarapu__2001_ResultsText](Mallavarapu__2001_ResultsText.README.md): `Mallavarapu__2001_ResultsText_snapshot.csv` → reader → CSV → public TSV.
 

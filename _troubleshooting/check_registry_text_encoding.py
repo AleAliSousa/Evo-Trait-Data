@@ -2,7 +2,7 @@
 """Read-only check for text garbled by reading UTF-8 as Mac Roman or Windows-1252.
 
 Typical source: a <Paper>_registry_rows.csv saved as UTF-8 without a byte-order mark (BOM),
-opened in Excel for Mac and pasted into __ReadMe.xlsx: "–" turns into "‚Äì", "±" into "¬±".
+opened in Excel for Mac and pasted into the item registry: "–" turns into "‚Äì", "±" into "¬±".
 See registry_rows_csv_garbled_characters.md (same folder).
 
 Usage, from the repository root:

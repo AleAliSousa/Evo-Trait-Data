@@ -1,6 +1,6 @@
 # Munger et al. 2022 — TABLE 4 (area 9 glia, astrocyte and GLUT1 vessel measures, by species)
 Munger EL, Edler MK, Hopkins WD, Hof PR, Sherwood CC, Raghanti MA (2022). *Comparative analysis of astrocytes in the prefrontal cortex of primates: Insights into the evolution of human brain energetics.* J Comp Neurol. doi:10.1002/cne.25387.
-Full title (`__ReadMe.xlsx`): **"TABLE 4 Descriptive statistics for all variables with the mean and standard deviation for each species"**
+Full title (the item registry): **"TABLE 4 Descriptive statistics for all variables with the mean and standard deviation for each species"**
 
 ## Source -> Snapshot -> Data readable
 - **Snapshot: `Munger_etal_2022_TABLE4_snapshot.csv`**, written by step 1 of `Munger_etal_2022_TABLE4.R` from p. 11 of the publisher PDF held in the private source repository: `Munger_etal_2022/Munger-2022-Comparative analysis of astrocytes.pdf` (born-digital; `pdftools::pdf_text`) **before any cleaning**. Owner decision, 04 Nov 2026, as for TABLE 1: the conversion lives in the build script and the snapshot is saved here.
@@ -24,7 +24,7 @@ Species summaries: mean ± SD over n individuals (the individuals are listed in 
 ## Checks
 - Two PDF readers agree (build text layer vs pdfplumber word positions): 48 cells, mean, SD and n each, 0 mismatches. Rendered page compared by eye by the AI assistant.
 - Snapshot vs page (4 Nov 2026, AI assistant; **not** a human check): the rendered Table 4 was read across, row by row, against the snapshot. The caption, header, all 12 rows (48 cells, including the two-line GLUT1 cells) and both note lines agree.
-- **Human visual check of snapshot: pending** (`__ReadMe.xlsx` column AJ).
+- **Human visual check of snapshot: pending** (registry column AJ).
 - Table 4 vs Table 1: every n is at most the Table 1 count for the species.
 - Table 4 vs text (kept as printed, flagged): the Discussion (p. 12) gives the chimpanzee WM glia density as **287,469** per mm3; Table 4 prints **267,012** (difference 20,457). For humans the text says 120,833, the table 120,832.
 - The GFAPv/Gv rows are means of per-animal ratios and cannot be recomputed exactly from the two density means (ratio of means: *Pan* layer I 0.063 vs printed 0.08). Informational only.

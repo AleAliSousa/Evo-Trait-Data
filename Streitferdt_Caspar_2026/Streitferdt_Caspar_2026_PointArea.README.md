@@ -16,7 +16,7 @@ Semicolon-separated ASCII, 4 columns, 91 lines. Script: `Streitferdt_Caspar_2026
 
 Outputs: the analysis CSV `Streitferdt_Caspar_2026_PointArea.csv` (90 rows x 8 columns: `source_line`, `species_as_published`, `id`, `point`, `area`, `value_flags`, `observation_level`, `source_locator`); the public TSV `__Public/comparative-data/10.17605%2FOSF.IO%2FVMPYC_PointArea.tsv`. Definitions: `reference_tables/Streitferdt_Caspar_2026_PointArea_definitions.csv`.
 
-**R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 8 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`. The public TSV name comes from `__ReadMe.xlsx`, or from `__ReadMeAddON.xlsx` while the row waits there.
+**R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 8 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`. The public TSV name comes from the item registry (main table), or from the item registry (AddON table) while the row waits there.
 
 ## Table checks
 The reader runs 3 checks: 3 pass (15 rows for each of the 6 species; ids 1-15 within each species; all values within 0-255). `area` is printed with 0-3 decimals.

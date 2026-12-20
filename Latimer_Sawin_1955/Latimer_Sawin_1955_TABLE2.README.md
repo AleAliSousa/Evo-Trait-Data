@@ -201,7 +201,7 @@ As for TABLE 1: `species_as_published` = "rabbit (race X)" (from the title; the 
 `10.1002%2Fcne.901030307_TABLE2`, the name of the public TSV, and N–AJ hold the pasted values. The rest of this section
 records the state on 2026-11-06.
 
-Row 995 of `__ReadMe.xlsx` has the same column A fault as row 994: it ends
+Row 995 of the item registry has the same column A fault as row 994: it ends
 `https://doi.org/https://doi.org/10.1002/cne.901030307 ` (duplicated prefix and a trailing space), so Item encoded
 resolves to `https%3A%2F%2Fdoi.org%2F10.1002%2Fcne.901030307 _TABLE2`.
 
@@ -210,7 +210,7 @@ resolves to `https%3A%2F%2Fdoi.org%2F10.1002%2Fcne.901030307 _TABLE2`.
   already written to `__Public/comparative-data/`.
 * Until then `Latimer_Sawin_1955_TABLE2.R` writes the analysis CSV and then **stops** before the TSV (whitespace / "https" guard, as in
   `Munger_etal_2022`).
-* `__ReadMe.xlsx` was not edited; paste-ready values are in `Latimer_Sawin_1955_registry_rows.xlsx` (HOW_TO_PASTE sheet).
+* The item registry was not edited; paste-ready values are in `Latimer_Sawin_1955_registry_rows.xlsx` (HOW_TO_PASTE sheet).
 
 ## Human visual check of snapshot
 

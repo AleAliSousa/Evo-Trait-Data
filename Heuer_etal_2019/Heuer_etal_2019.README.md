@@ -126,7 +126,7 @@ carried on every row so a future analysis can filter on them rather than pooling
    measured Data item.
 3. 33 `Heuer2019` rows added to `_keys/Stephan/species_key.csv` (common name → binomial, read off
    Table 1; `Gorilla` deliberately excluded as ambiguous).
-4. `Table1` and `S1` are registered in `__ReadMe.xlsx` Sheet1. The 65-case `Data` measurement CSV is **not** a registered item as of 2026-11-26.
+4. `Table1` and `S1` are registered in the item registry (main table). The 65-case `Data` measurement CSV is **not** a registered item as of 2026-11-26.
 5. The 65-case `Data` reader builds the local CSV from the two frozen author files.
    Its measurement definitions and verification are documented above.
 6. On 2026-11-25, registered all 66 S1 cases and the 65 measured-case links

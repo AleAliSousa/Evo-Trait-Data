@@ -47,7 +47,7 @@ final.dataframe <- data.frame(
 write_csv(final.dataframe, paste0(item_name, ".csv"), na = "")
 
 if (is.na(dataset_root)) {
-  warning("Repository root containing __ReadMe.xlsx was not found; public TSV skipped.")
+  warning("Repository root containing _PUBLIC_ROOT.md was not found; public TSV skipped.")
 } else {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(dataset_root, "_helpers", "item_registry.R")))) source(file.path(dataset_root, "_helpers", "item_registry.R"), local = FALSE)
   if (!exists("evom1_item_encoded", mode = "function")) local({
@@ -60,7 +60,7 @@ if (is.na(dataset_root)) {
   })
   item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded)) {
-    stop("No 'Item encoded' for ", item_name, " in __ReadMe.xlsx; fix the registry row first.", call. = FALSE)
+    stop("No 'Item encoded' for ", item_name, " in the item registry; fix the registry row first.", call. = FALSE)
   }
   public_tsv_dir <- file.path(dataset_root, "__Public", "comparative-data")
   dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)

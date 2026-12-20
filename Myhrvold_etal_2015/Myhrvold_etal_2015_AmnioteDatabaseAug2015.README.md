@@ -35,7 +35,7 @@ adds `unit` from `Supplemental_Table_9_Dataset_Field_Information.csv`
 `data_role = secondary` throughout, since the value's own reference column names the
 actual contributing source.
 
-Note on filename: the registry row for this item was already present in `__ReadMe.xlsx`
+Note on filename: the registry row for this item was already present in the item registry
 with `Item name = "Myhrvold_etal_2015_AmnioteDatabaseAug2015.csv"` (the registered name
 itself carries the `.csv` extension) — the build script and analysis CSV are named to
 match that exactly, rather than following the usual `<item_name>.csv` pattern.

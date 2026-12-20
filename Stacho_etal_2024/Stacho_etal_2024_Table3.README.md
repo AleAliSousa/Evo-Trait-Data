@@ -1,6 +1,6 @@
 # Stacho_etal_2024_Table3
 
-Table 3 | Mean values of brain and RN volume in the five different groups (Homo, Hominidae, Cercopithecidae, Platyrrhini, and Prosimiae). Source: `fulltext.html` (PubMed Central, PMC10976583), DOI in `__ReadMe.xlsx`.
+Table 3 | Mean values of brain and RN volume in the five different groups (Homo, Hominidae, Cercopithecidae, Platyrrhini, and Prosimiae). Source: `fulltext.html` (PubMed Central, PMC10976583), DOI in the item registry.
 
 ## Build
 

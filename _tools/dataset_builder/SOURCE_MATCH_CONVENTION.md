@@ -126,7 +126,7 @@ From R (RStudio or Rscript), with the working directory anywhere inside the repo
 
 ```r
 source("_tools/dataset_builder/load_dataset_builder.R")   # house entry point; also loads source_match.R
-root <- repo_root()                                        # walks up to __ReadMe.xlsx
+root <- repo_root()                                        # walks up to _PUBLIC_ROOT.md
 
 # one item -- writes the three CSVs (+ *_reference_columns_proposed.csv) into its reference_tables/
 r <- build_source_match(file.path(root, "Kaskan_etal_2005"), "Kaskan_etal_2005_TableS1",

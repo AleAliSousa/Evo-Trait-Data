@@ -18,4 +18,4 @@ From the repository root, run:
 Rscript --vanilla Hopkins_etal_2003/Hopkins_etal_2003_Table1.R
 ```
 
-The script reads only its frozen snapshot, writes the 50-row local CSV and DOI-coded public TSV, and uses `__ReadMeAddON.xlsx` while the main registry is occupied. The table is not figure-derived, so a replot is not applicable.
+The script reads only its frozen snapshot, writes the 50-row local CSV and DOI-coded public TSV, and uses the item registry (AddON table) while the main registry is occupied. The table is not figure-derived, so a replot is not applicable.

@@ -79,7 +79,7 @@ project `species_key.csv` rows were added, since this is not a printed-table tra
 name harmonisation against a project collection.
 
 ## Registry
-A stub row already existed in `__ReadMe.xlsx` Sheet1 (Item number `anage_data.txt`, Publication
+A stub row already existed in the item registry (main table) (Item number `anage_data.txt`, Publication
 `deMagalhães_etal_2024`, DOI `10.1093%2Fnar%2Fgkad927`) with the formula-derived Item name
 (`deMagalhães_etal_2024_anagedata.txt`) and Item encoded
 (`10.1093%2Fnar%2Fgkad927_anagedata.txt`) already resolved, but every descriptive column (N→AN) was
@@ -96,9 +96,9 @@ is the most directly relevant slice for this project's comparative mammalian wor
 
 ## Extraction / build record
 Read, cleaned, and built by Microsoft Copilot (AI assistant) on 2026-09-25, working from the
-already-downloaded `anage_data.txt` and the existing `__ReadMe.xlsx` registry stub row. No manual
+already-downloaded `anage_data.txt` and the existing item registry stub row. No manual
 transcription was needed (digital-native source). The R script above documents the transformation;
-running it end-to-end (including the `__ReadMe.xlsx` lookup and `validate_dataset_item()` call) still
+running it end-to-end (including the registry lookup and `validate_dataset_item()` call) still
 needs to happen in an R session against the live repo, since this build environment has no R runtime
 — the analysis CSV and public TSV delivered alongside it were generated with an equivalent Python
 transform for delivery now, and should be spot-checked by re-running the R script.
@@ -127,6 +127,6 @@ transform for delivery now, and should be spot-checked by re-running the R scrip
   variable catalog, compatibility groups and Shiny source manifest were regenerated with
   `_keys/build_variable_catalog.R` and `__ShinyApp/build_data.R`; the supplementary merge README
   now documents the corrected column name.
-- **2026-10-20 — build script re-run end-to-end with `Rscript`** (including the `__ReadMe.xlsx` lookup
+- **2026-10-20 — build script re-run end-to-end with `Rscript`** (including the registry lookup
   and `validate_dataset_item()`): every check PASS (`errata_file_valid` SKIP, no errata file);
   4,645 rows → CSV + public TSV.

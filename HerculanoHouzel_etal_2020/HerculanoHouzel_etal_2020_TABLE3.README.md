@@ -2,7 +2,7 @@
 
 Herculano-Houzel, S., da Cunha, F. B., Reed, J. L., Kaswera-Kyamakya, C., Gillissen, E., & Manger, P. R. (2020). Microchiropterans have a diminutive cerebral cortex, not an enlarged cerebellum, compared to megachiropterans and other mammals. J Comp Neurol, 528(17), 2978-2993. https://doi.org/10.1002/cne.24985
 
-Table 3 is registered in `__ReadMe.xlsx`. The item reader writes the local analysis CSV and the matching public TSV. Human visual review of the snapshot remains pending.
+Table 3 is registered in the item registry. The item reader writes the local analysis CSV and the matching public TSV. Human visual review of the snapshot remains pending.
 
 Source
 1. Read Table 3 into R from pdf (downloaded): `HerculanoHouzel_etal_2020_TABLE3_snapshot.R` (tabulapdf, page 5 of the PDF = journal p. 2982; fixed area and column separators; no value is typed in the script).
@@ -31,7 +31,7 @@ HerculanoHouzel_etal_2020_TABLE3.csv <-- USE THIS
 - Reader: the snapshot script (tabulapdf / tabula-java on the PDF text layer), run by an AI assistant on 2026-11-24. No cell was typed by hand.
 - Check 1: the same page was parsed a second time with a different PDF library (PyMuPDF), once in reading order and once by word coordinates. All 117 cells (13 x 9) are identical to the snapshot in both.
 - Check 2: the table region of page 5 was rendered to an image and read against the snapshot by the AI assistant; all rows agree.
-- **RA side-by-side check of the snapshot against the PDF: pending** (to be recorded in `__ReadMe.xlsx`, `Human visual check of snapshot`).
+- **RA side-by-side check of the snapshot against the PDF: pending** (to be recorded in the item registry, `Human visual check of snapshot`).
 
 ## Table checks
 - In the item script (`table_checks`, R run 2026-11-24): each printed ratio is the quotient of two of the table's own percentage columns - `MCX/MCB` = `MCX/MBR` / `MCB/MBR`, and `NCB/NCX` = `NCB/NBR` / `NCX/NBR`. Tolerance = rounding of the three printed cells. Result: 26 of 26 pass.

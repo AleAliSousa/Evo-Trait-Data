@@ -10,7 +10,7 @@ PDF p. 6 (journal p. 1093). `Bush_Allman_2004_b_TABLE2_snapshot.csv` is a frozen
 
 ### Data readable
 
-`Bush_Allman_2004_b_TABLE2.R` reads the frozen snapshot and writes `Bush_Allman_2004_b_TABLE2.csv` plus the DOI/PMID-coded public TSV named from `__ReadMe.xlsx`. The build preserves published species names; project-key harmonisation belongs downstream.
+`Bush_Allman_2004_b_TABLE2.R` reads the frozen snapshot and writes `Bush_Allman_2004_b_TABLE2.csv` plus the DOI/PMID-coded public TSV named from the item registry. The build preserves published species names; project-key harmonisation belongs downstream.
 
 ### Files
 

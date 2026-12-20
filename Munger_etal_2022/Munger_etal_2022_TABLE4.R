@@ -55,7 +55,7 @@
 ## Input : the paper's PDF in this folder (the only .pdf here), p. 11
 ## Output: <script stem>_snapshot.csv  the frozen snapshot (step 1)
 ##         <script stem>.csv           one row per variable x species (step 2)
-##         <Item encoded>.tsv in __Public/comparative-data/ (named from __ReadMe.xlsx)
+##         <Item encoded>.tsv in __Public/comparative-data/ (named from the item registry)
 ## Species: _keys/Hof/species_key.csv rows for Munger_etal_2022 (never an inline map).
 
 options(scipen = 999)
@@ -253,7 +253,7 @@ stopifnot(length(unique(code)) == length(recs))           # one code per printed
 key_path <- if (!is.na(base)) file.path(base, "_keys", "Hof", "species_key.csv") else NA_character_
 if (is.na(key_path) || !file.exists(key_path))
   stop("Species key not found. Run this script from inside a clone of the repository, so this ",
-       "folder sits under the one holding __ReadMe.xlsx.", call. = FALSE)
+       "folder sits under the one holding _PUBLIC_ROOT.md.", call. = FALSE)
 key <- read.csv(key_path, stringsAsFactors = FALSE)
 key <- key[key$source_publication == source_name, ]
 lk  <- setNames(key$accepted_name, tolower(key$variant_name))
@@ -285,7 +285,7 @@ stopifnot(!anyNA(final.dataframe$species), !anyNA(final.dataframe$mean),
 write.csv(final.dataframe, output_csv, row.names = FALSE)
 say("built: ", output_csv, " - ", nrow(final.dataframe), " rows x ", ncol(final.dataframe), " columns.")
 
-## ---- public TSV: the DOI code comes from __ReadMe.xlsx (never typed here) ----------
+## ---- public TSV: the DOI code comes from the item registry (never typed here) ----------
 tsv_dir      <- file.path(base, "__Public", "comparative-data")
 item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -300,10 +300,10 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
   unname(evom1_item_encoded(item_name, must_exist = FALSE))
 } else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' (DOI) for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' (DOI) for '", item_name, "' in the item registry; TSV skipped.")
 } else if (grepl("\\s", item_encoded)) {
   stop("'Item encoded' for ", item_name, " contains a space: '", item_encoded, "'. The citation ",
-       "in column A of __ReadMe.xlsx ends with a space after the DOI; delete it so the TSV is ",
+       "in column A of the item registry ends with a space after the DOI; delete it so the TSV is ",
        "named by the DOI alone, then re-run.", call. = FALSE)
 } else if (!dir.exists(tsv_dir)) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")

@@ -1,6 +1,6 @@
 # Canale_etal_2013_Text
 
-**Item name** `Canale_etal_2013_Text` · **Item number** `Text` · Item encoded: looked up live from `__ReadMe.xlsx`.
+**Item name** `Canale_etal_2013_Text` · **Item number** `Text` · Item encoded: looked up live from the item registry.
 
 Canale, G. R., Kierulff, M. C. M., & Chivers, D. J. (2013). A critically endangered capuchin monkey (Sapajus xanthosternos) living in a highly fragmented hotspot. In L. K. Marsh & C. A. Chapman (Eds.), Primates in fragments: Complexity and resilience (pp. 299–311). Springer. https://doi.org/10.1007/978-1-4614-8839-2_20
 

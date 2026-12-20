@@ -6,7 +6,7 @@
 ##
 ## Input : Bush_Allman_2004_b_TABLE2_snapshot.csv
 ## Output: Bush_Allman_2004_b_TABLE2.csv
-##         <Item encoded>.tsv in __Public/comparative-data/ (named from __ReadMe.xlsx)
+##         <Item encoded>.tsv in __Public/comparative-data/ (named from the item registry)
 
 options(scipen = 999)
 
@@ -55,7 +55,7 @@ write.csv(clean, csv_file, row.names = FALSE, na = "NA")
 message(item_name, ": ", nrow(clean), " rows written to ", basename(csv_file))
 
 if (is.na(base)) {
-  warning("Repository root containing __ReadMe.xlsx not found; TSV skipped.")
+  warning("Repository root containing _PUBLIC_ROOT.md not found; TSV skipped.")
 } else {
   tsv_dir <- file.path(base, "__Public", "comparative-data")
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -69,7 +69,7 @@ if (is.na(base)) {
   })
   item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (is.na(item_encoded) || !nzchar(item_encoded)) {
-    warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+    warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped.")
   } else if (!dir.exists(tsv_dir)) {
     warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
   } else {

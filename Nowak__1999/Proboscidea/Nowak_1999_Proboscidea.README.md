@@ -22,7 +22,7 @@ per-genus registry items: the verified live census of Dec 12, 2026
 census of the AddON base on Dec 14, 2026 confirms that neither
 `Nowak__1999_Elephas` nor `Nowak__1999_Loxodonta` (both candidate
 genus names checked) and no `Nowak__1999_Proboscidea` row stands in
-`__ReadMeAddON.xlsx`. This item is a pure first registration of the
+the item registry (AddON table). This item is a pure first registration of the
 current builds; no SUPERSEDED entry is recorded for this order.
 The genus folded in by the 2026-12-18 revision (Mammuthus) was
 likewise never registered as a per-genus item; that revision is

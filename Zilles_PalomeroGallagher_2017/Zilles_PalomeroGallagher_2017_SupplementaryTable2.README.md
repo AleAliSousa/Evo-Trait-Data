@@ -3,7 +3,7 @@
 Zilles K, Palomero-Gallagher N (2017). *Multiple Transmitter Receptors in Regions and Layers of the Human
 Cerebral Cortex.* Front. Neuroanat. 11:78. doi:10.3389/fnana.2017.00078.
 
-Registry (`__ReadMe.xlsx`): Item name **`Zilles_PalomeroGallagher_2017_SupplementaryTable2`** (owner-registered row,
+Registry: Item name **`Zilles_PalomeroGallagher_2017_SupplementaryTable2`** (owner-registered row,
 Item number "Supplementary Table 2"), encoded `10.3389%2Ffnana.2017.00078_SupplementaryTable2`.
 The build brief named this item `..._TableS2`; the registry row already existed under
 `..._SupplementaryTable2`, and the registry is the authority, so every file here uses that name.

@@ -79,7 +79,7 @@ Rows are **individual brains** plus the printed group **Mean** (`observation_lev
 
 ## Registration
 
-Not yet in `__ReadMe.xlsx`. The proposed Sheet1 row is `Andersen_etal_1992_Table4_registry_row.xlsx` in this folder
+Not yet in the item registry. The proposed Sheet1 row is `Andersen_etal_1992_Table4_registry_row.xlsx` in this folder
 (see its HOW_TO_PASTE sheet). Until the owner pastes it and runs `_tools/file_list.R`, the build
 writes the CSV only and prints `not yet registered - TSV skipped`; once `Item encoded` resolves,
 the same script writes `__Public/comparative-data/<Item encoded>.tsv`.

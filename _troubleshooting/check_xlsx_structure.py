@@ -356,7 +356,7 @@ def _check_package(z, rep):
                             "that trust it, such as openpyxl in read-only mode, see too little" % (where, last))
     if all_sheets_read and sst_count is not None and n_strings is not None and sst_count != string_refs:
         rep.add("INFO", "%s: count says %d shared-string cells; the sheets have %d (common in files written "
-                        "by scripts and usually harmless; corrected in __ReadMe.xlsx on 26 Oct 2026)"
+                        "by scripts and usually harmless; corrected in the item registry on 26 Oct 2026)"
                 % (sst_part, sst_count, string_refs))
 
     # ---- calculation chain ---------------------------------------------------------

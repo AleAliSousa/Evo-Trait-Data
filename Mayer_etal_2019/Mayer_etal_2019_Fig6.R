@@ -23,9 +23,9 @@ source <- read.csv(file.path(item_dir, "Mayer_etal_2019_Fig6_pdf_transcription.c
 stopifnot(nrow(source) == 3L, identical(source$case_number, c("15-01", "15-03", "15-04")))
 write.csv(source, file.path(item_dir, "Mayer_etal_2019_Fig6.csv"), row.names = FALSE, na = "")
 
-## Public TSV (added 2026-11-09): Item encoded looked up from __ReadMe.xlsx by Item name.
+## Public TSV (added 2026-11-09): Item encoded looked up from the item registry by Item name.
 if (is.na(root)) {
-  warning("No __ReadMe.xlsx above ", item_dir, " -- public TSV NOT written.", call. = FALSE)
+  warning("No _PUBLIC_ROOT.md above ", item_dir, " -- public TSV NOT written.", call. = FALSE)
 } else {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
   if (!exists("evom1_item_encoded", mode = "function")) local({
@@ -38,7 +38,7 @@ if (is.na(root)) {
   })
   item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded)) {
-    warning("No 'Item encoded' in __ReadMe.xlsx for ", item_name, " -- public TSV NOT written.", call. = FALSE)
+    warning("No 'Item encoded' in the item registry for ", item_name, " -- public TSV NOT written.", call. = FALSE)
   } else {
     utils::write.table(source, file.path(root, "__Public", "comparative-data", paste0(item_encoded, ".tsv")),
                        sep = "\t", row.names = FALSE, na = "", fileEncoding = "UTF-8")

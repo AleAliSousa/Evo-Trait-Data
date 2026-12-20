@@ -1,7 +1,7 @@
 # Grande__1950_TablaIX
 
 **Item name** `Grande__1950_TablaIX` · **Item number** `Tabla IX` · **Item encoded** `RevClinEsp%3A39%3A1-17_TablaIX` — *derived, awaiting registration*
-(not yet in `__ReadMe.xlsx` — checked by Item name on 2026-11-03; code derived as the registry formula builds it from column C: no DOI exists, so the alternate code `RevClinEsp:39:1-17` is percent-encoded + `_` + locus, the `Babushina_etal_1991` / `Brodmann__1913` convention. Paste `Grande__1950_TablaIX_registry_row.xlsx` (sets column C to the alternate code), run `_tools/file_list.R`, rename the TSV if the registry differs.)
+(not yet in the item registry — checked by Item name on 2026-11-03; code derived as the registry formula builds it from column C: no DOI exists, so the alternate code `RevClinEsp:39:1-17` is percent-encoded + `_` + locus, the `Babushina_etal_1991` / `Brodmann__1913` convention. Paste `Grande__1950_TablaIX_registry_row.xlsx` (sets column C to the alternate code), run `_tools/file_list.R`, rename the TSV if the registry differs.)
 
 Grande, F. (1950). El consumo de oxígeno del cerebro. *Revista Clínica Española*, 39(1), 1-17 (15 octubre 1950). No DOI.
 
@@ -66,7 +66,7 @@ Compared with the Grande_1950 Tabla IX row of `classic_energetics_compilations/c
 
 ## Human visual check of snapshot
 
-Pending human RA (record `DDMMYYYY_initials` in `__ReadMe.xlsx`).
+Pending human RA (record `DDMMYYYY_initials` in the item registry).
 
 <!-- errata:begin -->
 ## Errata

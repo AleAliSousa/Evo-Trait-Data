@@ -83,7 +83,7 @@ species of TABLE 1, but this item itself carries no species column.
 
 ## Human visual check of snapshot
 
-Not yet recorded in `__ReadMe.xlsx`. A human should read a sample of entries — including some
+Not yet recorded in the item registry. A human should read a sample of entries — including some
 from the middle of each printed column and the three typographic oddities above — against
 pp. R211–R212 and record `DDMMYYYY_initials`.
 

@@ -276,7 +276,7 @@ message(item_name, ": ", nrow(final.dataframe), " rows x ", ncol(final.dataframe
         " cols written to ", base, ".csv")
 
 ## ---- public TSV --------------------------------------------------------------------
-## Item encoded is looked up in __ReadMe.xlsx by Item name (never by row number).
+## Item encoded is looked up in the item registry by Item name (never by row number).
 ## The run STOPS, rather than write a misnamed TSV, if the registry value contains
 ## whitespace or "https" (the Munger_etal_2022 guard): that happens when column A
 ## (citation) ends with anything but a single "https://doi.org/<DOI>".
@@ -295,10 +295,10 @@ if (file.exists(file.path(root, "_PUBLIC_ROOT.md"))) {
   item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
 }
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning(item_name, ": no 'Item encoded' for this Item name in __ReadMe.xlsx; public TSV ",
+  warning(item_name, ": no 'Item encoded' for this Item name in the item registry; public TSV ",
           "not written (expected ", expected_encoded, ").", call. = FALSE)
 } else if (grepl("\\s", item_encoded) || grepl("https", item_encoded, ignore.case = TRUE)) {
-  stop(item_name, ": 'Item encoded' in __ReadMe.xlsx is '", item_encoded, "'. It contains ",
+  stop(item_name, ": 'Item encoded' in the item registry is '", item_encoded, "'. It contains ",
        "whitespace and/or 'https', so the public TSV would be misnamed. Column A (citation) of ",
        "this registry row must end with a single 'https://doi.org/", doi, "' and nothing after ",
        "it (no repeated 'https://doi.org/', no trailing space). Fix column A, let the workbook ",

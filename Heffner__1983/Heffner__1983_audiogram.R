@@ -26,7 +26,7 @@
 ## lives in internal_checks/Heffner__1983_audiogram_internal_check.R. Checks report via message() /
 ## warning(); nothing here writes a snapshot or changes a value.
 ##
-## To register the item: add the rows of Heffner__1983_registry_rows.csv to __ReadMe.xlsx, build the
+## To register the item: add the rows of Heffner__1983_registry_rows.csv to the item registry, build the
 ## public TSV with the standard release step, and then validate_dataset_item() against the built files.
 
 .sp <- local({

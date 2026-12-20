@@ -85,7 +85,7 @@ final.dataframe <- df_snapshot %>%
 key_path <- if (!is.na(dataset_root)) file.path(dataset_root, "_keys", "Lyamin", "species_key.csv") else NA_character_
 if (is.na(key_path) || !file.exists(key_path)) {
   stop("Species key not found. Run this script from inside a clone of the ",
-       "repository, so this folder sits under the one holding __ReadMe.xlsx.",
+       "repository, so this folder sits under the one holding _PUBLIC_ROOT.md.",
        call. = FALSE)
 }
 key <- read.csv(key_path, stringsAsFactors = FALSE)
@@ -131,8 +131,8 @@ if (!is.na(dataset_root) && file.exists(readme_xlsx)) {
   })
   item_encoded <- unname(evom1_item_encoded(table_name, must_exist = FALSE))
   if (is.na(item_encoded)) {
-    warning("No 'Item encoded' found in __ReadMe.xlsx for Item name: ", table_name,
-            " -- add a row to __ReadMe.xlsx before final submission.")
+    warning("No 'Item encoded' found in the item registry for Item name: ", table_name,
+            " -- add a row to the item registry before final submission.")
   } else {
     dir.create(public_tsv_dir, recursive = TRUE, showWarnings = FALSE)
     write.table(final.dataframe,

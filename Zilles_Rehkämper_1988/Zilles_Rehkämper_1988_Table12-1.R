@@ -66,7 +66,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
 } else NA_character_
 
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' for '", registry_item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' for '", registry_item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(tsv_dir)) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

@@ -25,7 +25,7 @@ of Dec 12, 2026 (FILING_PLAN.md §0/§1) records none for Xenarthra, and
 a column-J census of the AddON base on Dec 14, 2026 confirms that no
 Xenarthra-genus row (all twelve originally built genus names checked)
 and no `Nowak__1999_Xenarthra` row other than this item's stands in
-`__ReadMeAddON.xlsx`. Tolypeutes was never registered as a per-genus
+the item registry (AddON table). Tolypeutes was never registered as a per-genus
 item, so nothing is superseded by folding it in; the revision is
 recorded as a new decision-history entry (2026-12-17) in
 `_SOURCE_DISPOSITION_REGISTER.md`, referencing the original filing.

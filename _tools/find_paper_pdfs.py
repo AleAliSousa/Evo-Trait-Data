@@ -7,7 +7,7 @@ Pipeline (each stage only runs for folders still unresolved):
   1. audit      read _checks/folder_audit.csv, keep paper_pdf == 0
   2. identify   folder -> full citation / DOI, from (in priority order)
                   a. _checks/paper_citations.csv         manual overrides
-                  b. __ReadMe.xlsx registry              (Item encoded prefix, DOI, title)
+                  b. The item registry              (Item encoded prefix, DOI, title)
                   c. Sensory reconciliation + references (restricted repo)
   3. endnote    match in the EndNote library via _tools/endnote.py
                   DOI -> exact;  first-author + year -> title-overlap score.

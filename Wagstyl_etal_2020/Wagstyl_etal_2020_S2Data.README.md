@@ -7,7 +7,7 @@ gradients diverge in sensory and motor cortices. *PLoS Biology, 18*(4), e3000678
 
 **Item:** Item number `S2 Data`; Item name `Wagstyl_etal_2020_S2Data`; expected Item encoded
 `10.1371%2Fjournal.pbio.3000678_S2Data` (public TSV `__Public/comparative-data/10.1371%2Fjournal.pbio.3000678_S2Data.tsv`).
-Registry row: `Wagstyl_etal_2020_S2Data_registry_row.xlsx` (not yet pasted into `__ReadMe.xlsx` — see Status). Collection
+Registry row: `Wagstyl_etal_2020_S2Data_registry_row.xlsx` (not yet pasted into the item registry — see Status). Collection
 token `Zilles` (BigBrain physical collection); Data role `both` (BigBrain rows primary; von Economo rows secondary).
 
 ## Files
@@ -99,6 +99,6 @@ data_role`. Long format: one row per area × source column (608). No unit conver
   (`10.1371%2Fjournal.pbio.3000678_S2Data.tsv`, written with the *expected* Item encoded; the script warns that the
   registry row is pending).
 - **Owner to do:** paste `Wagstyl_etal_2020_S2Data_registry_row.xlsx` row 2 as values into the first empty Sheet1 row of
-  `__ReadMe.xlsx`, run `_tools/file_list.R`, confirm J = `Wagstyl_etal_2020_S2Data` and K =
+the item registry, run `_tools/file_list.R`, confirm J = `Wagstyl_etal_2020_S2Data` and K =
   `10.1371%2Fjournal.pbio.3000678_S2Data` (rename the TSV if K differs), then re-run the build so `build_dataset_item()`
   can validate `registry_row`.

@@ -10,4 +10,4 @@ Some specimens overlap Collins et al. 2010 and Turner et al. 2016. This item is 
 
 ## Update 2026-11-09
 
-The R script now finds its own folder (so the repo-wide run_all sweep can run it from the repo root) and writes the public TSV `10.3389%2Ffncir.2013.00030_ResultsTextSurface.tsv` (Item encoded looked up in `__ReadMe.xlsx` by Item name), which had been missing. The transcription, the checks and the CSV are unchanged. The TSV now in `__Public/comparative-data/` was written from the CSV by a Python mirror of `write.table(sep = "\t", na = "")` (R NOT RUN); rerun the R to confirm.
+The R script now finds its own folder (so the repo-wide run_all sweep can run it from the repo root) and writes the public TSV `10.3389%2Ffncir.2013.00030_ResultsTextSurface.tsv` (Item encoded looked up in the item registry by Item name), which had been missing. The transcription, the checks and the CSV are unchanged. The TSV now in `__Public/comparative-data/` was written from the CSV by a Python mirror of `write.table(sep = "\t", na = "")` (R NOT RUN); rerun the R to confirm.

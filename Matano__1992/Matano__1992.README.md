@@ -22,7 +22,7 @@ the same split already applied to `Stephan_etal_1970` and `Stephan_etal_1981`.
 taxon block each row was printed under is carried in the `group` column of every CSV/TSV.
 
 > **History (2026-08-21).** Replaced the single bundled `Matano__1992_Tables1to4` item after
-> `__ReadMe.xlsx` was re-registered as four rows (`Table 1`–`Table 4`). The split is
+> The item registry was re-registered as four rows (`Table 1`–`Table 4`). The split is
 > **merge-invariant**: the four CSVs concatenate to the retired bundled CSV byte-for-byte, the
 > four TSVs to the retired bundled TSV, and `volumes_long.csv` / `volumes_wide.csv` are
 > unchanged — only provenance labels (`Source`/`item`) refine to the per-table item names.
@@ -106,7 +106,7 @@ raw (scanned tables) → hand-read snapshot csv → R script → usable csv/tsv,
 
 Each script is self-contained: run `Rscript Matano__1992_Table1.R` from anywhere, or open it in
 RStudio and click **Source** (save first). It finds the repo root by walking up to
-`__ReadMe.xlsx`; with no repo root it still writes the local CSV and warns that the TSV was
+`_PUBLIC_ROOT.md`; with no repo root it still writes the local CSV and warns that the TSV was
 skipped.
 
 ## Registration (keys)
@@ -132,7 +132,7 @@ in `__merging_volumes/volumes_compiled.R` and have their own
 mappings, one `Reference` each). The bundled term file is kept as
 `Matano__1992_Tables1to4_standardized_terms.csv.RETIRED`; `standardized_term.R` globs `*.csv`,
 so it is no longer picked up. `volumes_compiled.R` also carries all four in its `enc_override`
-map, so a lost `__ReadMe.xlsx` row degrades instead of halting the merge.
+map, so a lost registry row degrades instead of halting the merge.
 
 The olive is measured by no other source, so these values pass through Tier-1 resolution
 unopposed and are never averaged.

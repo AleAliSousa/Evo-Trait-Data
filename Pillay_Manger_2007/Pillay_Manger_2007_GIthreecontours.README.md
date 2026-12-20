@@ -2,7 +2,7 @@
 
 ## Status — built 2026-12-09; registration pending
 
-Frozen source, R reader, analysis CSV, definitions and proposed species key are present. The registry row is supplied in `Pillay_Manger_2007_registry_rows.csv` (this folder); the item is not yet in `__ReadMe.xlsx`, so the reader withholds the public TSV until registration and Item encoded recalculation (expected Item encoded `10.1111%2Fj.1460-9568.2007.05524.x_GIthreecontours`). Human visual check of snapshot: **Pending human RA** (transcribed by Buddy from the rendered page image, 2026-12-09).
+Frozen source, R reader, analysis CSV, definitions and proposed species key are present. The registry row is supplied in `Pillay_Manger_2007_registry_rows.csv` (this folder); the item is not yet in the item registry, so the reader withholds the public TSV until registration and Item encoded recalculation (expected Item encoded `10.1111%2Fj.1460-9568.2007.05524.x_GIthreecontours`). Human visual check of snapshot: **Pending human RA** (transcribed by Buddy from the rendered page image, 2026-12-09).
 
 **Validation note (2026-12-09):** the reader runs clean and its in-reader table checks pass with no warnings (see QA). The `validate_dataset_item()` run against the repo clone could **not** be completed in this build session: a system execution-risk notice flagged the clone's content during the build, and under the programme's standing rule each such notice needs a fresh explicit go-ahead naming the content before repo code is run. The pre-registration validation profile (FAIL only on the tsv / registry_row pair) is therefore **unconfirmed for this item** and must be run at registration prep, once the go-ahead is given.
 

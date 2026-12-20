@@ -37,7 +37,7 @@ Reads **only** the snapshot `Data` sheet. One row per taxon (178), 45 columns. O
 
 Measurements are left in the paper's published units — **log10** of length (mm), mass (g) or volume (cm³) — not back-transformed. See the definitions table.
 
-On save it writes the CSV next to the script and a tab-separated copy named by the item's encoded DOI (`10.1038%2Fs42003-025-08686-5_SupplementaryData1`, from `__ReadMe.xlsx`) into the shared `__Public/comparative-data/` folder.
+On save it writes the CSV next to the script and a tab-separated copy named by the item's encoded DOI (`10.1038%2Fs42003-025-08686-5_SupplementaryData1`, from the item registry) into the shared `__Public/comparative-data/` folder.
 
 ## 2. Primary references — `reference_tables/Baker_etal_2025_references.csv`
 

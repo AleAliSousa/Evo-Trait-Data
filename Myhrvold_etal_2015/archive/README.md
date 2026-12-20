@@ -11,7 +11,7 @@ The files were moved byte for byte; none was edited.
   (the live READMEs of the class items are `Myhrvold_etal_2015_AmnioteDatabaseReferencesAug2015.README.md` and `...SparseTableAug2015.README.md` in the folder above).
 - `Myhrvold_etal_2015_AmnioteDatabaseReferencesAug2015.csv_definitions.csv`, `Myhrvold_etal_2015_AmnioteSparseTableAug2015.csv_definitions.csv`: their definitions.
 - `__apply_size_rule_Myhrvold_20261203.R`: the one-off of 3 Dec 2026 that was to build the ten class items, compare them with the whole items and retire the whole items. It was never run.
-  It is out of date (it looks for `Data_Files/` in this repository, which moved to the sources repository in step 43, and for ten registry rows that are not in `__ReadMe.xlsx`).
+  It is out of date (it looks for `Data_Files/` in this repository, which moved to the sources repository in step 43, and for ten registry rows that are not in the item registry).
   Its job was done by the step 45 patch after the same comparison was made row by row on 13 Dec 2026 (see `step45_public_NOTES.md`). Do not run it.
 
 ## What was removed (Git history keeps all of it)

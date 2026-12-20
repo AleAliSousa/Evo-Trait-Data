@@ -139,8 +139,8 @@ if (requireNamespace("readxl", quietly = TRUE) && file.exists(file.path(base, "_
     utils::write.table(final.dataframe, file.path(base, "__Public", "comparative-data", paste0(item_encoded, ".tsv")),
                        sep = "\t", row.names = FALSE, quote = FALSE, na = "", fileEncoding = "UTF-8")
   } else {
-    message(item_name, " is not (uniquely) registered in __ReadMe.xlsx; public TSV not written.")
+    message(item_name, " is not (uniquely) registered in the item registry; public TSV not written.")
   }
 } else {
-  message("readxl or __ReadMe.xlsx unavailable; public TSV not written.")
+  message("readxl or the repository root (_PUBLIC_ROOT.md) unavailable; public TSV not written.")
 }

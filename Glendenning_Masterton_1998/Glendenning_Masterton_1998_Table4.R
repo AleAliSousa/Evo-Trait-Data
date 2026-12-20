@@ -109,7 +109,7 @@ final.dataframe <- bind_rows(out) %>%
 stopifnot(nrow(final.dataframe) == 12L * 53L)
 
 ## WRITE CSV + PUBLIC TSV ---------------------------------------------
-## No __ReadMe.xlsx row yet: Item encoded is derived by the house convention
+## No registry row yet: Item encoded is derived by the house convention
 ## (url-encoded DOI + "_" + compacted Item number) and, once the owner pastes
 ## the registry row, must equal the registry value (checked below).
 write.csv(final.dataframe, final_csv, row.names = FALSE, na = "", fileEncoding = "UTF-8")
@@ -132,7 +132,7 @@ if (!is.na(base)) {
     if (!identical(item_encoded, expected_encoded))
       stop("Registry Item encoded '", item_encoded, "' != derived '", expected_encoded,
            "' -- the registry is the authority; rename the TSV.", call. = FALSE)
-  } else warning("Item not yet in __ReadMe.xlsx; using derived Item encoded ", expected_encoded)
+  } else warning("Item not yet in the item registry; using derived Item encoded ", expected_encoded)
 }
 if (grepl("_$", item_encoded)) stop("Item encoded ends with '_'", call. = FALSE)
 if (!is.na(tsv_dir) && dir.exists(tsv_dir)) {

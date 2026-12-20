@@ -5,7 +5,7 @@
 ##
 ## Input : Elston_etal_1999_TABLE1_snapshot.csv
 ## Output: Elston_etal_1999_TABLE1.csv and __Public/comparative-data/<Item encoded>.tsv
-##         (Item encoded looked up in __ReadMe.xlsx Sheet1 by Item name).
+##         (Item encoded looked up in the item registry (main table) by Item name).
 ##
 ## Basal dendritic field areas of layer III pyramidal cells by case (animal) and visual
 ## area, as printed (×10⁴ µm²), converted to µm².

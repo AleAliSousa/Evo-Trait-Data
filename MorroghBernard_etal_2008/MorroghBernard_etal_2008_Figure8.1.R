@@ -54,7 +54,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
   source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
 })
 item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
-if (is.na(item_encoded)) stop("Register this item in __ReadMe.xlsx")
+if (is.na(item_encoded)) stop("Register this item in the item registry")
 stopifnot(!is.na(item_encoded), nzchar(item_encoded), !grepl("_$", item_encoded))
 dir.create(file.path(repo,"__Public","comparative-data"),recursive=TRUE,showWarnings=FALSE)
 write_tsv(final.dataframe, file.path(repo,"__Public","comparative-data",paste0(item_encoded,".tsv")),na="",quote="needed")

@@ -221,7 +221,7 @@ if (file.exists(file.path(root, "_PUBLIC_ROOT.md"))) {
 }
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded)) {
   item_encoded <- paste0(gsub("/", "%2F", doi, fixed = TRUE), "_", locus)
-  message(item_name, ": not (yet) in __ReadMe.xlsx; public TSV named by the derived code ",
+  message(item_name, ": not (yet) in the item registry; public TSV named by the derived code ",
           item_encoded, " (awaiting registration)")
 }
 stopifnot(!grepl("_$", item_encoded))

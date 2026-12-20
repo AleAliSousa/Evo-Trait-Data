@@ -10,7 +10,7 @@ New constructed prose capture extracted from actual PDF Discussion pp.4–5 by P
 
 ## Data readable → Online database
 
-Build `Dooley_etal_2012_DiscussionText.R` is self-locating and reads `Dooley_etal_2012_DiscussionText_snapshot.csv`; it does not embed or regenerate source values. Item name comes from the script filename; encoded public stem is resolved from `__ReadMe.xlsx`, Sheet1, by Item name. The registry workbook is not edited.
+Build `Dooley_etal_2012_DiscussionText.R` is self-locating and reads `Dooley_etal_2012_DiscussionText_snapshot.csv`; it does not embed or regenerate source values. Item name comes from the script filename; encoded public stem is resolved from the item registry (main table), by Item name. The registry workbook is not edited.
 
 Outputs: `Dooley_etal_2012_DiscussionText.csv` (8 rows × 8 columns) and `__Public/comparative-data/10.1016%2Fj.neuroscience.2012.07.065_DiscussionText.tsv`. Definitions: `reference_tables/Dooley_etal_2012_DiscussionText_definitions.csv` (fixed 10-column schema). Publication context not part of the printed table lives in item-scoped `reference_tables/*_context.csv`, where present. Printed species names are retained; species harmonisation is deferred to collection-scoped keys and not hardcoded.
 

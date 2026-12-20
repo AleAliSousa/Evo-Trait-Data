@@ -254,7 +254,7 @@ unreachable the app stops with an explicit error rather than falling back to a
 possibly-stale copy; see "Why `data/` holds only two files" above.
 
 Only two files are genuinely *derived* (the trait table is melted from `.xlsx`;
-the manifest joins filenames to citations in `__ReadMe.xlsx`), so a small build
+the manifest joins filenames to citations in the item registry), so a small build
 step is still needed. The updater above handles this. To do it by hand:
 
 ```r

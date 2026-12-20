@@ -23,7 +23,7 @@ cleaning; `CastilloMorales_etal_2016_Table1.R` reads only that snapshot
 and writes `CastilloMorales_etal_2016_Table1.csv` and the DOI-coded
 public TSV. See `CastilloMorales_etal_2016_Table1.README.md` for the
 data role (secondary compilation), caveats and table checks. Registry
-row in `__ReadMe.xlsx` added 2026-11-18.
+row in the item registry added 2026-11-18.
 
 Quality Notes:
 

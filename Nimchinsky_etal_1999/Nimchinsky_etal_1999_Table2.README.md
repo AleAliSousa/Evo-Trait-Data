@@ -1,6 +1,6 @@
 # Nimchinsky et al. 1999 — Table 2 (soma volumes, ACC area 24, 5 hominoids)
 Nimchinsky EA, Gilissen E, Allman JM, Perl DP, Erwin JM, Hof PR (1999). *A neuronal morphologic type unique to humans and great apes.* Proc Natl Acad Sci USA 96(9):5268-5273. doi:10.1073/pnas.96.9.5268. PMID 10220455. PMC21853.
-Full title (`__ReadMe.xlsx`): **"Table 2. Volumes of layer V spindle and pyramidal cells and small-layer VI fusiform cells"**
+Full title (the item registry): **"Table 2. Volumes of layer V spindle and pyramidal cells and small-layer VI fusiform cells"**
 
 ## Source->Snapshot
 Open-access HTML, `https://pmc.ncbi.nlm.nih.gov/articles/PMC21853/`, `section#T2` (snapshot HOWTO method 2). -> `..._Table2_snapshot.csv`: 5 rows, flat layout, cells verbatim including the thousands commas, the `±`, and the significance markers (`6,648 ± 2,667*†`).

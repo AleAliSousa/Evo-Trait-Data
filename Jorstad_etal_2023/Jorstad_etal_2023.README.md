@@ -25,4 +25,4 @@ Combining these would mix metadata, counts, proportions, percentages, and ratios
 - The exact denominator semantics for each MERFISH metric should be retained from the publication/supplement legend when the complete supplementary legend becomes available.
 - One MERFISH donor-area combination is blank in the supplied worksheet and remains missing.
 - No values were transcribed from plots or estimated.
-- `__ReadMe.xlsx` was not modified. Use `Jorstad_etal_2023_registry_rows_for_review.csv`.
+- The item registry was not modified. Use `Jorstad_etal_2023_registry_rows_for_review.csv`.

@@ -2,7 +2,7 @@
 
 ## Status — built 2026-12-09; registration pending
 
-Frozen source, R reader, analysis CSV, definitions and proposed species key are present. The registry row is supplied in `Hall_etal_2012_registry_rows.csv` (this folder); the item is not yet in `__ReadMe.xlsx`, so the reader withholds the public TSV until registration and Item encoded recalculation (expected Item encoded `10.1098%2Frspb.2012.2258_ESMdataset`). Human visual check of snapshot: **Pending human RA** (values read by Buddy from the rendered page images of the ESM PDF, 2026-12-09).
+Frozen source, R reader, analysis CSV, definitions and proposed species key are present. The registry row is supplied in `Hall_etal_2012_registry_rows.csv` (this folder); the item is not yet in the item registry, so the reader withholds the public TSV until registration and Item encoded recalculation (expected Item encoded `10.1098%2Frspb.2012.2258_ESMdataset`). Human visual check of snapshot: **Pending human RA** (values read by Buddy from the rendered page images of the ESM PDF, 2026-12-09).
 
 ## Source → snapshot
 

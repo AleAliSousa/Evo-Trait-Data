@@ -8,7 +8,7 @@
 ##
 ## These are published REGRESSION STATISTICS (allometric scaling of lobe surface
 ## on endocranial volume), not per-specimen measurements -> role = secondary.
-## NOTE: this item is not (yet) in __ReadMe.xlsx; the TSV lookup will warn/skip
+## NOTE: this item is not (yet) in the item registry; the TSV lookup will warn/skip
 ## until a registry row + Item encoded is added (see the proposed-registry xlsx).
 
 options(scipen = 999)
@@ -83,7 +83,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
 } else NA_character_
 
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' for '", item_name, "' in __ReadMe.xlsx; TSV skipped ",
+  warning("No 'Item encoded' for '", item_name, "' in the item registry; TSV skipped ",
           "(add a registry row: proposed code 10.1016%2Fj.jhevol.2012.03.007_Table2).")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")

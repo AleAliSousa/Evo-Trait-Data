@@ -6,7 +6,7 @@ Nakanishi, O., Ishikawa, T., Imamura, Y., & Hirakawa, T. (1997). Inhibition of c
 
 **Item full original title:** TABLE II Modification of cerebral circulatory and metabolic Response to N2O by pretreatment with 6-Hydroxydopamine in dogs (p. 1011)
 
-> **Not yet registered.** No `__ReadMe.xlsx` row exists; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus), the Mink_etal_1981 convention. Paste `Nakanishi_etal_1997_TABLEII_registry_row.xlsx` to register.
+> **Not yet registered.** No registry row exists; the public TSV is named by the code the registry formula would build (DOI with `/` percent-encoded, `_`, item locus), the Mink_etal_1981 convention. Paste `Nakanishi_etal_1997_TABLEII_registry_row.xlsx` to register.
 
 ## Source
 

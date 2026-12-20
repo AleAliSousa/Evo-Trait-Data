@@ -37,7 +37,7 @@ left and right blocks for analysis. The analysis CSV SHA-256 remained
 - **Definitions:** `reference_tables/Kruska__1980_Tabelle1_definitions.csv`.
 - **Online database:** public TSV
   `10.1111%2Fj.1439-0469.1980.tb00738.x_Tabelle1.tsv` in
-  `__Public/comparative-data/`; registry row in `__ReadMe.xlsx`
+  `__Public/comparative-data/`; registry row in the item registry
   (Item name `Kruska__1980_Tabelle1`).
 
 ## Data role and caveats

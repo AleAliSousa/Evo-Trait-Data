@@ -43,7 +43,7 @@ filtered data. It must carry the standing disclaimer:
 
 The repo holds ~2,800 files in ~175 study folders plus working folders. Everything needed to
 answer "what data is here?" already exists, spread across sources only the builder knows how to
-join: `__ReadMe.xlsx` Sheet1 (380 items), `_keys/variable_catalog.csv` (~1,144 variables),
+join: The item registry (main table) (380 items), `_keys/variable_catalog.csv` (~1,144 variables),
 `_keys/species_taxonomy.csv` + `genus_family.csv` (93% of species resolvable to Order/Family),
 `_keys/anatomy_reference.csv`, the public TSVs in `__Public/comparative-data/` (300 tables), and
 the folders themselves. "Which papers give me cerebellum volumes for carnivores?" is currently
@@ -74,7 +74,7 @@ __Finder/
 Update_Finder.command / .bat   NEW  double-click launchers (mirror Update_ShinyApp.*)
 ```
 
-`build_finder_index.R` is the only new moving part: it reads `__ReadMe.xlsx`, `_keys/*.csv`,
+`build_finder_index.R` is the only new moving part: it reads the item registry, `_keys/*.csv`,
 public-TSV headers, and a folder listing; it writes only into `__Finder/data/`. The app loads the
 derived index (a few hundred KB), not the merged long tables — cold start well under a second.
 Runtime data flow is identical to the existing app (fetch from `raw.githubusercontent.com`, local

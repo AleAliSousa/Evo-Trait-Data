@@ -1,7 +1,7 @@
 # Buchsbaum_etal_1989_TableI
 
 **Item name** `Buchsbaum_etal_1989_TableI` · **Item number** `Table I` · **Item encoded** `10.1016%2F0024-3205(89)90021-0_TableI` — *derived, awaiting registration*
-(not yet in `__ReadMe.xlsx`; code derived as the registry formula builds it: DOI percent-encoded + `_` + locus, the
+(not yet in the item registry; code derived as the registry formula builds it: DOI percent-encoded + `_` + locus, the
 Mink_etal_1981 convention. Paste `Buchsbaum_etal_1989_TableI_registry_row.xlsx`, run `_tools/file_list.R`, rename the TSV if the registry differs.)
 
 Buchsbaum, M. S., Gillin, J. C., Wu, J., Hazlett, E., Sicotte, N., Dupont, R. M., & Bunney, W. E., Jr. (1989). Regional cerebral glucose metabolic rate in human sleep assessed by positron emission tomography. *Life Sciences*, 45(15), 1349-1356. <https://doi.org/10.1016/0024-3205(89)90021-0>
@@ -80,7 +80,7 @@ Kaufman 2004 (6 rows) copied the AWAKE arm (n = 10) exactly, mean and SD: Fronta
 
 ## Human visual check of snapshot
 
-Pending human RA (record `DDMMYYYY_initials` in `__ReadMe.xlsx`).
+Pending human RA (record `DDMMYYYY_initials` in the item registry).
 
 <!-- errata:begin -->
 <!-- errata:end -->

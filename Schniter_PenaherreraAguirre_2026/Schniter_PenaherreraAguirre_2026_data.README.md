@@ -8,7 +8,7 @@ Species-level dataset (Zenodo, April 2026) for **42 primate species**. The trait
 is **vocal repertoire size = the number of distinct vocalization types** a species produces.
 
 ## This is "number of vocalizations" data
-Tagged `behavioural (vocal repertoire)` in `__ReadMe.xlsx`. Two repertoire columns are carried:
+Tagged `behavioural (vocal repertoire)` in the item registry. Two repertoire columns are carried:
 
 - `vocal_repertoire_size_MS2005` — the original values compiled by **McComb & Semple (2005)**.
 - `vocal_repertoire_size_updated` — the paper's **contemporary update**; where a newer bioacoustic

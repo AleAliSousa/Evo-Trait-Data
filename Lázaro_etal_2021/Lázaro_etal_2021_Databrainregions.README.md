@@ -1,6 +1,6 @@
 # Lázaro_etal_2021_Databrainregions
 
-Source: `Data_brain_regions.csv` (held in the private source repository: `Lázaro_etal_2021/Data_brain_regions.csv`). born-digital Dryad CSV; byte-identical frozen copy. Registry item: `Lázaro_etal_2021_Databrainregions` in `__ReadMe.xlsx`.
+Source: `Data_brain_regions.csv` (held in the private source repository: `Lázaro_etal_2021/Data_brain_regions.csv`). born-digital Dryad CSV; byte-identical frozen copy. Registry item: `Lázaro_etal_2021_Databrainregions` in the item registry.
 
 ## Build
 

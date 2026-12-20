@@ -4,7 +4,7 @@ Grabowski, M., Kopperud, B. T., Tsuboi, M., & Hansen, T. F. (2023). Both diet an
 
 Data: Dryad, https://doi.org/10.5061/dryad.2547d7wpg (Data File S1).
 
-**Registry:** no row yet in `__ReadMe.xlsx`. Item number (col D) **Data File S1 Diet Multiple Sources** → Item name **`Grabowski_etal_2023_DataFileS1DietMultipleSources`**, Item encoded **`10.5061%2Fdryad.2547d7wpg_DataFileS1DietMultipleSources`**. The row to paste is in `out/registry_rows_digital.json`; the script looks both names up live.
+**Registry:** no row yet in the item registry. Item number (col D) **Data File S1 Diet Multiple Sources** → Item name **`Grabowski_etal_2023_DataFileS1DietMultipleSources`**, Item encoded **`10.5061%2Fdryad.2547d7wpg_DataFileS1DietMultipleSources`**. The row to paste is in `out/registry_rows_digital.json`; the script looks both names up live.
 
 ## Frozen source (born-digital, no derived snapshot)
 `Grabowski_SB_Data_File_S1.xlsx` is the untouched Dryad Data File S1 (https://doi.org/10.5061/dryad.2547d7wpg), kept under its original name in `Grabowski_etal_2023/` (sha256 `3f407068a9fc6fb5ace78fd8c468ed440108cd9eeef579cd71de4fa4b0b2df08`). This workbook is the frozen input. The R reader reads the named sheet directly with `readxl` (`col_types = "list"`, positional).
@@ -21,7 +21,7 @@ Each block is one species: one row per source (study group, population, season o
 ## Build
 `Grabowski_etal_2023_DataFileS1DietMultipleSources.R` (run: `Rscript Grabowski_etal_2023/Grabowski_etal_2023_DataFileS1DietMultipleSources.R`) reads the frozen file and writes:
 - `Grabowski_etal_2023_DataFileS1DietMultipleSources.csv`: 48 rows × 21 columns (UTF-8 with BOM, house C6).
-- the public TSV `__Public/comparative-data/10.5061%2Fdryad.2547d7wpg_DataFileS1DietMultipleSources.tsv`, after looking up *Item encoded* by *Item name* in `__ReadMe.xlsx` (it warns and writes no TSV while the registry row is missing). The mirror wrote it locally as `out/__Public_local/10.5061__dryad.2547d7wpg_DataFileS1DietMultipleSources.tsv` (`%2F` → `__`; see `out/tsv_manifest_digital.json`).
+- the public TSV `__Public/comparative-data/10.5061%2Fdryad.2547d7wpg_DataFileS1DietMultipleSources.tsv`, after looking up *Item encoded* by *Item name* in the item registry (it warns and writes no TSV while the registry row is missing). The mirror wrote it locally as `out/__Public_local/10.5061__dryad.2547d7wpg_DataFileS1DietMultipleSources.tsv` (`%2F` → `__`; see `out/tsv_manifest_digital.json`).
 
 Definitions: `reference_tables/Grabowski_etal_2023_DataFileS1DietMultipleSources_definitions.csv` (21 columns + 7 `Method:` rows; printed header and column letter in *Source Note*).
 

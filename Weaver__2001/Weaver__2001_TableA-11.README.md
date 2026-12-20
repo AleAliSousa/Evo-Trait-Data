@@ -35,4 +35,4 @@ PCF and CBLM volumes printed in **cc**; converted to project units **mm³** (× 
 
 ## Registry note
 
-Not currently in `__ReadMe.xlsx`. Found while mining the dissertation for additional real data. Proposed registry entry: `Item name` `Weaver__2001_TableA-11`, `Item encoded` `UMI%3A3017523_TableA-11` (see the proposed-registry xlsx). Until added, the `.R` writes the local CSV and skips the TSV with a warning.
+Not currently in the item registry. Found while mining the dissertation for additional real data. Proposed registry entry: `Item name` `Weaver__2001_TableA-11`, `Item encoded` `UMI%3A3017523_TableA-11` (see the proposed-registry xlsx). Until added, the `.R` writes the local CSV and skips the TSV with a warning.

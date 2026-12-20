@@ -23,7 +23,7 @@ Karbowski's per-species averages.
 - Scripts: `Karbowski__2007_TableS<N>.R`, one per table S1-S23 (each reads its own `_snapshot.xlsx` copy; formerly the single script `Karbowski__2007_TablesS1-S23.R`).
 - Per table: local `Karbowski__2007_Table S<N>.csv` and DOI-encoded public TSV
   `__Public/comparative-data/10.1186%2F1741-7007-5-18_Table S<N>.tsv`
-  (code looked up from `__ReadMe.xlsx` Sheet1, `Item encoded` matched on `Item name`).
+  (code looked up from the item registry (main table), `Item encoded` matched on `Item name`).
 
 ### Tidy long schema (all 23 tables, one row per printed value × measure)
 `table, source_snapshot_row, structure, subregion, species_printed, species, is_average,`
@@ -74,7 +74,7 @@ Karbowski's per-species averages.
   averages and S11 summaries is retained in the merge's value-reference link table.
 - For project-standard CMRO2, S1's mL O2/g/min values are multiplied by 100 and by
   44.64 µmol/mL. Raw value/unit columns are retained beside the standardized values.
-- Registry: 23 rows (Table S1–S23) added to `__ReadMe.xlsx` Sheet1 after the existing
+- Registry: 23 rows (Table S1–S23) added to the item registry (main table) after the existing
   Karbowski Table 1 row.
 - `squirrel` → *Spermophilus tridecemlineatus* is provisional (Frerichs et al 1995 used
   ground squirrels; only appears in Table S2).

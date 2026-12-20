@@ -72,7 +72,7 @@ The working transcriptions and the cross-source comparison live in `Evo-Trait-Da
 
 ## Human visual check of snapshot
 
-Pending human RA (record `DDMMYYYY_initials` in `__ReadMe.xlsx`).
+Pending human RA (record `DDMMYYYY_initials` in the item registry).
 
 <!-- errata:begin -->
 ## Errata

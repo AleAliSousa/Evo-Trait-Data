@@ -1,7 +1,7 @@
 # Evo-Trait-Data
 
 Public source, build, and merged-data repository of Evo-Trait-Data (aims: see `README.md`). Refer to
-`__ReadMe.xlsx` for the dataset registry. That workbook, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv`
+the item registry (main table) for the dataset registry. That workbook, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv`
 are generated views: an item is registered by its record file,
 `<item directory>/reference_tables/<stem>_registry.csv`, and the views are written by
 `_tools/registry/assemble_registry.py`, never by hand (see `_tools/registry/README.md`).

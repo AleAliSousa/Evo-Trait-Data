@@ -225,7 +225,7 @@ snapshot script writes the hardcopy and the item script only reads it.
 
 ---
 
-## 4. The public TSV + the registry (`__ReadMe.xlsx`)
+## 4. The public TSV + the registry
 
 Every built table gets a copy in **`__Public/comparative-data/`**, named by its **Item encoded**
 (a URL-safe DOI/PMID/ISBN + table), e.g. `PMID%3A7161483_Table1.tsv`,
@@ -240,6 +240,7 @@ if (!exists("evom1_item_encoded", mode = "function")) local({
   o <- NULL; for (fr in rev(sys.frames())) if (!is.null(fr$ofile)) { o <- fr$ofile; break }
   d <- if (!is.null(o)) dirname(normalizePath(o)) else if (length(a)) dirname(normalizePath(gsub("~+~", " ", sub("^--file=", "", a[1]), fixed = TRUE), mustWork = FALSE)) else getwd()
   while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d)
+  if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) { d <- getwd(); while (dirname(d) != d && !file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- dirname(d) }
   if (!file.exists(file.path(d, "_helpers", "item_registry.R"))) d <- Sys.getenv("EVOM1_REPO", d)
   source(file.path(d, "_helpers", "item_registry.R"), local = FALSE)
 })
@@ -257,11 +258,11 @@ rewrite a script that its work does not otherwise change.
 
 Since step 52 (17 December 2026) an item is registered by its **record file**,
 `<item directory>/reference_tables/<stem>_registry.csv` (one line per registry field).
-`__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are generated
-views of the records: `_tools/registry/assemble_registry.py` writes them whole and they are
-never edited by hand. The lookup above reads the record itself, not a generated workbook; for a
-new item still write the record and run the assembler before the build. Commit the record, never the
-generated files (the owner's build on `main` commits those). `Item name` and `Item encoded`
+Since step 52c the registry has no generated file in git: `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and
+`_checks/registry_snapshot.csv` left the repository. `_tools/registry/assemble_registry.py` validates the
+records; with `--export` it writes a workbook to read (`__Registry_view.xlsx`, ignored by git, never
+committed). The lookup above reads the record itself; for a new item still write the record and run the
+assembler before the build. Commit the record. `Item name` and `Item encoded`
 are stored in the record and enforced by the naming rule: a record that fails stops the
 assembler before a TSV is written. The legacy names listed in
 `_tools/registry/legacy_name_rule_exceptions.csv` wait for the new naming rule. Record
@@ -271,7 +272,7 @@ Since step 52b two more files are generated views: `_SOURCE_DISPOSITION/verbatim
 (its rows are pieces beside the items, written with `_tools/registry/add_redaction_row.py`) and
 `_SOURCE_DISPOSITION_REGISTER.md` (its entries are records, written with
 `_tools/registry/new_disposition_record.py`, only when a disposition changes). A session commits
-pieces and records, never one of the five generated files; the steps are in `_tools/registry/README.md`.
+pieces and records, never one of the two generated views; the steps are in `_tools/registry/README.md`.
 
 Sheet1 has one row per registered item. Use the current field names when
 writing a registry record. Keep the owner's `sequence`, DOI override, `Item
@@ -608,7 +609,7 @@ applies this rubric.
       with identifiers, units, qualifiers and variable definitions sufficient to interpret them
 - [ ] **DOI/PMID TSV in `__Public/comparative-data/`**; `Item number` set in the item's registry record *(invariant)*
 - [ ] registry record written and the assembler run without a validation error; the record is in the commit, the
-      generated `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are not
+      reading workbook `__Registry_view.xlsx` is not (git ignores it)
 - [ ] if the item has a redacted twin: its row is in a redaction piece (`_tools/registry/add_redaction_row.py`); if the item
       changes a disposition: a decision record and a history note (`_tools/registry/new_disposition_record.py`); the generated
       `_SOURCE_DISPOSITION/verbatim_redaction_register.csv` and `_SOURCE_DISPOSITION_REGISTER.md` are not in the commit
@@ -655,7 +656,7 @@ directory remains the sole source of truth, and the spreadsheet stays a tracker 
 second manually maintained list.
 
 Since step 52 (17 December 2026) the spreadsheet is not maintained by hand at all. The registry is
-the set of per-item record files; `__ReadMe.xlsx` (with its `AUTO_Public_TSV_FileList` sheet),
-`__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are generated from them by
-`_tools/registry/assemble_registry.py`, and `_tools/file_list.R` stops at a guard
+the set of per-item record files. Since step 52c `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and
+`_checks/registry_snapshot.csv` are no longer in the repository; a workbook to read is written on request by
+`_tools/registry/assemble_registry.py --export`, and `_tools/file_list.R` stops at a guard
 (`_tools/registry/README.md`).

@@ -123,7 +123,7 @@ build converts it to Hz (f = 1000 x 10^lg f).
 | `Babushina_etal_1991_Figure1.R`, `Babushina_etal_1991_Figure1.csv`, public TSV, `reference_tables/Babushina_etal_1991_Figure1_definitions.csv` | built 2026-10-30 (see Build) |
 
 Human visual check of the snapshot: pending. The digitisation was done and
-checked by an AI assistant only; record the person and date in `__ReadMe.xlsx`
+checked by an AI assistant only; record the person and date in the item registry
 when checked.
 
 ## Build (2026-10-30)

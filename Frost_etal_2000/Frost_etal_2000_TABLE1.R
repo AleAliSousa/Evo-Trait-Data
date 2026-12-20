@@ -367,7 +367,7 @@ message(item_name, ": ", nrow(final.dataframe), " rows x ", ncol(final.dataframe
         " cols written to ", base, ".csv")
 
 ## ---- public TSV ----------------------------------------------------------------
-## Item encoded is looked up in __ReadMe.xlsx by Item name (never by row number).
+## Item encoded is looked up in the item registry by Item name (never by row number).
 if (file.exists(file.path(root, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(root, "_helpers", "item_registry.R")))) source(file.path(root, "_helpers", "item_registry.R"), local = FALSE)
   if (!exists("evom1_item_encoded", mode = "function")) local({
@@ -381,7 +381,7 @@ if (file.exists(file.path(root, "_PUBLIC_ROOT.md"))) {
   item_encoded <- unname(evom1_item_encoded(item_name, must_exist = FALSE))
   if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) ||
       grepl("_$", item_encoded))
-    stop("No usable 'Item encoded' in __ReadMe.xlsx for ", item_name,
+    stop("No usable 'Item encoded' in the item registry for ", item_name,
          " -- refusing to write NA.tsv.", call. = FALSE)
   tsv_dir <- file.path(root, "__Public", "comparative-data")
   if (dir.exists(tsv_dir)) {
@@ -389,4 +389,4 @@ if (file.exists(file.path(root, "_PUBLIC_ROOT.md"))) {
                 sep = "\t", row.names = FALSE, quote = TRUE, na = "", fileEncoding = "UTF-8")
     message(item_name, ": public TSV ", item_encoded, ".tsv")
   } else warning(item_name, ": __Public/comparative-data not found; public TSV not written.")
-} else warning(item_name, ": __ReadMe.xlsx not found above ", folder, "; public TSV not written.")
+} else warning(item_name, ": _PUBLIC_ROOT.md not found above ", folder, "; public TSV not written.")

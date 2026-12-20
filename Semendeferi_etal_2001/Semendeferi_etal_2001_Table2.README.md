@@ -3,7 +3,7 @@
 Semendeferi K, Armstrong E, Schleicher A, Zilles K, Van Hoesen GW (2001). *Prefrontal Cortex in
 Humans and Apes: A Comparative Study of Area 10.* Am J Phys Anthropol 114(3):224-241.
 
-Full table title (for `__ReadMe.xlsx`): **"Table 2. Volumes of the brain and area 10 in all hominoids"**
+Full table title (for the item registry): **"Table 2. Volumes of the brain and area 10 in all hominoids"**
 
 ## Source -> Snapshot
 PDF p. 11 (text layer, clean). `Semendeferi_etal_2001_Table2_snapshot.csv` faithful (mm3, thousands

@@ -6,7 +6,7 @@
 ##
 ## Input : Clancy_etal_2001_Table2_snapshot.csv  (transcribed from PDF p.6; 50 printed rows x 13 columns)
 ## Output: <script stem>.csv   LONG: one row per table row x column that holds a value
-##         <Item encoded>.tsv in __Public/comparative-data/  (named from __ReadMe.xlsx)
+##         <Item encoded>.tsv in __Public/comparative-data/  (named from the item registry)
 
 options(scipen = 999)
 ## ---- paths: self-contained (Rscript or RStudio; full repo or lone folder) ----
@@ -21,7 +21,7 @@ options(scipen = 999)
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder      <- dirname(.sp)                              # this paper's folder
-item_name   <- tools::file_path_sans_ext(basename(.sp))  # = file name, matches __ReadMe.xlsx
+item_name   <- tools::file_path_sans_ext(basename(.sp))  # = file name, matches the item registry
 source_name <- sub("_Table[^_]*$", "", item_name)         # Clancy_etal_2001_Table2 -> Clancy_etal_2001
 snapshot_csv <- paste0(item_name, "_snapshot.csv")
 output_csv  <- paste0(item_name, ".csv")                 # project convention: output derives from script name
@@ -71,7 +71,7 @@ clean <- do.call(rbind, out)
 clean$source <- source_name
 write.csv(clean, output_csv, row.names = FALSE)
 
-## ---- public TSV: look up the DOI/PMID code from __ReadMe.xlsx (don't hardcode) ----
+## ---- public TSV: look up the DOI/PMID code from the item registry (don't hardcode) ----
 tsv_dir      <- file.path(base, "__Public/comparative-data/")
 item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md"))) {
   if (!exists("evom1_item_encoded", mode = "function") && isTRUE(file.exists(file.path(base, "_helpers", "item_registry.R")))) source(file.path(base, "_helpers", "item_registry.R"), local = FALSE)
@@ -86,7 +86,7 @@ item_encoded <- if (!is.na(base) && file.exists(file.path(base, "_PUBLIC_ROOT.md
   unname(evom1_item_encoded(item_name, must_exist = FALSE))
 } else NA_character_
 if (is.na(item_encoded) || !nzchar(item_encoded)) {
-  warning("No 'Item encoded' (DOI) for '", item_name, "' in __ReadMe.xlsx; TSV skipped.")
+  warning("No 'Item encoded' (DOI) for '", item_name, "' in the item registry; TSV skipped.")
 } else if (!dir.exists(path.expand(tsv_dir))) {
   warning("Shared folder not found: ", tsv_dir, "; TSV skipped.")
 } else {

@@ -42,7 +42,7 @@ The values were read from the PDF text layer by `Savage_etal_2004_Appendix1_snap
 assistant on 2026-10-23. They were checked by the arithmetic table check below and by the stated species count
 (Methods p. 259: "values for 626 species"; the extraction finds exactly 626 species-average rows). **An RA
 side-by-side check of the snapshot against the PDF pages is still pending**: record it in the last
-`__ReadMe.xlsx` column when done.
+The registry column when done.
 
 ## Cleaning steps
 - Numbers: "34 779·3" becomes 34779.3. Mass is in g (project unit) and BMR in W, both as printed; no conversion.

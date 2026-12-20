@@ -4,7 +4,7 @@ Johansen A, Beliveau V, Colliander E, Raval NR, Dam VH, et al. (2024). *An In Vi
 Human Brain Atlas of Synaptic Density.* J. Neurosci. 44(33):e1750232024.
 doi:10.1523/JNEUROSCI.1750-23.2024.
 
-Registry (`__ReadMe.xlsx`): Item name **`Johansen_etal_2024_Table2`**, encoded
+Registry: Item name **`Johansen_etal_2024_Table2`**, encoded
 `10.1523%2FJNEUROSCI.1750-23.2024_Table2`.
 
 ## ⚠️ Single-species (human) reference atlas — not comparative across species

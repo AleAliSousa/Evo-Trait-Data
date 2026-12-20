@@ -46,7 +46,7 @@ matched every column to its source by value (see `crosspub_Smaers2017_FINDINGS.m
 
 **Merge consequence:** in `__merging_volumes`, **do NOT add this table's `primary_visual`** — it is
 Frahm 1984's area striata (already Tier 1) and would double-count; `prefrontal` likewise duplicates
-the Smaers 2011 raw. This table is registered as `Data role = both (compilation)` in `__ReadMe.xlsx`
+the Smaers 2011 raw. This table is registered as `Data role = both (compilation)` in the item registry
 with a `Flags pre-addressed` note.
 
 **Two flags carried in the definitions and reproduced from the source as-is:**

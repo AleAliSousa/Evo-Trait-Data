@@ -14,7 +14,7 @@ From the repository root, run:
 Rscript --vanilla Nelson_etal_2011/Nelson_etal_2011_Table3.R
 ```
 
-The script reads only its frozen snapshot, writes the 48-row local CSV and DOI-coded public TSV, and uses `__ReadMeAddON.xlsx` while the main registry is occupied. Checks require 16 unique subjects, numeric LI within −1 to 1, and three retained task series. The table has no independent printed total to recompute. It is not figure-derived, so a replot is not applicable.
+The script reads only its frozen snapshot, writes the 48-row local CSV and DOI-coded public TSV, and uses the item registry (AddON table) while the main registry is occupied. Checks require 16 unique subjects, numeric LI within −1 to 1, and three retained task series. The table has no independent printed total to recompute. It is not figure-derived, so a replot is not applicable.
 
 ## Layout audit, 2026-11-28
 

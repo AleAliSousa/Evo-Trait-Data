@@ -27,7 +27,7 @@ Table 1 extracted from the PDF (page 5) with `tabulapdf` (`extract_tables(pdf_fi
 Staged as a DOI-coded TSV in `__Public/comparative-data/`:
 
 - `10.1002%2Fcne.70089_TABLE1.tsv`  <-- ONLINE COPY (read by the merge pipeline)
-- Code registered in `__ReadMe.xlsx` (Item name `AvelinodeSouza_etal_2025_TABLE1` → Item encoded `10.1002%2Fcne.70089_TABLE1`).
+- Code registered in the item registry (Item name `AvelinodeSouza_etal_2025_TABLE1` → Item encoded `10.1002%2Fcne.70089_TABLE1`).
 
 ## Relationship to Herculano-Houzel et al. 2015 — **same scheme**
 

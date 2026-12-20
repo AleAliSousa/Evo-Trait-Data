@@ -22,7 +22,7 @@
 #     `table_checks`: corrected = absolute / (1 - shrinkage), and the printed
 #     structure totals = sum of their printed subdivisions;
 #   - writes the analysis CSV, and the public TSV only once the item is
-#     registered in __ReadMe.xlsx.
+#     registered in the item registry.
 # UNITS: volumes are printed in mm3, already the project unit -> no conversion.
 # HEMISPHERE: values are for ONE hemisphere (side not stated in this paper); they
 # are NOT doubled here. Any whole-brain use must decide that explicitly.
