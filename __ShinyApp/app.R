@@ -323,6 +323,13 @@ manifest$picker <- paste0(manifest$citation_short,
 
 # Exact item identities come from the source registry at build time. A
 # publication-only match is explicitly labelled, never presented as an exact item.
+# The link "Open table" of a Catalogue row: a click sends the file name of the row as input$m_open.
+open_table_link <- function(files) {
+  paste0("<a href='#' class='m-open' data-file='", htmltools::htmlEscape(files, attribute = TRUE),
+         "' onclick=\"Shiny.setInputValue('m_open', this.getAttribute('data-file'), {priority: 'event'}); return false;\">",
+         "Open table</a>")
+}
+
 source_items <- function(tokens, catalogue = manifest) {
   tokens <- source_tokens(tokens)
   if (!"item_name" %in% names(catalogue)) return(catalogue[FALSE, ])
@@ -1737,18 +1744,19 @@ ui <- page_navbar(
   nav_panel(
     title = "Source tables",
     navset_card_tab(
+      id = "s_tabs",
       # ---- browse the catalogue
       nav_panel(
-        "Catalogue",
+        "Catalogue", value = "catalogue",
         p(class = "text-muted",
           "One row per published table extracted for this project. ",
-          "Click a row's link to open its source; use the ",
-          strong("Open a table"), " tab to view the data."),
+          strong("Open table"), " in a row shows its data in the ",
+          strong("Open a table"), " tab; the link in the last column opens the source publication."),
         DTOutput("m_table")
       ),
       # ---- open one table
       nav_panel(
-        "Open a table",
+        "Open a table", value = "open",
         layout_sidebar(
           sidebar = sidebar(
             width = 360,
@@ -2702,12 +2710,30 @@ server <- function(input, output, session) {
       Table    = m$table_label,
       Rows     = m$n_rows,
       Cols     = m$n_cols,
+      Data     = open_table_link(m$file),
       Link     = link,
       stringsAsFactors = FALSE
     )
     datatable(tab, rownames = FALSE, filter = "top", escape = FALSE,
               options = list(pageLength = 25,
-                             columnDefs = list(list(width = "48%", targets = 0))))
+                             columnDefs = list(list(width = "48%", targets = 0),
+                                               list(targets = 5, searchable = FALSE, orderable = FALSE))))
+  })
+
+  # ---- Source tables: "Open table" in a Catalogue row opens that table in the other tab
+  s_pending <- reactiveVal(NULL)
+  observeEvent(input$m_open, {
+    f <- input$m_open
+    if (!is.character(f) || length(f) != 1L || !f %in% manifest$file) return()
+    m <- s_manifest()
+    if (f %in% m$file) {
+      updateSelectizeInput(session, "s_pick", choices = stats::setNames(m$file, m$picker),
+                           selected = f, server = TRUE)
+    } else {
+      s_pending(f)   # the "Source type" filter hides this table: show all types, then select it
+      updateSelectInput(session, "s_type", selected = "All")
+    }
+    nav_select("s_tabs", "open", session = session)
   })
 
   # ---- Source tables: picker filtered by type
@@ -2721,7 +2747,11 @@ server <- function(input, output, session) {
   observeEvent(s_manifest(), {
     m <- s_manifest()
     choices <- stats::setNames(m$file, m$picker)
-    updateSelectizeInput(session, "s_pick", choices = choices, server = TRUE)
+    want <- s_pending()
+    if (!is.null(want) && want %in% m$file) {
+      s_pending(NULL)
+      updateSelectizeInput(session, "s_pick", choices = choices, selected = want, server = TRUE)
+    } else updateSelectizeInput(session, "s_pick", choices = choices, server = TRUE)
   })
 
   s_row <- reactive({
