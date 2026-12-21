@@ -15,7 +15,7 @@ tool is the authority for its arguments; `--help` prints it.
 | registry record, one per item | `<item directory>/reference_tables/<stem>_registry.csv` | the person or session that adds or changes the item |
 | whole-source decisions (the rows of the former `SOURCE_DISPOSITION` sheet) | `_SOURCE_DISPOSITION/registry_source_disposition.csv` | the owner |
 | `__Registry_view.xlsx`, the reading workbook (`Sheet1`: every item, with the column `registry_table`; `SOURCE_DISPOSITION`; `AUTO_Public_TSV_FileList`) | repository root; ignored by git; never committed | `assemble_registry.py --export`, on request |
-| known differences between the public TSV files and the records | `_tools/registry/public_tsv_known_differences.csv` | step 52c wrote the first list; after that the owner |
+| known differences between the public TSV files and the records | `_tools/registry/public_tsv_known_differences.csv` | step 52c wrote the first list; step 52d reviewed it (each line that stays has its reason); after that the owner |
 | names that differ from the naming rule | `_tools/registry/legacy_name_rule_exceptions.csv` | the step 52 migration; the list may only shrink |
 | redaction piece of an item (step 52b) | `<item directory>/reference_tables/<stem>_redaction.csv` | the session that adds or changes a twin of that item, with `add_redaction_row.py` |
 | redaction piece of a folder (twins that fit no single item) | `<folder>/reference_tables/<folder name>_redaction.csv` | the same helper; it chooses this piece by itself |
@@ -135,9 +135,18 @@ fails the rule and is not on the list is an error. Nothing is added to the list.
 |---|---|
 | `assemble_registry.py` | Reads every `*_registry.csv` record and the disposition table and validates them: duplicate `Item name` or `Item encoded`; two names equal ignoring case or Unicode form; a record whose file name does not match its placement; unknown or missing field lines; the naming rule. On any failure it exits non-zero. It writes nothing: since step 52c the registry has no generated file. |
 | `assemble_registry.py --export` | Validates, then writes the reading workbook `__Registry_view.xlsx` at the root (or into `--outdir DIR`). `Sheet1` holds every item, main and addon, with the 42 registry columns and, last, the column `registry_table`; `SOURCE_DISPOSITION` and `AUTO_Public_TSV_FileList` are as they were in `__ReadMe.xlsx`. Values only (every cell text), sorted by `Item name`. Two runs on the same tree give byte-identical files. git ignores the file; nobody commits it and no script reads it. |
-| `assemble_registry.py --check` | Writes nothing. Validates, and compares the public TSV files with the records: every `__Public/comparative-data/*.tsv` is named by the `Item encoded` of a record, and every record with an `Item encoded` has its TSV. A difference that is not listed in `public_tsv_known_differences.csv` is an error; a listed line that no longer applies is reported, to be deleted. |
+| `assemble_registry.py --check` | Writes nothing. Validates, and compares the public TSV files with the records: every `__Public/comparative-data/*.tsv` is named by the `Item encoded` of a record, and every record with an `Item encoded` has its public file (the TSV, or a file named exactly like the code: see below). A difference that is not listed in `public_tsv_known_differences.csv` is an error; a listed line that no longer applies is reported, to be deleted. |
 | `new_record.py` | Writes the record of a new item from its citation, DOI, item number and descriptive fields, and computes the two names by the rule. |
 | `apply_edits.py` | Applies a list of edits (item, field, new value; the format of the existing `registry_changes_*.csv` lists) to the records, all or nothing. |
+
+**The public file of a record (step 52d).** For `--check`, a record with an `Item encoded` is satisfied by the TSV
+`__Public/comparative-data/<Item encoded>.tsv`, or by a file of that folder named exactly `<Item encoded>`. The
+second form is for an item whose public file is not a table: the tree of `Isler_etal_2008_Tree.nex` is the file
+`10.1016%2Fj.jhevol.2008.08.004_Tree.nex`. Column L of the reading workbook still shows only a TSV. A record that
+has an `Item encoded` and, on purpose, no public file (data files that are not itemised, trees kept outside the
+public folder, an item on hold, a reference-only item) is listed in `public_tsv_known_differences.csv` with its
+reason (columns `kind,name,reason`; `kind` is `tsv_without_record` with the file name, or `record_without_tsv`
+with the `Item name`). `--check` reports a listed line that no longer applies: delete that line.
 
 The assembler needs only the Python 3 standard library. `_tools/file_list.R` and `_tools/registry_apply.R` stop at
 a guard that names these tools: they wrote into the registry workbooks, which left the repository in step 52c.

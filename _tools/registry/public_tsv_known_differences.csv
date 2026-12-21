@@ -1,54 +1,5 @@
 kind,name,reason
-tsv_without_record,10.1002%2F(SICI)1096-9861(19991206)415%3A1%3C33%3A%3AAID-CNE3%3E3.0.CO;2-M_ResultsText.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1002%2F(SICI)1096-9861(19991206)415%3A1%3C33%3A%3AAID-CNE3%3E3.0.CO;2-M_TABLE1.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1002%2F(SICI)1096-9861(19991206)415%3A1%3C33%3A%3AAID-CNE3%3E3.0.CO;2-M_TABLE4.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1002%2F(SICI)1096-9861(19991206)415%3A1%3C33%3A%3AAID-CNE3%3E3.0.CO;2-M_TABLE5.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1002%2F(SICI)1096-9861(19991206)415%3A1%3C33%3A%3AAID-CNE3%3E3.0.CO;2-M_TABLE6.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1002%2Far.20701_TABLE1.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1002%2Far.20701_TEXT.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1002%2Far.21431_TEXT.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1002%2Far.22425_TABLE1.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1002%2Far.22425_TABLE2.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1007%2Fs00429-024-02789-1_TABLE1.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1007%2Fs00429-024-02789-1_TEXT.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1016%2Fj.neuroscience.2010.02.066_TABLE1.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1159%2F000113587_TABLE1.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1159%2F000113587_TABLE2.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1159%2F000113587_TABLE3.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1159%2F000113587_TEXT.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1159%2F000118718_Table1.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1159%2F000118718_Table2.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1159%2F000552752_TABLE2.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1159%2F000552752_TEXT.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1371%2Fjournal.pone.0226206_TABLE1.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1371%2Fjournal.pone.0226206_TABLE2.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1371%2Fjournal.pone.0226206_TABLE3.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.1371%2Fjournal.pone.0226206_TABLES1.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.17605%2FOSF.IO%2FVMPYC_DatasetMammalPeri-iridalColoration.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.17605%2FOSF.IO%2FVMPYC_PointArea.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.17605%2FOSF.IO%2FVMPYC_Tanning.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.3389%2Ffnana.2017.00074_TEXT.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.5281%2Fzenodo.18158106_brainVolumesBaron96.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.5281%2Fzenodo.18158106_brainVolumesFinlay2011.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.5281%2Fzenodo.18158106_brainVolumesReep07.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.5281%2Fzenodo.18158106_brainVolumesStephan81.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.5281%2Fzenodo.18158106_brainVolumesStephan91Insectivora.tsv,known when this check was added (step 52c part 3); not reviewed
-tsv_without_record,10.56021%2F9780801857898_Dactylopsila.tsv,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Assaf_etal_2020_ConnectivityMatrices,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Elston_etal_1999_ResultsText,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Elston_etal_1999_TABLE1,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Elston_etal_1999_TABLE4,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Elston_etal_1999_TABLE5,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Elston_etal_1999_TABLE6,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Hawrylycz_etal_2012_,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Imam_etal_2026_brainVolumesBaron96,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Imam_etal_2026_brainVolumesFinlay2011,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Imam_etal_2026_brainVolumesReep07,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Imam_etal_2026_brainVolumesStephan81,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Imam_etal_2026_brainVolumesStephan91Insectivora,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Isler_etal_2008_Tree.nex,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Schenker__2007_Table3_1b,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Streitferdt_Caspar_2026_DatasetMammalPeri-iridalColoration,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Streitferdt_Caspar_2026_PointArea,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Streitferdt_Caspar_2026_Tanning,known when this check was added (step 52c part 3); not reviewed
-record_without_tsv,Upham_etal_2019_Completed100,known when this check was added (step 52c part 3); not reviewed
+record_without_tsv,Assaf_etal_2020_ConnectivityMatrices,"reviewed in step 52d (20 December 2026): data files, not itemised; no public file is expected"
+record_without_tsv,Hawrylycz_etal_2012_,"reviewed in step 52d (20 December 2026): on hold, source provenance; no public file is expected"
+record_without_tsv,Schenker__2007_Table3_1b,"reviewed in step 52d (20 December 2026): reference only, do not use; no public file is expected"
+record_without_tsv,Upham_etal_2019_Completed100,reviewed in step 52d (20 December 2026): trees; no public file is expected

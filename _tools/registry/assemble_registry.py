@@ -27,7 +27,9 @@ Usage (Python 3.8 or later, standard library only):
 
 The check of the public TSV files (--check only; it is not part of the plain validation, because a new record exists
 before its item is built): every file __Public/comparative-data/*.tsv is named by the 'Item encoded' of a record, and
-every record with an 'Item encoded' has its TSV. A difference is an error unless it is listed in
+every record with an 'Item encoded' has its public file: the TSV named <Item encoded>.tsv, or (since step 52d) a
+file of that folder named exactly <Item encoded> (an item whose public file is not a table, for example a tree
+whose 'Item encoded' ends in .nex). A difference is an error unless it is listed in
 _tools/registry/public_tsv_known_differences.csv (columns kind,name,reason; kind is tsv_without_record with the file
 name, or record_without_tsv with the Item name). A listed line that no longer applies is reported: delete it.
 
@@ -337,6 +339,7 @@ class Registry(object):
         self.disposition = []    # dicts {header: text}, the 42 headers, in file order
         self.legacy = {}         # item name -> dict of LEGACY_COLUMNS
         self.tsv = []            # names of the public TSV files, sorted
+        self.public_files = frozenset()   # names of all files of the public folder (see record_public_file)
         self.tsv_known = {}      # (kind, name) -> reason, from public_tsv_known_differences.csv (may be absent)
         self.errors = []         # problems found while reading
         self._listing = {}
@@ -514,6 +517,14 @@ def list_public_tsv(root):
     return sorted(set(names), key=sort_key)
 
 
+def list_public_files(root):
+    """The names (NFC) of all files of the public folder, the TSV files among them."""
+    d = disk_path(root, PUBLIC_TSV_DIR)
+    if not os.path.isdir(d):
+        return frozenset()
+    return frozenset(nfc(n) for n in os.listdir(d) if os.path.isfile(os.path.join(d, n)))
+
+
 def collect(root):
     reg = Registry(root)
     for rel, full in find_record_files(root):
@@ -535,6 +546,7 @@ def collect(root):
         except RegistryError as e:
             reg.errors.append(str(e))
     reg.tsv = list_public_tsv(root)
+    reg.public_files = list_public_files(root)
     return reg
 
 
@@ -774,22 +786,35 @@ def disposition_rows(reg):
     return [rows[k] for k in order]
 
 
+def record_public_file(item_encoded, tsv_names, public_files):
+    """The public file of a record: the TSV named <Item encoded>.tsv; where that TSV is not there, a file of the
+    public folder named exactly <Item encoded> (step 52d: an item whose public file is not a table, for example a
+    tree whose 'Item encoded' ends in .nex). -> the file name, or '' when the record has no public file."""
+    f = item_encoded if item_encoded.lower().endswith('.tsv') else item_encoded + '.tsv'
+    if f in tsv_names:
+        return f
+    return item_encoded if item_encoded in public_files else ''
+
+
 def tsv_differences(reg):
     """-> (the public TSV file names that no record names, the Item names of the records that have an
-    'Item encoded' and no TSV on disk). Both sorted."""
+    'Item encoded' and no public file: see record_public_file). Both sorted."""
     tsv = frozenset(reg.tsv)
+    public_files = frozenset(getattr(reg, 'public_files', ()))
     named = {}
     for rec in reg.records:
         enc = rec['values'][H_ENC]
         if enc:
-            named[enc if enc.lower().endswith('.tsv') else enc + '.tsv'] = rec['values'][H_NAME]
+            named[enc if enc.lower().endswith('.tsv') else enc + '.tsv'] = (rec['values'][H_NAME], enc)
     without_record = sorted((t for t in tsv if t not in named), key=sort_key)
-    without_tsv = sorted((named[f] for f in named if f not in tsv), key=sort_key)
+    without_tsv = sorted((name for name, enc in named.values() if not record_public_file(enc, tsv, public_files)),
+                         key=sort_key)
     return without_record, without_tsv
 
 
 def check_public_tsv(reg):
-    """The check 'every public TSV has a record, and every record with a code has its TSV'. -> (errors, notes).
+    """The check 'every public TSV has a record, and every record with a code has its public file' (the TSV, or a
+    file named exactly like the code: record_public_file). -> (errors, notes).
     It is kept apart from validate(): a record is written before its item is built, so new_record.py, apply_edits.py
     and the plain run of this tool do not ask for the TSV. --check (the owner's build, and a session's last check) does."""
     without_record, without_tsv = tsv_differences(reg)
@@ -801,7 +826,8 @@ def check_public_tsv(reg):
         elif kind == TSV_KINDS[0]:
             errors.append('PUBLIC TSV: %s/%s is named by no record (no record has this Item encoded)' % (PUBLIC_TSV_DIR, name))
         else:
-            errors.append('PUBLIC TSV: the record of %s has an Item encoded, and its TSV is not in %s/' % (name, PUBLIC_TSV_DIR))
+            errors.append('PUBLIC TSV: the record of %s has an Item encoded, and neither its TSV nor a file named '
+                          'exactly like the Item encoded is in %s/' % (name, PUBLIC_TSV_DIR))
     if errors:
         errors.append('PUBLIC TSV: %d difference(s) are not listed. Build or register the item; or, if the difference is '
                       'meant, add a line to %s' % (len(errors), TSV_KNOWN))
@@ -813,6 +839,13 @@ def check_public_tsv(reg):
     notes.insert(0, 'public TSV check: %d TSV files; %d records with an Item encoded, %d without; differences: %d listed '
                     'in %s, %d not listed' % (len(reg.tsv), with_code, len(reg.records) - with_code, listed, TSV_KNOWN,
                                               len(found) - listed))
+    tsv, public_files = frozenset(reg.tsv), frozenset(getattr(reg, 'public_files', ()))
+    exact = sorted((rec['values'][H_ENC] for rec in reg.records
+                    if rec['values'][H_ENC] and not rec['values'][H_ENC].lower().endswith('.tsv')
+                    and record_public_file(rec['values'][H_ENC], tsv, public_files) == rec['values'][H_ENC]), key=sort_key)
+    if exact:
+        notes.insert(1, 'public TSV check: %d record(s) have a public file that is not a TSV, named exactly like the '
+                        'Item encoded: %s' % (len(exact), ', '.join(exact)))
     return errors, notes
 
 
