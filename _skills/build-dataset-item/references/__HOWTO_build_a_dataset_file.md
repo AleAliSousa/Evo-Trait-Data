@@ -3,7 +3,7 @@
 A guide for research apprentices **and** for Claude/AI assistants working in this dataset.
 It picks up where **`__HOWTO_make_a_snapshot.md`** leaves off (that one covers only the
 snapshot) and carries one dataset item all the way to the shared database and the
-cross-paper merge. The terse 11-step list on the `Pipeline` sheet of `__ReadMe.xlsx` is the
+cross-paper merge. The terse 11-step list on the `Pipeline` sheet of the former registry workbook `__ReadMe.xlsx` was the
 ancestor of this document; this is the expanded, authoritative version.
 
 ---
@@ -252,9 +252,9 @@ write.table(df, paste0(tsv_dir, item_encoded, ".tsv"), sep = "\t", row.names = F
 record has an empty `Item encoded`. A new script never reads `__ReadMe.xlsx` or
 `__ReadMeAddON.xlsx` and never tests that one exists; when it needs the root of the repository it
 calls `evom1_repo_root()`. (A Python script uses `_helpers/item_registry.py`; its loading lines are
-printed at the top of that file.) Scripts written before step 52c still read the workbook
-(`read_excel()` and `match()`) until the owner's next script rewrites them; a session does not
-rewrite a script that its work does not otherwise change.
+printed at the top of that file.) Scripts written before step 52c read the workbook
+(`read_excel()` and `match()`); step 52c part 2 (19 December 2026) rewrote them to call the helper, and
+the workbooks are no longer in the repository.
 
 Since step 52 (17 December 2026) an item is registered by its **record file**,
 `<item directory>/reference_tables/<stem>_registry.csv` (one line per registry field).
@@ -274,7 +274,7 @@ Since step 52b two more files are generated views: `_SOURCE_DISPOSITION/verbatim
 `_tools/registry/new_disposition_record.py`, only when a disposition changes). A session commits
 pieces and records, never one of the two generated views; the steps are in `_tools/registry/README.md`.
 
-Sheet1 has one row per registered item. Use the current field names when
+The registry has one record per registered item. Use the current field names when
 writing a registry record. Keep the owner's `sequence`, DOI override, `Item
 number` and `Item full original title` when updating an existing item. The
 public-file lookup field (`Public TSV match …`) is not stored in a record: the assembler computes it.
@@ -521,7 +521,7 @@ table-numbered one under `reference_tables/` and delete the stray. (The 7–8 co
 
 Many tables **re-use earlier data under new labels** and should **not** be merged as if new.
 
-- **The flag** is the **`Data role`** field of the item's registry record (`primary` / `secondary` / `both`; shown in `__ReadMe.xlsx`).
+- **The flag** is the **`Data role`** field of the item's registry record (`primary` / `secondary` / `both`; shown in the reading workbook `__Registry_view.xlsx`).
   Set `secondary` (or `both` for a mix), and name the primary source in `Source (if secondary)` (col AH) / a `Flags`
   cell (e.g. Smaers 2017 primary-visual = "de Sousa 2010 = Frahm 1984 area striata").
 - **Confirm by value** when you suspect re-use: `__merging_volumes/crosspub_value_match.R` matches a
@@ -633,11 +633,11 @@ A few habits in older scripts work but aren't ideal — prefer the better form w
   Windows `C:/Users/...` path). Prefer deriving the location from the script itself
   (`rstudioapi::getActiveDocumentContext()` when interactive, else a relative path) so the build runs
   on any machine and when `__Public` is unmounted.
-- **No shared helper.** The `num()`/`parse_number` helper, the `__ReadMe.xlsx` lookup, and the
+- **No shared helper.** The `num()`/`parse_number` helper and the
   CSV+TSV save block are copy-pasted into every script and have drifted. If you find yourself copying
   them again, that's fine for now — but the obvious refactor is a single sourced
   `_keys/build_helpers.R`; flag it rather than inventing a new variant. The exception is the
-  `__ReadMe.xlsx` lookup: never copy it into a new script; call `evom1_item_encoded()` (§4).
+  registry lookup, a shared helper since step 52c: never write one into a new script; call `evom1_item_encoded()` (§4).
 - **Stub scripts.** A few `.R` files only set up paths and document intent without producing the
   clean CSV/TSV (e.g. some `Bush_Allman` tables). A script isn't "done" until it actually writes the
   CSV **and** the public TSV (invariant 2).
@@ -648,12 +648,11 @@ Keep the **narrative how-to in Markdown** (this file + `__HOWTO_make_a_snapshot.
 version-controlled, diff-able, linkable, and readable outside Excel. The old `Pipeline` and
 `Conflicts` sheets of `__ReadMe.xlsx` (terse method notes) have been **removed** — this file
 supersedes them: the pipeline is §0–§9 above, and the `Conflicts` priority rubric is §10's
-"Conflict-resolution priority". `__ReadMe.xlsx` now holds only what a spreadsheet does best — the
+"Conflict-resolution priority". `__ReadMe.xlsx` then held only the
 per-table **registry** (`Sheet1`: Item number, codes, Data role, progress columns) and the
-**`AUTO_Public_TSV_FileList`** generated by `_tools/file_list.R` from
-`__Public/comparative-data/*.tsv`. So the method lives in one canonical place (Markdown), the
-directory remains the sole source of truth, and the spreadsheet stays a tracker rather than a
-second manually maintained list.
+**`AUTO_Public_TSV_FileList`** sheet. Since step 52 the registry is the per-item record files, and in
+step 52c the workbook left the repository (`_tools/registry/README.md`). So the method lives in one
+canonical place (Markdown), and the directory remains the sole source of truth.
 
 Since step 52 (17 December 2026) the spreadsheet is not maintained by hand at all. The registry is
 the set of per-item record files. Since step 52c `__ReadMe.xlsx`, `__ReadMeAddON.xlsx` and

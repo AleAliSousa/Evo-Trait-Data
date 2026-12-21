@@ -14,6 +14,6 @@ is kept in a private archive; the table counts commits there.
 | Codex (AI assistant, OpenAI) | 4 | Oct 2026 | |
 | project bots (TraitExplorer, Evo-Trait-Data) | 9 | Sep 2026 | automated commits |
 
-The data come from the published sources listed in the dataset registry (the per-item registry records, shown together in the generated workbooks `__ReadMe.xlsx` and `__ReadMeAddON.xlsx`) and in each paper folder's README; their authors are credited there.
+The data come from the published sources listed in the dataset registry (the per-item registry records) and in each paper folder's README; their authors are credited there.
 
 Licence: see [`LICENSING.md`](LICENSING.md). Who is named as an author of the dataset record is kept in [`CITATION.cff`](CITATION.cff); AI assistants are not authors.

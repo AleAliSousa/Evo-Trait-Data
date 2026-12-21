@@ -11,7 +11,7 @@
 - `Ridgway_etal_2019_TABLE2.R` — item reader (reads only the snapshot)
 - `Ridgway_etal_2019_TABLE2.csv` <-- USE THIS (long format, 56 rows: the six layer densities plus the table's own printed Area Mean, for each lobule and species)
 - `reference_tables/Ridgway_etal_2019_TABLE2_definitions.csv` — variable definitions
-- Public TSV (after registration): `__Public/comparative-data/10.1371%2Fjournal.pone.0226206_TABLE2.tsv`
+- Public TSV: `__Public/comparative-data/10.1371%2Fjournal.pone.0226206_TABLE2.tsv`
 
 ## Snapshot and checks
 

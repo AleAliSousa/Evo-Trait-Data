@@ -53,13 +53,13 @@ That's it. A window opens and shows its progress, then says `✅ Finished`.
 1. **Rebuild** the derived data (`__ShinyApp/build_data.R`).
 2. **Push** the changes to GitHub — this is what actually updates the **live
    data**, because the app reads its data straight from GitHub at runtime.
-   Only the app and the data it reads are staged (`__ShinyApp/`, `__merging_*/`,
-   `_keys/`, `__Public/`, plus `____EvoTrait_Table/` and `__ReadMe.xlsx`, which
+   Only the app and the data it reads are staged (`__ShinyApp/`, `__compiled/`, `__merging_*/`,
+   `_keys/`, `__Public/`, plus `____EvoTrait_Table/`, which
    `build_data.R` reads). Any other change in the repo is left for you to commit,
-   and the updater reports how many files it left out. Since step 52 `__ReadMe.xlsx`
-   is a generated view of the per-item registry records: never edit it by hand; if a
-   record changed, run `python3 _tools/registry/assemble_registry.py` first
-   (`_tools/registry/README.md`).
+   and the updater reports how many files it left out. Since step 52c there is no registry
+   workbook: `build_data.R` reads the per-item registry records, and the updater does not
+   stage them; if a record changed, run `python3 _tools/registry/assemble_registry.py` first
+   and commit the record yourself (`_tools/registry/README.md`).
 3. **Deploy** the app to shinyapps.io (only strictly needed when the app code or
    its offline fallback data changes; done every run to be safe).
 

@@ -2,7 +2,7 @@
 
 **Citation:** Bhagwandin, A., Haagensen, M., & Manger, P. R. (2017). The Brain of the Black (Diceros bicornis) and White (Ceratotherium simum) African Rhinoceroses: Morphology and Volumetrics from Magnetic Resonance Imaging. *Frontiers in Neuroanatomy*, 11, 74. https://doi.org/10.3389/fnana.2017.00074
 
-**NAME NOTE (spelling discrepancy):** the repo folder is spelled **Bhagwandon**_etal_2017, but the paper's first author is **Bhagwandin**. Item and file names follow the folder, per house convention (item names match the folder); the citation above and the registry citation use the correct spelling. The folder name itself is unchanged.
+**NAME NOTE (spelling):** the repo folder, the item, its files and its registry record are spelled **Bhagwandin**_etal_2017, like the paper's first author. One file keeps an older misspelling, **Bhagwandon**: `reference_tables/Bhagwandon_etal_2017_species_key_proposed.csv`, in its file name and in the paper token of its rows.
 
 **Species:** *Diceros bicornis* (black rhinoceros) — one specimen, a 40-year-old male from the National Zoological Gardens, Pretoria, South Africa; *Ceratotherium simum* (white rhinoceros) — one specimen, a 3-year-old female from Wildlife Assignments International, Hammanskraal, South Africa. Both brains were perfusion-fixed (4% paraformaldehyde) before removal and scanned at 1.5 T; volumetry in OsiriX.
 

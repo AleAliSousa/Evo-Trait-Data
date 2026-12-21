@@ -39,7 +39,7 @@ Build-time cross-check (outside the reader): every Delphinidae row was recompute
 
 ## Online database / comparative-data
 
-Will be staged as a DOI-coded TSV in `__Public/comparative-data/` on registration:
+Staged as a DOI-coded TSV in `__Public/comparative-data/`:
 
 - `10.1159%2F000113587_TABLE2.tsv` <-- ONLINE COPY (read by the merge pipeline)
-- Code to be registered in the item registry (Item name `Tarpley_Ridgway_1994_TABLE2` → Item encoded `10.1159%2F000113587_TABLE2`).
+- Code registered in the item registry (Item name `Tarpley_Ridgway_1994_TABLE2` → Item encoded `10.1159%2F000113587_TABLE2`).

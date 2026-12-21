@@ -3,7 +3,7 @@
 **The rule: a check reads and reports. It never changes the repo.**
 
 Writing its own report into this folder is not "changing the repo" — that is the
-output. What a check must not do is touch `__ReadMe.xlsx`, a paper folder, a
+output. What a check must not do is touch a registry record, a paper folder, a
 `__Public/` TSV, or a merge output. If you find yourself wanting to fix something
 from in here, the fix belongs in [`_tools/`](../_tools/README.md) and the check
 should name the tool in its output instead.
@@ -60,11 +60,11 @@ stale at once; run the generator when you want one):
   `Rscript _checks/find_csv_tsv_creators.R`.
 - `r_script_data_file_associations.csv`, `orphan_R_scripts_no_csv_tsv_association.csv`,
   `orphan_R_scripts_no_data_io_signals.csv` — `Rscript _checks/find_orphan_R_scripts.R`.
-- `__ReadMe_backup_<stamp>.xlsx` — the copy of `__ReadMe.xlsx` that
-  `_tools/registry_apply.R --apply` makes before it writes. It no longer goes
-  into this folder (25 of them, 22 MB, had been committed): the tool writes to
+- `__ReadMe_backup_<stamp>.xlsx` — the copy of the former registry workbook `__ReadMe.xlsx` that
+  `_tools/registry_apply.R --apply` made before it wrote (the tool is retired since step 52). It did
+  not go into this folder any more (25 of them, 22 MB, had been committed): the tool wrote to
   `<Evo-Trait-Data-restricted>/_checks/registry_backups/`, found through
-  `EVOM1_RESTRICTED` (or the sibling folder), and stops if it cannot find it.
+  `EVOM1_RESTRICTED` (or the sibling folder), and stopped if it could not find it.
 
 Not in this repository any more:
 

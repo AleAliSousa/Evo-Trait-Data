@@ -392,8 +392,8 @@ Inside the paper's folder (e.g. `JardimMesseder_etal_2017/`):
 original dataset name for a born-digital download. A born-digital download
 used directly as the frozen representation keeps its original filename; that filename is listed
 in the item's registry record and is the file the `.R` reads (see *Choosing the format*). Since step 52 the
-registry is kept as one record file per item, and `__ReadMe.xlsx` is a generated view of the records that is
-never edited by hand (`_tools/registry/README.md`).
+registry is kept as one record file per item; since step 52c there is no registry workbook in the repository
+(`_tools/registry/README.md`).
 
 The ReadMe follows the team pipeline:
 `Source → Snapshot → Data readable → (Transpose / Variables / Species notes) →

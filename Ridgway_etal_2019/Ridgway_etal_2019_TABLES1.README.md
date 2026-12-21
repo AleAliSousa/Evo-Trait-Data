@@ -12,13 +12,13 @@
 
 ## Files
 
-- `pone.0226206.s001.docx` — the supplementary file as published (born-digital source; the reader's snapshot is a verbatim transcription of its table)
+- `pone.0226206.s001.docx` — the supplementary file as published (born-digital source, held in the private source repository, not in this folder; the reader's snapshot is a verbatim transcription of its table)
 - `Ridgway_etal_2019_TABLES1_snapshot.R` — snapshot script (verbatim printed-layout block, freeze-guarded)
 - `Ridgway_etal_2019_TABLES1_snapshot.csv` — frozen snapshot (17 printed rows + header)
 - `Ridgway_etal_2019_TABLES1.R` — item reader (reads only the snapshot)
 - `Ridgway_etal_2019_TABLES1.csv` <-- USE THIS (long format: 105 rows — one per sample × measure, with data_role and source per row)
 - `reference_tables/Ridgway_etal_2019_TABLES1_definitions.csv` — variable definitions
-- Public TSV (after registration): `__Public/comparative-data/10.1371%2Fjournal.pone.0226206_TABLES1.tsv`
+- Public TSV: `__Public/comparative-data/10.1371%2Fjournal.pone.0226206_TABLES1.tsv`
 
 ## Snapshot and checks
 

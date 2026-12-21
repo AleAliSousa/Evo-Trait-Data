@@ -65,9 +65,9 @@ from the root. [Audit scope](../../_checks/open_build_or_source_decisions_2026-1
    helper (`evom1_item_encoded(item_name)`, after the loading lines printed in §4
    of the build HOWTO and at the top of `_helpers/item_registry.R`; a new script
    never reads or tests `__ReadMe.xlsx`) and write the public TSV to
-   `__Public/comparative-data/`. Scripts written before step 52c still read the
-   workbook until the owner's next script rewrites them; a session does not rewrite
-   a script that its work does not otherwise change. For a new item, write its
+   `__Public/comparative-data/`. Scripts written before step 52c read a registry
+   workbook; step 52c part 2 (19 December 2026) rewrote them to call the helper, and
+   the workbooks are no longer in the repository. For a new item, write its
    registry record and run the assembler first (step 6): the helper reads the record
    itself, and a record whose names fail the naming rule stops at the assembler,
    before a TSV is written.
@@ -174,13 +174,17 @@ snapshot.
   single repo-wide key.
 - **The DOI override field can override the DOI the naming rule resolves to.** When
   the field `DOI if different from article or doi Alt` (a DOI/figshare/ISBN override;
-  column C of the generated sheet) is empty, the rule falls back
+  column C of `Sheet1` in the reading workbook `__Registry_view.xlsx`) is empty, the rule falls back
   to the citation's own DOI — which is not always the code the built TSV and
   its downstream consumers actually use. Book chapters especially can have
   both a chapter DOI and a wanted ISBN/alternate code: check the field before
   trusting the resolved `Item encoded`, and if you clear or set it, change
   `Item encoded` in the record with it (the assembler stops otherwise) and verify the
-  TSV filename and every consumer that cites it still match.
+  TSV filename and every consumer that cites it still match. Owner's rule of 20 December
+  2026: when a paper has an article DOI, the article DOI names every item of the study,
+  also an item whose data are in a data repository (Zenodo, Dryad, OSF, figshare), and
+  the dataset DOI goes into `Source URL (if not DOI URL)`; a dataset DOI names an item
+  only when the work has no article DOI.
 - **Never look up a registry row by position — always by `Item name`.** Row
   numbers shift every time a row is inserted; a cached row index silently
   points at the wrong item after the next registry edit. `validate_dataset_item()`

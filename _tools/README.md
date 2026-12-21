@@ -5,7 +5,7 @@
 
 The two folders drifted together because a check and a tool both end up writing a
 file. The distinction is *what* they write: a check writes its own report, a tool
-writes the repo — `__ReadMe.xlsx`, a paper folder, a `__Public/` TSV, a merge
+writes the repo — a registry record, a paper folder, a `__Public/` TSV, a merge
 output.
 
 Neither folder uses the `__` prefix. That prefix marks things in the repo **root**,
@@ -45,11 +45,11 @@ usage: `_skills/build-dataset-item/SKILL.md`.
 
 | Script | Does | In the sweep? |
 |---|---|---|
-| `file_list.R` | **stopped by a guard since step 52**: it would write into `__ReadMe.xlsx`, which is now a generated file, so it stops with a message that names the tools in `registry/`. Before step 52 it filled Sheet1's generated `E:M` columns and their cached values, rebuilt the `AUTO_Public_TSV_FileList` sheet from the TSV directory and reported orphan TSVs; `registry/assemble_registry.py` now writes the whole workbook | was: yes — idempotent. Since step 52 it stops at its guard |
+| `file_list.R` | **stopped by a guard since step 52**: it wrote into the registry workbook `__ReadMe.xlsx`, which left the repository in step 52c, so it stops with a message that names the tools in `registry/`. Before step 52 it filled Sheet1's generated `E:M` columns and their cached values, rebuilt the `AUTO_Public_TSV_FileList` sheet from the TSV directory and reported orphan TSVs; the registry is now the record files, and `registry/assemble_registry.py --export` writes a workbook to read | was: yes — idempotent. Since step 52 it stops at its guard |
 | `restore_registry_rows.R` | puts back registry rows that have gone missing, and clears a stranded value in column C | yes — idempotent, skips rows already present |
-| `registry_apply.R` | **stopped by a guard since step 52** (it would write into the generated `__ReadMe.xlsx`); use `registry/apply_edits.py`, which applies a list of edits to the registry records. Before step 52 it applied a CSV of registry edits (`edit` one cell, located by Item name; `new` row) to Sheet1 of `__ReadMe.xlsx`; a dry run unless `--apply`. Before it wrote it copied the workbook to `<Evo-Trait-Data-restricted>/_checks/registry_backups/` (found through `EVOM1_RESTRICTED`, else the sibling folder; `--backup-dir=DIR` overrode, a folder inside this repository was refused) and it stopped without writing if it found no such folder | **no** — skipped; it needed an explicit changes CSV |
+| `registry_apply.R` | **stopped by a guard since step 52** (it wrote into the registry workbook `__ReadMe.xlsx`, which left the repository in step 52c); use `registry/apply_edits.py`, which applies a list of edits to the registry records. Before step 52 it applied a CSV of registry edits (`edit` one cell, located by Item name; `new` row) to Sheet1 of `__ReadMe.xlsx`; a dry run unless `--apply`. Before it wrote it copied the workbook to `<Evo-Trait-Data-restricted>/_checks/registry_backups/` (found through `EVOM1_RESTRICTED`, else the sibling folder; `--backup-dir=DIR` overrode, a folder inside this repository was refused) and it stopped without writing if it found no such folder | **no** — skipped; it needed an explicit changes CSV |
 | `audit_folders.py` | paper folders without a paper PDF, without frozen source data, or without a registry row; writes `_checks/folder_audit.csv` (names in NFC) | via `_run_all_scripts_v3.py` |
-| `snapshot_freeze.R` | freezes the `*_snapshot.*` files of items with a dated check in `__ReadMe.xlsx` → "Human visual check of snapshot"; CLI `status / lock / verify / restore`; used by `run_all_scripts_v2.R` | `lock` writes `_checks/snapshot_freeze/` only; never edits a snapshot (`restore` puts frozen bytes back) |
+| `snapshot_freeze.R` | freezes the `*_snapshot.*` files of items with a dated check in the field "Human visual check of snapshot" of their registry record; CLI `status / lock / verify / restore`; used by `run_all_scripts_v2.R` | `lock` writes `_checks/snapshot_freeze/` only; never edits a snapshot (`restore` puts frozen bytes back) |
 | `build_cortical_layer_definitions.R` | regenerates the cortical-layer definition tables | yes |
 | `__update_remaining_builds_20260815.R` | one-off registration; finds its rows with `match()` on Item name, so re-running is safe | yes |
 | `__edit_all_directories.R` | mass find/replace and rename across the repo | **no** — skipped; run deliberately |
@@ -73,7 +73,7 @@ tools and the procedure for one new item: [`registry/README.md`](registry/README
 
 | Script | Does |
 |---|---|
-| `registry/assemble_registry.py` | validates every record, then writes the two workbooks and the snapshot whole; `--check` writes nothing and exits non-zero if a generated view differs from the records or a record is invalid |
+| `registry/assemble_registry.py` | validates every record and writes nothing; `--export` also writes the reading workbook `__Registry_view.xlsx` (ignored by git); `--check` also compares the public TSV files with the records and exits non-zero on an error |
 | `registry/new_record.py` | writes the record of a new item from its citation, DOI, item number and descriptive fields; computes `Item name` and `Item encoded` by the naming rule |
 | `registry/apply_edits.py` | applies a list of edits (item, field, new value) to the records, all or nothing |
 | `registry/assemble_redaction_register.py` | step 52b: validates every redaction piece and every public twin, then writes the redaction register; `--check` writes nothing; `--private DIR` also verifies the private originals |
@@ -156,5 +156,5 @@ be resurrected on the next sweep. If that is not wanted, add it to
 `SKIP_PATTERNS`; by the letter of the rule above ("run deliberately") it arguably
 belongs there already.
 
-Step 52 (17 December 2026) settles this: `restore_registry_rows.R` is not in the tree, and a row cannot be lost
-from a generated sheet. An item leaves the registry only when its record file is deleted.
+Step 52 (17 December 2026) settles this: `restore_registry_rows.R` is not in the tree, and the registry is the
+record files, not a sheet that can lose a row. An item leaves the registry only when its record file is deleted.

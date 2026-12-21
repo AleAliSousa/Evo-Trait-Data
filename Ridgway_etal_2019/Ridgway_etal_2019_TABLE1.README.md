@@ -6,13 +6,13 @@
 
 ## Files
 
-- `Ridgway-2019-Higher neuron densities in the cerebral.pdf` — the article (reference PDF)
+- `Ridgway-2019-Higher neuron densities in the cerebral.pdf` — the article (reference PDF; held in the private source repository, not in this folder)
 - `Ridgway_etal_2019_TABLE1_snapshot.R` — snapshot script (verbatim printed-layout block, freeze-guarded)
 - `Ridgway_etal_2019_TABLE1_snapshot.csv` — frozen snapshot (10 printed rows)
 - `Ridgway_etal_2019_TABLE1.R` — item reader (reads only the snapshot)
 - `Ridgway_etal_2019_TABLE1.csv` <-- USE THIS (long format: one row per specimen × area × measure, 46 rows; the heading brain masses are carried as WholeBrain_Mass.g rows)
 - `reference_tables/Ridgway_etal_2019_TABLE1_definitions.csv` — variable definitions
-- Public TSV (after registration): `__Public/comparative-data/10.1371%2Fjournal.pone.0226206_TABLE1.tsv`
+- Public TSV: `__Public/comparative-data/10.1371%2Fjournal.pone.0226206_TABLE1.tsv`
 
 ## Snapshot and checks
 

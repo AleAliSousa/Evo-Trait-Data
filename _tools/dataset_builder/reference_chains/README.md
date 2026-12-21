@@ -16,7 +16,7 @@ every link to its terminal (root empirical) reference. Nodes use the folder-name
 **Edge sources**: every paper's `*reference*.csv` list (12 schemas normalised); the `reprints` /
 `derives_from` rows of `_keys/source_relationships.csv` (`direction = none` rows are siblings of a
 common primary and give no edge); the citing table's own `reference_level` (Kaufman 2004,
-Karbowski 2007). **Node role**: `__ReadMe.xlsx` → `Data role (primary/secondary/both)`; a
+Karbowski 2007). **Node role**: the item's registry record → `Data role (primary/secondary/both)`; a
 self-citation ("present report") marks the paper primary.
 
 **Caveat** — paper-level only: C → B → A says C cites B for data and B cites A, not that a given cell
