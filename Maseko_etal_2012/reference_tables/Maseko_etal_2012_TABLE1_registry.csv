@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Maseko, B. C., Spocter, M. A., Haagensen, M., & Manger, P. R. (2012). Elephants have relatively the largest cerebellum size of mammals. The Anatomical Record, 295, 661–672. https://doi.org/10.1002/ar.22425"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Maseko
+other author(s),etal
+year,2012
+Publication name,Maseko_etal_2012
+DOI (or Alt),10.1002%2Far.22425
+Item name,Maseko_etal_2012_TABLE1
+Item encoded,10.1002%2Far.22425_TABLE1
+DOI URL,https://doi.org/10.1002/ar.22425
+Item full original title,
+"Source format (table, figure, text; legibility notes)","table; publisher PDF, journal p. 663; transcribed from the PDF text layer and verified against the page image (200 dpi)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"162 analysis rows: 15 primary (source 1, this study, MRI: LA1 to LA3 and two harbor porpoises) and 147 secondary (re-reported; the cited study is named in the note of every row). The four group rows (insectivores, microchiropterans, megachiropterans, primates) print ranges only and are built as min and max rows at group scope (24 rows). Body mass is not printed in the paper. No TEXT item was built for this paper. Reference [48] behind Fig. 5 (panel f) of Avelino-de-Souza et al. 2026."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Cerebellar quotient: the equation as printed (coefficient 0.145) reproduces none of the 46 printed quotients; a coefficient of 0.125 reproduces 44 of 46; LA2 and LA3 reconcile under neither. All quotients are kept as printed (see README). Do not pool secondary rows where the cited primary source is itself built (Baron et al. 1996 is built).
+Flags active (skips),
+Topic,cerebellum size
+Taxon,"Loxodonta africana; Elephas maximus; 39 individual odontocetes of 6 species; group ranges for insectivores, microchiropterans, megachiropterans and primates"
+Main Trait(s),cerebellum volume; cerebellar quotient (CQ)
+Other Trait(s),brain mass
+"Material type (e.g. histological, MRI)",MRI (this study); published values (other sources)
+Method,"this study: MRI, the cerebellum outlined in every coronal slice (peduncles, hemispheres and vermis included), following Baron et al. (1996) and Stephan et al. (1981); other rows re-reported from published studies"
+Measure type,individual values and group ranges: volume (mL); mass (g); quotient
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Shoshani et al. (2006); Stephan et al. (1981); Baron et al. (1996); Schwerdtfeger et al. (1984); Marino et al. (2000)
+recommendation,
+Human visual check of snapshot,Pending human RA; AI assistant transcribed and checked against page images on 2026-12-07 (see README)
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

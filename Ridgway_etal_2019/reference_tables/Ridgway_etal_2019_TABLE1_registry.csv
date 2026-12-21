@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ridgway, S. H., Brownson, R. H., van Alstyne, K. R., & Hauser, R. A. (2019). Higher neuron densities in the cerebral cortex and larger cerebellums may limit dive times of delphinids compared to deep-diving toothed whales. PLoS ONE, 14(12), e0226206. https://doi.org/10.1371/journal.pone.0226206"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Ridgway
+other author(s),etal
+year,2019
+Publication name,Ridgway_etal_2019
+DOI (or Alt),10.1371%2Fjournal.pone.0226206
+Item name,Ridgway_etal_2019_TABLE1
+Item encoded,10.1371%2Fjournal.pone.0226206_TABLE1
+DOI URL,https://doi.org/10.1371/journal.pone.0226206
+Item full original title,Table 1. A trend for larger paralimbic neurons in larger brains.
+"Source format (table, figure, text; legibility notes)","table; born-digital article PDF, journal p. 5; values typed from the PDF text layer and cross-checked against the rendered page"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Five specimens: Delphinus delphis, Tursiops truncatus, Ziphius cavirostris, Orcinus orca adult and Orcinus orca neonate. 46 analysis rows, all primary. The brain masses printed in the table headings are carried as WholeBrain_Mass.g rows. The neuroglia of the neonate are printed ""--"" (not measured) and give no rows. Sex is stated as female for the Tt, Oo and Zc specimens and is not stated for Dd and the neonate. Tables 2 and 3 and S1 Table of the paper are separate items."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"The table prints no means, totals or derived values: the table check of the reader is recorded as not evaluable."
+Flags possible,
+Flags active (skips),
+Topic,cerebral cortex: neuron and neuroglia size
+Taxon,Delphinus delphis; Tursiops truncatus; Ziphius cavirostris; Orcinus orca
+Main Trait(s),neuron and neuroglia soma area and diameter in the anterior paralimbic lobule (APL) and the supralimbic lobule (SLL)
+Other Trait(s),brain mass
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,means per specimen and lobule: area (um2); diameter (um); mass (g)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Avelino-de-Souza, K., Mynssen, H., Chaim, K., Parks, A. N., Ikeda, J. M. P., Cunha, H. A., Mota, B., & Patzke, N. (2024). Anatomical and volumetric description of the Guiana dolphin (Sotalia guianensis) brain from an ultra-high-field magnetic resonance imaging. Brain Structure and Function, 229, 1889–1911. https://doi.org/10.1007/s00429-024-02789-1"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TEXT
+1st Author,AvelinodeSouza
+other author(s),etal
+year,2024
+Publication name,AvelinodeSouza_etal_2024
+DOI (or Alt),10.1007%2Fs00429-024-02789-1
+Item name,AvelinodeSouza_etal_2024_TEXT
+Item encoded,10.1007%2Fs00429-024-02789-1_TEXT
+DOI URL,https://doi.org/10.1007/s00429-024-02789-1
+Item full original title,"Values printed in the running text: Materials and methods (journal p. 1891) and Results (journal pp. 1893, 1895, 1901)"
+"Source format (table, figure, text; legibility notes)","text; constructed snapshot of printed statements (one record per statement, with locator); publisher PDF"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"14 analysis rows, all primary, for the single specimen of the TABLE1 item: body length, body mass, fresh brain mass (716.4 g, with meninges), EQ, telencephalon volume and fraction, hemisphere, white-matter and gray-matter volumes by side, average cortical thickness, gyrification index. Snapshot record T10 (the brainstem volume of the text, 25.01 cm3) is evidence of a conflict with Table 1 and gives no analysis rows. Reference [44] behind Fig. 5 (panel a, GI) of Avelino-de-Souza et al. 2026."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"Text checks in the reader: 3 pass, 2 mismatch, kept as printed: telencephalon fraction (printed 78.40%; the volumes of the text give 78.66%) and gray matter sides (right + left 318.46 cm3 against the printed total 319.47 cm3). The GI contours include the subcortical regions and the diencephalon (stated by the paper), which lowers GI relative to studies that exclude them."
+Flags active (skips),
+Topic,brain structure size
+Taxon,Sotalia guianensis
+Main Trait(s),gyrification index; fresh brain mass; telencephalon volume; average cortical thickness; encephalization quotient
+Other Trait(s),"body length; body mass; hemisphere, gray-matter and white-matter volumes by side"
+"Material type (e.g. histological, MRI)","MRI (7 T), ex situ, immersion-fixed brain (4% paraformaldehyde)"
+Method,MRI volumetry; GI as pial surface area over exposed surface area (Zilles et al. 1989); cortical thickness after Mota and Herculano-Houzel (2015); EQ against the mammalian regression of Manger (2006)
+Measure type,"individual values (one specimen): volume (cm3); mass (g, kg); length (cm); thickness (mm); index; quotient"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI assistant transcribed and checked against page images on 2026-12-07 (see README)
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

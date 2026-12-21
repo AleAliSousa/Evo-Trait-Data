@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ridgway, S. H., Brownson, R. H., van Alstyne, K. R., & Hauser, R. A. (2019). Higher neuron densities in the cerebral cortex and larger cerebellums may limit dive times of delphinids compared to deep-diving toothed whales. PLoS ONE, 14(12), e0226206. https://doi.org/10.1371/journal.pone.0226206"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 2
+1st Author,Ridgway
+other author(s),etal
+year,2019
+Publication name,Ridgway_etal_2019
+DOI (or Alt),10.1371%2Fjournal.pone.0226206
+Item name,Ridgway_etal_2019_TABLE2
+Item encoded,10.1371%2Fjournal.pone.0226206_TABLE2
+DOI URL,https://doi.org/10.1371/journal.pone.0226206
+Item full original title,Table 2. Neuron density by cortex layer.
+"Source format (table, figure, text; legibility notes)","table; born-digital article PDF, journal p. 6; values typed from the PDF text layer and cross-checked against the rendered page"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Four adult specimens: Delphinus delphis, Tursiops truncatus, Ziphius cavirostris, Orcinus orca. 56 analysis rows, all primary: the six layer densities and the printed Area Mean of the table, for each lobule and species. The printed Layer Mean rows are not built as data; the reader recomputes them."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"Table checks in the reader: 34 pass, 2 mismatch of 36; both trace to one cell. The Delphinus delphis APL layer II density is printed 343,613 cells/mm3; the means of the paper are reproduced with 43,613. The value is kept as printed (343,613). A human visual check should confirm the cell against the page image."
+Flags active (skips),
+Topic,cerebral cortex: neuron density
+Taxon,Delphinus delphis; Tursiops truncatus; Ziphius cavirostris; Orcinus orca
+Main Trait(s),"neuron density by cortical layer (I, II, IIIA, IIIB, V, VI) in the anterior paralimbic lobule (APL) and the supralimbic lobule (SLL)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",
+Method,counting-frame counts
+Measure type,"means per specimen, lobule and layer: density (cells/mm3)"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

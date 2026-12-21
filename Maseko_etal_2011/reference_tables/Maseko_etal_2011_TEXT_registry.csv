@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Maseko, B. C., Spocter, M. A., Haagensen, M., & Manger, P. R. (2011). Volumetric analysis of the African elephant ventricular system. The Anatomical Record, 294(8), 1412–1417. https://doi.org/10.1002/ar.21431"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TEXT
+1st Author,Maseko
+other author(s),etal
+year,2011
+Publication name,Maseko_etal_2011
+DOI (or Alt),10.1002%2Far.21431
+Item name,Maseko_etal_2011_TEXT
+Item encoded,10.1002%2Far.21431_TEXT
+DOI URL,https://doi.org/10.1002/ar.21431
+Item full original title,Values printed in the running text: Results (journal p. 1414)
+"Source format (table, figure, text; legibility notes)","text; constructed snapshot of printed statements (one record per statement, with locator); publisher PDF. The paper prints no data table"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"6 analysis rows, all primary: total ventricular volume (mL) and brain mass (g) of three adult male Loxodonta africana (LA1, LA2, LA3; brains from Manger et al. 2009). The paper reports only the total ventricular volume per specimen (lateral ventricles, third ventricle, cerebral aqueduct and fourth ventricle; olfactory ventricles excluded); no volume of a single ventricle is printed. Snapshot records T7 and T8 (the rounded summary of the Abstract) are evidence only and give no analysis rows. The source PDF prints the surname of the first author as MASKEO (a misprint). Reference [51] behind Fig. 5 (panel e) of Avelino-de-Souza et al. 2026."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Consistency checks in the reader (means of the three printed values against the rounded figures of the Abstract): 2 checks, 2 pass."
+Flags possible,
+Flags active (skips),
+Topic,ventricular system volume
+Taxon,Loxodonta africana
+Main Trait(s),total ventricular volume
+Other Trait(s),brain mass
+"Material type (e.g. histological, MRI)",MRI
+Method,ventricular walls traced on coronal MR images (2 mm slices) in OsiriX; slice areas x slice thickness summed
+Measure type,individual values: volume (mL); mass (g)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI assistant transcribed and checked against page images on 2026-12-07 (see README)
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

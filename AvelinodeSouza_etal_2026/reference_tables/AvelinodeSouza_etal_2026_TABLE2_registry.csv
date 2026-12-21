@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Avelino-de-Souza, K., Fernandez, I., Tha, K. K., Mynssen, H., Parks, A. N., Bryant, K. L., Watanabe, A., Kobayashi, M., Matsushima, T., Manger, P. R., & Patzke, N. (2026). Anatomical and Volumetric Description of the Baird's Beaked Whale (Berardius bairdii) Brain from Magnetic Resonance Imaging. Brain Behav Evol, 95(3). Published online May 29, 2026. https://doi.org/10.1159/000552752"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 2
+1st Author,AvelinodeSouza
+other author(s),etal
+year,2026
+Publication name,AvelinodeSouza_etal_2026
+DOI (or Alt),10.1159%2F000552752
+Item name,AvelinodeSouza_etal_2026_TABLE2
+Item encoded,10.1159%2F000552752_TABLE2
+DOI URL,https://doi.org/10.1159/000552752
+Item full original title,
+"Source format (table, figure, text; legibility notes)","table; publisher PDF (Karger), journal p. 5; transcribed from the page image (200 dpi) and cross-checked against the PDF text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Two specimens: Berardius bairdii, adult males BB1 and BB2. 48 analysis rows, all primary. Brain mass includes the meninges. Body mass was not measured. Table 1 of the paper (cerebellar nomenclature) and the supplementary Table S1 (a compilation of data of other studies) are not built."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"Table checks in the reader: 17 pass, 1 mismatch, kept as printed: the BB2 telencephalon ""% of the brain"" is printed 78.69; the BB2 volumes of the table give 81.21% (78.69 is the BB2 telencephalon volume over the BB1 brain volume). Amygdala: table 4.55 and 4.16 cm3, running text 3.27 and 4.31 cm3; the table values are carried."
+Flags active (skips),
+Topic,brain structure size
+Taxon,Berardius bairdii
+Main Trait(s),"brain mass; MRI volumes of whole brain, telencephalon, cerebellum, ventricular system, hippocampus, amygdala and inferior colliculi; corpus callosum midsagittal area"
+Other Trait(s),whole-brain dimensions; percent of brain volume; left and right volumes
+"Material type (e.g. histological, MRI)",MRI
+Method,volumes from MRI segmentation; corpus callosum area as the average of three manual measurements at the most-midsagittal section
+Measure type,individual values (two specimens): volume (cm3); area (cm2); length (cm); mass (g); percent of brain volume
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI assistant transcribed and checked against page images on 2026-12-07 (see README)
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

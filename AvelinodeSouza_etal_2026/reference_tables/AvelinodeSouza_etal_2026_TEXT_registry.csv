@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Avelino-de-Souza, K., Fernandez, I., Tha, K. K., Mynssen, H., Parks, A. N., Bryant, K. L., Watanabe, A., Kobayashi, M., Matsushima, T., Manger, P. R., & Patzke, N. (2026). Anatomical and Volumetric Description of the Baird's Beaked Whale (Berardius bairdii) Brain from Magnetic Resonance Imaging. Brain Behav Evol, 95(3). Published online May 29, 2026. https://doi.org/10.1159/000552752"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TEXT
+1st Author,AvelinodeSouza
+other author(s),etal
+year,2026
+Publication name,AvelinodeSouza_etal_2026
+DOI (or Alt),10.1159%2F000552752
+Item name,AvelinodeSouza_etal_2026_TEXT
+Item encoded,10.1159%2F000552752_TEXT
+DOI URL,https://doi.org/10.1159/000552752
+Item full original title,Values printed in the running text: Results (journal pp. 4 and 11)
+"Source format (table, figure, text; legibility notes)","text; constructed snapshot of printed statements (one record per statement, with locator); publisher PDF (Karger)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"8 analysis rows, all primary, per specimen (BB1, BB2): superior colliculi volume, gyrification index, EQ against the odontocete regression, EQ against the mammalian regression. Snapshot record T5 (the amygdala volumes of the text) is evidence of a conflict with Table 2 and gives no analysis rows."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"Body mass was not measured: both EQs use the AnAge species average of 11.38 t, identical for BB1 and BB2."
+Flags active (skips),
+Topic,brain structure size
+Taxon,Berardius bairdii
+Main Trait(s),gyrification index; superior colliculi volume; encephalization quotients
+Other Trait(s),
+"Material type (e.g. histological, MRI)",MRI
+Method,"volume from MRI segmentation; GI as total pial contour over exposed contour on every 10th section (Zilles method, after Manger et al. 2012); EQ against an odontocete and a mammalian regression"
+Measure type,individual values (two specimens): volume (cm3); index; quotient
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI assistant transcribed and checked against page images on 2026-12-07 (see README)
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

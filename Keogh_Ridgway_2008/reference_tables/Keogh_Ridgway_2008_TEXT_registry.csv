@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Keogh, M. J., & Ridgway, S. H. (2008). Neuronal fiber composition of the corpus callosum within some odontocetes. The Anatomical Record, 291, 781–789. https://doi.org/10.1002/ar.20701"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TEXT
+1st Author,Keogh
+other author(s),Ridgway
+year,2008
+Publication name,Keogh_Ridgway_2008
+DOI (or Alt),10.1002%2Far.20701
+Item name,Keogh_Ridgway_2008_TEXT
+Item encoded,10.1002%2Far.20701_TEXT
+DOI URL,https://doi.org/10.1002/ar.20701
+Item full original title,Values printed in the running text: Results (journal p. 785) and Materials and Methods (journal p. 782)
+"Source format (table, figure, text; legibility notes)","text; constructed snapshot of printed statements (one record per statement, with locator); publisher PDF (Wiley)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"11 analysis rows, all primary: 4 fiber diameter-class shares pooled over all specimens of the three species, 4 sex-group means of adult Tursiops truncatus, 1 brain mass change of Inia geoffrensis after fixation, 2 ages of immature specimens. The sex-group means are the paper's own summaries of the TABLE1 specimens: prefer the per-specimen values of Keogh_Ridgway_2008_TABLE1 for pooling. The values of Figures 4, 7 and 8 exist only as figure graphics and are not built."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,The fiber diameter unit was read from the page images: micrometres (the PDF text layer renders it as mm).
+Flags possible,"The four printed fiber-class means sum to 103.49%, not 100%; kept as printed. The shares cannot be split by species. The Inia mass change (1.62%) is printed without a sign."
+Flags active (skips),
+Topic,corpus callosum fiber composition
+Taxon,Orcinus orca; Inia geoffrensis; Tursiops truncatus
+Main Trait(s),corpus callosum fiber diameter-class shares; sex-group means of brain mass and corpus callosum area (adult Tursiops truncatus)
+Other Trait(s),brain mass change after fixation (Inia geoffrensis); age of the immature specimens
+"Material type (e.g. histological, MRI)",postmortem brains collected at necropsy
+Method,fibers counted by light microscopy (Luxol Fast Blue) at 10 loci along the corpus callosum; diameter measured on the fiber within its myelin sheath
+Measure type,group means: share of fibers (%); mass (g); area (mm2); mass change (%); age
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI assistant transcribed and checked against page images on 2026-12-07 (see README)
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

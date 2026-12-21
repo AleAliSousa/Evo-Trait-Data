@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Tarpley, R. J., & Ridgway, S. H. (1994). Corpus callosum size in delphinid cetaceans. Brain, Behavior and Evolution, 44(3), 156–165. https://doi.org/10.1159/000113587"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Tarpley
+other author(s),Ridgway
+year,1994
+Publication name,Tarpley_Ridgway_1994
+DOI (or Alt),10.1159%2F000113587
+Item name,Tarpley_Ridgway_1994_TABLE1
+Item encoded,10.1159%2F000113587_TABLE1
+DOI URL,https://doi.org/10.1159/000113587
+Item full original title,
+"Source format (table, figure, text; legibility notes)","table; scanned publisher PDF (Karger), journal pp. 159-160; poor OCR text layer; transcribed from the page images (300 dpi) and cross-checked against the text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"The DOI was assigned by the publisher; no DOI is printed in the article. 57 individual delphinids of 13 species, juveniles and adults. 272 analysis rows, all primary. Printed ""-"" cells give no rows (body length missing for 1 specimen, body mass for 12). Body masses with the printed footnote marker b are estimates (flagged in the row note). Reference [38] behind Fig. 5 (panel b) of Avelino-de-Souza et al. 2026 (cited there with the misprinted year 2008)."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table check in the reader (CCA/BM ratio recomputed for all 57 specimens): 57 pass, 0 mismatch. Disagreements between the page images and the OCR text layer were resolved from the images."
+Flags possible,"Brain mass is generally the fresh mass, but for several brains it was determined after fixation; no per-specimen flag is printed. Specimen codes are kept as printed."
+Flags active (skips),
+Topic,corpus callosum size
+Taxon,13 delphinid species (57 individuals): Cephalorhynchus commersonii; Delphinus delphis; Feresa attenuata; Globicephala macrorhynchus; Grampus griseus; Lissodelphis borealis; Lagenorhynchus obliquidens; Orcinus orca; Pseudorca crassidens; Stenella attenuata; Stenella longirostris; Steno bredanensis; Tursiops truncatus
+Main Trait(s),corpus callosum midsagittal area (CCA); CCA to brain mass ratio
+Other Trait(s),brain mass; body mass; body length
+"Material type (e.g. histological, MRI)","postmortem brains (necropsy, strandings, fisheries bycatch)"
+Method,CCA measured by computer-assisted morphometry (Bioquant System IV) on a photograph of the midsagittal section with a centimetre scale in the same plane; mean of three tracings of the callosal perimeter
+Measure type,"individual values: area (mm2); mass (g, kg); length (cm); ratio (mm2/g)"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

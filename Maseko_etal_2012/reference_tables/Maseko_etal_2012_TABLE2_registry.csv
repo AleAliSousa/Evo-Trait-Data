@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Maseko, B. C., Spocter, M. A., Haagensen, M., & Manger, P. R. (2012). Elephants have relatively the largest cerebellum size of mammals. The Anatomical Record, 295, 661–672. https://doi.org/10.1002/ar.22425"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 2
+1st Author,Maseko
+other author(s),etal
+year,2012
+Publication name,Maseko_etal_2012
+DOI (or Alt),10.1002%2Far.22425
+Item name,Maseko_etal_2012_TABLE2
+Item encoded,10.1002%2Far.22425_TABLE2
+DOI URL,https://doi.org/10.1002/ar.22425
+Item full original title,
+"Source format (table, figure, text; legibility notes)","table; publisher PDF, journal p. 664; transcribed from the PDF text layer and verified against the page image (200 dpi)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"152 analysis rows from 51 printed rows (49 species): 95 primary (source 1, this study, MRI: LA1 to LA3 and two harbor porpoises; source 2, this study, sections available at www.brainmuseum.org: 27 species) and 57 secondary (source 3: 19 primate rows re-reported from Smaers et al. 2011; named in the note of every row). Pan troglodytes is printed twice (two sources); both rows are kept. No TEXT item was built for this paper."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"Aotus trivirgatus hemispheric volume is printed as ""1.21; 98"" (not a number): frozen as printed, no data row. Table check against the totals of Table 1: 4 pass, 1 mismatch (LA3: 902.28 mL against 902.30 mL), kept as printed. Three printed species misspellings are kept in species_as_printed. Do not pool the secondary rows where Smaers et al. (2011) is itself built."
+Flags active (skips),
+Topic,cerebellum size
+Taxon,"49 species of eutherian mammals (51 printed rows): 3 African elephants (Loxodonta africana), 26 primate rows, 15 carnivores, 7 cetartiodactyl rows"
+Main Trait(s),volume of the cerebellar vermis; volume of the cerebellar hemispheres
+Other Trait(s),brain mass
+"Material type (e.g. histological, MRI)",MRI; histological sections (www.brainmuseum.org); published values
+Method,MRI (source 1); ImageJ measurements on sections available at www.brainmuseum.org (source 2); values re-reported from Smaers et al. 2011 (source 3)
+Measure type,individual and species values: volume (mL); mass (g)
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Smaers et al. (2011)
+recommendation,
+Human visual check of snapshot,Pending human RA; AI assistant transcribed and checked against page images on 2026-12-07 (see README)
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

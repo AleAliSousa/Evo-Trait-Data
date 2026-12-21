@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Manger, P. R., Hemingway, J., Haagensen, M., & Gilissen, E. (2010). Cross-sectional area of the elephant corpus callosum: Comparison to other eutherian mammals. Neuroscience, 167, 815–824. https://doi.org/10.1016/j.neuroscience.2010.02.066"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Manger
+other author(s),etal
+year,2010
+Publication name,Manger_etal_2010
+DOI (or Alt),10.1016%2Fj.neuroscience.2010.02.066
+Item name,Manger_etal_2010_TABLE1
+Item encoded,10.1016%2Fj.neuroscience.2010.02.066_TABLE1
+DOI URL,https://doi.org/10.1016/j.neuroscience.2010.02.066
+Item full original title,
+"Source format (table, figure, text; legibility notes)","table; publisher PDF, journal pp. 816-817; transcribed from the PDF text layer and verified against the page images (200 dpi)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"339 analysis rows from 113 printed rows (106 species): 39 primary (13 printed rows, source 1, this study) and 300 secondary (100 printed rows; the cited source is named in the note of every row). The six elephant rows are individuals; the other rows are species values. The source 9 rows (Tarpley and Ridgway 1994) are adult averages recalculated by Manger et al. and differ from the original report. Table 2 of the paper (regression output) is not built; no TEXT item was built. Reference [39] behind Fig. 5 (panel b) of Avelino-de-Souza et al. 2026."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"Table checks in the reader (CCA:Bm ratio recomputed from the printed cells): 106 pass, 7 mismatch, all kept as printed (Hyaena striata, Lissodelphis borealis, Erinaceus europaeus, Hylobates lar, Canis lupus, Loxodonta africana female, Tursiops truncatus of source 9). The caption defines the ratio with CCA in mm2, but the printed ratios are reproduced with cm2. Table 1 prints ""Trichechus inguinus"" (running text: inunguis). Do not pool secondary rows where the cited primary source is itself built (Tarpley and Ridgway 1994; Keogh and Ridgway 2008)."
+Flags active (skips),
+Topic,corpus callosum size
+Taxon,"106 eutherian mammal species (113 printed rows), groups as printed: Elephants, Primates, Cetacea, Sirenia, Pinnipedia, Insectivora, Tupaiidae, Myrmecophaga, Perissodactyla, Artiodactyla, Macroscelididae, Chiroptera, Rodentia, Carnivora"
+Main Trait(s),corpus callosum mid-sagittal cross-sectional area (CCA); CCA:Bm ratio (square root of CCA over cube root of brain mass)
+Other Trait(s),brain mass
+"Material type (e.g. histological, MRI)",MRI; mid-sagittal histological sections; published values
+Method,"this study: MRI (OsiriX) for three elephants, Diceros bicornis, Giraffa camelopardalis and Oryx dammah, and mid-sagittal histological sections for seven other species; other rows re-reported from published sources"
+Measure type,individual values (elephants) and species values: area (cm2); mass (g); ratio
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Hakeem et al. 2005; Anthony 1938; Shoshani et al. 2006; Rilling and Insel 1999; Fears et al. 2009; Bauchot and Stephan 1961; Saban et al. 1990; Tarpley and Ridgway 1994; Keogh and Ridgway 2008; Stephan et al. 1991
+recommendation,
+Human visual check of snapshot,Pending human RA; AI assistant transcribed and checked against page images on 2026-12-07 (see README)
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Keogh, M. J., & Ridgway, S. H. (2008). Neuronal fiber composition of the corpus callosum within some odontocetes. The Anatomical Record, 291, 781–789. https://doi.org/10.1002/ar.20701"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 1
+1st Author,Keogh
+other author(s),Ridgway
+year,2008
+Publication name,Keogh_Ridgway_2008
+DOI (or Alt),10.1002%2Far.20701
+Item name,Keogh_Ridgway_2008_TABLE1
+Item encoded,10.1002%2Far.20701_TABLE1
+DOI URL,https://doi.org/10.1002/ar.20701
+Item full original title,
+"Source format (table, figure, text; legibility notes)","table; publisher PDF (Wiley), journal p. 782; transcribed from the PDF text layer and verified against the page image (300 dpi)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Ten specimens: Orcinus orca (1), Inia geoffrensis (1), Tursiops truncatus (8). 37 analysis rows, all primary. Table 1 is the only table of the paper; values printed only in the running text are in the item Keogh_Ridgway_2008_TEXT. Reference [45] behind Fig. 5 (panel b) of Avelino-de-Souza et al. 2026."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table check in the reader (CCA / brain mass against the printed CCA:BM): 10 pass, 0 mismatch. TtD: printed 0.136 is the truncation of 0.13658; kept as printed."
+Flags possible,"Brain mass of IgB is the pre-fixation weight; its CCA was measured after four years of fixation. Body length is not printed for OoA, IgB and TtG."
+Flags active (skips),
+Topic,corpus callosum size
+Taxon,Orcinus orca; Inia geoffrensis; Tursiops truncatus
+Main Trait(s),corpus callosum midsagittal area (CCA); CCA to brain mass ratio
+Other Trait(s),brain mass; body length
+"Material type (e.g. histological, MRI)",postmortem brains collected at necropsy
+Method,"CCA measured in ImageJ from the midsagittal photograph with a centimetre scale, by one rater in triplicate and averaged, following Tarpley and Ridgway (1994); brains weighed immediately after removal"
+Measure type,individual values: area (mm2); mass (g); length (cm); ratio
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI assistant transcribed and checked against page images on 2026-12-07 (see README)
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

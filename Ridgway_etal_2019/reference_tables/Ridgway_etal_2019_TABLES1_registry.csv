@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Ridgway, S. H., Brownson, R. H., van Alstyne, K. R., & Hauser, R. A. (2019). Higher neuron densities in the cerebral cortex and larger cerebellums may limit dive times of delphinids compared to deep-diving toothed whales. PLoS ONE, 14(12), e0226206. https://doi.org/10.1371/journal.pone.0226206"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE S1
+1st Author,Ridgway
+other author(s),etal
+year,2019
+Publication name,Ridgway_etal_2019
+DOI (or Alt),10.1371%2Fjournal.pone.0226206
+Item name,Ridgway_etal_2019_TABLES1
+Item encoded,10.1371%2Fjournal.pone.0226206_TABLES1
+DOI URL,https://doi.org/10.1371/journal.pone.0226206
+Item full original title,S1 Table. Values from the current studies compared to published values.
+"Source format (table, figure, text; legibility notes)","table; supplementary file (docx), born-digital; the table extracted cell by cell"
+"Source filetype (pdf, xlsx, csv…)",docx
+N.B.,"Supplementary file pone.0226206.s001.docx. 105 analysis rows for 11 cetacean species and Homo sapiens (the comparison row): 45 primary (rows marked ""auth"": Ziphius cavirostris, Delphinus delphis, Tursiops truncatus adult, Orcinus orca adult and neonate) and 60 secondary (rows with a bracketed source; the cited work is named in the note of every row). The Megaptera novaeangliae neuron density is printed as two sector values and is carried as two rows. Printed ""-"" cells give no rows. Surface-area values with the printed triangle mark are estimates based on other brains of similar mass. The item carries the cerebellum masses of Kogia breviceps (57 g) and Ziphius cavirostris (220 g) behind Fig. 5f of Avelino-de-Souza et al. 2026."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"The five ""auth"" rows reproduce the values of Tables 1 to 3 of the paper (12 equalities verified in the table checks of the reader)."
+Flags possible,Do not pool secondary rows where the cited primary source is itself built.
+Flags active (skips),
+Topic,"cerebral cortex: neuron and glia density, neuron number; brain and cerebellum mass"
+Taxon,11 cetacean species; Homo sapiens (comparison row)
+Main Trait(s),average neocortical neuron density and glia density; cortical surface area; cortical thickness; total number of neocortical neurons
+Other Trait(s),brain mass; cortical gray matter mass; cerebellum mass; body mass
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,"per species or sample: density (cells/mm3); area (cm2); thickness (mm); number (x 10^9); mass (g, kg)"
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),"Morgane, McFarland & Jacobs 1982; Haug 1987; Ridgway & Brownson 1984; Ridgway, Carlin, Van Alstyne, Hanson & Tarpley 2017; Tower 1954; Garey & Leuba 1986; Kern et al. 2011; Mortensen et al. 2014; reference [88] of the paper (the human comparison source)"
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

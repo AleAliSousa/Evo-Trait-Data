@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Tarpley, R. J., & Ridgway, S. H. (1994). Corpus callosum size in delphinid cetaceans. Brain, Behavior and Evolution, 44(3), 156–165. https://doi.org/10.1159/000113587"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TEXT
+1st Author,Tarpley
+other author(s),Ridgway
+year,1994
+Publication name,Tarpley_Ridgway_1994
+DOI (or Alt),10.1159%2F000113587
+Item name,Tarpley_Ridgway_1994_TEXT
+Item encoded,10.1159%2F000113587_TEXT
+DOI URL,https://doi.org/10.1159/000113587
+Item full original title,Values printed in the running text: Results (journal p. 160)
+"Source format (table, figure, text; legibility notes)","text; constructed snapshot of printed statements (one record per statement, with locator); scanned publisher PDF (Karger); poor OCR text layer; transcribed from the page image (300 dpi)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"The DOI was assigned by the publisher; no DOI is printed in the article. 6 analysis rows, all primary: means by sex (10 males, 5 females) of the CCA/BM ratio, brain mass and CCA for the 15 Tursiops truncatus of Table 1 (item Tarpley_Ridgway_1994_TABLE1). None of these means is printed in a table. The sex-difference test (p = 0.7226, not significant) is carried in the notes of the ratio rows."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,At build time all six means were recomputed from the Table 1 individuals and reconciled at the printed precision.
+Flags possible,
+Flags active (skips),
+Topic,corpus callosum size
+Taxon,Tursiops truncatus
+Main Trait(s),means by sex of the CCA to brain mass ratio
+Other Trait(s),means by sex of brain mass and corpus callosum midsagittal area
+"Material type (e.g. histological, MRI)",
+Method,
+Measure type,group means by sex: ratio (mm2/g); mass (g); area (mm2)
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

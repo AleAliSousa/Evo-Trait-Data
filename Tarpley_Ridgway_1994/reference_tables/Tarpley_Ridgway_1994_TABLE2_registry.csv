@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Tarpley, R. J., & Ridgway, S. H. (1994). Corpus callosum size in delphinid cetaceans. Brain, Behavior and Evolution, 44(3), 156–165. https://doi.org/10.1159/000113587"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 2
+1st Author,Tarpley
+other author(s),Ridgway
+year,1994
+Publication name,Tarpley_Ridgway_1994
+DOI (or Alt),10.1159%2F000113587
+Item name,Tarpley_Ridgway_1994_TABLE2
+Item encoded,10.1159%2F000113587_TABLE2
+DOI URL,https://doi.org/10.1159/000113587
+Item full original title,
+"Source format (table, figure, text; legibility notes)","table; scanned publisher PDF (Karger), journal p. 161; poor OCR text layer; transcribed from the page image (300 dpi) and cross-checked against the text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"The DOI was assigned by the publisher; no DOI is printed in the article. 82 analysis rows, all primary. The 13 Delphinidae rows are the authors' summaries of the Table 1 specimens (item Tarpley_Ridgway_1994_TABLE1). The five other-family rows are the authors' preliminary measurements, reported only in this table; their individual specimens are not listed in the paper."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table checks in the reader (printed mean inside the printed range, or equal to the single value): 18 pass, 0 mismatch. At build time every Delphinidae row was recomputed from the Table 1 snapshot and reconciled."
+Flags possible,"Physeter macrocephalus rests on one neonate (n = 1, footnote marker a). ""Kogia simus"" is kept as printed in species_as_printed."
+Flags active (skips),
+Topic,corpus callosum size
+Taxon,18 odontocete species: the 13 delphinids of Table 1; Kogia breviceps; Kogia sima (printed Kogia simus); Delphinapterus leucas; Physeter macrocephalus; Mesoplodon europaeus
+Main Trait(s),CCA to brain mass ratio: species range and mean
+Other Trait(s),species mean brain mass; sample size
+"Material type (e.g. histological, MRI)",
+Method,"species summaries by the authors (n, range, mean)"
+Measure type,"species summaries: ratio (mm2/g), range and mean; mass (g), mean; n"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

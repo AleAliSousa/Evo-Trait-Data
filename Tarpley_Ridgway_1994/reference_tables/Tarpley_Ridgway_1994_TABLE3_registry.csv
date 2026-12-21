@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Tarpley, R. J., & Ridgway, S. H. (1994). Corpus callosum size in delphinid cetaceans. Brain, Behavior and Evolution, 44(3), 156–165. https://doi.org/10.1159/000113587"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TABLE 3
+1st Author,Tarpley
+other author(s),Ridgway
+year,1994
+Publication name,Tarpley_Ridgway_1994
+DOI (or Alt),10.1159%2F000113587
+Item name,Tarpley_Ridgway_1994_TABLE3
+Item encoded,10.1159%2F000113587_TABLE3
+DOI URL,https://doi.org/10.1159/000113587
+Item full original title,
+"Source format (table, figure, text; legibility notes)","table; scanned publisher PDF (Karger), journal p. 162; poor OCR text layer; transcribed from the page image (300 dpi) and cross-checked against the text layer"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"The DOI was assigned by the publisher; no DOI is printed in the article. Nine individual marine mammals outside the delphinid study sample. 27 analysis rows: 21 primary (the authors' own specimens: minke whale, four California sea lions, walrus, manatee) and 6 secondary (Balaenoptera musculus Bm001 and Platanista gangetica Pg464: area measured by the authors from published photographs, brain mass as published; the source is named in the row note). Species headings are printed abbreviated; the analysis CSV carries the full binomials spelled out in the text of the paper."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Table check in the reader (CCA/BM ratio recomputed for all nine specimens): 9 pass, 0 mismatch."
+Flags possible,Do not pool the secondary rows where Wilson (1933) or Pilleri (1974) are themselves built as primary sources.
+Flags active (skips),
+Topic,corpus callosum size
+Taxon,Balaenoptera acutorostrata; Balaenoptera musculus; Platanista gangetica; Zalophus californianus; Odobenus rosmarus; Trichechus manatus
+Main Trait(s),corpus callosum midsagittal area (CCA); CCA to brain mass ratio
+Other Trait(s),brain mass
+"Material type (e.g. histological, MRI)",postmortem brains; published midsagittal photographs (two specimens)
+Method,the authors' own specimens measured as in Table 1; Balaenoptera musculus and Platanista gangetica measured from published midsagittal photographs
+Measure type,individual values: area (mm2); mass (g); ratio (mm2/g)
+Team,
+Collection,
+Data role (primary/secondary/both),both
+Source (if secondary),Wilson (1933); Pilleri (1974)
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

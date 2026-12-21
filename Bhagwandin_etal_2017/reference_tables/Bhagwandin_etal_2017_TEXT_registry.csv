@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Bhagwandin, A., Haagensen, M., & Manger, P. R. (2017). The Brain of the Black (Diceros bicornis) and White (Ceratotherium simum) African Rhinoceroses: Morphology and Volumetrics from Magnetic Resonance Imaging. Frontiers in Neuroanatomy, 11, 74. https://doi.org/10.3389/fnana.2017.00074"
+sequence,
+DOI if different from article or doi Alt,
+Item number,TEXT
+1st Author,Bhagwandin
+other author(s),etal
+year,2017
+Publication name,Bhagwandin_etal_2017
+DOI (or Alt),10.3389%2Ffnana.2017.00074
+Item name,Bhagwandin_etal_2017_TEXT
+Item encoded,10.3389%2Ffnana.2017.00074_TEXT
+DOI URL,https://doi.org/10.3389/fnana.2017.00074
+Item full original title,"Values printed in the running text: Results (journal pp. 3, 4, 7 and 8)"
+"Source format (table, figure, text; legibility notes)","text; constructed snapshot of printed statements (one record per statement, with locator); publisher PDF (Frontiers). The paper has no data table"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Two specimens: Diceros bicornis (one male, 40 years old) and Ceratotherium simum (one female, 3 years old). 24 analysis rows, all primary: the complete primary morphometric data of the paper. Body mass was not measured: the EQs use literature averages (for the 3-year-old white rhinoceros the adult female average). Snapshot record T24 is a check record only and gives no analysis rows. Reference [43] behind Fig. 5 (panels a, b, d) of Avelino-de-Souza et al. 2026."
+Progress stage,Built; human snapshot check pending
+Snapshot frozen date (script is frozen OR no script / manual),
+Snashot locked,script; frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Checks in the reader (difference and ratio of the two printed ventricular volumes against the Discussion): 2 pass, 0 mismatch."
+Flags possible,"The mediolateral width printed for ""the cerebral hemisphere"" may span the whole brain; carried as printed (a point for the human visual check). Ventricular volumes are printed in ml, all other volumes in cm3. Olfactory tract width is printed as ""around 15 mm"" and is carried for both specimens."
+Flags active (skips),
+Topic,brain structure size
+Taxon,Diceros bicornis; Ceratotherium simum
+Main Trait(s),"brain mass; gyrification index; corpus callosum mid-sagittal area; MRI volumes of hippocampus, amygdala, cerebellum and ventricular system"
+Other Trait(s),encephalization quotient; cerebral hemisphere dimensions; olfactory tract width
+"Material type (e.g. histological, MRI)",MRI (1.5 T) of perfusion-fixed brains (4% paraformaldehyde)
+Method,MRI volumetry in OsiriX; GI as total pial contour length over exposed contour length (Zilles method); EQ against the mammalian regression of Manger (2006)
+Measure type,"individual values (two specimens): mass (g); volume (cm3, ml); area (cm2); length (cm, mm); index; quotient"
+Team,
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA; AI assistant transcribed and checked against page images on 2026-12-07 (see README)
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
