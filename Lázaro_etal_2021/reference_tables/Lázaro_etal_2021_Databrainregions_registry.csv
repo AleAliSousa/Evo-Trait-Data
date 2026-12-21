@@ -3,16 +3,16 @@ record_version,1
 registry_table,main
 Citation (APA 7th-Annotated),"Lázaro, J., Novakova, L., Hertel, M., Taylor, J. R. E., Muturi, M., Zub, K., & Dechmann, D. K. N. (2021). Geographic patterns in seasonal changes of body mass, skull, and brain size of common shrews. Ecol Evol, 11(6), 2431-2448. https://doi.org/10.1002/ece3.7238"
 sequence,
-DOI if different from article or doi Alt,10.5061/dryad.n2z34tmvq
+DOI if different from article or doi Alt,
 Item number,Data_brain_regions
 1st Author,Lázaro
 other author(s),etal
 year,2021
 Publication name,Lázaro_etal_2021
-DOI (or Alt),10.5061%2Fdryad.n2z34tmvq
+DOI (or Alt),10.1002%2Fece3.7238
 Item name,Lázaro_etal_2021_Databrainregions
-Item encoded,10.5061%2Fdryad.n2z34tmvq_Databrainregions
-DOI URL,https://doi.org/10.5061/dryad.n2z34tmvq
+Item encoded,10.1002%2Fece3.7238_Databrainregions
+DOI URL,https://doi.org/10.1002/ece3.7238
 Item full original title,Data_brain_regions.csv
 "Source format (table, figure, text; legibility notes)",table; born-digital individual records
 "Source filetype (pdf, xlsx, csv…)",csv
@@ -22,7 +22,7 @@ Snapshot frozen date (script is frozen OR no script / manual),2026-11-22 (frozen
 Snashot locked,
 Snapshot filename (only if not <Item name>_snapshot),NA
 "Snapshot filetype (csv, xlsx, tsv…)",csv
-Source URL (if not DOI URL),
+Source URL (if not DOI URL),https://doi.org/10.5061/dryad.n2z34tmvq
 Flags pre-addressed,Brain and region volumes are from one traced hemisphere; 672 blank trailing rows excluded; labels overlap hierarchically.
 Flags possible,
 Flags active (skips),

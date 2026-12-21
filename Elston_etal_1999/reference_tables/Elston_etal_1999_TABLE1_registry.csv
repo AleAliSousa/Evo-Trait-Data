@@ -1,7 +1,7 @@
 field,value
 record_version,1
 registry_table,main
-Citation (APA 7th-Annotated),"Elston, G. N., Tweedale, R., & Rosa, M. G. (1999). Cellular heterogeneity in cerebral cortex: a study of the morphology of pyramidal neurones in visual areas of the marmoset monkey. J Comp Neurol, 415(1), 33-51. https://doi.org/10.1002/(sici)1096-9861(19991206)415:1<33::aid-cne3>3.0.co;2-m."
+Citation (APA 7th-Annotated),"Elston, G. N., Tweedale, R., & Rosa, M. G. (1999). Cellular heterogeneity in cerebral cortex: a study of the morphology of pyramidal neurones in visual areas of the marmoset monkey. J Comp Neurol, 415(1), 33-51. https://doi.org/10.1002/(SICI)1096-9861(19991206)415:1<33::AID-CNE3>3.0.CO;2-M"
 sequence,
 DOI if different from article or doi Alt,
 Item number,TABLE 1
@@ -9,10 +9,10 @@ Item number,TABLE 1
 other author(s),etal
 year,1999
 Publication name,Elston_etal_1999
-DOI (or Alt),10.1002%2F(sici)1096-9861(19991206)415%3A1%3C33%3A%3Aaid-cne3%3E3.0.co;2-m.
+DOI (or Alt),10.1002%2F(SICI)1096-9861(19991206)415%3A1%3C33%3A%3AAID-CNE3%3E3.0.CO;2-M
 Item name,Elston_etal_1999_TABLE1
-Item encoded,10.1002%2F(sici)1096-9861(19991206)415%3A1%3C33%3A%3Aaid-cne3%3E3.0.co;2-m._TABLE1
-DOI URL,https://doi.org/10.1002/(sici)1096-9861(19991206)415:1<33::aid-cne3>3.0.co;2-m.
+Item encoded,10.1002%2F(SICI)1096-9861(19991206)415%3A1%3C33%3A%3AAID-CNE3%3E3.0.CO;2-M_TABLE1
+DOI URL,https://doi.org/10.1002/(SICI)1096-9861(19991206)415:1<33::AID-CNE3>3.0.CO;2-M
 Item full original title,TABLE 1. Dendritic Field Areas of Layer III DAPI-Labelled Pyramidal Neurones
 "Source format (table, figure, text; legibility notes)","table; publisher PDF (Wiley) with text layer, clear; values read from word boxes and checked against page renders"
 "Source filetype (pdf, xlsx, csv…)",pdf

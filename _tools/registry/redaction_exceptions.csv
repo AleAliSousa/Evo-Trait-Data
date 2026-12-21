@@ -1,2 +1,1 @@
 path,exception,piece,reason
-__Public/comparative-data/10.1002%2F(SICI)1096-9861(19991206)415%3A1%3C33%3A%3AAID-CNE3%3E3.0.CO;2-M_ResultsText.tsv,placement,Elston_etal_1999/reference_tables/Elston_etal_1999_ResultsText_redaction.csv,the registry record Elston_etal_1999_ResultsText stores its Item encoded in lower case and with a full stop; the public TSV keeps the spelling of the publisher (Elston DOI cells; waits for the naming step)

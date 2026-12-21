@@ -3,16 +3,16 @@ record_version,1
 registry_table,main
 Citation (APA 7th-Annotated),"Grabowski, M., Kopperud, B. T., Tsuboi, M., & Hansen, T. F. (2023). Both diet and sociality affect primate brain-size evolution. Systematic Biology, 72(2), 404–418. https://doi.org/10.1093/sysbio/syac075"
 sequence,
-DOI if different from article or doi Alt,10.5061/dryad.2547d7wpg
+DOI if different from article or doi Alt,
 Item number,Data File S1 Diet
 1st Author,Grabowski
 other author(s),etal
 year,2023
 Publication name,Grabowski_etal_2023
-DOI (or Alt),10.5061%2Fdryad.2547d7wpg
+DOI (or Alt),10.1093%2Fsysbio%2Fsyac075
 Item name,Grabowski_etal_2023_DataFileS1Diet
-Item encoded,10.5061%2Fdryad.2547d7wpg_DataFileS1Diet
-DOI URL,https://doi.org/10.5061/dryad.2547d7wpg
+Item encoded,10.1093%2Fsysbio%2Fsyac075_DataFileS1Diet
+DOI URL,https://doi.org/10.1093/sysbio/syac075
 Item full original title,"Diet Data - species in green have data on % feeding time on each food category; columns in green and also denoted with asterisk contain data used in main analysis. This is also noted in the column ""Percent Feeding Data"" and the latter desginated using the asterisk. Also shown is a column (Species names adjusted to 10K Trees) showing modifications made to earlier datasets in Powell et al. (2017). We have included these for clarity and reference here."
 "Source format (table, figure, text; legibility notes)","table (sheet 'Diet Data' of the Dryad Data File S1 workbook; born-digital, fully legible; 2,751 formula cells read as cached values, all cached, 12 cached as #VALUE!; colour fill of column A repeats To.Use)"
 "Source filetype (pdf, xlsx, csv…)",xlsx

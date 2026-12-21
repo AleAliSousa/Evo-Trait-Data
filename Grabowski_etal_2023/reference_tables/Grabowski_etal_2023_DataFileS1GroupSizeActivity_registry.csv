@@ -3,16 +3,16 @@ record_version,1
 registry_table,main
 Citation (APA 7th-Annotated),"Grabowski, M., Kopperud, B. T., Tsuboi, M., & Hansen, T. F. (2023). Both diet and sociality affect primate brain-size evolution. Systematic Biology, 72(2), 404–418. https://doi.org/10.1093/sysbio/syac075"
 sequence,
-DOI if different from article or doi Alt,10.5061/dryad.2547d7wpg
+DOI if different from article or doi Alt,
 Item number,Data File S1 Group Size Activity
 1st Author,Grabowski
 other author(s),etal
 year,2023
 Publication name,Grabowski_etal_2023
-DOI (or Alt),10.5061%2Fdryad.2547d7wpg
+DOI (or Alt),10.1093%2Fsysbio%2Fsyac075
 Item name,Grabowski_etal_2023_DataFileS1GroupSizeActivity
-Item encoded,10.5061%2Fdryad.2547d7wpg_DataFileS1GroupSizeActivity
-DOI URL,https://doi.org/10.5061/dryad.2547d7wpg
+Item encoded,10.1093%2Fsysbio%2Fsyac075_DataFileS1GroupSizeActivity
+DOI URL,https://doi.org/10.1093/sysbio/syac075
 Item full original title,Group Size and Activity Period Data. Columns in green and also denoted with asterisk contain data used in main analysis.
 "Source format (table, figure, text; legibility notes)","table (sheet 'Group Size and Activity Data' of the Dryad Data File S1 workbook; born-digital, fully legible; column L formulas read as cached values; two rows look shifted by one column in G-J)"
 "Source filetype (pdf, xlsx, csv…)",xlsx

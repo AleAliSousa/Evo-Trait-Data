@@ -3,16 +3,16 @@ record_version,1
 registry_table,main
 Citation (APA 7th-Annotated),"Maliković, J., Cantalapiedra, J. L., Vinciguerra, L., Schönbächler, K., Destro, A. L. F., Rodger, J., Jörimann, M., Las, L., Hörpel, S. G., Wolfer, D. P., Slomianka, L., & Amrein, I. (2025). Traces of phylogeny and ecology in hippocampal neuron numbers. PNAS Nexus, 4(9), pgaf261. https://doi.org/10.1093/pnasnexus/pgaf261"
 sequence,
-DOI if different from article or doi Alt,10.5061/dryad.kd51c5bht
+DOI if different from article or doi Alt,
 Item number,EcoEvoHippo Neuron Numbers
 1st Author,Maliković
 other author(s),etal
 year,2025
 Publication name,Maliković_etal_2025
-DOI (or Alt),10.5061%2Fdryad.kd51c5bht
+DOI (or Alt),10.1093%2Fpnasnexus%2Fpgaf261
 Item name,Maliković_etal_2025_EcoEvoHippoNeuronNumbers
-Item encoded,10.5061%2Fdryad.kd51c5bht_EcoEvoHippoNeuronNumbers
-DOI URL,https://doi.org/10.5061/dryad.kd51c5bht
+Item encoded,10.1093%2Fpnasnexus%2Fpgaf261_EcoEvoHippoNeuronNumbers
+DOI URL,https://doi.org/10.1093/pnasnexus/pgaf261
 Item full original title,Traces of phylogeny and ecology in hippocampal neuron numbers
 "Source format (table, figure, text; legibility notes)",table (electronic workbook; one specimen per row)
 "Source filetype (pdf, xlsx, csv…)",xlsx
@@ -22,7 +22,7 @@ Snapshot frozen date (script is frozen OR no script / manual),2026-12-04
 Snashot locked,untouched Dryad download; frozen
 Snapshot filename (only if not <Item name>_snapshot),EcoEvoHippo_Neuron_Numbers_Hippocampus.xlsx
 "Snapshot filetype (csv, xlsx, tsv…)",xlsx
-Source URL (if not DOI URL),
+Source URL (if not DOI URL),https://doi.org/10.5061/dryad.kd51c5bht
 Flags pre-addressed,"Unilateral (one-hemisphere) estimates throughout — never doubled and never pooled with bilateral or whole-structure counts. Reflected blade of CA3 was estimated separately where possible and is included in the dataset; the paper's analysis folded it into HIL — the build keeps the separate values decomposable and does not reproduce the fold. | Build 2026-12-04 (R run 2026-12-05, outputs byte-identical to the Python mirror): 685 table checks, 678 pass; internal check 13/13. Specimens per species = sources_and_permits (79/79); 65 species, 418 specimens, 11 orders, min n 3, mean n 5.4 and humans 73 reproduced; the Methods log10 grand mean 5.5548 is reproduced only with HIL + RB; r2 0.75-0.87 lie within the printed 0.74-0.87 and the CA3 slope is the lowest."
 Flags possible,"A minority of rows are literature values from other groups, admitted only if design-based stereology with compatible anatomical definitions and per-specimen reporting; per-row sources are carried in the file (human numbers derive from several independent published groups). CE (m = 0 / m = 1) columns are precision metadata, not traits. | 2026-12-04: rows 163/164 (Epomophorus wahlbergi Uc/uc) carry identical neuron numbers; West_et_al_1993 rows 250, 262, 264 look like the West & Gundersen 1990 donors of rows 266, 268, 269 (twice in the human n = 73); brain_weight vs plus_estimates differ beyond rounding in rows 141, 142, 452; sources_and_permits cites the tree-shrew paper for the Keuker_et_al_2003 macaque rows and has no entry for Fitting_et_al_2010. Restricted cross-check: the 8 sengis' GC does not reproduce Slomianka et al. 2013 Table 2 (HIL-SUB do); donor 1 brain weight 1556 g vs 1,559 g in West & Gundersen 1990."
 Flags active (skips),
