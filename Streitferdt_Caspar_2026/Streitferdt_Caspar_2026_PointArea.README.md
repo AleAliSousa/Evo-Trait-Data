@@ -14,7 +14,7 @@ Method comparison (Methods 2.2; Fig. A1): 90 photographs, 15 each of *Cynictis p
 
 Semicolon-separated ASCII, 4 columns, 91 lines. Script: `Streitferdt_Caspar_2026_PointArea.R` reads every field as text and stops if the header or the row count differ.
 
-Outputs: the analysis CSV `Streitferdt_Caspar_2026_PointArea.csv` (90 rows x 8 columns: `source_line`, `species_as_published`, `id`, `point`, `area`, `value_flags`, `observation_level`, `source_locator`); the public TSV `__Public/comparative-data/10.17605%2FOSF.IO%2FVMPYC_PointArea.tsv`. Definitions: `reference_tables/Streitferdt_Caspar_2026_PointArea_definitions.csv`.
+Outputs: the analysis CSV `Streitferdt_Caspar_2026_PointArea.csv` (90 rows x 8 columns: `source_line`, `species_as_published`, `id`, `point`, `area`, `value_flags`, `observation_level`, `source_locator`); the public TSV `__Public/comparative-data/10.1002%2Fece3.74783_PointArea.tsv`. Definitions: `reference_tables/Streitferdt_Caspar_2026_PointArea_definitions.csv`.
 
 **R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 8 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`. The public TSV name comes from the item registry (main table), or from the item registry (AddON table) while the row waits there.
 

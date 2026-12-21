@@ -4,7 +4,7 @@ Maliković, J., Cantalapiedra, J. L., Vinciguerra, L., Schönbächler, K., Destr
 
 Data: Dryad, https://doi.org/10.5061/dryad.kd51c5bht (CC0). The folder's `README.md` is the Dryad README.
 
-**Registry:** The item registry (main table), Item number **EcoEvoHippo Ecological Factors** (column C holds the Dryad DOI) → Item name **`Maliković_etal_2025_EcoEvoHippoEcologicalFactors`**, Item encoded **`10.5061%2Fdryad.kd51c5bht_EcoEvoHippoEcologicalFactors`**.
+**Registry:** The item registry (main table), Item number **EcoEvoHippo Ecological Factors** (the article DOI names the item since step 52d, 20 December 2026; the Dryad DOI is the DOI of the dataset) → Item name **`Maliković_etal_2025_EcoEvoHippoEcologicalFactors`**, Item encoded **`10.1093%2Fpnasnexus%2Fpgaf261_EcoEvoHippoEcologicalFactors`**.
 
 ## Frozen source (born-digital, no derived snapshot)
 `EcoEvoHippo_Ecological_Factors.xlsx` is the untouched Dryad file (36,576 bytes, sha256 `2b6f74b713186dfd3679e6a98fb21285313f4704c7ddae27e66921a455302083`), saved in this folder by the owner on 4 Dec 2026 and kept under its original name (build HOWTO §0a, form b). The reader never writes it. Sheets:
@@ -22,7 +22,7 @@ The five ecological factors the paper tested against hippocampal neuron numbers:
 ## Build
 `Maliković_etal_2025_EcoEvoHippoEcologicalFactors.R` (run: `Rscript Maliković_etal_2025/Maliković_etal_2025_EcoEvoHippoEcologicalFactors.R`) needs the R package **tidyxl** for the colours (`install.packages("tidyxl")`; readxl cannot read fills). It takes the values from sheet `data`, the colours and references from `data_annotated` (checked equal, value by value) and writes:
 - `Maliković_etal_2025_EcoEvoHippoEcologicalFactors.csv`: 65 rows x 24 columns.
-- the public TSV `__Public/comparative-data/10.5061%2Fdryad.kd51c5bht_EcoEvoHippoEcologicalFactors.tsv`.
+- the public TSV `__Public/comparative-data/10.1093%2Fpnasnexus%2Fpgaf261_EcoEvoHippoEcologicalFactors.tsv`.
 
 Definitions: `reference_tables/Maliković_etal_2025_EcoEvoHippoEcologicalFactors_definitions.csv` (24 columns + 7 `Method:` rows). References: `reference_tables/Maliković_etal_2025_EcoEvoHippoEcologicalFactors_references.csv` (the 53 numbered works, verbatim, with the species that cite each; join `ref_keys` on `ref_key`).
 

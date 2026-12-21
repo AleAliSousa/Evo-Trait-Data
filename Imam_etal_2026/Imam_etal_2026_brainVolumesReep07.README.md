@@ -16,7 +16,7 @@ Script: `Imam_etal_2026_brainVolumesReep07.R` reads sheet `reep07` positionally 
 
 Outputs:
 - the analysis CSV `Imam_etal_2026_brainVolumesReep07.csv` (29 rows x 22 columns, one row per printed row, printed order);
-- the public TSV `__Public/comparative-data/10.5281%2Fzenodo.18158106_brainVolumesReep07.tsv` (Item encoded from the registry: `__ReadMe.xlsx`, or `__ReadMeAddON.xlsx` while the row waits there).
+- the public TSV `__Public/comparative-data/10.1126%2Fsciadv.aec6112_brainVolumesReep07.tsv` (Item encoded from the registry: `__ReadMe.xlsx`, or `__ReadMeAddON.xlsx` while the row waits there).
 
 Definitions: `reference_tables/Imam_etal_2026_brainVolumesReep07_definitions.csv` (10-column schema; Structure names from `_keys/anatomy_reference.csv`).
 

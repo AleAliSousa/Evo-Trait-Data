@@ -2,7 +2,7 @@
 
 ## Status — built and registered 2026-12-08
 
-Frozen source, R reader, analysis CSV, definitions and proposed species key are present. Registered in `__ReadMe.xlsx` Sheet1 (row 1426); Item encoded `10.1159%2F000118718_Table1` — see the stem note under QA. Human visual check of snapshot: **Pending human RA** (transcribed by Buddy from the rendered page images of the publisher scan, 2026-12-08).
+Frozen source, R reader, analysis CSV, definitions and proposed species key are present. Registered in `__ReadMe.xlsx` Sheet1 (row 1426); Item encoded `JHirnforsch%3A15%3A401-408_Table1` — see the registration stem note in the README of Table 2. Human visual check of snapshot: **Pending human RA** (transcribed by Buddy from the rendered page images of the publisher scan, 2026-12-08).
 
 ## Source → snapshot
 

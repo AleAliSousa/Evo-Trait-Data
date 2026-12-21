@@ -14,7 +14,7 @@ The intraspecific "tanning" comparison (Methods 2.1 and 2.4; Fig. 4; Table A3): 
 
 Semicolon-separated ASCII, 3 columns (`species`, `range`, `brightness`), 61 lines. Species are printed as English names ('lion', 'elephant'); the reader adds the binomials the article gives (`species_named_in_article`). Script: `Streitferdt_Caspar_2026_Tanning.R`.
 
-Outputs: the analysis CSV `Streitferdt_Caspar_2026_Tanning.csv` (60 rows x 8 columns: `source_line`, `species_as_published`, `species_named_in_article`, `range`, `brightness`, `value_flags`, `observation_level`, `source_locator`); the public TSV `__Public/comparative-data/10.17605%2FOSF.IO%2FVMPYC_Tanning.tsv`. Definitions: `reference_tables/Streitferdt_Caspar_2026_Tanning_definitions.csv`.
+Outputs: the analysis CSV `Streitferdt_Caspar_2026_Tanning.csv` (60 rows x 8 columns: `source_line`, `species_as_published`, `species_named_in_article`, `range`, `brightness`, `value_flags`, `observation_level`, `source_locator`); the public TSV `__Public/comparative-data/10.1002%2Fece3.74783_Tanning.tsv`. Definitions: `reference_tables/Streitferdt_Caspar_2026_Tanning_definitions.csv`.
 
 **R NOT RUN (Python parity).** There is no R in the build sandbox. The CSV and TSV of 8 Dec 2026 were written by a Python mirror of the script (same reads, cleaning, flags, checks and `write.csv` / `write.table` formatting). Run the R script once to confirm the files and to run `validate_dataset_item()`. The public TSV name comes from the item registry (main table), or from the item registry (AddON table) while the row waits there.
 

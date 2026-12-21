@@ -16,7 +16,7 @@ Script: `Imam_etal_2026_brainVolumesStephan81.R` reads sheet `stephan81` positio
 
 Outputs:
 - the analysis CSV `Imam_etal_2026_brainVolumesStephan81.csv` (76 rows x 20 columns, one row per printed row, printed order);
-- the public TSV `__Public/comparative-data/10.5281%2Fzenodo.18158106_brainVolumesStephan81.tsv` (Item encoded from the registry: `__ReadMe.xlsx`, or `__ReadMeAddON.xlsx` while the row waits there).
+- the public TSV `__Public/comparative-data/10.1126%2Fsciadv.aec6112_brainVolumesStephan81.tsv` (Item encoded from the registry: `__ReadMe.xlsx`, or `__ReadMeAddON.xlsx` while the row waits there).
 
 Definitions: `reference_tables/Imam_etal_2026_brainVolumesStephan81_definitions.csv` (10-column schema; Structure names from `_keys/anatomy_reference.csv`).
 

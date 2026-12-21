@@ -4,7 +4,7 @@ Maliković, J., Cantalapiedra, J. L., Vinciguerra, L., Schönbächler, K., Destr
 
 Data: Dryad, https://doi.org/10.5061/dryad.kd51c5bht (CC0). The folder's `README.md` is the Dryad README.
 
-**Registry:** The item registry (main table), Item number **EcoEvoHippo Neuron Numbers** (column C holds the Dryad DOI) → Item name **`Maliković_etal_2025_EcoEvoHippoNeuronNumbers`**, Item encoded **`10.5061%2Fdryad.kd51c5bht_EcoEvoHippoNeuronNumbers`**.
+**Registry:** The item registry (main table), Item number **EcoEvoHippo Neuron Numbers** (the article DOI names the item since step 52d, 20 December 2026; the Dryad DOI is the DOI of the dataset) → Item name **`Maliković_etal_2025_EcoEvoHippoNeuronNumbers`**, Item encoded **`10.1093%2Fpnasnexus%2Fpgaf261_EcoEvoHippoNeuronNumbers`**.
 
 ## Frozen source (born-digital, no derived snapshot)
 `EcoEvoHippo_Neuron_Numbers_Hippocampus.xlsx` is the untouched Dryad file (158,650 bytes, sha256 `3145ff15733bd495ec4c599c8860823b9ecea481f703a4fa2ec9adf71130dba7`), saved in this folder by the owner on 4 Dec 2026 and kept under its original name (build HOWTO §0a, form b: the data are public at the Dryad DOI). The article's Data Availability prints the name with a lower-case "numbers"; the Dryad README and the file use "Numbers". The reader reads three sheets of this file with `readxl` (`col_types = "list"`, positional) and never writes it:
@@ -23,7 +23,7 @@ One row is one specimen (an animal or a human donor): the **unilateral** neuron 
 ## Build
 `Maliković_etal_2025_EcoEvoHippoNeuronNumbers.R` (run: `Rscript Maliković_etal_2025/Maliković_etal_2025_EcoEvoHippoNeuronNumbers.R`, or Source it in RStudio) reads the frozen workbook and writes:
 - `Maliković_etal_2025_EcoEvoHippoNeuronNumbers.csv`: 484 rows x 72 columns.
-- the public TSV `__Public/comparative-data/10.5061%2Fdryad.kd51c5bht_EcoEvoHippoNeuronNumbers.tsv` (Item encoded looked up by Item name in the item registry).
+- the public TSV `__Public/comparative-data/10.1093%2Fpnasnexus%2Fpgaf261_EcoEvoHippoNeuronNumbers.tsv` (Item encoded looked up by Item name in the item registry).
 
 Definitions: `reference_tables/Maliković_etal_2025_EcoEvoHippoNeuronNumbers_definitions.csv` (72 columns + 9 `Method:` rows).
 

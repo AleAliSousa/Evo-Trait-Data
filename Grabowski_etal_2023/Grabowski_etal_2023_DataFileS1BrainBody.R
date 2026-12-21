@@ -2,8 +2,8 @@
 ##
 ## Grabowski, M., Kopperud, B. T., Tsuboi, M., & Hansen, T. F. (2023). Both diet and sociality affect
 ##   primate brain-size evolution. Systematic Biology, 72(2), 404-418. https://doi.org/10.1093/sysbio/syac075
-##   Data: Dryad https://doi.org/10.5061/dryad.2547d7wpg (registry col C = DOI alt, so Item encoded starts
-##   10.5061%2Fdryad.2547d7wpg_).
+##   Data: Dryad https://doi.org/10.5061/dryad.2547d7wpg (the dataset; the article DOI names the item, so
+##   Item encoded starts 10.1093%2Fsysbio%2Fsyac075_).
 ##
 ## Item: Data File S1, sheet 'Prmate Brain Body Means ME Data' (sheet name as printed, typo included):
 ##   "Primate Species Average Endocranial Volume (cc^3) and Body Mass (g), with sample sizes and
@@ -258,7 +258,7 @@ filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)
 item_encoded <- filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]
 tsv_path <- NA_character_
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$", item_encoded)) {
-  ## CONVENTION-OK: no TSV under a guessed name. Expected: 10.5061%2Fdryad.2547d7wpg_DataFileS1BrainBody
+  ## CONVENTION-OK: no TSV under a guessed name. Expected: 10.1093%2Fsysbio%2Fsyac075_DataFileS1BrainBody
   warning("No 'Item encoded' in the item registry for ", item_name, " -- public TSV NOT written.", call. = FALSE)
 } else {
   tsv_path <- file.path(base, "__Public", "comparative-data", paste0(item_encoded, ".tsv"))

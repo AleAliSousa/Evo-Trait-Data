@@ -2,7 +2,7 @@
 
 ## Status — built and registered 2026-12-08
 
-Frozen source, R reader, analysis CSV, definitions and proposed species key are present. Registered in `__ReadMe.xlsx` Sheet1 (row 1427); Item encoded `10.1159%2F000118718_Table2` — see the stem note under QA. Human visual check of snapshot: **Pending human RA** (transcribed by Buddy from the rendered page images of the publisher scan, 2026-12-08).
+Frozen source, R reader, analysis CSV, definitions and proposed species key are present. Registered in `__ReadMe.xlsx` Sheet1 (row 1427); Item encoded `JHirnforsch%3A15%3A401-408_Table2` — see the stem note under QA. Human visual check of snapshot: **Pending human RA** (transcribed by Buddy from the rendered page images of the publisher scan, 2026-12-08).
 
 ## Source → snapshot
 
@@ -28,9 +28,9 @@ Data role: **primary** throughout. Gaps as printed: the rat (specimen 1) has sur
 
 In-reader table checks pass: 13 whole-brain rows; horse cortex volume 281,660 mm³; rat folding index 1.28; printed percentages (cortex + Album + Rest) sum to 100 within 0.15 on every row that prints them; the printed folding index equals total/visible surface within 0.02 on 12 of 13 rows. **Printed inconsistency kept as printed:** for the rhesus monkey (specimen 10) the printed Faltungsindex is 1.63, but the printed surfaces give 250.41 / 147.13 = 1.70; the hemisphere rows give 1.65 (r) and 1.74 (l), so no reading reconciles the three — one of the printed figures is wrong in the original and all are carried verbatim. Expected analysis rows: **13**.
 
-## Registration stem note (2026-12-08)
+## Registration stem note (2026-12-08; changed 2026-12-20)
 
-Schlenska (1974) has no DOI of its own (Journal für Hirnforschung, pre-DOI). The registry derives the Item encoded stem from the citation's DOI, so the two Schlenska rows carry the DOI of Hofman (1985), 10.1159/000118718, in the "DOI if different from article or doi Alt" cell — Hofman (1985) Table I is the compilation through which these values previously entered the literature, and its key 9 is Schlenska (1974). The stems `10.1159%2F000118718_Table1` / `_Table2` do not collide with Hofman's own stem (`10.1159%2F000118718_TableI`, roman numeral). If the owner prefers a different stem convention for DOI-less papers, these two rows are the ones to change.
+Schlenska (1974) has no DOI of its own (Journal für Hirnforschung, pre-DOI). Since step 52d (owner's decision of 20 December 2026) the two items carry the identifier `JHirnforsch:15:401-408` (journal, volume, pages: the form of other journal articles without a DOI) in the field "DOI if different from article or doi Alt"; the stems are `JHirnforsch%3A15%3A401-408_Table1` / `_Table2`. From 8 December 2026 until then the two public files were named with the DOI of Hofman (1985), 10.1159/000118718 — Hofman (1985) Table I is the compilation through which these values previously entered the literature, and its key 9 is Schlenska (1974).
 
 ## Cross-check against Hofman (1985)
 

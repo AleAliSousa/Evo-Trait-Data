@@ -200,7 +200,7 @@ filecodes <- rbind(read_registry("main"), read_registry("addon"))
 item_encoded <- if (is.null(filecodes)) NA_character_ else filecodes$`Item encoded`[match(item_name, filecodes$`Item name`)]
 tsv_path <- NA_character_
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$|\\s", item_encoded)) {
-  ## CONVENTION-OK: no TSV under a guessed name. Expected: 10.5281%2Fzenodo.18158106_brainVolumesReep07
+  ## CONVENTION-OK: no TSV under a guessed name. Expected: 10.1126%2Fsciadv.aec6112_brainVolumesReep07
   warning("No 'Item encoded' in the item registry for ", item_name, " -- public TSV NOT written.",
           call. = FALSE)
 } else {

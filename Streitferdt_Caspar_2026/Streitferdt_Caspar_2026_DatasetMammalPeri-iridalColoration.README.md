@@ -17,7 +17,7 @@ The file is semicolon-separated and Windows-1252-encoded (e.g. "Düsseldorf", "P
 Outputs:
 - the analysis CSV `Streitferdt_Caspar_2026_DatasetMammalPeri-iridalColoration.csv` (960 rows x 19 columns, one row per photograph, file order);
 - `reference_tables/Streitferdt_Caspar_2026_DatasetMammalPeri-iridalColoration_references.csv` (72 rows: `ref_key`, `cited_in_column`, `citation`, `note`): the three reference columns of the file become keys (E01-E21 eye size, L01-L07 latitude, N01-N44 nocturnality, numbered in order of first appearance);
-- the public TSV `__Public/comparative-data/10.17605%2FOSF.IO%2FVMPYC_DatasetMammalPeri-iridalColoration.tsv` (Item encoded from the registry).
+- the public TSV `__Public/comparative-data/10.1002%2Fece3.74783_DatasetMammalPeri-iridalColoration.tsv` (Item encoded from the registry).
 
 Definitions: `reference_tables/Streitferdt_Caspar_2026_DatasetMammalPeri-iridalColoration_definitions.csv`.
 

@@ -4,8 +4,8 @@
 ##   Jorimann, M., Las, L., Horpel, S. G., Wolfer, D. P., Slomianka, L., & Amrein, I. (2025). Traces of
 ##   phylogeny and ecology in hippocampal neuron numbers. PNAS Nexus, 4(9), pgaf261.
 ##   https://doi.org/10.1093/pnasnexus/pgaf261   (names with their diacritics: see the README)
-##   Data: Dryad https://doi.org/10.5061/dryad.kd51c5bht (CC0). Registry col C holds this DOI, so the
-##   Item encoded starts 10.5061%2Fdryad.kd51c5bht_.
+##   Data: Dryad https://doi.org/10.5061/dryad.kd51c5bht (CC0), the dataset. The article DOI names the
+##   item, so the Item encoded starts 10.1093%2Fpnasnexus%2Fpgaf261_.
 ##
 ## Item: the paper's "specimen-based primary dataset" (Methods), Dryad file
 ##   EcoEvoHippo_Neuron_Numbers_Hippocampus.xlsx (the article's Data Availability prints
@@ -288,7 +288,7 @@ filecodes <- evom1_registry_items(table = "main", na_empty = TRUE)
 item_encoded <- filecodes$`Item encoded`[match(item_name, nfc(filecodes$`Item name`))]
 tsv_path <- NA_character_
 if (length(item_encoded) != 1L || is.na(item_encoded) || !nzchar(item_encoded) || grepl("_$|\\s", item_encoded)) {
-  ## CONVENTION-OK: no TSV under a guessed name. Expected: 10.5061%2Fdryad.kd51c5bht_EcoEvoHippoNeuronNumbers
+  ## CONVENTION-OK: no TSV under a guessed name. Expected: 10.1093%2Fpnasnexus%2Fpgaf261_EcoEvoHippoNeuronNumbers
   warning("No 'Item encoded' in the item registry for ", item_name, " -- public TSV NOT written.", call. = FALSE)
 } else {
   tsv_path <- file.path(base, "__Public", "comparative-data", paste0(item_encoded, ".tsv"))
