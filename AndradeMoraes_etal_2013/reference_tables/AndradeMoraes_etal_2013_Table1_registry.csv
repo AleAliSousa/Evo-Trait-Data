@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Andrade-Moraes, C. H., Oliveira-Pinto, A. V., Castro-Fonseca, E., da Silva, C. G., Guimarães, D. M., Szczupak, D., Parente-Bruno, D. R., Carvalho, L. R. B., Polichiso, L., Gomes, B. V., Oliveira, L. M., Rodriguez, R. D., Leite, R. E. P., Ferretti-Rebustini, R. E. L., Jacob-Filho, W., Pasqualucci, C. A., Grinberg, L. T., & Lent, R. (2013). Cell number changes in Alzheimer's disease relate to dementia, not to plaques and tangles. Brain, 136(12), 3738–3752. https://doi.org/10.1093/brain/awt273"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,AndradeMoraes
+other author(s),etal
+year,2013
+Publication name,AndradeMoraes_etal_2013
+DOI (or Alt),10.1093%2Fbrain%2Fawt273
+Item name,AndradeMoraes_etal_2013_Table1
+Item encoded,10.1093%2Fbrain%2Fawt273_Table1
+DOI URL,https://doi.org/10.1093/brain/awt273
+Item full original title,Table 1: Subjects demographic data
+"Source format (table, figure, text; legibility notes)","table (one printed table, journal p. 3740 of the publisher PDF obtained from OUP by the owner on 23 Dec 2026; parsed from the PDF's word geometry and cross-checked cell by cell against the publisher's PMC rendering, which agrees exactly; fully legible)"
+"Source filetype (pdf, xlsx, csv…)","pdf (publisher typeset PDF, owner-obtained from OUP, 23 Dec 2026)"
+N.B.,"The 14 cases are all elderly women of the Brazilian Brain Bank of the Aging Brain Study Group: cases 1-5 cognitively normal controls, 6-9 asymptomatic Alzheimer's disease (histopathological Alzheimer's disease, CDR 0), 10-14 demented Alzheimer's disease (CDR 3). The table prints no totals or mean row."
+Progress stage,"Built 2026-12-22, re-based on the publisher PDF 2026-12-23 (AI assistant): snapshot script (PDF word-geometry parse) + frozen snapshot CSV (caption, headers, 14 case rows, 2 footnote lines), R reader, analysis CSV (14 rows), public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-23
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC3859218/ (publisher full text at PMC; PMID 24136825)
+Flags pre-addressed,Internal check in internal_checks/: group means of this table's masses vs Supplementary Table 10's whole-brain mass means - control (1291.20 g) and ASYMAD (1267.60 g) agree exactly; the AD mean of these rows is 1255.82 g against the supplement's printed 1263.80 g (difference 7.98 g); all values kept as printed.
+Flags possible,One AD case's mass may differ by about 39.9 g between Table 1 and the data behind Supplementary Table 10; the case cannot be identified from the printed material.
+Flags active (skips),
+Topic,human brain cell numbers; Alzheimer's disease; ageing
+Taxon,Homo sapiens
+Main Trait(s),"case record: age, diagnostic group, brain mass, CDR, IQCODE, Braak stage, CERAD score, histopathology, cause of death"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem human brain tissue
+Method,isotropic fractionator (study sample record)
+Measure type,age (years); brain mass (g); clinical scores (CDR; IQCODE; Braak; CERAD)
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
