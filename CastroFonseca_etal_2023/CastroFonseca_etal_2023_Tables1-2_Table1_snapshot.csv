@@ -1,0 +1,35 @@
+"Table 1. Clinical and demographic variables of male subjects.",,,,,,,,,
+ID,Age (y),Ed (y),Hd,Brain mass (g),Braak AD stage,CERAD AD score,Other NP findings,PMI (h),Cause of death
+1,29,12,R,"1,136",0,0,None,15,Left hemothorax
+2,34,4,R,"1,320",1,0,None,18,PTE
+3,35,11,R,"1,506",0,0,None,17,Pulmonary Infarction
+4,44,12,R,"1,340",0,0,None,15,Hemopericardium
+5,47,15,R,"1,530",0,0,None,17,Pulmonary edema
+6,47,8,R,"1,582",0,0,None,18,Pulmonary edema
+7,47,16,R,"1,775",1,0,None,14,Bronchopneumonia
+8,49,4,R,"1,221",1,0,None,11,CPD
+9,53,7,L,"1,435",3,0,None,18,Acute MI
+10,53,2,R,"1,282",3,0,None,13,Pulmonary TB
+11,54,15,R,"1,310",0,0,None,8,PTE
+12,55,4,R,"1,150",1,Scarce,None,12,Pulmonary edema
+13,55,12,R,"1,249",0,0,None,19,PTE
+14,56,12,R,"1,298",1,0,AGD,11,Pulmonary edema
+15,56,5,R,"1,246",2,0,None,9,Pulmonary edema
+16,58,4,R,"1,210",2,0,None,15,Sepsis
+17,58,8,L,"1,210",0,0,None,17,Alveolar hemorrhage
+18,58,11,R,"1,382",1,0,AGD,13,Pulmonary infarction
+19,58,11,R,"1,351",2,0,None,15,PTE
+20,59,4,R,"1,271",2,0,None,14,Acute kidney injury
+21,61,8,R,"1,544",1,0,None,9,Pulmonary edema
+22,62,8,R,"1,220",2,0,None,11,Acute MI
+23,62,0,R,"1,209",1,0,None,17,Septic shock
+24,63,8,NA,"1,238",1,0,None,18,Bronchopneumonia
+25,63,11,R,"1,176",1,0,None,12,RP hemorrhage
+26,64,4,R,"1,200",0,0,None,16,Bronchopneumonia
+27,64,11,R,"1,453",1,0,None,19,Acute MI
+28,65,4,NA,"1,413",4,0,AGD,25,Acute MI
+29,65,11,L,"1,242",1,0,None,8,Pulmonary edema
+30,75,11,R,"1,368",0,0,None,11,Pulmonary edema
+31,76,4,NA,"1,275",4,0,AGD,17,Bronchopneumonia
+32,85,8,R,"1,124",2,Scarce,None,12,Acute anemia
+"AGD, argyrophilic grain disease; CPD, chronic pulmonary disease; Ed, education; h, hours; Hd, handedness; MI, myocardial infarction; NA, not available; PMI, postmortem interval; PTE, pulmonary thromboembolism; RP, retroperitoneal; TB, tuberculosis; y, years.",,,,,,,,,

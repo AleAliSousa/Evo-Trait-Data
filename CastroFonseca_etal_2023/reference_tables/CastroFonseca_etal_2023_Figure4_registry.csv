@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Castro-Fonseca, E., Morais, V., da Silva, C. G., Wollner, J., Freitas, J., Mello-Neto, A. F., Oliveira, L. E., de Oliveira, V. C., Leite, R. E. P., Alho, A. T., Rodriguez, R. D., Ferretti-Rebustini, R. E. L., Suemoto, C. K., Jacob-Filho, W., Nitrini, R., Pasqualucci, C. A., Grinberg, L. T., Tovar-Moll, F., & Lent, R. (2023). The influence of age and sex on the absolute cell numbers of the human brain cerebral cortex. Cerebral Cortex, 33(13), 8654–8666. https://doi.org/10.1093/cercor/bhad148"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 4
+1st Author,CastroFonseca
+other author(s),etal
+year,2023
+Publication name,CastroFonseca_etal_2023
+DOI (or Alt),10.1093%2Fcercor%2Fbhad148
+Item name,CastroFonseca_etal_2023_Figure4
+Item encoded,10.1093%2Fcercor%2Fbhad148_Figure4
+DOI URL,https://doi.org/10.1093/cercor/bhad148
+Item full original title,"Figure 4: Absolute cell numbers (left) and density (right) during aging - scatterplots of the cerebral cortex and the frontal, parietal, temporal and occipital lobes"
+"Source format (table, figure, text; legibility notes)","figure (ten scatterplot panels in a 5 x 2 grid; in the publisher PDF the figure page, journal p. 8661, is a single raster image, 1738 x 2450 px, with no vector drawing commands; digitized from the pixels by programmatic raster detection with per-panel tick calibration, under the owner's authorisation of 2026-12-21)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"One point per subject per panel and series (43 subjects; points not split by sex). Symbols: circles = total amount of cells, stars = non-neuronal cells, triangles = neurons. Digitized counts fall short of 43 per series where glyphs coincide or are fully occluded in print (26-41 per series; see the item README and the internal check). The density axis is printed '(10^9)/g' but its scale is million cells/g (see the item README)."
+Progress stage,"Built 2026-12-21 (AI assistant): snapshot script (programmatic raster detection, shrinkage-LDA shape classification, matching-pursuit recovery, 158 adjudication rows applied); frozen snapshot CSV (1,060 points); R reader; analysis CSV; public TSV; replot; definitions; internal check against the Results Text item in internal_checks/"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-21
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),"https://escholarship.org/uc/item/3480c8gs (publisher PDF, open access; also PMC10321098)"
+Flags pre-addressed,"Internal check (internal_checks/CastroFonseca_etal_2023_Figure4_internal_check.R): per panel and series, the digitized point count, the Pearson r and P of value vs age, and the series mean, against the values printed in the figure and in the Results Text item (Figure 5 means). Means agree within 10% for all 30 series; the five printed r values are recovered within 0.15; the P-value significance verdict differs for one series (panel A non-neuronal cells, absolute numbers: digitized P = 0.086 at n = 35 against printed P = 0.027 at n = 43)"
+Flags possible,"Digitized counts fall short of the 43 subjects per series where glyphs coincide or are fully occluded in the printed figure (worst: occipital neuron density, 26 of 43); the shortfall is a property of the printed figure, and the recovered points reproduce the printed means and correlations (see the internal check). The density axis label '(10^9)/g' appears to misprint the exponent: the plotted scale is million cells/g, as the paper's printed densities confirm."
+Flags active (skips),
+Topic,human cerebral cortex cell numbers; sex differences and aging
+Taxon,Homo sapiens
+Main Trait(s),"absolute cell numbers and cell densities (total cells, neurons, non-neuronal cells) of the cerebral cortex and the frontal, parietal, temporal and occipital lobes, per subject, against age"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,"isotropic fractionator; cell counts from the left hemisphere multiplied by 2 (Methods; Results, p. 8658); per-subject values digitized from Figure 4"
+Measure type,per-subject values digitized from the printed figure (raster digitization)
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

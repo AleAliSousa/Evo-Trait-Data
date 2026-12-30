@@ -1,0 +1,38 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+record_id,"Record number of the constructed text snapshot (t0001-t0068); the link to the snapshot, whose private copy holds the source wording",,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+journal_page,Journal page on which the value is printed (8658-8662),,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+section,"Where in the paper the value is printed: Results (prose) or Figure 5 (the summary diagram, p. 8662)",,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+structure,"Brain structure, standardised (see structure_as_printed for the printed wording)",Cerebral cortex,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,The temporal lobe excludes the medial temporal lobe throughout (paper's dissection and figure captions),
+structure_as_printed,Brain structure as printed,,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+sex_group,"Group the value describes, standardised: male, female, both sexes, or male vs female (a sex comparison)",,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+group_as_printed,"Group as printed (men, women, both sexes, men and women)",,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+measure,"What is measured, standardised; one definitions row per measure code follows below",,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+measure_as_printed,Measure as printed,,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+mean,"Printed group mean, in the printed unit (see unit)",,,mean,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,Values are kept in the printed units; no conversion is applied,
+sd,"Printed standard deviation, in the printed unit",,,sd,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,Left empty where the paper prints no SD (e.g. the by-sex cell numbers of the Results text),
+unit,"Printed unit: billion (cells), million/g (densities), g, years, subjects or %",,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+n,Printed sample size where the paper states one for the value,,n,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,"The paper prints group sizes only for the subject counts (32 men, 11 women)",
+range_low,Lower end of a printed range (age ranges),,,min,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+range_high,Upper end of a printed range (age ranges),,,max,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+percent,"Printed percentage (share of cortical neurons, share of cortical gray matter mass, or share of the frontal lobe total for the prefrontal/precentral values)",,pct,value,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,"Percentages are the authors', computed from unrounded data; they are reported, not recomputed",
+r,Printed Pearson correlation coefficient with age,,r,value,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,"The paper includes sex as a covariate in its correlation tests (Methods, p. 8657)",
+p_value_as_printed,"Printed P value, as printed text ('< 0.001' stays as printed)",,P,value,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+qualifier_as_printed,Printed qualifier or build note carried in the snapshot (e.g. that a comparison's group means appear only as bars in Figure 3),,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+species_as_published,Species as published: Homo sapiens,,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+observation_level,"Observation level of the row: group summary (a sex group, or all 43 subjects)",,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+source_locator,"Where the value is printed: Results or Figure 5, with the journal page",,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+n_subjects,Number of subjects in the group,Subjects,n,value,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,"32 men and 11 women, of 55 eligible cases (12 excluded)",
+age,"Mean age of the group, years",Subjects,Age,mean,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+age_range,"Age range of the group, years",Subjects,Age,range,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+brain_mass,Whole-brain mass,WholeBrain,Mass.g,mean,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,"The printed brain-mass comparison included more cases than the 43 tabulated (Results, p. 8658); see internal_checks/",
+cortex_mass,Mass of the cerebral cortex (gray + white matter of the dissected cortex),Cerebral cortex,Mass.g,mean,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+neurons,Number of neurons,Cerebral cortex,N.n,mean,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,Values in billions as printed; counts from the left hemisphere multiplied by 2,isotropic fractionator
+non_neuronal_cells,"Number of non-neuronal cells (total cells minus neurons, by the authors' method)",Cerebral cortex,O.n,mean,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,Values in billions as printed; counts from the left hemisphere multiplied by 2,isotropic fractionator
+total_cells,Total number of cells (neurons + non-neuronal cells),Cerebral cortex,Cells.n,mean,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,For the whole cortex by sex only the comparison's P value is printed in the text; the group means appear only as bars in Figure 3,isotropic fractionator
+neuron_density,Density of neurons,Cerebral cortex,N.p.g,mean,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,Values in million cells per gram as printed,isotropic fractionator
+non_neuronal_density,Density of non-neuronal cells,Cerebral cortex,O.p.g,mean,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,Values in million cells per gram as printed,isotropic fractionator
+share_of_neurons,"Share of all cortical neurons found in the lobe, percent",Cerebral cortex,pct,value,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+share_of_mass,"Share of the cortical gray matter mass in the lobe, percent",Cerebral cortex,pct,value,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,
+correlation_with_age,Pearson correlation of the measure with age (the measure itself is in measure_as_printed),,r,value,primary,Homo sapiens,CastroFonseca_etal_2023_ResultsText,"Sex included as a covariate in the paper's correlation tests (Methods, p. 8657)",
+Method:observation_level,"Rows are group summaries (sex groups, or all 43 subjects combined), not individual subjects",,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,Per-subject values are in the Tables 1-2 item,
+Method:doubling,"All cell numbers derive from counts of the left hemisphere multiplied by 2 (Results, p. 8658)",,,,info,Homo sapiens,CastroFonseca_etal_2023_ResultsText,,

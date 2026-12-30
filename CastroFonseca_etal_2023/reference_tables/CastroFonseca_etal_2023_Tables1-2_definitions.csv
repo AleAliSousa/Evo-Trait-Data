@@ -1,0 +1,18 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+table,"Which of the paper's two tables the subject appears in: Table 1 (male subjects, journal p. 8658) or Table 2 (female subjects, journal p. 8659)",,,,info,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,"The two tables are one table split by sex, with identical columns; they are one item with two snapshot files",
+sex,"Sex of the subject, given by the table the subject appears in",,,,info,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,,
+subject_id,Subject number (ID) as printed,,,,info,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,Numbering restarts at 1 in each table; a subject is identified by table + subject_id,
+species_as_published,Species as published: Homo sapiens throughout,,,,info,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,Named in the title and Methods; the tables print no species column,
+age_y,"Age at death, years (printed column 'Age (y)')",,Age,value,primary,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,,"isotropic fractionator cohort (Biobank for Aging Studies, University of Sao Paulo)"
+education_y,Years of education (printed column 'Ed (y)'),,Education,value,primary,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,,
+handedness_as_printed,"Handedness as printed (printed column 'Hd'): R (right), L (left) or NA (not available)",,Handedness,value,primary,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,"NA is a printed token, not a missing value introduced by the build",
+brain_mass_g,"Whole-brain mass, grams (printed column 'Brain mass (g)')",WholeBrain,Mass.g,value,primary,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,"Printed with a thousands comma ('1,136'); the comma is stripped in the reader, never in the snapshot",
+braak_ad_stage_as_printed,"Braak stage for Alzheimer disease as printed (0-4, or NA)",,Braak AD stage,value,primary,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,NA (not available) is printed for female subject 9; kept as printed text,
+cerad_ad_score_as_printed,"CERAD score for Alzheimer disease as printed (0, Scarce or Moderate)",,CERAD AD score,value,primary,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,"Printed as words for nonzero scores in some rows (Scarce, Moderate); kept as printed",
+other_np_findings,"Other neuropathological findings as printed (None, or AGD)",,Other NP findings,value,primary,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,AGD = argyrophilic grain disease (tables' footnote),
+pmi_h,"Postmortem interval, hours (printed column 'PMI (h)')",,PMI,value,primary,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,"Male subject 28 has PMI 25 h, the one case over 24 h (Methods, p. 8657)",
+cause_of_death,Cause of death as printed,,Cause of death,value,primary,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,"Abbreviations as expanded in the tables' footnotes (PTE, MI, CPD, RP, TB, RDS)",
+observation_level,Observation level of the row: individual subject,,,,info,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,,
+source_locator,Where the row is printed: table and journal page,,,,info,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,,
+Method:observation_level,"Rows are individual subjects (one row per subject), not species or group means",,,,info,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,,
+Method:cohort,"Subjects are the study's 43 included cases (55 eligible, 12 excluded), cognitively healthy, from the Biobank for Aging Studies, University of Sao Paulo (Methods, pp. 8656-8657)",,,,info,Homo sapiens,CastroFonseca_etal_2023_Tables1-2,,
