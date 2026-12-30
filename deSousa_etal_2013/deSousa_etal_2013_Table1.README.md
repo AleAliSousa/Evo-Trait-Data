@@ -60,3 +60,8 @@ The redundant normalized CSV snapshot was removed. Run
 `Rscript --vanilla deSousa_etal_2013/deSousa_etal_2013_Table1.R` from the
 repository root. Human visual signoff remains pending. This item is used in
 `__merging_volumes` (Tier 2, averaged with the Stephan-collection LGN).
+
+Step 54b (30 December 2026): `reference_tables/deSousa_etal_2013_Table1_printed_columns_definitions.csv`
+holds definitions of columns of the printed table (lamination, numbers of specimens, brain weight in g,
+LGN volume in cm3, residual) that the data file of this item does not hold today. The definitions file
+of the item is `reference_tables/deSousa_etal_2013_Table1_definitions.csv`.
