@@ -24,7 +24,7 @@ setwd(paste0(base, "/"))
 folder_path <- paste0(folder, "/")
 
 ## 2. PARSE
-## The .txt (see Iwaniuk_etal_1999_References.md: copied from the PDF into TextEdit and
+## The .txt (see Iwaniuk_etal_1999_References.README.md: copied from the PDF into TextEdit and
 ## saved as Plain Text) is not tab-delimited data -- it is the References section as one
 ## run of prose, with each entry marked "[N] ...", and classic Mac (CR-only) line breaks.
 ## read_delim() with delim = "\t" never matched that layout (and the bare filename above

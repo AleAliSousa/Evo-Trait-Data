@@ -10,7 +10,7 @@ column from an earlier Heiss study. Single species (Homo sapiens). Units: umol g
 volume merge.
 
 ## Source -> Snapshot -> Data
-`Heiss_etal_2004_TABLE1_snapshot.xlsx` (faithful) -> `Heiss_etal_2004_TABLE1.r` ->
+`Heiss_etal_2004_TABLE1_snapshot.xlsx` (faithful) -> `Heiss_etal_2004_TABLE1.R` ->
 `Heiss_etal_2004_TABLE1.csv` (+ a DOI-coded public TSV). The script reconstructs the two-row header,
 restores the indented region hierarchy into a `category` column, and coerces numerics.
 
