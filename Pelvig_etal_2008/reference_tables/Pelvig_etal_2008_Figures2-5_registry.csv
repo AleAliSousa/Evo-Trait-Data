@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pelvig, D. P., Pakkenberg, H., Stark, A. K., & Pakkenberg, B. (2008). Neocortical glial cell numbers in human brains. Neurobiology of Aging, 29(11), 1754–1762. https://doi.org/10.1016/j.neurobiolaging.2007.04.013"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figures 2-5
+1st Author,Pelvig
+other author(s),etal
+year,2008
+Publication name,Pelvig_etal_2008
+DOI (or Alt),10.1016%2Fj.neurobiolaging.2007.04.013
+Item name,Pelvig_etal_2008_Figures2-5
+Item encoded,10.1016%2Fj.neurobiolaging.2007.04.013_Figures2-5
+DOI URL,https://doi.org/10.1016/j.neurobiolaging.2007.04.013
+Item full original title,"Figures 2-5: Neocortical glial cell numbers over age (by lobe and by cell type), oligodendrocytes against neurons, and the glia/neuron ratio over age"
+"Source format (table, figure, text; legibility notes)","figures (Figure 2, four panels, and Figure 3, two panels, journal p. 1759; Figure 4 and Figure 5, one panel each, journal p. 1760; in the publisher PDF each figure is a 1-bit raster image with no vector drawing commands; digitized from the pixels by programmatic raster detection with per-panel calibration)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"One point per subject per panel and series (31 subjects: 18 females, 13 males). Figure 2: solid symbols females, open symbols males. Figure 3: panel (a) males (open symbols), panel (b) females (solid symbols); squares astrocytes, circles oligodendrocytes, triangles neurons, crosses microglia. Yields: Figure 2, 123 of 124 subject-points (the 39-year-old female's temporal point is not plotted; the two 44-year-old males overplot as one ring in panels (a), (b) and (d) and are recorded for both subjects); Figure 3, 120 of 124 (the two 44-year-old males' microglia crosses are not separately visible in panel (a); the 85-year-old female's oligodendrocyte and neuron points are not plotted in panel (b)); Figures 4 and 5 complete at 31 each. Points are matched to Table 1 subjects by digitized age (ages are unique within each sex except the two 44-year-old males)."
+Progress stage,"Built 2026-12-27 (AI assistant): snapshot script (programmatic raster detection, component shape classification, distance-transform recovery, 88 adjudication rows applied); frozen snapshot CSV (305 points); R reader; analysis CSV; public TSV; replot; definitions; internal check in internal_checks/"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-27
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Internal check (internal_checks/Pelvig_etal_2008_Figures2-5_internal_check.R): all 20 count checks agree; Figure 3 series means agree with the printed group means within 0.2 x 10^9 in both sexes; Figure 4 correlations reproduce the printed r (females 0.71 vs 0.70; males 0.569 vs 0.57); Figure 4 per-subject values match Figure 3 (mean |difference| 0.08 neurons, 0.52 oligodendrocytes, x 10^9); Figure 5 ratios match the Figure 3-derived ratios (mean |difference| 0.022) and the printed sex means within 0.011; Table 1 age statistics reproduce the printed values"
+Flags possible,"Figure 2's per-subject lobe values sum to only about 55% of the same subjects' Figure 3 total oligodendrocyte values (females 0.525, males 0.579, as a fraction); the axis scales were verified against the printed labels and every point's age matches its Table 1 subject, so the shortfall is a property of the printed figures, reported as printed and not rescaled (internal check, status 'reported')."
+Flags active (skips),
+Topic,human neocortical glial cell numbers; sex differences and aging
+Taxon,Humans
+Main Trait(s),"neocortical oligodendrocyte numbers by lobe (frontal, temporal, parietal, occipital); neocortical numbers of oligodendrocytes, neurons, astrocytes and microglia; oligodendrocytes against neurons; glia/neuron ratio; per subject, against age, by sex"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,optical disector stereology; per-subject values digitized from Figures 2-5
+Measure type,per-subject values digitized from the printed figures (raster digitization)
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

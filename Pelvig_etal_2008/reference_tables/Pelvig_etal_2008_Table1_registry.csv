@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pelvig, D. P., Pakkenberg, H., Stark, A. K., & Pakkenberg, B. (2008). Neocortical glial cell numbers in human brains. Neurobiology of Aging, 29(11), 1754–1762. https://doi.org/10.1016/j.neurobiolaging.2007.04.013"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Pelvig
+other author(s),etal
+year,2008
+Publication name,Pelvig_etal_2008
+DOI (or Alt),10.1016%2Fj.neurobiolaging.2007.04.013
+Item name,Pelvig_etal_2008_Table1
+Item encoded,10.1016%2Fj.neurobiolaging.2007.04.013_Table1
+DOI URL,https://doi.org/10.1016/j.neurobiolaging.2007.04.013
+Item full original title,Table 1: Clinical data
+"Source format (table, figure, text; legibility notes)","table (one printed table, journal p. 1755; born-digital PDF, fully legible; transcribed from the rendered page and cross-checked cell by cell against the PDF text layer: every value agrees; several cause-of-death strings are misspelled in print and are kept as printed)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"One row per subject: the study's 31 subjects (18 females, 13 males), in the printed order (females first, each sex by increasing age). The printed dash (–) marks 'unknown' (the table's footnote). Causes of death keep the printed spellings, including the misprints 'Exsanguinatio', 'Institua cordis', 'pulmomalis'/'pulmomales' and 'poisening'."
+Progress stage,Built 2026-12-27 (AI assistant): snapshot CSV transcribed from the rendered page (journal p. 1755) and cross-checked against the PDF text layer; R reader; analysis CSV (31 rows); public TSV; definitions
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-27
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human neocortical glial cell numbers; sex differences and aging
+Taxon,Humans
+Main Trait(s),sex; age; height; body weight; total brain weight; cause of death (one row per subject)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,optical disector stereology (the study's cohort; this table is its clinical data)
+Measure type,per-subject values as printed
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

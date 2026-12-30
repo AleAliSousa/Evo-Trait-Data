@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pelvig, D. P., Pakkenberg, H., Stark, A. K., & Pakkenberg, B. (2008). Neocortical glial cell numbers in human brains. Neurobiology of Aging, 29(11), 1754–1762. https://doi.org/10.1016/j.neurobiolaging.2007.04.013"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Pelvig
+other author(s),etal
+year,2008
+Publication name,Pelvig_etal_2008
+DOI (or Alt),10.1016%2Fj.neurobiolaging.2007.04.013
+Item name,Pelvig_etal_2008_ResultsText
+Item encoded,10.1016%2Fj.neurobiolaging.2007.04.013_ResultsText
+DOI URL,https://doi.org/10.1016/j.neurobiolaging.2007.04.013
+Item full original title,"Results text: neocortical neuron and glial cell numbers by sex, their correlations with age and with each other, and the study's coefficients of error (group values as printed)"
+"Source format (table, figure, text; legibility notes)","text (Abstract, Materials, Methods, Results and Discussion prose, journal pp. 1754-1761; constructed snapshot; the verbatim wording is held in the private copy, the public snapshot carries a sha256 hash of each wording)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Only the authors' own values are captured, each once: the totals restated in the Discussion and in the conclusions are the Results values and are not duplicated (the glia/neuron ratios and the percentage sex differences, printed only in the Discussion, are captured from there). Per-individual values are printed only in the figures and are the Figures 2-5 item; for the astrocyte and microglia age correlations the text reports significance only, and those two records carry the qualifier, with no invented r or P."
+Progress stage,Built 2026-12-27 (AI assistant): constructed text snapshot (51 records) frozen privately with the source wording; public redacted twin written by Pelvig_etal_2008_ResultsText_snapshot.py; R reader; analysis CSV (51 rows); public TSV; definitions; table checks on the printed totals
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-27
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human neocortical glial cell numbers; sex differences and aging
+Taxon,Humans
+Main Trait(s),"numbers of oligodendrocytes, astrocytes, microglia, total glial cells and neurons in the neocortex, by sex; glia/neuron ratio; correlations with age, neuron number and neocortical volume; coefficients of error"
+Other Trait(s),cohort size and ages; postmortem interval; volumetric shrinkage
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,"optical disector stereology; one hemisphere counted, the estimate multiplied by 2 (Methods, journal p. 1758)"
+Measure type,group mean; percentage; Pearson correlation coefficient r with P value; coefficient of error
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

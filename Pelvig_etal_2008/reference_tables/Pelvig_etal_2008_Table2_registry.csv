@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pelvig, D. P., Pakkenberg, H., Stark, A. K., & Pakkenberg, B. (2008). Neocortical glial cell numbers in human brains. Neurobiology of Aging, 29(11), 1754–1762. https://doi.org/10.1016/j.neurobiolaging.2007.04.013"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Pelvig
+other author(s),etal
+year,2008
+Publication name,Pelvig_etal_2008
+DOI (or Alt),10.1016%2Fj.neurobiolaging.2007.04.013
+Item name,Pelvig_etal_2008_Table2
+Item encoded,10.1016%2Fj.neurobiolaging.2007.04.013_Table2
+DOI URL,https://doi.org/10.1016/j.neurobiolaging.2007.04.013
+Item full original title,Table 2: Correlation between age and gender for structural quantities
+"Source format (table, figure, text; legibility notes)","table (one printed table, journal p. 1760; born-digital PDF, fully legible; transcribed from a 400-dpi render of the page and cross-checked against the PDF text layer: every value agrees. The printed header is mis-set: the (r) and (P) sub-column markers surface as '(l)' after 'Neocortical thickness' and inside 'White matter (r)' / 'volume (P)'; the snapshot keeps the header exactly as printed)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Each of the four quantities (neocortical thickness, neocortical surface, neocortical volume, white matter volume) has two columns: the Pearson correlation with age (r) and its P value, computed separately for females (n = 18) and males (n = 13). The pairing of the columns (first of each pair r, second P) follows the values themselves (|r| <= 1 first, a probability second) and the table's caption; the mis-set header markers are documented in the item README and are not corrected in the snapshot. The female white-matter P is printed '.00018', without a leading zero."
+Progress stage,Built 2026-12-27 (AI assistant): snapshot CSV transcribed from the rendered page (journal p. 1760) and cross-checked against the PDF text layer; R reader; analysis CSV (8 rows: 2 sexes x 4 quantities); public TSV; definitions
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-27
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human neocortical structure and aging; sex differences
+Taxon,Humans
+Main Trait(s),"correlations with age of neocortical thickness, neocortical surface area, neocortical volume and white matter volume, by sex"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,stereology (Cavalieri volumes and surface estimates); Pearson correlation with age by sex
+Measure type,"Pearson correlation coefficient r with P value, per sex group"
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
