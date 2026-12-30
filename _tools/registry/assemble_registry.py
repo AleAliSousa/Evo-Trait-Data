@@ -33,6 +33,14 @@ whose 'Item encoded' ends in .nex). A difference is an error unless it is listed
 _tools/registry/public_tsv_known_differences.csv (columns kind,name,reason; kind is tsv_without_record with the file
 name, or record_without_tsv with the Item name). A listed line that no longer applies is reported: delete it.
 
+The file names (since step 54, 27 December 2026). The files of an item carry its Item name with exact letter case:
+the stem of the record file is the Item name, and no file beside the record carries the Item name in another letter
+case. The README of an item is <Item name>.README.md (not <Item name>.md, not <Item name>_README.md). The definitions
+file of an item is reference_tables/<Item name>_definitions.csv (not beside the script). The written exceptions are
+the lines of _tools/registry/file_name_exceptions.csv (columns kind,path,item_name,file_stem,reason; kind is stem
+with the path of a record whose files keep another stem, or file with the path of one file that keeps its name).
+Every line has a reason. A line that no longer applies is an error: delete it.
+
 All or nothing: every record is read and validated first. On any error nothing is written and the exit status is 1.
 Deterministic: the same records and the same list of public TSV files give a byte-identical workbook (no dates, fixed
 order, zip members stored without compression).
@@ -51,6 +59,9 @@ TSV_KNOWN_COLUMNS = ('kind', 'name', 'reason')
 TSV_KINDS = ('tsv_without_record', 'record_without_tsv')
 DISPOSITION = '_SOURCE_DISPOSITION/registry_source_disposition.csv'
 LEGACY = '_tools/registry/legacy_name_rule_exceptions.csv'
+NAME_EXCEPTIONS = '_tools/registry/file_name_exceptions.csv'
+NAME_EXCEPTION_COLUMNS = ('kind', 'path', 'item_name', 'file_stem', 'reason')
+NAME_EXCEPTION_KINDS = ('stem', 'file')
 PUBLIC_TSV_DIR = '__Public/comparative-data'
 RECORD_SUFFIX = '_registry.csv'
 RECORD_DIR = 'reference_tables'
@@ -111,41 +122,13 @@ LEGACY_COLUMNS = ('item_name', 'registry_table', 'kind', 'stored_publication_nam
                   'stored_item_encoded', 'rule_publication_name', 'rule_item_name', 'rule_item_encoded',
                   'reason', 'status')
 
-# The items that failed the name rule when the records were made (step 52, public commit ceefb8f). The legacy list
-# (legacy_name_rule_exceptions.csv) may only shrink: a line for an item that is not named here is an error.
-LEGACY_AT_MIGRATION = frozenset((
-    'Ashwell__2020_ConnectivityMatrices',
-    'Ashwell__2020_SupplementaryTable1',
-    'Melchionna_etal_2020_brain_shape_DATA',
-    'Schenker__2007_Table3_1a',
-    'Schenker__2007_Table3_1b',
-    'Schenker__2007_Table3_2',
-    'Schlenska__1974_Table1',
-    'Schlenska__1974_Table2',
-    'Sun_etal_2020_ENIGMA_CaseControls_CortSurf',
-    'Sun_etal_2020_ENIGMA_CaseControls_CortThick',
-    'Sun_etal_2020_ENIGMA_Psychosis_CortSurf',
-    'Sun_etal_2020_ENIGMA_Psychosis_CortThick',
-    'Walton_etal_2022_ENIGMA_AcuteControls_CortSurf',
-    'Walton_etal_2022_ENIGMA_AcuteControls_CortSurf_wGlo',
-    'Walton_etal_2022_ENIGMA_AcuteControls_CortThick',
-    'Walton_etal_2022_ENIGMA_AcuteControls_CortThick_wGlo',
-    'Walton_etal_2022_ENIGMA_AcuteWeightRestored_CortSurf',
-    'Walton_etal_2022_ENIGMA_AcuteWeightRestored_CortSurf_wGlo',
-    'Walton_etal_2022_ENIGMA_AcuteWeightRestored_CortThick',
-    'Walton_etal_2022_ENIGMA_AcuteWeightRestored_CortThick_wGlo',
-    'Walton_etal_2022_ENIGMA_CaseControls_CortSurf',
-    'Walton_etal_2022_ENIGMA_CaseControls_CortSurf_wGlo',
-    'Walton_etal_2022_ENIGMA_CaseControls_CortThick',
-    'Walton_etal_2022_ENIGMA_CaseControls_CortThick_wGlo',
-    'Walton_etal_2022_ENIGMA_WeightRestoredControls_CortSurf',
-    'Walton_etal_2022_ENIGMA_WeightRestoredControls_CortSurf_wGlo',
-    'Walton_etal_2022_ENIGMA_WeightRestoredControls_CortThick',
-    'Walton_etal_2022_ENIGMA_WeightRestoredControls_CortThick_wGlo',
-))
+# The legacy list (legacy_name_rule_exceptions.csv) is empty since step 54 (27 December 2026): the 24 names that
+# differed from the rule were renamed (old and new names: __compiled/item_renames.csv). The list may only shrink,
+# so it stays empty: a line for any item is an error. The file is kept with its header.
+LEGACY_AT_MIGRATION = frozenset()
 
 # Files that count as "the item's files" when a record is checked against its place (see check_placement).
-ITEM_FILE_ENDINGS = ('.R', '.r', '.py', '.csv', '.README.md', '.README.txt', '_README.md')
+ITEM_FILE_ENDINGS = ('.R', '.py', '.csv', '.README.md', '.README.txt')
 ITEM_SNAPSHOT_EXT = ('csv', 'xlsx', 'xls', 'tsv', 'txt', 'doc', 'docx', 'nex', 'R', 'py')
 
 
@@ -280,7 +263,8 @@ def parse_record(data, what):
 
 # ---------------------------------------------------------------------------------------------------------------
 # The name rule: a port of derive_formula_values() of _tools/file_list.R WITHOUT its paper-specific cases
-# (owner, 17 December 2026: no exceptions; the items that differ are on the legacy list until the rule is renewed)
+# (owner, 17 December 2026: no exceptions. Since step 54, 27 December 2026, the legacy list is empty: every item
+# follows the rule.)
 # ---------------------------------------------------------------------------------------------------------------
 def _before(x, d):
     p = x.find(d)
@@ -338,6 +322,8 @@ class Registry(object):
         self.records = []        # dicts: path (NFC, '/' separators, relative to root), table, values
         self.disposition = []    # dicts {header: text}, the 42 headers, in file order
         self.legacy = {}         # item name -> dict of LEGACY_COLUMNS
+        self.name_exceptions = {}      # path -> dict of NAME_EXCEPTION_COLUMNS (file_name_exceptions.csv)
+        self.name_exceptions_used = set()
         self.tsv = []            # names of the public TSV files, sorted
         self.public_files = frozenset()   # names of all files of the public folder (see record_public_file)
         self.tsv_known = {}      # (kind, name) -> reason, from public_tsv_known_differences.csv (may be absent)
@@ -483,6 +469,40 @@ def legacy_bytes(legacy):
     return csv_text(rows).encode('utf-8')
 
 
+def parse_name_exceptions(data):
+    """_tools/registry/file_name_exceptions.csv -> {path: dict}. The written exceptions of the file-name checks
+    (step 54): kind stem = a record whose files keep a stem that is not the Item name; kind file = one file that
+    keeps a name outside the rule."""
+    rows = csv_parse(decode(data, NAME_EXCEPTIONS), NAME_EXCEPTIONS)
+    if not rows or tuple(rows[0]) != NAME_EXCEPTION_COLUMNS:
+        raise RegistryError('%s: the header line must be %s' % (NAME_EXCEPTIONS, ','.join(NAME_EXCEPTION_COLUMNS)))
+    out = {}
+    for k, r in enumerate(rows[1:], start=2):
+        if len(r) != len(NAME_EXCEPTION_COLUMNS):
+            raise RegistryError('%s: line %d has %d values, not %d'
+                                % (NAME_EXCEPTIONS, k, len(r), len(NAME_EXCEPTION_COLUMNS)))
+        d = dict(zip(NAME_EXCEPTION_COLUMNS, r))
+        if d['kind'] not in NAME_EXCEPTION_KINDS:
+            raise RegistryError('%s: line %d: kind is %r, not %s'
+                                % (NAME_EXCEPTIONS, k, d['kind'], ' or '.join(NAME_EXCEPTION_KINDS)))
+        if not d['path'] or not d['item_name'] or not d['reason'].strip():
+            raise RegistryError('%s: line %d: path, item_name or reason is empty' % (NAME_EXCEPTIONS, k))
+        if (d['kind'] == 'stem') != bool(d['file_stem']):
+            raise RegistryError('%s: line %d: file_stem is filled for kind stem and empty for kind file'
+                                % (NAME_EXCEPTIONS, k))
+        if nfc(d['path']) in out:
+            raise RegistryError('%s: %s is listed twice' % (NAME_EXCEPTIONS, d['path']))
+        out[nfc(d['path'])] = d
+    return out
+
+
+def name_exceptions_bytes(exceptions):
+    """The one written form of the list: by kind (file, then stem), then by path."""
+    keys = sorted(exceptions, key=lambda k: (exceptions[k]['kind'], sort_key(k)))
+    rows = [NAME_EXCEPTION_COLUMNS] + [[exceptions[k][c] for c in NAME_EXCEPTION_COLUMNS] for k in keys]
+    return csv_text(rows).encode('utf-8')
+
+
 def parse_tsv_known(data):
     """_tools/registry/public_tsv_known_differences.csv -> {(kind, name): reason}."""
     rows = csv_parse(decode(data, TSV_KNOWN), TSV_KNOWN)
@@ -536,7 +556,8 @@ def collect(root):
             reg.errors.append(str(e))
     for rel, parser, target, required in ((DISPOSITION, parse_disposition, 'disposition', True),
                                           (LEGACY, parse_legacy, 'legacy', True),
-                                          (TSV_KNOWN, parse_tsv_known, 'tsv_known', False)):
+                                          (TSV_KNOWN, parse_tsv_known, 'tsv_known', False),
+                                          (NAME_EXCEPTIONS, parse_name_exceptions, 'name_exceptions', False)):
         if not os.path.isfile(disk_path(root, rel)):
             if required:
                 reg.errors.append('%s: the file is missing' % rel)
@@ -564,7 +585,8 @@ def _fold(s):
 def check_placement(reg, rec):
     """The placement rule: <item directory>/reference_tables/<stem>_registry.csv, where <stem> is the stem of the
     item's files in <item directory>; where the item has no file, <stem> is the Item name and <item directory> the
-    folder named like the Publication name. -> list of problems."""
+    folder named like the Publication name. Since step 54 <stem> is the Item name with exact letter case, unless
+    the record is listed in file_name_exceptions.csv (kind stem). -> list of problems."""
     path, v = rec['path'], rec['values']
     parts = path.split('/')
     if len(parts) < 3 or parts[-2] != RECORD_DIR or not parts[-1].endswith(RECORD_SUFFIX):
@@ -583,12 +605,78 @@ def check_placement(reg, rec):
             return ['%s: no item file named %s.* is in %s/; a record of an item without files must be '
                     '%s/%s/%s%s' % (path, stem, item_dir, pub, RECORD_DIR, name, RECORD_SUFFIX)]
         return []
-    if _loose(stem) == _loose(name) and top == pub:
-        return []
     item_part = name[len(pub) + 1:] if name.startswith(pub + '_') else None
-    if item_part is not None and _loose(stem) == _loose(top + '_' + item_part):
-        return []          # the item's files carry the folder's name where it differs from the Publication name
+    if (stem == name and top == pub) or (item_part is not None and stem == top + '_' + item_part):
+        return []          # exact; the second form: the item's files carry the folder's name where it differs
+                           # from the Publication name
+    if (_loose(stem) == _loose(name) and top == pub) or \
+            (item_part is not None and _loose(stem) == _loose(top + '_' + item_part)):
+        listed = reg.name_exceptions.get(path)
+        if listed is not None and listed['kind'] == 'stem' and listed['item_name'] == name \
+                and listed['file_stem'] == stem:
+            reg.name_exceptions_used.add(path)
+            return []
+        return ['%s: FILE STEM: the files are named %s, the Item name is %s (letter case or underscores differ). '
+                'Rename the files to the Item name, or list the record in %s (kind stem) with a reason'
+                % (path, stem, name, NAME_EXCEPTIONS)]
     return ['%s: the file name does not fit the record inside it (Item name %s, Publication name %s)' % (path, name, pub)]
+
+
+def _starts(file_name, name, fold):
+    a, b = (file_name.casefold(), name.casefold()) if fold else (file_name, name)
+    return a.startswith(b) and (len(a) == len(b) or a[len(b)] in '._')
+
+
+def check_file_names(reg):
+    """Step 54: the names of the files beside a record. -> list of problems.
+      FILE CASE          no file of the item directory, of its reference_tables/ or of its internal_checks/ carries
+                         the Item name in another letter case;
+      README FORM        the README of an item is <Item name>.README.md: a file <Item name>.md or
+                         <Item name>_README.md in the item directory is an error;
+      DEFINITIONS PLACE  the definitions file of an item is reference_tables/<Item name>_definitions.csv: a file
+                         <Item name>_definitions.csv in the item directory is an error.
+    A file that starts with the Item name of a record of the same directory, or with the listed file stem of an
+    exception of kind stem, has the right letter case. A file listed in file_name_exceptions.csv (kind file) is
+    in order for the two other checks."""
+    by_dir = {}
+    for rec in reg.records:
+        parts = rec['path'].split('/')
+        if len(parts) < 3 or not rec['values'].get(H_NAME):
+            continue
+        entry = by_dir.setdefault('/'.join(parts[:-2]), {'names': [], 'stems': []})
+        entry['names'].append(rec['values'][H_NAME])
+        listed = reg.name_exceptions.get(rec['path'])
+        if listed is not None and listed['kind'] == 'stem':
+            entry['stems'].append(listed['file_stem'])
+    problems = []
+    for item_dir in sorted(by_dir, key=sort_key):
+        names, stems = by_dir[item_dir]['names'], by_dir[item_dir]['stems']
+        for sub in ('', '/' + RECORD_DIR, '/internal_checks'):
+            for f in sorted(reg.listdir(item_dir + sub), key=sort_key):
+                if not any(_starts(f, n, False) for n in names + stems):
+                    hits = [n for n in names if _starts(f, n, True)]
+                    if hits:
+                        problems.append('%s%s/%s: FILE CASE: the file carries the Item name %s in another letter '
+                                        'case; rename the file' % (item_dir, sub, f, max(hits, key=len)))
+                    continue
+                if sub:
+                    continue
+                what = None
+                for n in names + stems:
+                    if f == n + '.md' or f == n + '_README.md':
+                        what = 'README FORM: the README of an item is named %s.README.md' % n
+                    elif f == n + '_definitions.csv':
+                        what = ('DEFINITIONS PLACE: the definitions file of an item belongs in %s/%s_definitions.csv'
+                                % (RECORD_DIR, n))
+                if what:
+                    path = item_dir + '/' + f
+                    listed = reg.name_exceptions.get(path)
+                    if listed is not None and listed['kind'] == 'file':
+                        reg.name_exceptions_used.add(path)
+                    else:
+                        problems.append('%s: %s; rename or move the file, or list it in %s (kind file) with a reason'
+                                        % (path, what, NAME_EXCEPTIONS))
+    return problems
 
 
 def validate(reg):
@@ -598,7 +686,8 @@ def validate(reg):
     exempt = []
     for name in sorted(reg.legacy, key=sort_key):
         if name not in LEGACY_AT_MIGRATION:
-            errors.append('%s: %s was not on the list when the records were made; the list may only shrink' % (LEGACY, name))
+            errors.append('%s: %s: the legacy list is empty since step 54 and stays empty; a new item follows '
+                          'the name rule' % (LEGACY, name))
     folder_named = []
     for rec in reg.records:
         path, v = rec['path'], rec['values']
@@ -647,6 +736,16 @@ def validate(reg):
             if len(table[key]) > 1:
                 errors.append('two %ss are equal when case and Unicode form are ignored: %s'
                               % (label, ' / '.join(sorted(table[key], key=sort_key))))
+    errors.extend(check_file_names(reg))
+    for path in sorted(reg.name_exceptions, key=sort_key):
+        if path not in reg.name_exceptions_used:
+            errors.append('%s: %s is listed, but the line no longer applies (the record or the file is gone, the '
+                          'name follows the rule now, or the line names another Item name or stem): delete or '
+                          'correct the line' % (NAME_EXCEPTIONS, path))
+    if reg.name_exceptions:
+        n_stem = sum(1 for d in reg.name_exceptions.values() if d['kind'] == 'stem')
+        notices.append('%d record(s) keep a file stem that is not the Item name and %d file(s) keep a name outside '
+                       'the rule (listed in %s)' % (n_stem, len(reg.name_exceptions) - n_stem, NAME_EXCEPTIONS))
     for name in sorted(reg.legacy, key=sort_key):
         if name not in by_name:
             notices.append('%s is on the legacy list but has no record: delete its line in %s' % (name, LEGACY))
