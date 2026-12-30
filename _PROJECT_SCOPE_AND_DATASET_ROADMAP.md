@@ -101,6 +101,10 @@ per-region coverage audit exist; renaming first would only move the ambiguity.
 
 ## Registry-to-public-TSV naming contract
 
+> Since step 54 (December 2026) the naming rules are in the naming guide,
+> `_skills/build-dataset-item/references/__HOWTO_name_an_item.md`. This section is the record of the naming audit of
+> 15 August 2026: it speaks of `Sheet1` of the registry workbook and of `_tools/file_list.R`, which are no longer in use.
+
 The item registry is not merely a bibliography. Its `Sheet1` table is the naming registry that links a
 source citation and table number to the stable names used by source folders, reader scripts, and
 public TSVs. This extends the convention established by

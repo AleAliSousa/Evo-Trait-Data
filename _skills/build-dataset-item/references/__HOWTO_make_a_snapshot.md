@@ -259,7 +259,7 @@ without changing the faithful snapshot.
    works best for text-based PDFs; scanned documents may require OCR (e.g., 
    tesseract). Plain `pdftools::pdf_text` + regex also works well for small
    tables and for values printed in running text — worked example:
-   `Jacob_etal_2021/Jacob_etal_2021_extract_snapshot.R` (legacy name; new scripts are `<Item>_snapshot.R`; no values typed in the
+   `Jacob_etal_2021/Jacob_etal_2021_TABLE1_snapshot.R` (no values typed in the
    script; anchored printed literals for headers/notes; two-column reading-order
    reconstruction; refuses to overwrite a differing frozen copy). Prefer this
    over manual entry whenever the PDF has a usable text layer.
@@ -347,7 +347,7 @@ to the same observation. The shared working example and per-item export are in
 
 Sometimes the values are published only in a figure or in running text. The
 snapshot is then a table **we** construct — name it by its locus:
-`<Paper>_Figure2_snapshot.csv`, `<Paper>_text_snapshot.csv`. Because the
+`<Paper>_Figure2_snapshot.csv`, `<Paper>_Text_snapshot.csv`. Because the
 tabular form itself is our work, the extraction method is part of the
 provenance and the ReadMe **must** record it:
 
@@ -379,16 +379,17 @@ for an example and `_audits/figure_snapshot_2026-12/figure_replots_handoff.md` f
 
 ## File naming
 
-Inside the paper's folder (e.g. `JardimMesseder_etal_2017/`):
+The naming rules are in the naming guide, `__HOWTO_name_an_item.md` (in this folder). In short, inside the paper's
+folder (e.g. `JardimMesseder_etal_2017/`):
 
 ```
 <Paper>_<Table>_snapshot.csv     # or .xlsx — the snapshot
 <Paper>_<Table>.csv              # cleaned data, "use this"
 <Paper>_<Table>.R                # snapshot -> clean
-<Paper>_<Table>.ReadMe.md        # source + steps
+<Paper>_<Table>.README.md        # source + steps
 ```
 
-`<Table>` is the **locus**: `Table1`, `TableS2`, `Figure2`, `text`, or the
+`<Table>` is the **locus**: `Table1`, `TableS2`, `Figure2`, `Text`, or the
 original dataset name for a born-digital download. A born-digital download
 used directly as the frozen representation keeps its original filename; that filename is listed
 in the item's registry record and is the file the `.R` reads (see *Choosing the format*). Since step 52 the

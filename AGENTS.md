@@ -67,6 +67,7 @@ source location, frozen input, reader, outputs and any extraction omissions.
 
 See the [snapshot guide](_skills/build-dataset-item/references/__HOWTO_make_a_snapshot.md)
 and the [analysis build guide](_skills/build-dataset-item/references/__HOWTO_build_a_dataset_file.md).
+Names of paper folders, items and files follow the [naming guide](_skills/build-dataset-item/references/__HOWTO_name_an_item.md).
 
 # OCR misreadings in species names
 

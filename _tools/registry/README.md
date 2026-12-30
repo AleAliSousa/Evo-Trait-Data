@@ -16,7 +16,7 @@ tool is the authority for its arguments; `--help` prints it.
 | whole-source decisions (the rows of the former `SOURCE_DISPOSITION` sheet) | `_SOURCE_DISPOSITION/registry_source_disposition.csv` | the owner |
 | `__Registry_view.xlsx`, the reading workbook (`Sheet1`: every item, with the column `registry_table`; `SOURCE_DISPOSITION`; `AUTO_Public_TSV_FileList`) | repository root; ignored by git; never committed | `assemble_registry.py --export`, on request |
 | known differences between the public TSV files and the records | `_tools/registry/public_tsv_known_differences.csv` | step 52c wrote the first list; step 52d reviewed it (each line that stays has its reason); after that the owner |
-| names that differ from the naming rule | `_tools/registry/legacy_name_rule_exceptions.csv` | the step 52 migration; the list may only shrink |
+| names that differed from the naming rule until step 54 | `_tools/registry/legacy_name_rule_exceptions.csv` | the step 52 migration; it holds no item since step 54 (the naming step); nothing is added |
 | written exceptions of the file-name checks (step 54) | `_tools/registry/file_name_exceptions.csv` | step 54; one line per record whose files keep another stem (kind `stem`) or per file that keeps its name (kind `file`), each with its reason; a line that no longer applies is an error; tests: `python3 _tools/registry/test_file_name_check.py` |
 | redaction piece of an item (step 52b) | `<item directory>/reference_tables/<stem>_redaction.csv` | the session that adds or changes a twin of that item, with `add_redaction_row.py` |
 | redaction piece of a folder (twins that fit no single item) | `<folder>/reference_tables/<folder name>_redaction.csv` | the same helper; it chooses this piece by itself |
@@ -38,8 +38,9 @@ change saved into it changes nothing in the registry and is lost when the workbo
 ## The record
 
 - Path: `<item directory>/reference_tables/<stem>_registry.csv`. `<item directory>` is the folder that holds the
-  item's files (for the Nowak order and genus items, the sub-folder). `<stem>` is the stem of the item's files on
-  disk; for an item without files it is the `Item name`.
+  item's files (for the Nowak order and genus items, the sub-folder). `<stem>` is the `Item name`, letter for letter:
+  the files of an item carry it exactly. The few written exceptions (the Nowak 1999 and Schlenska 1974 items, whose
+  files have one underscore after the author) are in the naming guide, section 10.
 - UTF-8 without a byte-order mark, LF line ends, a final newline.
 - Two columns with the header line `field,value`. Quoting as in RFC 4180, only where a value needs it (a comma,
   a double quote or a line break inside the value).
@@ -129,11 +130,13 @@ names every item of the study. This holds also when the data are in a data repos
 figshare): the dataset DOI then goes into the field `Source URL (if not DOI URL)`, not into the DOI override.
 A dataset DOI names an item only when the work has no article DOI.
 
-The only exceptions are the items listed in `legacy_name_rule_exceptions.csv`, each with its reason. They are names
-that differed from the rule before step 52: 24 that differ on purpose (23 item numbers that keep an underscore
-and one literal suffix; owner's decision of 17 December 2026) and the rows with known defects. They keep today's
-names through step 52 and are renamed once, when the new naming rule is decided (the naming step). A record that
-fails the rule and is not on the list is an error. Nothing is added to the list.
+Since step 54 (the naming step, December 2026) no record differs from the rule. The 24 names that were listed in
+`legacy_name_rule_exceptions.csv` were repaired, and the list holds no item. A record that fails the rule is an
+error. Nothing is added to the list.
+
+The rule in words, worked examples, how to write the `Item number`, the names of the files of an item, letter case,
+the written exceptions and the procedure for a rename are in the naming guide:
+`_skills/build-dataset-item/references/__HOWTO_name_an_item.md`.
 
 ## Tools
 
@@ -187,7 +190,7 @@ The owner changes a field in one of two ways:
 
 Then run the assembler. A change to the citation, `sequence`, the DOI override or `Item number` changes the names:
 `Item name` and `Item encoded` in the record, the item's files and the public TSV have to change with it, or the
-assembler stops.
+assembler stops. The procedure for such a rename is in the naming guide, section 12.
 
 ## The redaction register (step 52b)
 

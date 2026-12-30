@@ -11,7 +11,8 @@ Each paper folder keeps the evidence behind its dataset items. Follow
 what was extracted from a table, figure or passage. The item reader writes
 a local analysis CSV and its public TSV with the identifiers, units and
 metadata needed to understand each observation.
-[Paper-folder conventions](AGENTS.md#snapshot-and-analysis-representations)
+[Paper-folder conventions](AGENTS.md#snapshot-and-analysis-representations) ·
+[Naming guide](_skills/build-dataset-item/references/__HOWTO_name_an_item.md)
 
 The existing [table inventory](_audits/figure_snapshot_2026-12/table_snapshot_layout_handoff.md),
 [figure audit](_audits/figure_snapshot_2026-12/figure_snapshot_audit_handoff.md) and

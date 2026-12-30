@@ -98,7 +98,7 @@ unpublished spreadsheet does not.
 | reader / build script | public | `<Paper>/<Paper>_<Item>.R` |
 | analysis CSV | public | `<Paper>/<Paper>_<Item>.csv` |
 | DOI-coded public TSV | public | `__Public/comparative-data/<encoded>_<item>.tsv` |
-| `definitions.csv`, source README | public | `<Paper>/` |
+| definitions file, item README | public | `<Paper>/reference_tables/<Item name>_definitions.csv` and `<Paper>/<Item name>.README.md` (naming guide: `_skills/build-dataset-item/references/__HOWTO_name_an_item.md`) |
 | registry record (citation → item → filename; one file per item since step 52) | public | `<item directory>/reference_tables/<stem>_registry.csv`. The two registry workbooks and `_checks/registry_snapshot.csv` left the repository in step 52c; `_tools/registry/assemble_registry.py --export` writes a workbook to read, `__Registry_view.xlsx`, ignored by git (`_tools/registry/README.md`) |
 | the compiled table and its outputs | public | `__compiled/` (the `__merging_<domain>/` folders no longer exist) |
 | decision to skip, supersede, or exclude a source | public | `_SOURCE_DISPOSITION_REGISTER.md` (generated; the entries are the `*_disposition.csv` records and the notes in `_SOURCE_DISPOSITION/decision_history/`) |
@@ -414,6 +414,7 @@ and `_SOURCE_DISPOSITION/verbatim_redaction_register.csv`. Nobody edits it by ha
 
 - Section 7 above — what moved on 2026-08-19, and the git-history caveat
 - `_skills/build-dataset-item/references/__HOWTO_build_a_dataset_file.md` — the per-folder build procedure
+- `_skills/build-dataset-item/references/__HOWTO_name_an_item.md` — the naming guide (names of paper folders, items and files)
 - `_SOURCE_DISPOSITION_REGISTER.md` — which sources are skipped, superseded, or excluded, and why (generated; the entries are the
   `*_disposition.csv` records and the notes in `_SOURCE_DISPOSITION/decision_history/`)
 - `_helpers/restricted_data.R` — the sanctioned read of the restricted repository; `_helpers/source_files.R` and

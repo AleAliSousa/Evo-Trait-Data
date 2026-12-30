@@ -55,7 +55,9 @@ Legacy column names are accepted (`ref`, `ref_number`, `source_number` → `ref_
 `full_reference`, `full_citation` → `citation`); the console line says
 `legacy columns ref/full_reference` when it had to. New files use the canonical names.
 Top-level `<Paper>_References.csv` built items stay where they are (the restricted pipelines
-read them); the driver maps them in `SM_LEGACY_REFS`.
+read them); the driver maps them in `SM_LEGACY_REFS`. They are items of their own (Item number `References`, capital R).
+The support kind is `reference_tables/<Item>_references.csv`, in small letters (naming guide:
+`_skills/build-dataset-item/references/__HOWTO_name_an_item.md`, section 8).
 
 ### 2. `<Item>_reference_columns.csv` — which key column attributes which variables (curated)
 

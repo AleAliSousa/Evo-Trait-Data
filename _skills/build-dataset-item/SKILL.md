@@ -7,7 +7,7 @@ description: Build, snapshot, and register a dataset item from a paper's table, 
 
 Build a registered item from a table, figure, text, or digital supplement.
 Every item follows **source → frozen representation → analysis CSV/TSV**. This file is the lean
-entry point; the two references carry every procedural detail and should be
+entry point; the three references carry every procedural detail and should be
 read (not re-derived) whenever a step below needs more than a sentence:
 
 - `references/__HOWTO_make_a_snapshot.md` — what a snapshot is, fidelity
@@ -17,6 +17,10 @@ read (not re-derived) whenever a step below needs more than a sentence:
 - `references/__HOWTO_build_a_dataset_file.md` — the full 11-section pipeline:
   folder layout, reformat script pattern, units, species harmonisation,
   comparison/QA, definitions schema, primary/secondary flagging, merges
+- `references/__HOWTO_name_an_item.md` — the naming guide: the three names of an
+  item and the rule, the identifier and its encoding, how to write the Item
+  number, the suffix of each kind of file, letter case, the written
+  exceptions, how to rename an item
 
 The repo copies under `_skills/build-dataset-item/references/` are canonical;
 when the repo is mounted, read those — an installed bundle may lag behind them.
@@ -122,9 +126,9 @@ snapshot.
    by git and is never committed. For an
    existing item, change the fields concerned in its record, or hand the owner a
    list of edits (`_tools/registry/apply_edits.py`); retain the owner's sequence, DOI
-   override, item number and original title. Names are enforced by the rule; the
-   legacy names listed in `_tools/registry/legacy_name_rule_exceptions.csv` wait for
-   the new naming rule. Do not prepare a new `<Item>_registry_row.xlsx`; the existing
+   override, item number and original title. Names are enforced by the rule
+   (naming guide: `references/__HOWTO_name_an_item.md`); since step 54 no name
+   differs from it. Do not prepare a new `<Item>_registry_row.xlsx`; the existing
    ones are kept as records of earlier registrations. Verify that `Item encoded`
    equals the public TSV stem.
 
@@ -150,7 +154,7 @@ snapshot.
   `<Item>_snapshot.<ext>`. Not every item has one. Never write the snapshot and the CSV/TSV from one
   script. Give constructed snapshots item-specific names and identify each part when an item
   spans multiple tables or passages. If several items use the same untouched digital file,
-  each item identifies its own sheet, range or records. Retire the `*_extract_snapshot.R` / `*_extract.R` names.
+  each item identifies its own sheet, range or records. Name a new snapshot script `<Item>_snapshot.R`; the older `*_extract.py` and `*_extract_snapshot.py` scripts keep their names (naming guide, section 8).
 
 - **Item scripts read only their own snapshot; cross-item checks go to `internal_checks/`.** A check
   that needs a sibling item's snapshot lives in `<Paper>/internal_checks/<Item>_internal_check.R` and

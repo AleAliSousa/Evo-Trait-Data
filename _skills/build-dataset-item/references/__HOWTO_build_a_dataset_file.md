@@ -132,7 +132,9 @@ cell-count lineage and `__merging_cell_counts_isotropic_fractionator/README__mer
 
 One folder per publication with one set of files per **dataset item**. The example below is a printed table. `<Folder>` is `Author_etal_YYYY`
 (or `Author1_Author2_YYYY`); `<N>` is the printed table number (set it **exactly as printed** —
-`Table1`, `Table 12-2`, `SupplementaryTable1`).
+`Table1`, `Table 12-2`, `SupplementaryTable1`). The naming rules (the three names of an item, how to write the
+Item number, the suffix of each kind of file, letter case) are in the naming guide, `__HOWTO_name_an_item.md`
+(in this folder).
 
 ```
 <Folder>/
@@ -216,11 +218,11 @@ the cleaning against (see the snapshot HOWTO, "The other way to fake a snapshot"
 **reads** the frozen file — it never contains the table's values. Where the frozen file's values
 come from is a separate, earlier step with its own rules: **prefer a dedicated `<Item>_snapshot.R`
 that pulls the values from the PDF's text layer at run time** (regex captures + anchored printed
-literals, no values in the script — the (legacy-named) `Jacob_etal_2021_extract_snapshot.R` is the model, including
+literals, no values in the script — `Jacob_etal_2021_TABLE1_snapshot.R` is the model, including
 two-column reading-order reconstruction and a guard that refuses to overwrite a differing frozen
 copy); when the source is a scan with no usable text layer, a hand transcription typed **into the
 frozen file** (or a verbatim printed-layout block inside the extract script, the
-legacy `Jacobs_etal_2018_extract_snapshot.R` pattern, now `<Item>_snapshot.R`) is the fallback. Either way the
+pattern of `Jacobs_etal_2018_Table3_snapshot.R`) is the fallback. Either way the
 snapshot script writes the hardcopy and the item script only reads it.
 
 ---
@@ -264,8 +266,8 @@ records; with `--export` it writes a workbook to read (`__Registry_view.xlsx`, i
 committed). The lookup above reads the record itself; for a new item still write the record and run the
 assembler before the build. Commit the record. `Item name` and `Item encoded`
 are stored in the record and enforced by the naming rule: a record that fails stops the
-assembler before a TSV is written. The legacy names listed in
-`_tools/registry/legacy_name_rule_exceptions.csv` wait for the new naming rule. Record
+assembler before a TSV is written. Since step 54 no name differs from the
+rule; the naming guide is `__HOWTO_name_an_item.md` (in this folder). Record
 format, tools and procedure: `_tools/registry/README.md`.
 
 Since step 52b two more files are generated views: `_SOURCE_DISPOSITION/verbatim_redaction_register.csv`
@@ -500,19 +502,17 @@ paper accessible without inserting it into the snapshot:
 - Species binomials and anatomical disambiguation → the appropriate collection-specific `_keys/`
   file, while preserving the paper's printed term in the analysis data.
 - Key values described only in prose → a separately named constructed source such as
-  `<Paper>_data_from_text_snapshot.csv`, with the section or passage and extraction method recorded
+  `<Paper>_Text_snapshot.csv` (the snapshot of a text item: naming guide, section 7), with the section or passage and extraction method recorded
   in the README.
 
 Not all contextual information must be repeated in the analysis CSV/TSV, but it should be present
 in the database structure and preferably bindable when needed.
 
-**Naming & location.** Canonical is `reference_tables/<Folder>_Table<N>_definitions.csv` (one per
-built table). Two legacy variants still exist in the tree and are tolerated but being migrated:
-bare `<Folder>_definitions.csv` (no table number) and definitions files at the folder top level
-rather than under `reference_tables/`. The catalog globs `*_definitions.csv` so both still load — but
-**don't create new ones in the legacy form**, and if a folder has *both* a numbered and a bare file
-(e.g. `deSousa_etal_2010`, `Stephan_etal_1987`), that is a half-finished rename: keep the
-table-numbered one under `reference_tables/` and delete the stray. (The 7–8 column files under
+**Naming & location.** The definitions file of an item is `reference_tables/<Item name>_definitions.csv` (one per
+built table). One definitions file for a whole paper, `<Publication name>_definitions.csv`, is allowed; for a new
+paper put it in `reference_tables/`. No definitions file of an item stands beside the script: step 54 moved them
+into `reference_tables/`. The catalog globs `*_definitions.csv`, so both kinds load. The rule and the counts are in
+the naming guide, `__HOWTO_name_an_item.md`, section 8. (The 7–8 column files under
 `__Archive_*` are an older schema and out of scope.)
 
 ---

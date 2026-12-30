@@ -129,8 +129,9 @@ Since step 52 (17 December 2026) the registry is the per-item registry records
 `__ReadMeAddON.xlsx` and `_checks/registry_snapshot.csv` are no longer in the repository. A workbook to read
 (`__Registry_view.xlsx`) is written whole by `registry/assemble_registry.py --export`; git ignores it and nobody commits it.
 `Item name` and `Item encoded` are stored in each record and enforced by the naming rule (the former `E:M`
-formulas): a record whose names differ from the rule stops the assembler before anything is written, unless the
-item is listed in `registry/legacy_name_rule_exceptions.csv` (the legacy names, which wait for the new naming rule).
+formulas): a record whose names differ from the rule stops the assembler before anything is written. Since
+step 54 the list `registry/legacy_name_rule_exceptions.csv` holds no item. The naming guide is
+`_skills/build-dataset-item/references/__HOWTO_name_an_item.md`.
 
 ```
 python3 _tools/registry/assemble_registry.py           # validates every record; writes nothing

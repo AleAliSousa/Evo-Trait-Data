@@ -103,7 +103,7 @@ What the queue letter means depends on what the audited dataset *is*:
 
 ### Rendering notes (render_errata.R, 2026-09-29)
 
-* The item README may be `<Paper>_<Item>.README.md` **or** the older `<Paper>_<Item>.md`.
+* The item README is `<Paper>_<Item>.README.md`. Step 54 renamed the older `<Paper>_<Item>.md` files to this form (naming guide: `_skills/build-dataset-item/references/__HOWTO_name_an_item.md`, section 8).
 * Definitions files are edited **record by record**: only rows whose variable carries an erratum are re-serialised (minimal quoting), everything else stays byte-identical. A whole-file `read.csv`/`write.csv` round-trip is not used — several hand-written definitions files carry ragged rows, and on one of them `read.csv` silently promoted the variable column to row names.
 * Folder names with accents are stored NFD on macOS; comparisons are normalisation-insensitive, but `Rscript` needs a UTF-8 locale (`LC_ALL=en_US.UTF-8`) — RStudio already has one.
 * Accepted `variable` values are the `Code`/`variable` entries of the item's definitions file; for long-format items (Zilles Table 12-2) those are the structure rows.
