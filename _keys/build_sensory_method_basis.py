@@ -56,9 +56,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.dirname(HERE)
 
 HH = os.path.join("Heffner_Heffner_1992_a", "reference_tables",
-                  "Heffner_Heffner_1992_a_Table1_definitions.csv")
+                  "Heffner_Heffner_1992_a_TABLE1_definitions.csv")
 HHF = os.path.join("Heffner_Heffner_1992_a", "reference_tables",
-                   "Heffner_Heffner_1992_a_Table1_footnotes.csv")
+                   "Heffner_Heffner_1992_a_TABLE1_footnotes.csv")
 VK = os.path.join("Veilleux_Kirk_2014", "reference_tables",
                   "Veilleux_Kirk_2014_SupplementalTable1_definitions.csv")
 KO = os.path.join("Koay_etal_1998_a", "reference_tables",

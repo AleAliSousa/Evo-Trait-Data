@@ -9,7 +9,7 @@ Full table title (for the item registry): **"Table 1. Volumetric estimates of th
 and the basolateral division"**
 
 ## Source → Snapshot
-PDF p. 4 (text layer; the grid extracts cleanly). `Barger_etal_2007_Table1_snapshot.csv` — 12
+PDF p. 4 (text layer; the grid extracts cleanly). `Barger_etal_2007_TABLE1_snapshot.csv` — 12
 specimens, with the printed species group in the first specimen row, the two-tier
 left/right (L/R) header for each ROI, footnote markers on specimen IDs (d/e/f),
 en-dash `–` for not-collected, `cm3` units, and source row order. The footnotes
@@ -23,7 +23,7 @@ Basal (B), Accessory basal (AB); plus Hemi = summed both cerebral hemispheres. F
 damage (left subnuclei not collected; right hemisphere doubled in Barger's analysis).
 
 ## Data readable
-`Barger_etal_2007_TABLE1.R` → `Barger_etal_2007_Table1.csv` (**use this**). One row per specimen,
+`Barger_etal_2007_TABLE1.R` → `Barger_etal_2007_TABLE1.csv` (**use this**). One row per specimen,
 species forward-filled to binomial, `–` → NA, and an `_total` (= L + R) added for each ROI.
 Run `Rscript Barger_etal_2007/Barger_etal_2007_TABLE1.R` from the repository
 root. The rebuilt 12-row analysis CSV matched its prior version cell for cell.

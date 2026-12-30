@@ -6,12 +6,12 @@ Hominoids: A Comparative Study of Area 13.* Am J Phys Anthropol 106(2):129-155.
 Full table title (for the item registry): **"Table 2. Volumes of the brain and area 13 in all hominoids"**
 
 ## Source -> Snapshot
-PDF p. 15 (text layer, clean). `Semendeferi_etal_1998_Table2_snapshot.csv` faithful to print
+PDF p. 15 (text layer, clean). `Semendeferi_etal_1998_TABLE2_snapshot.csv` faithful to print
 (brain volumes with thousands commas; mm3). Footnotes: brain = total brain structure; area 13 =
 right hemisphere; one individual per species.
 
 ## Data readable
-`Semendeferi_etal_1998_Table2.R` -> `Semendeferi_etal_1998_Table2.csv` (use this): commas stripped,
+`Semendeferi_etal_1998_TABLE2.R` -> `Semendeferi_etal_1998_TABLE2.csv` (use this): commas stripped,
 species -> binomial. `area13_volume_mm3` = right-hemisphere orbitofrontal area 13.
 
 ## Provenance

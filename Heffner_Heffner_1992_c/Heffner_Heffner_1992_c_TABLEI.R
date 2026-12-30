@@ -1,4 +1,4 @@
-## Heffner_Heffner_1992_c_TableI.R -- snapshot -> analysis CSV + public TSV
+## Heffner_Heffner_1992_c_TABLEI.R -- snapshot -> analysis CSV + public TSV
 ##
 ## Heffner, R. S., & Heffner, H. E. (1992). Hearing and sound localization
 ## in blind mole rats (Spalax ehrenbergi). Hearing Research 62(2):206-216.
@@ -20,7 +20,7 @@
   stop("Run with Rscript file.R, or open in RStudio and click Source (save first).", call. = FALSE)
 })
 folder    <- dirname(.sp)
-item_name <- tools::file_path_sans_ext(basename(.sp))   # "Heffner_Heffner_1992_c_TableI"
+item_name <- tools::file_path_sans_ext(basename(.sp))   # "Heffner_Heffner_1992_c_TABLEI"
 base <- local({
   d <- folder
   while (dirname(d) != d && !file.exists(file.path(d, "_PUBLIC_ROOT.md"))) d <- dirname(d)

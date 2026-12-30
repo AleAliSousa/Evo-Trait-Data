@@ -24,7 +24,7 @@ base      <- local({                                     # repo root; NA if run 
 setwd(folder)
 options(scipen = 999)
 
-grid <- read.csv("Barger_etal_2007_Table1_snapshot.csv", header = FALSE,
+grid <- read.csv("Barger_etal_2007_TABLE1_snapshot.csv", header = FALSE,
                  fill = TRUE, check.names = FALSE, colClasses = "character",
                  na.strings = character(0))
 names(grid) <- c("Species_group", "Specimen ID", "Age", "Sex", "Hemi cm3",
@@ -78,7 +78,7 @@ clean <- data.frame(
 )
 # amygdaloid_complex_total (whole amygdaloid complex, both hemispheres) is the column that maps to the
 # Stephan "Amygdala". Species still to reconcile to _keys/Stephan/species_key.csv.
-write.csv(clean, "Barger_etal_2007_Table1.csv", row.names = FALSE)
+write.csv(clean, "Barger_etal_2007_TABLE1.csv", row.names = FALSE)
 
 ## ---- also write the DOI-coded TSV to __Public/comparative-data/ (consumed by __merging_volumes) ----
 ## The volume merge reads per-specimen rows and aggregates to species means (cm3 -> mm3) itself,

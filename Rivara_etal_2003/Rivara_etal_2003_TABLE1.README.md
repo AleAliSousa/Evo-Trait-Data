@@ -1,6 +1,6 @@
 # Rivara et al. 2003 — Table 1 (prepared, not R-validated)
 
-**Item:** `Rivara_etal_2003_Table1`. **State:** `OWNERREGISTRY_UPDATE_REQUIRED`, `R_EXECUTION_PENDING`, `PUBLIC_TSV_WITHHELD`, `HOLD_SOURCE_UNCERTAINTY_NO_MERGE`.
+**Item:** `Rivara_etal_2003_TABLE1`. **State:** `OWNERREGISTRY_UPDATE_REQUIRED`, `R_EXECUTION_PENDING`, `PUBLIC_TSV_WITHHELD`, `HOLD_SOURCE_UNCERTAINTY_NO_MERGE`.
 
 ## Source → frozen capture
 
@@ -8,7 +8,7 @@ Rivara, C.-B., Sherwood, C. C., Bouras, C., & Hof, P. R. (2003). *Stereologic ch
 
 Actual held source: `Rivara-2003-Stereologic characterization and s.pdf` in the existing `Rivara_etal_2003/` source folder. The only item captured is **TABLE 1. Betz cell and pyramidal cell numbers and volumes**, printed p.143, PDF page 7. No other figure, table or prose measurement item is built. The PDF and page renders are not redistributed in this package.
 
-`Rivara_etal_2003_Table1_snapshot.csv` is the single frozen source: an eight-field padded layout carrying both original blocks, repeated printed headers, Cases A–F in original order, separate Mean/SD/CV rows, meaningful blanks, thousands separators and decimal places, and the complete table note. The four-column volume block uses four trailing empty padding fields; that padding adds no source information. Blank CE summary cells and blank count-block CV Betz-% cell remain blank. Headers are not enriched with untabulated species, context or units.
+`Rivara_etal_2003_TABLE1_snapshot.csv` is the single frozen source: an eight-field padded layout carrying both original blocks, repeated printed headers, Cases A–F in original order, separate Mean/SD/CV rows, meaningful blanks, thousands separators and decimal places, and the complete table note. The four-column volume block uses four trailing empty padding fields; that padding adds no source information. Blank CE summary cells and blank count-block CV Betz-% cell remain blank. Headers are not enriched with untabulated species, context or units.
 
 **SourceReader:** Microsoft Copilot AI assistant. **SourceReadDatePacific:** 2026-10-10, America/Los_Angeles. Text-layer numeric extraction was checked by actually reading rendered printed Table 1, Methods p.138 and Results p.141. Publication-year data stay **2003**. No human visual curation is assumed: that field is blank. Source-format legibility is recorded in the existing Source format field, not an invented quality column.
 
@@ -24,8 +24,8 @@ CE means **coefficient of error**, not SEM, SD or CV. SD is across-case standard
 
 ## Analysis and references
 
-- `Rivara_etal_2003_Table1.csv`: **six individual-case rows**, joining the two printed blocks on case_id. Primary count/soma-size columns are distinguished in the fixed ten-column dictionary from information-only CE and published-derived percentage/ratio columns.
-- `reference_tables/Rivara_etal_2003_Table1_published_summary.csv`: **three published reference rows**, Mean/SD/CV, joined on `Ref` + `summary_key`, then selected by `summary_statistic`. `data_role = secondary` explicitly prevents treating these reference summaries as independent patients or new primary records.
+- `Rivara_etal_2003_TABLE1.csv`: **six individual-case rows**, joining the two printed blocks on case_id. Primary count/soma-size columns are distinguished in the fixed ten-column dictionary from information-only CE and published-derived percentage/ratio columns.
+- `reference_tables/Rivara_etal_2003_TABLE1_published_summary.csv`: **three published reference rows**, Mean/SD/CV, joined on `Ref` + `summary_key`, then selected by `summary_statistic`. `data_role = secondary` explicitly prevents treating these reference summaries as independent patients or new primary records.
 - `..._context.csv`: source-written specimen, laterality, population, age-range, method, units, reader, uncertainty, collection and overlap context. The original term **humans** comes from Methods; title uses Human. No inline conversion to Homo sapiens or species-key edit is made.
 - `..._measurement_map.csv`: block/header-position mapping and primary/info/derived distinctions. The R reader uses this item-scoped resource, rather than hardcoding numerical data.
 - `..._definitions.csv`: exact ten-column schema `Code, Definition, Structure, Measure, Stat, role, taxon, Reference, Note, Source Note`; all case and summary Codes covered, including exact `Ref`, `observation_level`, CE and publication year. Method rows specify dimensionality, derived-measure retention and reader provenance.
@@ -51,11 +51,11 @@ No comparison/check folder is included in the public-style package. Checks and m
 
 ## Correct the EXISTING provisional row — do not register a duplicate
 
-`reference_tables/Rivara_etal_2003_Table1_existing_registry_row_correction.csv` uses the freshly verified **34 current header names (A:AH)** from the header-only registry evidence, eTag revision **977**. It is a proposal for the existing **Candidate A06**, not a new registration row. Human visual curation stays blank. All generated fields (including B/E:L) stay blank and must **not** be pasted over the live formulas. Header verification is **not full item authority or public-export permission**: the exact item row must be freshly read before future publication. Match current live headers and the Item name by name, not cached positions.
+`reference_tables/Rivara_etal_2003_TABLE1_existing_registry_row_correction.csv` uses the freshly verified **34 current header names (A:AH)** from the header-only registry evidence, eTag revision **977**. It is a proposal for the existing **Candidate A06**, not a new registration row. Human visual curation stays blank. All generated fields (including B/E:L) stay blank and must **not** be pasted over the live formulas. Header verification is **not full item authority or public-export permission**: the exact item row must be freshly read before future publication. Match current live headers and the Item name by name, not cached positions.
 
 1. Find the existing row by exact `Item name = Rivara_etal_2003_Betzcells`, not by cached row number. The prior Item number was explicitly provisional because the paper was unread.
 2. Change editable **Item number to `Table1`** and apply named descriptive updates from the proposal. Keep the confirmed citation/DOI, replace obsolete holdings/unread notes and nucleator method, and retain the source/R/HOLD blockers.
-3. **Do not add a second row.** Run `_tools/file_list.R` and recalculate generated fields. Expected generated Item name is `Rivara_etal_2003_Table1`; freshly verify authoritative Item encoded and public-file match. This package proposes no encoded authority or encoded TSV filename.
+3. **Do not add a second row.** Run `_tools/file_list.R` and recalculate generated fields. Expected generated Item name is `Rivara_etal_2003_TABLE1`; freshly verify authoritative Item encoded and public-file match. This package proposes no encoded authority or encoded TSV filename.
 4. Install prepared files into the existing paper folder. In an R-equipped environment, source the reader cleanly (ordinary `source()`, canonical `sys.source(..., envir = new.env(parent = baseenv()))`, or `Rscript`). Its file-before---file self-location and qualified utils I/O support those modes without relying on a pre-attached package search path.
 5. Initially leave `EVOM1_RIVARA_R_GATE` unset: the reader writes local case/summary CSVs but withholds public TSV. Independently verify R output against the snapshot, resolve the recorded scientific HOLD and complete owner pre-export review. Only then explicitly set `EVOM1_RIVARA_R_GATE=OWNER_VERIFIED_R_BUILD_AND_VALIDATION` for an owner-authorized rerun. No setting is made by this package. The gate is manual authorization, **not** evidence that validation has happened.
 6. Public writing additionally requires a **fresh**, unique registry match on the script's own derived Item name, authoritative printed Table1 label, nonempty safe Item encoded, and mounted repo-level `__Public/comparative-data/`. Missing or old registry match produces **no public export and no fallback filename**. Run canonical audit/build/validator in the corrected repository and record actual results; do not infer PASS from the Python preview. Summaries remain reference-only and are never public trait TSV rows.
@@ -88,7 +88,7 @@ line: `expected_basename` in the `.R`, and the identifier strings in
 `..._context.csv` (2), `..._definitions.csv` (29) and `..._references.csv`
 (1). The one visible consequence in the data is the `Ref` column, which now
 reads `Rivara_etal_2003_TABLE1` on every row instead of
-`Rivara_etal_2003_Table1`. The registry lookup in the reader was
+`Rivara_etal_2003_TABLE1`. The registry lookup in the reader was
 re-pointed from the retired `Betzcells` name to the script's own derived
 `item_name`, and the printed-label guard from `Table1` to `TABLE1`.
 

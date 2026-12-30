@@ -1,4 +1,4 @@
-# Heffner_Heffner_1992_c_TableI
+# Heffner_Heffner_1992_c_TABLEI
 
 ## Source
 Heffner, R. S., & Heffner, H. E. (1992). Hearing and sound localization in
@@ -25,11 +25,11 @@ Scanned PDF (OCR text layer) → snapshot → analysis csv → public TSV.
 
 | file | role |
 |---|---|
-| `Heffner_Heffner_1992_c_TableI_snapshot.csv` | frozen source, printed layout, footnote markers kept as printed |
-| `reference_tables/Heffner_Heffner_1992_c_TableI_footnotes.csv` | footnote-number → citation text, transcribed from the table's own footnote line |
-| `Heffner_Heffner_1992_c_TableI.R` | reads the snapshot, resolves footnotes, writes CSV + public TSV |
-| `Heffner_Heffner_1992_c_TableI.csv` | one row per species (17) |
-| `reference_tables/Heffner_Heffner_1992_c_TableI_definitions.csv` | data dictionary |
+| `Heffner_Heffner_1992_c_TABLEI_snapshot.csv` | frozen source, printed layout, footnote markers kept as printed |
+| `reference_tables/Heffner_Heffner_1992_c_TABLEI_footnotes.csv` | footnote-number → citation text, transcribed from the table's own footnote line |
+| `Heffner_Heffner_1992_c_TABLEI.R` | reads the snapshot, resolves footnotes, writes CSV + public TSV |
+| `Heffner_Heffner_1992_c_TABLEI.csv` | one row per species (17) |
+| `reference_tables/Heffner_Heffner_1992_c_TABLEI_definitions.csv` | data dictionary |
 
 ## Who read the values, when, and how it was checked
 The source is a scanned/OCR'd PDF. All 17 rows and their footnote markers

@@ -174,9 +174,9 @@ def source_files(folder, item, declared, analysis_csv):
     """Check the actual input for the documented exceptions; return the discovery route."""
     paper = normalize('NFC', folder.name)
     stem = item + '_snapshot'
-    # These two legacy source stems differ from the registry in letter case.
-    stem = {'Barger_etal_2007_TABLE1': 'Barger_etal_2007_Table1_snapshot',
-            'Dell_etal_2016_Table4': 'Dell_etal_2016_TABLE4_snapshot'}.get(item, stem)
+    # Until step 54 these two source stems differed from the registry in letter case; they are the Item name now.
+    stem = {'Barger_etal_2007_TABLE1': 'Barger_etal_2007_TABLE1_snapshot',
+            'Dell_etal_2016_Table4': 'Dell_etal_2016_Table4_snapshot'}.get(item, stem)
     candidates = [f for name, f in names(folder).items()
                   if Path(name).stem == stem and f.suffix.lower() in EXTENSIONS and f.is_file()]
     named = None
@@ -332,7 +332,7 @@ def main():
                 item = item.replace(publication + '_', PREFIX[publication] + '_', 1)
                 aliases += 1
             item = normalize('NFC', item)
-            csv_name = 'Barger_etal_2007_Table1.csv' if item == 'Barger_etal_2007_TABLE1' else item + '.csv'
+            csv_name = 'Barger_etal_2007_TABLE1.csv' if item == 'Barger_etal_2007_TABLE1' else item + '.csv'
             local_csv = required(folder, csv_name)
             public_tsv = required(ROOT / '__Public' / 'comparative-data', encoded + '.tsv')
             if args.check_exports:

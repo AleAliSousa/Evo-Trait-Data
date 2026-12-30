@@ -12,7 +12,7 @@ orexinergic systems, plus the thalamic reticular nucleus), crossed with 3 calciu
 proteins x 2 measure types (neurons / terminal networks) = 114 data rows.
 
 ## What was already built (folder had no README/definitions)
-- **Frozen source:** `Dell_etal_2016_TABLE4_snapshot.xlsx` — hand-verified capture of the printed
+- **Frozen source:** `Dell_etal_2016_Table4_snapshot.xlsx` — hand-verified capture of the printed
   Table 4 (this is a printed/scanned source: the table is a picture of qualitative symbols in the
   PDF, not a machine-readable export, so a snapshot is required per
   `__HOWTO_build_a_dataset_file.md` §0a invariant 1).

@@ -6,12 +6,12 @@ Humans and Apes: A Comparative Study of Area 10.* Am J Phys Anthropol 114(3):224
 Full table title (for the item registry): **"Table 2. Volumes of the brain and area 10 in all hominoids"**
 
 ## Source -> Snapshot
-PDF p. 11 (text layer, clean). `Semendeferi_etal_2001_Table2_snapshot.csv` faithful (mm3, thousands
+PDF p. 11 (text layer, clean). `Semendeferi_etal_2001_TABLE2_snapshot.csv` faithful (mm3, thousands
 commas). Footnotes: brain = total brain; area 10 = right hemisphere; one individual/species;
 gorilla area 10 = cortex of the frontal pole.
 
 ## Data readable
-`Semendeferi_etal_2001_Table2.R` -> `Semendeferi_etal_2001_Table2.csv` (use this). `area10_volume_mm3`
+`Semendeferi_etal_2001_TABLE2.R` -> `Semendeferi_etal_2001_TABLE2.csv` (use this). `area10_volume_mm3`
 = right-hemisphere frontopolar area 10.
 
 ## Provenance

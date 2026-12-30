@@ -74,7 +74,7 @@ setwd(folder)
 # ------------------------------------------------------------------
 
 # The frozen workbook retains the uppercase TABLE4 in its stored filename.
-snapshot_file <- file.path(folder, "Dell_etal_2016_TABLE4_snapshot.xlsx")
+snapshot_file <- file.path(folder, "Dell_etal_2016_Table4_snapshot.xlsx")
 
 csv_file <- file.path(
   folder,

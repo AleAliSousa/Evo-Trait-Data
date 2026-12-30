@@ -16,7 +16,7 @@ DOI URL,
 Item full original title,Abstract 83 (printed p. 24): hearing in large rodents—groundhogs (Marmota monax); text-reported findings
 "Source format (table, figure, text; legibility notes)",Scanned meeting abstract; poor legibility; OCR unreliable
 "Source filetype (pdf, xlsx, csv…)",pdf
-N.B.,"Source PDF p. 2, printed p. 24, abstract 83: four groundhogs tested by conditioned avoidance with water reward. 1991 is Alexandra’s researched registry year; the scanned abstract itself does not print a year. ARO:1991:83 is a constructed local key, NOT a DOI. The paper PDF and constructed Conesa_etal_1991_text_snapshot.csv exist; no verified build script, analysis CSV, README, definitions or public TSV."
+N.B.,"Source PDF p. 2, printed p. 24, abstract 83: four groundhogs tested by conditioned avoidance with water reward. 1991 is Alexandra’s researched registry year; the scanned abstract itself does not print a year. ARO:1991:83 is a constructed local key, NOT a DOI. The paper PDF and constructed Conesa_etal_1991_Text_snapshot.csv exist; no verified build script, analysis CSV, README, definitions or public TSV."
 Progress stage,
 Snapshot frozen date (script is frozen OR no script / manual),
 Snashot locked,
