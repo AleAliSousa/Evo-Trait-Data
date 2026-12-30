@@ -17,4 +17,4 @@ PDF p. 6 (journal p. 1093). `Bush_Allman_2004_b_TABLE3_snapshot.csv` is a frozen
 - `Bush_Allman_2004_b_TABLE3_snapshot.csv`: frozen source transcription
 - `Bush_Allman_2004_b_TABLE3.R`: reproducible build
 - `Bush_Allman_2004_b_TABLE3.csv`: clean analysis table
-- `Bush_Allman_2004_b_TABLE3_definitions.csv`: field definitions
+- `reference_tables/Bush_Allman_2004_b_TABLE3_definitions.csv`: field definitions

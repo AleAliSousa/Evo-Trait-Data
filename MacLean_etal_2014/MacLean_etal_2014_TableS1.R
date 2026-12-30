@@ -36,7 +36,7 @@ write_item <- function(number, data, definitions) {
     unit = definitions$unit, value_type = definitions$value_type,
     note = definitions$note, check.names = FALSE)
   if (nrow(definitions) != ncol(data)) stop(name, ': definition count mismatch')
-  write.csv(definitions, file.path(folder, paste0(name, '_definitions.csv')),
+  write.csv(definitions, file.path(folder, 'reference_tables', paste0(name, '_definitions.csv')),
             row.names = FALSE, na = '')
 
   # Public TSV. `Item encoded` is looked up in the item registry BY ITEM NAME -- the registry is the

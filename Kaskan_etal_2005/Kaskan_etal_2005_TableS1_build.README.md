@@ -10,7 +10,7 @@ The cortical-area values are names/presence information, not surface-area measur
 
 18 columns. Beyond the 13 transcribed from the table, the build adds
 `species_as_published`, `table_heading_citation`, `full_reference` and `source`; all are
-documented in `Kaskan_etal_2005_TableS1_definitions.csv`. Every one of the 30 rows carries both
+documented in `reference_tables/Kaskan_etal_2005_TableS1_definitions.csv`. Every one of the 30 rows carries both
 reference columns. A row keyed to two letters (`e,f`; `o,p`; `o,q`) gets both citations joined
 with `; `.
 

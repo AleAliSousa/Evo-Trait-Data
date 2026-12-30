@@ -18,7 +18,7 @@ snapshot pipeline:
 | `deSousa_etal_2010_SupTable2_snapshot.xlsx` | **snapshot** — frozen, faithful copy of the published table (original layout, spellings, units label "(g)", footnote). **The published error is KEPT here.** |
 | `deSousa_etal_2010_SupTable2.R` | snapshot → clean script (applies the corrections below) |
 | `deSousa_etal_2010_SupTable2.csv` | **cleaned, "use this"** — corrected neocortex + corrected binomials, with a `correction` column |
-| `deSousa_etal_2010_SupTable2_definitions.csv` | column metadata |
+| `reference_tables/deSousa_etal_2010_SupTable2_definitions.csv` | column metadata |
 | `Sup Table 2 Species Means_corrected.xlsx` | earlier hand-corrected working copy (basis for the corrected values) |
 
 **Source footnote (verbatim):** *"Non-hominoid mean values (except M. fascicularis) are from Stephan
