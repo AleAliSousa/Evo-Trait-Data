@@ -1,0 +1,2 @@
+variant_name,accepted_name,source_publication,collection,ncbi_taxid,basis,note
+Homo sapiens,Homo sapiens,OliveiraPinto_etal_2016,HerculanoHouzel,9606,verbatim,"source_dataset: OliveiraPinto_etal_2016_Table1; the paper's only species (33 postmortem human cases). In the Dec 2026 build this row was added directly to _keys/HerculanoHouzel/species_key.csv; in the step 54 redo it is proposed here for owner adoption instead."

@@ -1,0 +1,30 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+record_id,Local row identifier in retained item order; not a subject identity,,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,Common constructed-matrix layout,Results text (printed pp. 3551-3553)
+species_as_published,Species of the sample (title and Methods); the Results text prints no species name in these passages,,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results; Methods
+structure,"Region the observation belongs to: Medial temporal lobe or Cerebellum",,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,"Medial temporal lobe is the paper's dissection unit (hippocampal formation + amygdala + parahippocampal gyrus); it has no entry in _keys/anatomy_reference.csv",Results; Methods
+sex,Sex group of the observation (Male/Female),,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results
+measure,Measure code of the observation (see the measure rows below),,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results
+stat,Statistic reported (all rows are printed group means),,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results
+n,Number of cases in the sex group for this region,,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,"MTL: 16 men, 16 women; cerebellum: 17 men, 14 women",Results (sample description)
+value,"Group mean in project units: cell numbers in millions, densities in million cells/g, mass in grams, age in years",,,mean,primary,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,Converted from value_as_printed (billion cells x 1000); all other printed units already match the project unit,Results
+unit,Unit of value,,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results
+value_as_printed,Group mean exactly as printed,,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results
+unit_as_printed,Unit as printed (billion cells / million cells / million cells/g / g / years),,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,The text prints densities as 'million/gram',Results
+sd_as_printed,"Printed standard deviation (only the Age rows print one, as 'mean +/- SD')",,,SD,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results (sample description)
+range_low_as_printed,Printed lower bound of the age range (Age rows only),,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results (sample description)
+range_high_as_printed,Printed upper bound of the age range (Age rows only),,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results (sample description)
+p_value_as_printed,"Printed p-value of the sex comparison (unpaired t test); carried on both sex rows of the pair",,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,The Age rows print no p-value in the sample paragraph (the text reports p = 0.77 for MTL and p = 0.91 for Cbl age differences elsewhere in the Results),Results; Statistical analysis
+qualifier,Basis qualifier printed in the Methods,,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,"On the MTL count and mass rows: left-hemisphere values multiplied by 2; the text mass means are bilateral while Table 1's MTL weights are single-side. Densities are ratios and carry no qualifier",Methods; Results
+source_page,Printed page(s) of the supporting passage,,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results
+source_locator,Section and paragraph locator of the supporting passage,,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,The verbatim wording is in the private snapshot (Evo-Trait-Data-sources); the public snapshot carries its sha256 token,Results
+source,Item that reports the value,,,,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,
+TotalCells,Total number of cells (neurons + non-neuronal cells),,C.n,mean,primary,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results
+Neurons,Number of neurons (NeuN-positive nuclei),,N.n,mean,primary,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results
+NonNeuronalCells,Number of non-neuronal cells (total minus neurons),,O.n,mean,primary,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,The paper's 'non-neuronal cells' are the Herculano-Houzel lineage's 'other cells',Results
+Mass,Mass of the dissected region,,Mass.g,mean,primary,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,MTL mass is bilateral (left x 2); cerebellar mass is the whole cerebellum,Results
+TotalDensity,Total cells per gram,,C.p.g,mean,primary,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,Values are in million cells/g as printed,Results
+NeuronalDensity,Neurons per gram,,N.p.g,mean,primary,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,Values are in million cells/g as printed,Results
+NonNeuronalDensity,Non-neuronal cells per gram,,O.p.g,mean,primary,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,Values are in million cells/g as printed,Results
+Age,Age of the sex group,,Age,mean,info,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,Printed with SD and range in the sample paragraph,Results (sample description)
+Method:observation_level,"One row per region x sex x measure group mean; not individual measurements and not species means",,,,method,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,Do not pool with the per-case figure values as if independent: the figures plot the same cases,Results; Figures 2-5
+Method:units,"Cell numbers converted to millions (billion x 1000); densities kept in million cells/g as printed; mass in grams; age in years",,,,method,Homo sapiens,OliveiraPinto_etal_2016_ResultsText,,Results

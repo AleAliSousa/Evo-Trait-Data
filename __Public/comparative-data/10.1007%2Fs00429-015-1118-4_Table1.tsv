@@ -1,0 +1,35 @@
+species_as_published	case_no	sex	age_years	brain_weight_g	cbl_weight_g	mtl_weight_g	cdr_as_printed	iqcode_as_printed	braak_as_printed	cerad_as_printed	ap_diagnostic_as_printed	time_from_death_to_fixation_as_printed	cause_of_death_as_printed	row_type	printed_mean_note
+Homo sapiens	1	F	25	1184	139.2	12.4	NA*	NA	0	0	Normal	13 h 35 min (NA)	Pulmonary thromboembolism	data	
+Homo sapiens	2	F	30	1392	147.8	7.6	0	3	0	0	Normal	11 h 52 min (NA)	Pulmonary edema	data	
+Homo sapiens	3	F	40	1142	113.1	10.8	0	3	0	0	Normal	15 h 25 min (NA)	Pulmonary edema	data	
+Homo sapiens	4	F	45	1050		12.6	0	3	0	0	Normal	15 h (NA)	Hepatopathy chronic cholestatic	data	
+Homo sapiens	5	F	57	1146	127.6	12.6	0	3	0	A	Normal	22 h (6.0)	Pulmonary edema	data	
+Homo sapiens	6	F	65	1184	133.9	11.8	0	3	0	0	Normal	11 h 10 min (6.68)	Broncho-pneumonia	data	
+Homo sapiens	7	F	65	1018	135.2	12.8	0	3	1	0	Normal	14 h 31 min (NA)	Myocardial sclerosis	data	
+Homo sapiens	8	F	71	1120	110.1	12	0	3.11	3	0	Normal	16 h 46 min (NA)	Pulmonary edema	data	
+Homo sapiens	9	F	73	928	97.8	10	0	3.38	1	0	Normal	14 h 40 min (NA)	Myocardial sclerosis	data	
+Homo sapiens	10	F	77	1060	123.9	11.1	0	3	3	B	Normal	12 h 54 min (NA)	Stroke pulmonary	data	
+Homo sapiens	11	F	79	1066	106.7	10.1	0	3	4	B	ASYMAD**	9 h 15 min (6.58)	Pulmonary edema	data	
+Homo sapiens	12	F	79	1173	100.6	10.4	0	3	2	0	Normal	11 h 35 min (6.9)	Pulmonary edema	data	
+Homo sapiens	13	F	80	976	118.2	13.1	0	3	6	C	ASYMAD	19 h 10 min (NA)	Pulmonary thromboembolism	data	
+Homo sapiens	14	F	80	944		9.2	0	3	4	B	ASYMAD	11 h 01 min (7.02)	Pulmonary edema	data	
+Homo sapiens	15	F	82	1088	101.3	12.5	0	3	2	0	Normal	15 h (6.99)	Pulmonary edema	data	
+Homo sapiens	16	F	82	1120	113.3	10.9	0	3	5	C	ASYMAD	10 h 15 min (7.44)	Myocardial sclerosis	data	
+Homo sapiens	17	M	29	1136	140.3	12.1	0	3	0	0	Normal	8 h 10 min (6.9)	Left hemothorax	data	
+Homo sapiens	18	M	48	1362	140.7	13.1	0	3	2	0	Normal	16 h 07 min (NA)	Acute myocardial infarction	data	
+Homo sapiens	19	M	49	1492	153.7	16.6	0	3	0	0	Normal	14 h 59 min (6.5)	Pulmonary edema	data	
+Homo sapiens	20	M	52	1368	140.3		0	3	0	0	Normal	13 h 09 min (NA)	Acute myocardial infarction	data	
+Homo sapiens	21	M	59	1360	129.7	16.9	0	3	1	0	Normal	10 h 18 min (7.05)	Bilateral caseous broncho-pneumonia	data	
+Homo sapiens	22	M	60	1484	160.3	17.8	0	3	1	A	Normal	9 h 40 min (7.29)	Acute myocardial infarction	data	
+Homo sapiens	23	M	62	1238	121.4	12.3	0	3	<3	0	Normal	13 h 38 min (NA)	Pulmonary edema	data	
+Homo sapiens	24	M	62	1232	144.2	14	0	3	0	0	Normal	12 h 01 min (6.6)	Hemiperitoneum	data	
+Homo sapiens	25	M	65	1242	106.9	14.6	0	3	1	0	Normal	8 h 10 min (7.0)	Pulmonary edema	data	
+Homo sapiens	26	M	66	1348	132	11.5	0	3	2	0	Normal	11 h 15 min (NA)	Pulmonary thromboembolism	data	
+Homo sapiens	27	M	70	1280	158.2	12.2	0	3	3	0	Normal	10 h 30 min (NA)	Pulmonary edema	data	
+Homo sapiens	28	M	75	1368	138.3	13.8	0	3	0	0	Normal	11 h 35 min (6.95)	Pulmonary edema	data	
+Homo sapiens	29	M	76	1344	122.8	19.2	0	3	1	0	Normal	12 h 20 min (7.0)	Pulmonary edema	data	
+Homo sapiens	30	M	80	1234	119	14.6	0	3	3	0	AGD***	9 h 07 min (6.5)	Pulmonary edema	data	
+Homo sapiens	31	M	81	1158	101	8	0	3	2	A	Normal	13 h 13 min (6.81)	Pulmonary thromboembolism	data	
+Homo sapiens	32	M	85	1124	111.9	10.8	0	3	2	A	Normal	12 h 12 min (6.6)	Acute anemia	data	
+Homo sapiens	33	M	92	1170	128.4	11.9	0	3	2	0	Normal	13 h 20 min	Pulmonary edema	data	
+Homo sapiens		Mean	65.4	1197.9	126.4	12.5						12 h 50 min (0.13)2		printed_mean	printed mean row: Age (years) 65.4 (2.96)a; Brain weight (g) 1197.9 (25.6)a; Cbl weight (g) 126.4 (3.2)a; MTL weight (g) 12.5 (0.5)a; Time from death to fixation (pH at fixation) 12 h 50 min (0.13)2 (the parenthetical carries superscript '2' as printed, not the footnote mark 'a')

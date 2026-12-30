@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Oliveira-Pinto, A. V., Andrade-Moraes, C. H., Oliveira, L. M., Coutinho, R. A., Parente-Bruno, D. R., Santos, R. M., Alho, A. T. L., Leite, R. E. P., Suemoto, C. K., Grinberg, L. T., Lent, R., Pasqualucci, C. A., & Jacob-Filho, W. (2016). Do age and sex impact on the absolute cell numbers of human brain regions? Brain Structure and Function, 221, 3547–3559. https://doi.org/10.1007/s00429-015-1118-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,OliveiraPinto
+other author(s),etal
+year,2016
+Publication name,OliveiraPinto_etal_2016
+DOI (or Alt),10.1007%2Fs00429-015-1118-4
+Item name,OliveiraPinto_etal_2016_Table1
+Item encoded,10.1007%2Fs00429-015-1118-4_Table1
+DOI URL,https://doi.org/10.1007/s00429-015-1118-4
+Item full original title,Table 1 Demographic and clinical data
+"Source format (table, figure, text; legibility notes)","table (printed, rotated landscape, printed p. 3549; clean text layer; case 23 Braak stage is a symbol-font glyph read from the page image)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"33 postmortem cases (16 women, 17 men) of the Brazilian Brain Bank cohort; printed mean row at the foot of the table. Snapshot built by OliveiraPinto_etal_2016_Table1_snapshot.py from the PDF word geometry (AI assistant, 2026-12-22); every cell verified against the rendered page."
+Progress stage,"Built 2026-12-22 (AI assistant): snapshot script + frozen snapshot CSV, R reader, analysis CSV (34 rows: 33 cases + printed mean row), table checks, public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-22
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Printed mean row checked in the reader (table_checks): the printed Age mean (65.4) does not match the 33 printed ages (64.9), and the parenthetical values match the SEM, not the SD the footnote names; both kept as printed and reported in the item README."
+Flags possible,Case 23 Braak '<3' rests on the page image (symbol font); the text layer carries a garbled token.
+Flags active (skips),
+Topic,human brain cell numbers; ageing; sex differences
+Taxon,Homo sapiens (33 postmortem cases)
+Main Trait(s),"brain weight, cerebellum weight, medial temporal lobe weight, age, CDR, IQCODE, Braak stage, CERAD, Alzheimer/argyrophilic-grain diagnostic category, time from death to fixation (tissue pH), cause of death"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem human brain tissue
+Method,isotropic fractionator (counts in the Results text and Figures items; this table is the case record)
+Measure type,mass (g); clinical and neuropathological scores
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Oliveira-Pinto, A. V., Andrade-Moraes, C. H., Oliveira, L. M., Coutinho, R. A., Parente-Bruno, D. R., Santos, R. M., Alho, A. T. L., Leite, R. E. P., Suemoto, C. K., Grinberg, L. T., Lent, R., Pasqualucci, C. A., & Jacob-Filho, W. (2016). Do age and sex impact on the absolute cell numbers of human brain regions? Brain Structure and Function, 221, 3547–3559. https://doi.org/10.1007/s00429-015-1118-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,OliveiraPinto
+other author(s),etal
+year,2016
+Publication name,OliveiraPinto_etal_2016
+DOI (or Alt),10.1007%2Fs00429-015-1118-4
+Item name,OliveiraPinto_etal_2016_ResultsText
+Item encoded,10.1007%2Fs00429-015-1118-4_ResultsText
+DOI URL,https://doi.org/10.1007/s00429-015-1118-4
+Item full original title,Results text: Sex-related differences (medial temporal lobe; cerebellum) and sample ages
+"Source format (table, figure, text; legibility notes)","text (Results, printed pp. 3551-3553; two-column layout reconstructed in reading order; all values verified against the page images)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Sex-group means reported in the Results text: 28 observations (2 regions x 2 sexes x 7 measures) plus the 4 group age rows. Constructed snapshot: the public file is the redacted twin (source wording hashed); the unredacted snapshot is in Evo-Trait-Data-sources at the same path. MTL counts are left-hemisphere values multiplied by 2 (Methods); the text mass means are likewise bilateral, while Table 1 weights are single-side."
+Progress stage,"Built 2026-12-22 (AI assistant): constructed snapshot (redacted twin), R reader, analysis CSV (32 rows), public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-22
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Two Discussion inconsistencies are noted in the item README, never corrected: men's cerebellar non-neuronal cells 12.2 billion (Discussion) vs 11.6 (Results, this item); cerebellum age analysis described as '16 women 25-84' (Discussion) vs the sample of 14 women 25-82."
+Flags possible,
+Flags active (skips),
+Topic,human brain cell numbers; ageing; sex differences
+Taxon,Homo sapiens (32 medial temporal lobes: 16 men
+Main Trait(s),"absolute cell numbers (total, neuronal, non-neuronal), cell densities and mass of the medial temporal lobe and the cerebellum, by sex; group ages"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem human brain tissue
+Method,isotropic fractionator
+Measure type,cell count; density (million cells/g); mass (g)
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
