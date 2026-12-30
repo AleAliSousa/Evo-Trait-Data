@@ -1,0 +1,13 @@
+panel,action,x_px,y_px,symbol,reason
+a,drop,376,369,open circle,"Ring maximum in the white gap between the filled glyphs at (375,356) and (374,381); no glyph at this centre on the enlarged crop, and the value it would carry (27.6 billion) exceeds every female value in panel c"
+a,drop,633,488,open circle,"Ring maximum on the solid regression line between the filled glyphs at (609,469) and (630,475); no glyph at this centre on the enlarged crop"
+a,drop,796,516,open circle,"Ring maximum on the solid regression line between neighbouring glyphs; no glyph at this centre on the enlarged crop"
+a,drop,816,609,open circle,"Ring maximum between the filled glyphs at (797,596) and (842,581) above a dash of the female regression line; no glyph at this centre on the enlarged crop"
+a,drop,1102,545,open circle,"Ring maximum in the gap between the open glyph at (1086,548) and the filled glyph at (1109,555); no glyph at this centre on the enlarged crop"
+a,drop,861,432,filled circle,"Merged pair of filled glyphs: a single component of 453 px spanning 28 x 21 px against a median single glyph of about 290 px in 19 x 19 px; replaced by the two fitted centres below"
+a,add,854,433,filled circle,"Left glyph of the merged pair at (861,432); centre fitted from the component's left, top and bottom arcs"
+a,add,863,431,filled circle,"Right glyph of the merged pair at (861,432); centre fitted from the component's right arc"
+b,drop,1900,161,open circle,"Artifact of the printed male mean cross at (1895,167): the ring samples the cross arms; no glyph at this centre on the enlarged crop (panel b plots filled circles only)"
+b,drop,1889,160,open circle,"Artifact of the printed male mean cross at (1895,167): the ring samples the cross arms; no glyph at this centre on the enlarged crop (panel b plots filled circles only)"
+b,drop,1838,170,open circle,"Ring maximum on the facing edges of the filled glyphs at (1829,172) and (1847,166); no glyph at this centre on the enlarged crop"
+c,add,1765,803,open circle,"Second ring of the merged pair whose joint centre the automatic pass read as (1760,799); centre fitted from the pair's lower and right arcs on the enlarged crop"

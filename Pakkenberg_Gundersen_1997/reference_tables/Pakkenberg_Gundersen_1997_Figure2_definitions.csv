@@ -1,0 +1,19 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+record_id,Local row identifier in retained item order (panel a then b then c; by series then x value within a panel); not a subject identity,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,Common figure-matrix layout; see _keys/README_figure_matrix_format.md,Figure 2
+panel,Panel of the figure (a b or c),,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,a = neuron number against age (both sexes); b = neuron number against body height in males; c = the same in females,Figure 2 caption
+series_as_printed,Sample plotted in the panel: Males or Females,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,Panel a: solid circles are males and open circles are females (caption); panels b and c plot one sex each,Figure 2 caption
+sex,Sex of the subjects of the row: male or female,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,,Materials and Methods (p. 313)
+species_as_published,Species of the sample,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,The figure prints no species column; the sample is named in the title and Materials,Homo sapiens
+structure,Anatomical structure counted: Neocortex,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,Total neocortical neuron number of both hemispheres (one hemisphere counted and the result doubled),Materials and Methods (pp. 313-314)
+x_variable,Variable on the panel's x axis: Age (panel a) or Body height (panels b and c),,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,,Figure 2
+x_value,"Value on the x axis, read from the figure through the per-panel tick calibration: age in years (linear scale) or body height in cm (logarithmic scale)",,,,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,Calibration is piecewise-linear through the printed tick marks; see the calibrations file and the item README,Figure 2
+x_unit,Unit of x_value: years or cm,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,,
+neuron_number,Total neocortical neuron number in project units (millions of cells),,Neuron number,,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,Digitized from the plotted point; optical disector estimate per brain,Figure 2
+neuron_number_unit,Unit of neuron_number: million cells,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,,
+neuron_number_as_printed,Neuron number as plotted on the y axis (billions of cells),,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,The y axis is logarithmic in all three panels (nonequidistant tick spacing as printed),Figure 2
+neuron_number_unit_as_printed,Unit of the y axis as printed: billion cells (10^9),,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,,
+plot_symbol,Symbol the point is plotted with: filled circle (males) or open circle (females),,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,,Figure 2 caption
+detection,"How the point was obtained: ring detection (programmatic raster digitization) or visual adjudication (settled on enlarged crops; see the adjudications file)",,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,,Snapshot script and adjudications file
+source_x_px,Pixel column of the point's centre in the figure image extracted from the publisher PDF (2051 x 971 px),,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,,Figure 2 image
+source_y_px,Pixel row of the point's centre in the figure image,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,,Figure 2 image
+source,Item that reports the value,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Figure2,,

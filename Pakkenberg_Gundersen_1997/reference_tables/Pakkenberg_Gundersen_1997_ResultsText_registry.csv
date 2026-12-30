@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pakkenberg, B., & Gundersen, H. J. G. (1997). Neocortical neuron number in humans: Effect of sex and age. Journal of Comparative Neurology, 384(2), 312–320. https://doi.org/10.1002/(SICI)1096-9861(19970728)384:2<312::AID-CNE10>3.0.CO;2-K"
+sequence,
+DOI if different from article or doi Alt,10.1002/(SICI)1096-9861(19970728)384:2<312::AID-CNE10>3.0.CO%3B2-K
+Item number,Results Text
+1st Author,Pakkenberg
+other author(s),Gundersen
+year,1997
+Publication name,Pakkenberg_Gundersen_1997
+DOI (or Alt),10.1002%2F(SICI)1096-9861(19970728)384%3A2%3C312%3A%3AAID-CNE10%3E3.0.CO%3B2-K
+Item name,Pakkenberg_Gundersen_1997_ResultsText
+Item encoded,10.1002%2F(SICI)1096-9861(19970728)384%3A2%3C312%3A%3AAID-CNE10%3E3.0.CO%3B2-K_ResultsText
+DOI URL,https://doi.org/10.1002/(SICI)1096-9861(19970728)384:2<312::AID-CNE10>3.0.CO%3B2-K
+Item full original title,"Results text: sample description, neocortical neuron numbers by sex, age effect, hemisphere difference, correlations with body height, variance contributions, and the in vivo prediction equations"
+"Source format (table, figure, text; legibility notes)","text (Materials and Methods, Results and Discussion prose; scanned publisher PDF, fully legible; every value and both display equations verified against the rendered pages)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Constructed snapshot: the public file is the redacted twin (source wording hashed); the unredacted snapshot is in Evo-Trait-Data-sources at the same path. The abstract's rounded values (19 and 23 billion neurons, 16% sex difference, about 10% lost over the life span) are the same observations as the Results values and are not captured twice. The statistical-methods exposition of the Discussion, and its worked neocortical-thickness example, are not captured; the prediction equations and their worked examples are."
+Progress stage,"Built 2026-12-27 (AI assistant): constructed snapshot (redacted twin), R reader, analysis CSV (34 rows), public TSV, definitions, internal check against the Tables 1-3 and Figure 2 items in internal_checks/"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-27
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human neocortical neuron number; sex differences and aging
+Taxon,Homo sapiens
+Main Trait(s),"total neocortical neuron number by sex; age effect and neuron loss rate; hemisphere difference; correlations of neuron number with body height; variance contributions of sex, age and hemisphere; in vivo prediction equations for individual neuron number"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,optical disector stereology; Cavalieri volume estimation
+Measure type,group geometric means; percentages; correlation coefficients with P values; prediction equations
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
