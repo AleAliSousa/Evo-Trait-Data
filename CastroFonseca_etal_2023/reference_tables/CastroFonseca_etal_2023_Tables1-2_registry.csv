@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Castro-Fonseca, E., Morais, V., da Silva, C. G., Wollner, J., Freitas, J., Mello-Neto, A. F., Oliveira, L. E., de Oliveira, V. C., Leite, R. E. P., Alho, A. T., Rodriguez, R. D., Ferretti-Rebustini, R. E. L., Suemoto, C. K., Jacob-Filho, W., Nitrini, R., Pasqualucci, C. A., Grinberg, L. T., Tovar-Moll, F., & Lent, R. (2023). The influence of age and sex on the absolute cell numbers of the human brain cerebral cortex. Cerebral Cortex, 33(13), 8654–8666. https://doi.org/10.1093/cercor/bhad148"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Tables 1-2
+1st Author,CastroFonseca
+other author(s),etal
+year,2023
+Publication name,CastroFonseca_etal_2023
+DOI (or Alt),10.1093%2Fcercor%2Fbhad148
+Item name,CastroFonseca_etal_2023_Tables1-2
+Item encoded,10.1093%2Fcercor%2Fbhad148_Tables1-2
+DOI URL,https://doi.org/10.1093/cercor/bhad148
+Item full original title,Tables 1 and 2: Clinical and demographic variables of male subjects (Table 1) and of female subjects (Table 2)
+"Source format (table, figure, text; legibility notes)","table (two printed tables with identical columns, Table 1 men and Table 2 women; born-digital PDF, fully legible; transcribed from the rendered pages, every cell cross-checked against the PDF text layer, no differences)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"One item for the two tables: one table split by sex. Tables 1 and 2 present the demographic and clinical data of the 43 included subjects (32 men, 11 women). Two snapshot files, one per table, following the Armstrong__1979_Tables1-9 pattern."
+Progress stage,Built 2026-12-21 (AI assistant): two snapshot CSVs transcribed from the rendered pages (journal pp. 8658-8659) and cross-checked cell by cell against the PDF text layer; R reader; analysis CSV (43 rows); public TSV; definitions; internal check against the Results text in internal_checks/
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-21
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),CastroFonseca_etal_2023_Tables1-2_Table1_snapshot.csv; CastroFonseca_etal_2023_Tables1-2_Table2_snapshot.csv
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),"https://escholarship.org/uc/item/3480c8gs (publisher PDF, open access; also PMC10321098)"
+Flags pre-addressed,"Internal check (internal_checks/CastroFonseca_etal_2023_Tables1-2_internal_check.R): the Results text's age statistics reproduce from these tables within rounding (subject numbers, age ranges, mean +/- SD ages, age comparison P); the brain-mass statistics do not (recomputed men 1320.8 +/- 147.5 g, women 1128.2 +/- 98.4 g, against printed 1304 +/- 120 g and 1135 +/- 104 g), as the paper's own caveat predicts (its brain-mass comparison used more cases); the brain-mass/age correlation is closest as the sex-partial correlation (-0.33 against printed -0.31)"
+Flags possible,"The paper's brain-mass sex comparison 'included more cases because of data availability' (Results, p. 8658), so the printed brain-mass group means need not be reproducible from the 43 tabulated subjects alone; see internal_checks/."
+Flags active (skips),
+Topic,human cerebral cortex cell numbers; sex differences and aging
+Taxon,Homo sapiens
+Main Trait(s),age; years of education; handedness; brain mass; Braak AD stage; CERAD AD score; other neuropathological findings; postmortem interval; cause of death (one row per subject)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,"isotropic fractionator; cell counts from the left hemisphere multiplied by 2 (Methods; Results, p. 8658)"
+Measure type,per-subject values as printed
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

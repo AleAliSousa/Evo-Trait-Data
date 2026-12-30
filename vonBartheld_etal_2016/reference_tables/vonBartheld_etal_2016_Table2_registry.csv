@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"von Bartheld, C. S., Bahney, J., & Herculano-Houzel, S. (2016). The search for true numbers of neurons and glial cells in the human brain: A review of 150 years of cell counting. Journal of Comparative Neurology, 524(18), 3865–3895. https://doi.org/10.1002/cne.24040"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,vonBartheld
+other author(s),etal
+year,2016
+Publication name,vonBartheld_etal_2016
+DOI (or Alt),10.1002%2Fcne.24040
+Item name,vonBartheld_etal_2016_Table2
+Item encoded,10.1002%2Fcne.24040_Table2
+DOI URL,https://doi.org/10.1002/cne.24040
+Item full original title,"Table 2. Reports of Glia-Neuron Ratios (GNRs) and Non-Neuron-Neuron Ratios (nNNRs) in Human Cerebral Cortex, Gray Matter (GM) Only, Unless Indicated"
+"Source format (table, figure, text; legibility notes)",table (printed p. 3872; fully legible; transcribed from the publisher PDF and cross-checked against the PMC XML)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"The Azevedo et al. 2009 and Andrade-Moraes et al. 2013 gray-matter GNRs carry the printed footnote 1 (based on a 2:1 ratio of glia to endothelial cells). The Hyden & Pigon 1960 row prints ""No primary data or reference provided"" in the Comments column."
+Progress stage,"Built 2026-12-27 (AI assistant): snapshot in printed form, R reader, analysis CSV (22 rows), public TSV, definitions, references, README"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-27
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC5063692/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,glia-neuron ratio
+Taxon,Homo sapiens
+Main Trait(s),glia-neuron ratio of cerebral cortex
+Other Trait(s),non-neuron-neuron ratio
+"Material type (e.g. histological, MRI)",compiled literature (human postmortem brain counts)
+Method,"literature compilation (histology and stereology, as reported)"
+Measure type,ratio
+Team,von Bartheld
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Compilation: per-row Author and Year columns -> reference_tables/vonBartheld_etal_2016_Table2_references.csv (19 keys); no row is this review’s own measurement
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

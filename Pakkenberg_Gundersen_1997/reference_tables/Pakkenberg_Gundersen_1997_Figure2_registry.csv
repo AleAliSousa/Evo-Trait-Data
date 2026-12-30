@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Pakkenberg, B., & Gundersen, H. J. G. (1997). Neocortical neuron number in humans: Effect of sex and age. Journal of Comparative Neurology, 384(2), 312–320. https://doi.org/10.1002/(SICI)1096-9861(19970728)384:2<312::AID-CNE10>3.0.CO;2-K"
+sequence,
+DOI if different from article or doi Alt,10.1002/(SICI)1096-9861(19970728)384:2<312::AID-CNE10>3.0.CO%3B2-K
+Item number,Figure 2
+1st Author,Pakkenberg
+other author(s),Gundersen
+year,1997
+Publication name,Pakkenberg_Gundersen_1997
+DOI (or Alt),10.1002%2F(SICI)1096-9861(19970728)384%3A2%3C312%3A%3AAID-CNE10%3E3.0.CO%3B2-K
+Item name,Pakkenberg_Gundersen_1997_Figure2
+Item encoded,10.1002%2F(SICI)1096-9861(19970728)384%3A2%3C312%3A%3AAID-CNE10%3E3.0.CO%3B2-K_Figure2
+DOI URL,https://doi.org/10.1002/(SICI)1096-9861(19970728)384:2<312::AID-CNE10>3.0.CO%3B2-K
+Item full original title,"Figure 2. The number of neocortical neurons in the human brain: (a) total neuron number as a function of age in males (solid circles) and females (open circles), with the two regression lines; (b) neuron number in relation to body height in males; (c) neuron number in relation to body height in females; the mean values (crosses) for each sex are shown in both b and c"
+"Source format (table, figure, text; legibility notes)","figure (three scatter panels on journal p. 314; the figure is a single 1-bit raster image, 2051 x 971 px, in the publisher PDF, with no vector layer; digitized from the pixels by programmatic ring detection with per-panel tick calibration; all axes except the age axis are logarithmic, as the detected tick spacing proves -- see the item README)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"The two printed regression lines of panel a are not digitized as data. The printed bivariate mean crosses of panels b and c are frozen as context rows (not data points); they reproduce the printed means (heights 175 and 161 cm; neuron numbers 22.8 and 19.3 billion) and independently validate the calibration. Points are unlabelled: no subject identity is claimed, but each panel a point's neuron number is the same observation as one point in panels b/c (checked in internal_checks/)."
+Progress stage,"Built 2026-12-27 (AI assistant): snapshot script (Python raster digitization), frozen snapshot, calibrations file, adjudications file, R reader, analysis CSV, public TSV, definitions, replot, internal check in internal_checks/"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-27
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human neocortical neuron number; sex differences and aging
+Taxon,Homo sapiens
+Main Trait(s),"total neocortical neuron number of individual brains, against age (panel a) and against body height (panels b and c), by sex"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,optical disector stereology; Cavalieri volume estimation
+Measure type,per-subject values digitized from the printed figure
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

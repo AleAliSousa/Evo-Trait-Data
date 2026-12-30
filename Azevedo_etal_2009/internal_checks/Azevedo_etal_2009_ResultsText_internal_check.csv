@@ -1,0 +1,16 @@
+"check","detail","expected","observed","tolerance","pass"
+"text_vs_table1","Whole brain Mass","1508","1508.91",1,TRUE
+"text_vs_table1","Whole brain TotalCells","170.68","170.68",0.005,TRUE
+"text_vs_table1","Whole brain Neurons","86.06","86.06",0.005,TRUE
+"text_vs_table1","Whole brain NonNeuronalCells","84.61","84.61",0.005,TRUE
+"text_vs_table1","Cerebral cortex Neurons","16.34","16.34",0.005,TRUE
+"text_vs_table1","Cerebral cortex NonNeuronalCells","60.84","60.84",0.005,TRUE
+"text_vs_table1","Cerebellum Neurons","69.03","69.03",0.005,TRUE
+"text_vs_table1","Cerebellum NonNeuronalCells","16.04","16.04",0.005,TRUE
+"text_vs_table1","Rest of brain NonNeuronalCells","7.73","7.73",0.005,TRUE
+"text_vs_table1","Cerebellum TotalCells vs sum of Table 1 parts","85.07","85.08",0.015,TRUE
+"range_vs_mean_sd","SS budget: endpoints' SS <= total SS","197.8032","139.6532",,TRUE
+"range_vs_mean_sd","SS budget: minimum middle-pair SS <= remaining SS","58.1499999999997","2.20499999999999",,TRUE
+"range_vs_mean_sd","Goriely reconstitution reproduces printed mean","86.06","86.06",0.005,TRUE
+"range_vs_mean_sd","Goriely reconstitution reproduces printed SD","8.12","8.12047617651412",0.005,TRUE
+"range_vs_mean_sd","Goriely reconstitution reproduces printed range","78.82 95.4","78.82 95.4",,TRUE

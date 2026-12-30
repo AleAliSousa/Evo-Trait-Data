@@ -1,0 +1,17 @@
+figure,panel,axis,method,tick_values,tick_positions_px
+Figure 2,a,x,linear through the axis frame endpoints (y-axis line and right spine; tick stubs verified),0;100,331.0;2563.5
+Figure 2,a,y,piecewise linear through detected gridline rows,25;20;15;10;5;0,89.5;347.5;604.0;863.5;1121.5;1379.5
+Figure 2,b,x,linear through the axis frame endpoints (y-axis line and right spine; tick stubs verified),0;100,3010.5;5231.5
+Figure 2,b,y,piecewise linear through detected gridline rows,2.0;1.6;1.2;0.8;0.4;0,89.5;347.5;604.0;863.5;1121.5;1379.5
+Figure 2,c,x,linear through the axis frame endpoints (y-axis line and right spine; tick stubs verified),0;100,331.0;2552.5
+Figure 2,c,y,piecewise linear through detected gridline rows,3.5;3.0;2.5;2.0;1.5;1.0;0.5;0,1757.0;1941.5;2127.0;2309.5;2492.5;2678.5;2863.0;3047.0
+Figure 2,d,x,linear through the axis frame endpoints (y-axis line and right spine; tick stubs verified),0;100,3010.5;5235.0
+Figure 2,d,y,piecewise linear through detected gridline rows,3.5;3.0;2.5;2.0;1.5;1.0;0.5;0,1757.0;1941.5;2127.0;2309.5;2492.5;2678.5;2863.0;3047.0
+Figure 3,a,x,linear through the axis frame endpoints (the two vertical frame lines),0;100,316.0;2472.5
+Figure 3,a,y,piecewise linear through detected gridline rows,50;40;30;20;10;0,82.5;332.5;582.0;831.5;1080.5;1329.0
+Figure 3,b,x,linear through the axis frame endpoints (the two vertical frame lines),0;100,315.0;2452.5
+Figure 3,b,y,piecewise linear through detected gridline rows,50;40;30;20;10;0,1635.5;1882.5;2130.5;2377.0;2624.0;2870.5
+Figure 4,,x,linear through the axis frame endpoints (the two vertical frame lines),0;35,222.5;2455.5
+Figure 4,,y,piecewise linear through detected gridline rows,50;40;30;20;10;0,71.5;330.5;585.5;844.5;1100.5;1357.5
+Figure 5,,x,linear through the axis frame endpoints (the two vertical frame lines),0;100,215.5;2466.0
+Figure 5,,y,piecewise linear through detected gridline rows,2.0;1.6;1.2;0.8;0.4;0,24.0;285.0;546.5;807.5;1068.0;1328.0

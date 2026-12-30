@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"von Bartheld, C. S., Bahney, J., & Herculano-Houzel, S. (2016). The search for true numbers of neurons and glial cells in the human brain: A review of 150 years of cell counting. Journal of Comparative Neurology, 524(18), 3865–3895. https://doi.org/10.1002/cne.24040"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,vonBartheld
+other author(s),etal
+year,2016
+Publication name,vonBartheld_etal_2016
+DOI (or Alt),10.1002%2Fcne.24040
+Item name,vonBartheld_etal_2016_ResultsText
+Item encoded,10.1002%2Fcne.24040_ResultsText
+DOI URL,https://doi.org/10.1002/cne.24040
+Item full original title,Results text: the review’s own quantitative conclusions on human brain cell numbers
+"Source format (table, figure, text; legibility notes)","text (Abstract, printed p. 3865; Cerebral cortex, p. 3870; The GNR, p. 3872; Cerebellum, pp. 3875-3876; Entire human brain, p. 3877; Reports of the GNR and estimates of absolute numbers, p. 3880). Constructed snapshot: the public file is the redacted twin (source wording hashed); the unredacted snapshot is in Evo-Trait-Data-sources at the same path"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"The review’s own synthesis statements only. The historical claims the review refutes (about 100 billion neurons, one trillion glial cells, a 10:1 glia:neuron ratio as the old consensus) are not captured as conclusions; as reported claims they are rows of the Table 6 item."
+Progress stage,"Built 2026-12-27 (AI assistant): constructed snapshot (redacted twin), R reader, analysis CSV (15 rows), public TSV, definitions, internal check"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-27
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC5063692/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human brain cell numbers
+Taxon,Homo sapiens
+Main Trait(s),whole-brain neuron and glial cell numbers; glia-neuron ratio
+Other Trait(s),cerebral cortex neuron number; cerebellar cell numbers
+"Material type (e.g. histological, MRI)",review synthesis (compiled literature)
+Method,literature compilation and synthesis
+Measure type,cell count (billion); ratio
+Team,von Bartheld
+Collection,General
+Data role (primary/secondary/both),secondary and derived
+Source (if secondary),"The review’s synthesis of the studies compiled in its Tables 1, 2, 4 and 6 and discussed in its text; the underlying observations belong to those studies’ own items where held and are counted there, not here"
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

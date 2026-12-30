@@ -1,0 +1,34 @@
+"Table 1. Clinical data",,,,,
+Sex,Age,Height (cm),Weight (kg),Total weight of brain (g),Cause of death
+F,18,177,68,1320,Exsanguinatio (homocidium)
+F,30,157,56,1500,Pneumonia bronchiale
+F,32,180,88,1303,Embolia aa. pulmonales bilat.
+F,35,168,58,1385,Status asthmaticus
+F,39,163,66,1385,Ruptura v. cava inf.
+F,56,163,95,1350,AMI
+F,61,167,81,1200,AMI
+F,68,158,66,1310,Institua cordis
+F,72,156,53,1160,AMI
+F,74,147,53,1220,AMI
+F,80,162,47,970,Incompensatio cordis
+F,81,157,51,–,AMI
+F,83,160,71,1080,AMI
+F,84,155,67,1265,AMI
+F,85,159,39,1180,AMI
+F,89,–,–,961,Resp. insuff.
+F,92,163,74,1250,Pneumonia bronchiale
+F,93,156,66,1120,Embolia a. pulmomalis
+M,19,175,68,1460,"CO poisening, fire"
+M,21,183,76,1485,Suspensio (suicidium)
+M,34,181,79,1230,Chock (homocidium)
+M,44,185,88,–,Emboliae aa. pulmomales bilat.
+M,44,181,93,1610,Embolia a. pulmonalis
+M,57,180,92,–,AMI
+M,60,175,73,1500,AMI
+M,70,158,56,1460,AMI
+M,71,175,78,1380,–
+M,74,167,62,1020,AMI
+M,81,176,75,1390,Ulcus ventriculi
+M,84,155,85,1280,"Pneumonia bronchiale, AMI obs. pro."
+M,87,160,56,1330,AMI
+"F: female, M: male, AMI: acute myocardial infarctation, –: unknown.",,,,,

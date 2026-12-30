@@ -1,0 +1,18 @@
+Table 1 Subjects demographic data,,,,,,,,
+Age (years),Group,Mass (g),CDR,IQCODE,Braak,CERAD,Histopathology,Cause of death
+71,Control,1403.2,0,3.11,<III*,0,Normal,Pulmonary oedema
+73,Control,1363.9,0,3.30,I,0,Normal,Myocardiosclerosis
+74,Control,1289.32,0,3.00,II,0,Normal,Cardiac tamponade
+82,Control,1385.9,0,3.00,II,0,Normal,Pulmonary oedema
+84,Control,1013.7,0,3.00,<III*,0,Normal,Hemoperitoneum
+82,Asymptomatic Alzheimer’s disease,1338.2,0,3.00,V,Frequent,Alzheimer’s disease,Myocardiosclerosis
+82,Asymptomatic Alzheimer’s disease,1332.0,0,3.00,IV,Moderate,Alzheimer’s disease,Pulmonary oedema
+80,Asymptomatic Alzheimer’s disease,1209.86,0,3.00,IV,Moderate,Alzheimer’s disease,Pulmonary oedema
+80,Asymptomatic Alzheimer’s disease,1190.32,0,3.00,VI,Frequent,Alzheimer’s disease,Pulmonary thromboembolism
+74,Demented Alzheimer’s disease,1402.2,3,5.00,IV,Frequent,Alzheimer’s disease,Bronchopneumonia
+83,Demented Alzheimer’s disease,1255.7,3,5.00,III,Moderate,Alzheimer’s disease,Pulmonary oedema
+86,Demented Alzheimer’s disease,1136.84,3,5.00,VI,Frequent,Alzheimer’s disease,Bronchopneumonia
+88,Demented Alzheimer’s disease,1280.16,3,5.00,IV,Moderate,Alzheimer’s disease,Serofibrinous pericarditis
+88,Demented Alzheimer’s disease,1204.2,3,5.00,VI,Moderate,Alzheimer’s disease,Pulmonary oedema
+*Argyrophilic grain disease.,,,,,,,,
+CDR = Clinical Dementia Rating scale; CERAD = Consortium to Establish a Registry for Alzheimer’s Disease.,,,,,,,,

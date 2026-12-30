@@ -1,0 +1,43 @@
+"TABLE 1. Major Structural Components of the Human Forebrain1",,,,
+,Mean,CV,"Sex-diff. (%)","Age-effect (%)"
+"Neuron number, 10^9",,,,
+All,21.5,0.19,15.5,9.5
+M,22.8,0.17,,
+F,19.3,0.17,,
+"Neocortical neuronal density, 10^6/cm3",,,,
+All,44.0,0.13,NS,NS
+M,44.1,0.13,,
+F,43.8,0.12,,
+"Neocortical surface area, cm2",,,,
+All,"1,820",0.13,11.2,9.2
+M,"1,900",0.11,,
+F,"1,680",0.14,,
+"Neocortical volume, cm3",,,,
+All,489,0.16,14.9,12.3
+M,517,0.12,,
+F,440,0.15,,
+"Neocortical thickness, mm",,,,
+All,2.69,0.10,4.1,NS
+M,2.72,0.09,,
+F,2.61,0.12,,
+"Archicortex volume, cm3",,,,
+All,38.3,0.28,NS,19.8
+M,38.9,0.25,,
+F,37.1,0.34,,
+"White matter volume, cm3",,,,
+All,451,0.24,18.1,28.0
+M,483,0.20,,
+F,396,0.26,,
+"Central grey nuclei volume, cm3",,,,
+All,41.5,0.42,19.3,NS
+M,44.7,0.38,,
+F,36.1,0.45,,
+"Brain weight, g",,,,
+All,"1,350",0.13,12.8,12.2
+M,"1,430",0.11,,
+F,"1,260",0.12,,
+"Ventricular volume, cm3",,,,
+All,16.9,0.65,NS,-50.1
+M,17.4,0.56,,
+F,15.9,0.83,,
+"1All total quantities are for the complete brain, that is, for the two hemispheres combined. The mean and coefficient of variation (CV) are unadjusted as observed in the material. Sex differences (male-female)/male are computed independent of age (illustrated by the vertical distance between the regression lines in Fig. 2a), the age effects are for both sexes, and no sex differences were found with respect to age effects. NS, nonsignificant difference; M, male; F, female.",,,,

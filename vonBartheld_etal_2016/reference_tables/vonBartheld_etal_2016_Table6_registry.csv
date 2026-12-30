@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"von Bartheld, C. S., Bahney, J., & Herculano-Houzel, S. (2016). The search for true numbers of neurons and glial cells in the human brain: A review of 150 years of cell counting. Journal of Comparative Neurology, 524(18), 3865–3895. https://doi.org/10.1002/cne.24040"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 6
+1st Author,vonBartheld
+other author(s),etal
+year,2016
+Publication name,vonBartheld_etal_2016
+DOI (or Alt),10.1002%2Fcne.24040
+Item name,vonBartheld_etal_2016_Table6
+Item encoded,10.1002%2Fcne.24040_Table6
+DOI URL,https://doi.org/10.1002/cne.24040
+Item full original title,"Table 6. Reports of Glia-Neuron Ratios (GNRs), Numbers of Total Cells, Glia, and Neurons in Human Brain"
+"Source format (table, figure, text; legibility notes)",table (printed p. 3881; transcribed from the publisher PDF; column placement verified from the PDF page (the PMC XML omits empty interior cells of this table and shifts values); row shading read from the page render)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Bracketed numbers are implied, not stated explicitly (printed footnote). Rows shaded in print are reports based on the cited author’s own data; the reader carries this as the per-row data_role. Wittrock 1977’s ""20-200 bn"" prints in the Neuron # column (the PMC XML places it under Glia #; the PDF governs)."
+Progress stage,"Built 2026-12-27 (AI assistant): snapshot in printed form, R reader, analysis CSV (63 rows), public TSV, definitions, references, README"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-27
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC5063692/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human brain cell numbers; glia-neuron ratio
+Taxon,Homo sapiens
+Main Trait(s),glia-neuron ratio of the whole brain
+Other Trait(s),total cell number; glial cell number; neuron number
+"Material type (e.g. histological, MRI)","compiled literature (textbooks, reviews and primary studies)"
+Method,literature compilation (as reported)
+Measure type,ratio; cell count (billion)
+Team,von Bartheld
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),"Compilation: per-row Reference column -> reference_tables/vonBartheld_etal_2016_Table6_references.csv (63 keys); shaded rows rest on the cited authors’ own data, the rest are claims repeated from earlier literature"
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

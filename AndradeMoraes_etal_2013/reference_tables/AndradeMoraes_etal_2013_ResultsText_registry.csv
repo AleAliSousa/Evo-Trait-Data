@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Andrade-Moraes, C. H., Oliveira-Pinto, A. V., Castro-Fonseca, E., da Silva, C. G., Guimarães, D. M., Szczupak, D., Parente-Bruno, D. R., Carvalho, L. R. B., Polichiso, L., Gomes, B. V., Oliveira, L. M., Rodriguez, R. D., Leite, R. E. P., Ferretti-Rebustini, R. E. L., Jacob-Filho, W., Pasqualucci, C. A., Grinberg, L. T., & Lent, R. (2013). Cell number changes in Alzheimer's disease relate to dementia, not to plaques and tangles. Brain, 136(12), 3738–3752. https://doi.org/10.1093/brain/awt273"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,AndradeMoraes
+other author(s),etal
+year,2013
+Publication name,AndradeMoraes_etal_2013
+DOI (or Alt),10.1093%2Fbrain%2Fawt273
+Item name,AndradeMoraes_etal_2013_ResultsText
+Item encoded,10.1093%2Fbrain%2Fawt273_ResultsText
+DOI URL,https://doi.org/10.1093/brain/awt273
+Item full original title,Results text: printed group values and percent comparisons of the Results prose
+"Source format (table, figure, text; legibility notes)","text (Results, printed pp. 3742-3747 of the publisher PDF; every wording cell verified against the PDF text at construction)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"104 records: the group means the Results prose prints (most also appear in Supplementary Tables 1-10, where they are the same values at fuller precision), the prose-only aggregates (cerebellar shares; the control cerebral-cortex totals of Tables 7 + 8), and the printed percent comparisons. Constructed snapshot: the public file is the redacted twin (source wording hashed); the unredacted snapshot is in Evo-Trait-Data-sources at the same path. All counts are bilateral (left hemisphere x 2)."
+Progress stage,"Built 2026-12-23 (AI assistant): constructed snapshot (redacted twin), R reader, analysis CSV (104 rows), public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-23
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Internal check in internal_checks/: all 65 prose group means agree with Supplementary Tables 1-10 within the prose's rounding, all 34 printed percent comparisons recompute from the supplement means within 1.6 points, and the prose-only aggregates (cerebellar shares; control cortex-as-a-whole totals) reproduce from Tables 1, 7, 8 and 10; see the item README."
+Flags possible,"The cerebellum paragraph's '77.5% to 79.8% of all brain neurons' matches Supplementary Table 1's '% Neurons' row (share of cerebellar cells), not the share of whole-brain neurons computed from Table 10 (79.5-85.8%); the wording is kept as printed and the point is flagged in the README."
+Flags active (skips),
+Topic,human brain cell numbers; Alzheimer's disease; ageing
+Taxon,Homo sapiens
+Main Trait(s),"absolute cell numbers (neuronal, non-neuronal) and cell densities by brain structure and diagnostic group, as printed in the Results prose; percent comparisons"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem human brain tissue
+Method,isotropic fractionator
+Measure type,cell count; density (million cells/g); percent
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

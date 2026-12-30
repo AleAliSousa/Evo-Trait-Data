@@ -1,0 +1,64 @@
+GNR_printed	GNR	GNR_min	GNR_max	GNR_approx	total_printed	total_bn	total_bn_min	total_bn_max	total_approx	total_implied	total_note	glia_printed	glia_bn	glia_bn_min	glia_bn_max	glia_approx	glia_implied	glia_bound	glia_note	neuron_printed	neuron_bn	neuron_bn_min	neuron_bn_max	neuron_approx	neuron_implied	neuron_note	method	reference	species_as_published	Species	primary_data_shaded	references	data_role	source_row
+				FALSE					FALSE	FALSE						FALSE	FALSE			3 bn	3	3	3	FALSE	FALSE			Donaldson, 1895	Homo sapiens	Homo sapiens	FALSE	Donaldson, 1895	secondary	3
+10:1 (“perhaps”)	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Glees, 1958	Homo sapiens	Homo sapiens	FALSE	Glees, 1958	secondary	4
+10:1 (“perhaps”)	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Pope, 1958	Homo sapiens	Homo sapiens	FALSE	Pope, 1958	secondary	5
+10:1 (“around”)	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Hyden, 1960	Homo sapiens	Homo sapiens	FALSE	Hyden, 1960	secondary	6
+10:1 (“perhaps”)	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Galambos, 1961	Homo sapiens	Homo sapiens	FALSE	Galambos, 1961	secondary	7
+10:1 (“about”)	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Hyden, 1961	Homo sapiens	Homo sapiens	FALSE	Hyden, 1961	secondary	8
+10:1	10	10	10	FALSE	110 bn	110	110	110	FALSE	FALSE		100 bn	100	100	100	FALSE	FALSE			10 bn	10	10	10	FALSE	FALSE			Asimov, 1963	Homo sapiens	Homo sapiens	FALSE	Asimov, 1963	secondary	9
+10:1	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Maron, 1963	Homo sapiens	Homo sapiens	FALSE	Maron, 1963	secondary	10
+(glia “more abundant” than neurons)				FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Kuffler & Nicholls, 1966	Homo sapiens	Homo sapiens	FALSE	Kuffler & Nicholls, 1966	secondary	11
+				FALSE					FALSE	FALSE		100-130 bn	115	100	130	FALSE	FALSE							FALSE	FALSE		Histology	Blinkov & Glezer, 1968	Homo sapiens	Homo sapiens	TRUE	Blinkov & Glezer, 1968	primary	12
+“glia …outnumber neurones by several fold”				FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Dobbing & Sands, 1970	Homo sapiens	Homo sapiens	FALSE	Dobbing & Sands, 1970	secondary	13
+5:1-10:1	7.5	5	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Noback & Demarest, 1975	Homo sapiens	Homo sapiens	FALSE	Noback & Demarest, 1975	secondary	14
+10:1 (“at least”)	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Kuffler & Nicholls, 1976	Homo sapiens	Homo sapiens	FALSE	Kuffler & Nicholls, 1976	secondary	15
+~10:1	10	10	10	TRUE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Ganong, 1977	Homo sapiens	Homo sapiens	FALSE	Ganong, 1977	secondary	16
+“Glia … far outnumber(s) neurons”				FALSE					FALSE	FALSE						FALSE	FALSE			20-200 bn	110	20	200	FALSE	FALSE			Wittrock, 1977	Homo sapiens	Homo sapiens	FALSE	Wittrock, 1977	secondary	17
+				FALSE					FALSE	FALSE						FALSE	FALSE			50 bn	50	50	50	FALSE	FALSE			Edelman & Mountcastle 1978	Homo sapiens	Homo sapiens	FALSE	Edelman & Mountcastle 1978	secondary	18
+~10:1	10	10	10	TRUE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Ganong, 1979	Homo sapiens	Homo sapiens	FALSE	Ganong, 1979	secondary	19
+				FALSE					FALSE	FALSE						FALSE	FALSE			10 bn - 1 trn	505	10	1000	FALSE	FALSE			Hubel, 1979	Homo sapiens	Homo sapiens	FALSE	Hubel, 1979	secondary	20
+				FALSE					FALSE	FALSE						FALSE	FALSE			10 bn - 100 bn or 1 trn	55	10	100	FALSE	FALSE	 or 1 trn		Nauta & Feirtag, 1979	Homo sapiens	Homo sapiens	FALSE	Nauta & Feirtag, 1979	secondary	21
+				FALSE					FALSE	FALSE						FALSE	FALSE			100 bn	100	100	100	FALSE	FALSE			Stevens, 1979	Homo sapiens	Homo sapiens	FALSE	Stevens, 1979	secondary	22
+5:1	5	5	5	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Jensen, 1980	Homo sapiens	Homo sapiens	FALSE	Jensen, 1980	secondary	23
+5:1-10:1	7.5	5	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Snell, 1980	Homo sapiens	Homo sapiens	FALSE	Snell, 1980	secondary	24
+9:1	9	9	9	FALSE	[10 trn]	10000	10000	10000	FALSE	TRUE		[~9 trn]	9000	9000	9000	TRUE	TRUE			~1 trn	1000	1000	1000	TRUE	FALSE			Kandel & Schwartz, 1981	Homo sapiens	Homo sapiens	FALSE	Kandel & Schwartz, 1981	secondary	25
+10:1 (“perhaps”)	10	10	10	FALSE					FALSE	FALSE		[~1 trn]	1000	1000	1000	TRUE	TRUE			100 bn	100	100	100	FALSE	FALSE			Nolte, 1981	Homo sapiens	Homo sapiens	FALSE	Nolte, 1981	secondary	26
+				FALSE					FALSE	FALSE						FALSE	FALSE			30 bn (“roughly”)	30	30	30	FALSE	FALSE	(“roughly”)		Szentagothai, 1983	Homo sapiens	Homo sapiens	TRUE	Szentagothai, 1983	primary	27
+10:1	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Damask & Swenberg, 1984	Homo sapiens	Homo sapiens	FALSE	Damask & Swenberg, 1984	secondary	28
+10:1-50:1	30	10	50	FALSE	[11-51 trn]	31000	11000	51000	FALSE	TRUE		[10-50 trn]	30000	10000	50000	FALSE	TRUE			1 trn (“best estimate”)	1000	1000	1000	FALSE	FALSE	(“best estimate”)		Kandel & Schwartz, 1985	Homo sapiens	Homo sapiens	FALSE	Kandel & Schwartz, 1985	secondary	29
+10:1	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Nicholls et al., 1985 2nd ed	Homo sapiens	Homo sapiens	FALSE	Nicholls et al., 1985 2nd ed	secondary	30
+0.7:1	0.7	0.7	0.7	FALSE					FALSE	FALSE		40-50 bn	45	40	50	FALSE	FALSE			70-80 bn	75	70	80	FALSE	FALSE		Histology	Haug, 1986	Homo sapiens	Homo sapiens	TRUE	Haug, 1986	primary	31
+				FALSE					FALSE	FALSE						FALSE	FALSE			85 bn	85	85	85	FALSE	FALSE			Williams & Herrup, 1988	Homo sapiens	Homo sapiens	FALSE	Williams & Herrup, 1988	secondary	32
+10:1	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Steward, 1989	Homo sapiens	Homo sapiens	FALSE	Steward, 1989	secondary	33
+10:1	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Bignami, 1991	Homo sapiens	Homo sapiens	FALSE	Bignami, 1991	secondary	34
+1:1 or 10:1	5.5	1	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Jacobson, 1991	Homo sapiens	Homo sapiens	FALSE	Jacobson, 1991	secondary	35
+10:1-50:1	30	10	50	FALSE	1.1-5.1 trn	3100	1100	5100	FALSE	FALSE		[1-5 trn]	3000	1000	5000	FALSE	TRUE			100 bn (“best estimate”)	100	100	100	FALSE	FALSE	(“best estimate”)		Kandel et al., 1991	Homo sapiens	Homo sapiens	FALSE	Kandel et al., 1991	secondary	36
+5:1-10:1 (“depending on region”)	7.5	5	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Noback et al., 1991	Homo sapiens	Homo sapiens	FALSE	Noback et al., 1991	secondary	37
+G≫N (glia # “much higher” than neuron #)				FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Brodal, 1992	Homo sapiens	Homo sapiens	FALSE	Brodal, 1992	secondary	38
+10:1 (“at least”) 10 bn - 1 trn	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Nicholls et al., 1992	Homo sapiens	Homo sapiens	FALSE	Nicholls et al., 1992	secondary	39
+(“several times that many glial cells”)				FALSE					FALSE	FALSE						FALSE	FALSE			100 bn	100	100	100	FALSE	FALSE			Nolte, 1993	Homo sapiens	Homo sapiens	FALSE	Nolte, 1993	secondary	40
+10:1 (glial cells … outnumber neurons 10 to 1”)	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Black and Ransom, 1999	Homo sapiens	Homo sapiens	FALSE	Black and Ransom, 1999	secondary	41
+10:1-50:1	30	10	50	FALSE	[1.1-5.1 trn]	3100	1100	5100	FALSE	TRUE		[1-5 trn]	3000	1000	5000	FALSE	TRUE			100 bn (“on the order of …”)	100	100	100	FALSE	FALSE	(“on the order of …”)		Kandel et al., 2000	Homo sapiens	Homo sapiens	FALSE	Kandel et al., 2000	secondary	42
+10:1	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Steward, 2000	Homo sapiens	Homo sapiens	FALSE	Steward, 2000	secondary	43
+10:1	10	10	10	FALSE					FALSE	FALSE		[~1 trn]	1000	1000	1000	TRUE	TRUE			~100 bn	100	100	100	TRUE	FALSE			Bear et al., 2001, 2nd ed	Homo sapiens	Homo sapiens	FALSE	Bear et al., 2001, 2nd ed	secondary	44
+(“glial cells … vastly outnumber neurons”)				FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Lemke, 2001	Homo sapiens	Homo sapiens	FALSE	Lemke, 2001	secondary	45
+10:1 (“thought to be at least ten glia per neuron”)	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Haydon, 2001	Homo sapiens	Homo sapiens	FALSE	Haydon, 2001	secondary	46
+10:1 (“or more”)	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Levitan & Kaczmarek, 2002	Homo sapiens	Homo sapiens	FALSE	Levitan & Kaczmarek, 2002	secondary	47
+				FALSE	100 bn	100	100	100	FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Haines, 2002	Homo sapiens	Homo sapiens	FALSE	Haines, 2002	secondary	48
+(“glia are the most numerous cells in the brain”)				FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Doetsch, 2003	Homo sapiens	Homo sapiens	FALSE	Doetsch, 2003	secondary	49
+10:1-50:1	30	10	50	FALSE	[1.1-5.1 trn]	3100	1100	5100	FALSE	TRUE		[1-5 trn]	3000	1000	5000	FALSE	TRUE			100 bn	100	100	100	FALSE	FALSE			Hatton & Parpura, 2004	Homo sapiens	Homo sapiens	FALSE	Hatton & Parpura, 2004	secondary	50
+10:1	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Bear et al., 2007, 3rd ed	Homo sapiens	Homo sapiens	FALSE	Bear et al., 2007, 3rd ed	secondary	51
+10:1	10	10	10	FALSE					FALSE	FALSE		> “several trillions” (probably)				FALSE	FALSE	>	(probably)					FALSE	FALSE			Verkhratsky & Butt, 2007	Homo sapiens	Homo sapiens	FALSE	Verkhratsky & Butt, 2007	secondary	52
+1:1	1	1	1	FALSE	170 bn	170	170	170	FALSE	FALSE		<85 bn	85	85	85	FALSE	FALSE	<		86 bn	86	86	86	FALSE	FALSE		IF	Azevedo et al., 2009	Homo sapiens	Homo sapiens	TRUE	Azevedo et al., 2009	primary	53
+6:1	6	6	6	FALSE	[767 bn]	767	767	767	FALSE	TRUE		[667 bn](85%)	667	667	667	FALSE	TRUE		(85%)	100 bn (15%)	100	100	100	FALSE	FALSE	(15%)		Fields, 2009	Homo sapiens	Homo sapiens	FALSE	Fields, 2009	secondary	54
+G≫N (glia # “much higher” than neuron #)				FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Brodal, 2010	Homo sapiens	Homo sapiens	FALSE	Brodal, 2010	secondary	55
+3:1 or 4:1	3.5	3	4	FALSE					FALSE	FALSE						FALSE	FALSE			100 bn	100	100	100	FALSE	FALSE			Purves, 2010	Homo sapiens	Homo sapiens	FALSE	Purves, 2010	secondary	56
+~1:1 “human brain contains roughly equal numbers of glia and neurons”	1	1	1	TRUE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Smith, 2010	Homo sapiens	Homo sapiens	FALSE	Smith, 2010	secondary	57
+10:1 (“at least”)	10	10	10	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Nicholls et al., 2012, 5th ed	Homo sapiens	Homo sapiens	FALSE	Nicholls et al., 2012, 5th ed	secondary	58
+2:1-10:1	6	2	10	FALSE					FALSE	FALSE		[200 bn - 1 trn]	600	200	1000	FALSE	TRUE			100 bn	100	100	100	FALSE	FALSE			Kandel et al., 2013, 5th ed	Homo sapiens	Homo sapiens	FALSE	Kandel et al., 2013, 5th ed	secondary	59
+1:1	1	1	1	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Verkhratsky & Butt, 2013	Homo sapiens	Homo sapiens	FALSE	Verkhratsky & Butt, 2013	secondary	60
+~1:1	1	1	1	TRUE					FALSE	FALSE		<78.6 bn	78.6	78.6	78.6	FALSE	FALSE	<		67.3	67.3	67.3	67.3	FALSE	FALSE		IF	Andrade-Moraes et al., 2013	Homo sapiens	Homo sapiens	TRUE	Andrade-Moraes et al., 2013	primary	61
+~1:1 “glial cells are as abundant as neurons”	1	1	1	TRUE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Kettenmann and Verkhratsky, 2013	Homo sapiens	Homo sapiens	FALSE	Kettenmann and Verkhratsky, 2013	secondary	62
+~1:1 “roughly … equal numbers of neurons and glia”	1	1	1	TRUE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Streit, 2013, p. 86	Homo sapiens	Homo sapiens	FALSE	Streit, 2013, p. 86	secondary	63
+4:1 “glia … constitute … the majority of cells …, 80% in the human brain”	4	4	4	FALSE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Barres et al., 2015	Homo sapiens	Homo sapiens	FALSE	Barres et al., 2015	secondary	64
+~1:1 “neuroglial cells … are about as numerous as neurons in the brain as a whole”	1	1	1	TRUE					FALSE	FALSE						FALSE	FALSE							FALSE	FALSE			Gundersen et al., 2015	Homo sapiens	Homo sapiens	FALSE	Gundersen et al., 2015	secondary	65

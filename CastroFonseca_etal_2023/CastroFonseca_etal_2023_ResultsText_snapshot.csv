@@ -1,0 +1,69 @@
+record_id,journal_page,section,structure_as_printed,group_as_printed,measure_as_printed,mean_as_printed,sd_as_printed,unit_as_printed,n_as_printed,range_as_printed,percent_as_printed,r_as_printed,p_as_printed,qualifier_as_printed,source_wording
+t0001,8658,Results,subjects,men,number of subjects,32,,subjects,,,,,,,sha256:6bca03556110da4c
+t0002,8658,Results,subjects,women,number of subjects,11,,subjects,,,,,,,sha256:6bca03556110da4c
+t0003,8658,Results,subjects,men,age range,,,years,,29–85,,,,,sha256:97a5f8aac21adf5a
+t0004,8658,Results,subjects,women,age range,,,years,,25–87,,,,,sha256:97a5f8aac21adf5a
+t0005,8658,Results,subjects,men,age,56.6,11.7,years,,,,,0.33,,sha256:bf6012adf76bc568
+t0006,8658,Results,subjects,women,age,63.3,20.7,years,,,,,0.33,,sha256:bf6012adf76bc568
+t0007,8658,Results,brain,men,brain mass,"1,304",120,g,,,,,< 0.001,"For brain mass comparison, we included more cases because of data availability.",sha256:07b88bc76822fd36
+t0008,8658,Results,brain,women,brain mass,"1,135",104,g,,,,,< 0.001,"For brain mass comparison, we included more cases because of data availability.",sha256:07b88bc76822fd36
+t0009,8658,Results,cortex,men,number of neurons,10.3,,billion,,,,,0.53,,sha256:5824e5bb39e5d01a
+t0010,8659,Results,cortex,women,number of neurons,10.0,,billion,,,,,0.53,,sha256:5824e5bb39e5d01a
+t0011,8659,Results,occipital cortex,men and women,number of neurons,,,,,,,,0.01,"greater in men; group means printed only as bars in Figure 3, not captured",sha256:b6d153a0b45ef0c6
+t0012,8659,Results,cortex,men,number of non-neuronal cells,24.1,,billion,,,,,0.54,,sha256:d4c4e7b0c1694576
+t0013,8659,Results,cortex,women,number of non-neuronal cells,22.5,,billion,,,,,0.54,,sha256:d4c4e7b0c1694576
+t0014,8659,Results,cortex,men and women,total number of cells,,,,,,,,0.44,"group means printed only as bars in Figure 3, not captured",sha256:d4c4e7b0c1694576
+t0015,8659,Results,occipital cortex,men and women,total number of cells,,,,,,,,0.02,"group means printed only as bars in Figure 3, not captured",sha256:59787b49f8691bec
+t0016,8659,Results,frontal lobe,men and women,neuronal density,,,,,,,,0.02,"greater in women; group means printed only as bars in Figure 3, not captured",sha256:c54121483a9f7064
+t0017,8659,Results,brain,both sexes,correlation of brain mass with age,,,,,,,−0.31,0.02,,sha256:5f7b6a01e0f6dcf8
+t0018,8659,Results,cortex,both sexes,correlation of the number of neurons with age,,,,,,,−0.08,0.59,,sha256:45a97e7e0c57bd9d
+t0019,8659,Results,cortex,both sexes,correlation of the number of non-neuronal cells with age,,,,,,,−0.34,0.027,,sha256:45a97e7e0c57bd9d
+t0020,8659,Results,frontal lobe,both sexes,correlation of the number of neurons with age,,,,,,,−0.10,0.54,,sha256:58469dc414a24942
+t0021,8659,Results,frontal lobe,both sexes,correlation of the number of non-neuronal cells with age,,,,,,,−0.40,0.008,,sha256:58469dc414a24942
+t0022,8659,Results,frontal lobe,both sexes,correlation of the total amount of cells with age,,,,,,,−0.39,0.009,,sha256:58469dc414a24942
+t0023,8659,Results,cortex,both sexes,cortex mass,485.1,111.8,g,,,,,,,sha256:a3ad7dc599d5939f
+t0024,8659,Results,cortex,both sexes,number of neurons,10.2,1.7,billion,,,,,,,sha256:a3ad7dc599d5939f
+t0025,8659,Results,cortex,both sexes,neuronal density,21.9,4.5,million/g,,,,,,,sha256:a3ad7dc599d5939f
+t0026,8659,Results,cortex,both sexes,number of non-neuronal cells,23.8,,billion,,,,,,,sha256:a3ad7dc599d5939f
+t0027,8659,Results,cortex,both sexes,non-neuronal cell density,51.2,12.8,million/g,,,,,,,sha256:a3ad7dc599d5939f
+t0028,8659,Results,frontal cortex,both sexes,share of cortical neurons,,,%,,,34,,,,sha256:c6188fcc032af5aa
+t0029,8659,Results,parietal cortex,both sexes,share of cortical neurons,,,%,,,21,,,,sha256:c6188fcc032af5aa
+t0030,8659,Results,temporal cortex,both sexes,share of cortical neurons,,,%,,,21,,,,sha256:c6188fcc032af5aa
+t0031,8659,Results,occipital cortex,both sexes,share of cortical neurons,,,%,,,24,,,,sha256:c6188fcc032af5aa
+t0032,8659,Results,frontal cortex,both sexes,share of cortical gray matter mass,,,%,,,40,,,,sha256:c6188fcc032af5aa
+t0033,8659,Results,parietal cortex,both sexes,share of cortical gray matter mass,,,%,,,22,,,,sha256:c6188fcc032af5aa
+t0034,8659,Results,temporal cortex,both sexes,share of cortical gray matter mass,,,%,,,21,,,,sha256:c6188fcc032af5aa
+t0035,8659,Results,occipital cortex,both sexes,share of cortical gray matter mass,,,%,,,17,,,,sha256:c6188fcc032af5aa
+t0036,8659,Results,frontal cortex,both sexes,neuronal density,18.8,,million/g,,,,,,lowest density value in the cortex,sha256:2b8a1377edd63579
+t0037,8659,Results,occipital cortex,both sexes,neuronal density,30.8,,million/g,,,,,,highest density value in the cortex,sha256:2b8a1377edd63579
+t0038,8660,Results,occipital lobe,both sexes,non-neuronal cell density,59.7,,million/g,,,,,,,sha256:7f700d87260f2120
+t0039,8660,Results,frontal lobe,both sexes,non-neuronal cell density,48.6,,million/g,,,,,,,sha256:7f700d87260f2120
+t0040,8660,Results,prefrontal cortex,both sexes,number of neurons,3.00,0.71,billion,,,85,,,percentages are shares of the frontal lobe total; the same values are shown in Figure S3 of the supplementary material (not obtained),sha256:f0c7a1c02ee6ae53
+t0041,8660,Results,prefrontal cortex,both sexes,number of non-neuronal cells,7.26,1.79,billion,,,82,,,percentages are shares of the frontal lobe total; the same values are shown in Figure S3 of the supplementary material (not obtained),sha256:f0c7a1c02ee6ae53
+t0042,8660,Results,precentral cortex,both sexes,number of neurons,0.51,0.09,billion,,,15,,,percentages are shares of the frontal lobe total; the same values are shown in Figure S3 of the supplementary material (not obtained),sha256:f0c7a1c02ee6ae53
+t0043,8660,Results,precentral cortex,both sexes,number of non-neuronal cells,1.57,0.23,billion,,,18,,,percentages are shares of the frontal lobe total; the same values are shown in Figure S3 of the supplementary material (not obtained),sha256:f0c7a1c02ee6ae53
+t0044,8662,Figure 5,Frontal,both sexes,mass,196.8,48.5,g,,,,,,,sha256:1830a2dda7f8d080
+t0045,8662,Figure 5,Frontal,both sexes,number of neurons,3.5,0.7,billion,,,,,,,sha256:1830a2dda7f8d080
+t0046,8662,Figure 5,Frontal,both sexes,neuronal density,18.8,5.2,million/g,,,,,,,sha256:1830a2dda7f8d080
+t0047,8662,Figure 5,Frontal,both sexes,number of non-neuronal cells,9.2,2.1,billion,,,,,,,sha256:1830a2dda7f8d080
+t0048,8662,Figure 5,Frontal,both sexes,non-neuronal cell density,48.6,12.4,million/g,,,,,,,sha256:1830a2dda7f8d080
+t0049,8662,Figure 5,Parietal,both sexes,mass,104.8,25.8,g,,,,,,,sha256:fac6559cc36f5d88
+t0050,8662,Figure 5,Parietal,both sexes,number of neurons,2.2,0.6,billion,,,,,,,sha256:fac6559cc36f5d88
+t0051,8662,Figure 5,Parietal,both sexes,neuronal density,21.6,5.4,million/g,,,,,,,sha256:fac6559cc36f5d88
+t0052,8662,Figure 5,Parietal,both sexes,number of non-neuronal cells,5.0,1.0,billion,,,,,,,sha256:fac6559cc36f5d88
+t0053,8662,Figure 5,Parietal,both sexes,non-neuronal cell density,49.8,12.3,million/g,,,,,,,sha256:fac6559cc36f5d88
+t0054,8662,Figure 5,Temporal,both sexes,mass,103.4,31.5,g,,,,,,,sha256:f0c90cf71a7612e1
+t0055,8662,Figure 5,Temporal,both sexes,number of neurons,2.1,0.5,billion,,,,,,,sha256:f0c90cf71a7612e1
+t0056,8662,Figure 5,Temporal,both sexes,neuronal density,21.8,6.7,million/g,,,,,,,sha256:f0c90cf71a7612e1
+t0057,8662,Figure 5,Temporal,both sexes,number of non-neuronal cells,5.0,1.2,billion,,,,,,,sha256:f0c90cf71a7612e1
+t0058,8662,Figure 5,Temporal,both sexes,non-neuronal cell density,51.0,14.8,million/g,,,,,,,sha256:f0c90cf71a7612e1
+t0059,8662,Figure 5,Occipital,both sexes,mass,80.1,18.7,g,,,,,,,sha256:b3d3def78793d3aa
+t0060,8662,Figure 5,Occipital,both sexes,number of neurons,2.4,0.6,billion,,,,,,,sha256:b3d3def78793d3aa
+t0061,8662,Figure 5,Occipital,both sexes,neuronal density,30.8,7.0,million/g,,,,,,,sha256:b3d3def78793d3aa
+t0062,8662,Figure 5,Occipital,both sexes,number of non-neuronal cells,4.6,1.0,billion,,,,,,,sha256:b3d3def78793d3aa
+t0063,8662,Figure 5,Occipital,both sexes,non-neuronal cell density,59.7,17.0,million/g,,,,,,,sha256:b3d3def78793d3aa
+t0064,8662,Figure 5,Whole Cortex,both sexes,mass,485.1,111.8,g,,,,,,,sha256:69047a87403ce0f3
+t0065,8662,Figure 5,Whole Cortex,both sexes,number of neurons,10.2,1.7,billion,,,,,,,sha256:69047a87403ce0f3
+t0066,8662,Figure 5,Whole Cortex,both sexes,neuronal density,21.9,4.5,million/g,,,,,,,sha256:69047a87403ce0f3
+t0067,8662,Figure 5,Whole Cortex,both sexes,number of non-neuronal cells,23.8,4.6,billion,,,,,,,sha256:69047a87403ce0f3
+t0068,8662,Figure 5,Whole Cortex,both sexes,non-neuronal cell density,51.2,12.8,million/g,,,,,,,sha256:69047a87403ce0f3

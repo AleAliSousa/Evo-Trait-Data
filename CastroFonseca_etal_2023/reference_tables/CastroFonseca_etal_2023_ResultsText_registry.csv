@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Castro-Fonseca, E., Morais, V., da Silva, C. G., Wollner, J., Freitas, J., Mello-Neto, A. F., Oliveira, L. E., de Oliveira, V. C., Leite, R. E. P., Alho, A. T., Rodriguez, R. D., Ferretti-Rebustini, R. E. L., Suemoto, C. K., Jacob-Filho, W., Nitrini, R., Pasqualucci, C. A., Grinberg, L. T., Tovar-Moll, F., & Lent, R. (2023). The influence of age and sex on the absolute cell numbers of the human brain cerebral cortex. Cerebral Cortex, 33(13), 8654–8666. https://doi.org/10.1093/cercor/bhad148"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,CastroFonseca
+other author(s),etal
+year,2023
+Publication name,CastroFonseca_etal_2023
+DOI (or Alt),10.1093%2Fcercor%2Fbhad148
+Item name,CastroFonseca_etal_2023_ResultsText
+Item encoded,10.1093%2Fcercor%2Fbhad148_ResultsText
+DOI URL,https://doi.org/10.1093/cercor/bhad148
+Item full original title,Results text and Figure 5: absolute cell numbers and densities of the human cerebral cortex by sex and age (group values as printed)
+"Source format (table, figure, text; legibility notes)","text (Results prose, journal pp. 8658-8660, and the values printed in the Figure 5 summary diagram, p. 8662; constructed snapshot; the verbatim wording is held in the private copy, the public snapshot carries a sha256 hash of each wording)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Only the authors' own values are captured; values of other studies quoted in the Discussion (e.g. Pakkenberg and Gundersen 1997) are not part of this item. Per-lobe values by sex are printed only as bars in Figure 3 and are not captured; for those comparisons only the printed P values are recorded.
+Progress stage,Built 2026-12-21 (AI assistant): constructed text snapshot (68 records) frozen privately with the source wording; public redacted twin written by CastroFonseca_etal_2023_ResultsText_snapshot.py; R reader; analysis CSV (68 rows); public TSV; definitions; table checks on the Figure 5 lobe sums
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-21
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),"https://escholarship.org/uc/item/3480c8gs (publisher PDF, open access; also PMC10321098)"
+Flags pre-addressed,
+Flags possible,"Figure 4 (the age scatterplots) could not be digitized: in the publisher PDF the figure is a single raster image and the page holds no vector drawing commands, so no Figure 4 item was built; see the paper README."
+Flags active (skips),
+Topic,human cerebral cortex cell numbers; sex differences and aging
+Taxon,Homo sapiens
+Main Trait(s),"numbers of neurons, non-neuronal cells and total cells, and their densities, in the cerebral cortex and its frontal, parietal, temporal and occipital lobes; cortex mass; brain mass; correlations of cell numbers and mass with age"
+Other Trait(s),"prefrontal and precentral (motor) cortex cell numbers (Results, p. 8660; Figure S3)"
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,"isotropic fractionator; cell counts from the left hemisphere multiplied by 2 (Methods; Results, p. 8658)"
+Measure type,group mean ± SD; Pearson correlation coefficient r with P value; percentages of the cortical total
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

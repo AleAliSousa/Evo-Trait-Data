@@ -1,0 +1,14 @@
+"Table 2. Clinical and demographic variables of female subjects.",,,,,,,,,
+ID,Age (y),Ed (y),Hd,Brain mass (g),Braak AD stage,CERAD AD score,Other NP findings,PMI (h),Cause of death
+1,25,11,R,"1,184",0,0,None,14,PTE
+2,40,3,R,"1,142",0,0,None,15,Pulmonary edema
+3,48,8,R,"1,286",1,0,None,20,PTE
+4,49,8,R,"1,166",2,0,None,21,Pulmonary edema
+5,57,4,R,"1,146",0,Scarce,None,22,Pulmonary edema
+6,71,4,NA,"1,094",4,0,AGD,15,PTE
+7,74,4,R,"1,270",2,0,None,13,Cardiac tamponade
+8,77,0,R,"1,060",3,Moderate,None,13,RDS
+9,84,0,R,"1,002",NA,0,AGD,12,Hemoperitoneum
+10,84,4,NA,"1,084",4,0,AGD,14,Hemopericardium
+11,87,4,NA,976,4,0,AGD,15,Pulmonary edema
+"AGD, argyrophilic grain disease; Ed, education; h, hours; Hd, handedness; NA, not available; NP, neuropathological; PMI, postmortem interval; PTE, pulmonary thromboembolism; RDS, respiratory distress syndrome; y, years.",,,,,,,,,

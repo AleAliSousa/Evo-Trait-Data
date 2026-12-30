@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Oliveira-Pinto, A. V., Andrade-Moraes, C. H., Oliveira, L. M., Coutinho, R. A., Parente-Bruno, D. R., Santos, R. M., Alho, A. T. L., Leite, R. E. P., Suemoto, C. K., Grinberg, L. T., Lent, R., Pasqualucci, C. A., & Jacob-Filho, W. (2016). Do age and sex impact on the absolute cell numbers of human brain regions? Brain Structure and Function, 221, 3547–3559. https://doi.org/10.1007/s00429-015-1118-4"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figures 2-5
+1st Author,OliveiraPinto
+other author(s),etal
+year,2016
+Publication name,OliveiraPinto_etal_2016
+DOI (or Alt),10.1007%2Fs00429-015-1118-4
+Item name,OliveiraPinto_etal_2016_Figures2-5
+Item encoded,10.1007%2Fs00429-015-1118-4_Figures2-5
+DOI URL,https://doi.org/10.1007/s00429-015-1118-4
+Item full original title,Figures 2-5: number of cells and mass by sex (Figs. 2-3) and against age (Figs. 4-5)
+"Source format (table, figure, text; legibility notes)","figure (four multi-panel figures, printed pp. 3552-3555; raster images embedded in the PDF at 1500 px wide, no vector layer; fully legible)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"502 plotted points digitized programmatically from the embedded rasters (calibration per panel in the calibrations file; adjudications file beside the snapshot script). Points are unlabelled: no case identity is claimed between figures. Fig. 4 panels A-C do not sit consistently on their printed axes (see the item README); values are digitized strictly by the printed axes and the disagreement is reported, not corrected."
+Progress stage,"Built 2026-12-22 (AI assistant): snapshot script + frozen snapshot CSV (505 rows incl. 3 context rows), calibrations file, R reader, analysis CSV (502 rows), public TSV, definitions, replot, internal check vs the Results text means"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-22
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,"Internal check in internal_checks/ recomputes the sex-group means from the digitized points against the printed Results means: Figs. 2, 3B, 4D and 5 agree within +/-2.6%; Fig. 3A non-neuronal -4.7%/-10.8% (pile artefact at the panel bottom); Fig. 4A/B/C disagree by -16% to +14% (the printed panels' data layers are inconsistent with their own axes; kept as digitized)."
+Flags possible,Per-panel point counts differ from the printed group sizes where glyphs are fully occluded or coincident (documented per panel in the item README); Fig. 4A prints one glyph twice; Fig. 4D swaps the colours of cases 15 and 16 relative to Table 1.
+Flags active (skips),
+Topic,human brain cell numbers; ageing; sex differences
+Taxon,Homo sapiens (per-case plotted values; 32 medial temporal lobes
+Main Trait(s),"absolute cell numbers (total, neuronal, non-neuronal) and mass of the medial temporal lobe and the cerebellum, by sex and against age (figure-digitized)"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem human brain tissue
+Method,isotropic fractionator (counts); figure digitization (this extraction)
+Measure type,cell count; mass (g) (figure-digitized)
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

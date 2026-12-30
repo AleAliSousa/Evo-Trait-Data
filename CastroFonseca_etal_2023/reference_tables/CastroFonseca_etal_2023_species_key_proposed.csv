@@ -1,0 +1,2 @@
+variant_name,accepted_name,source_publication,collection,ncbi_taxid,basis,note
+Homo sapiens,Homo sapiens,CastroFonseca_etal_2023,HerculanoHouzel,9606,verbatim,"Already present in _keys/HerculanoHouzel/species_key.csv; proposed here for completeness of the item's reference tables (adoption into _keys/ is an owner step). The paper's only taxon: 43 human subjects."

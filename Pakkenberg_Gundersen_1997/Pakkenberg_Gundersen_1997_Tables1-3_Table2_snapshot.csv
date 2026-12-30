@@ -1,0 +1,11 @@
+"TABLE 2. Sex-Related Differences in the Four Major Neocortical Regions1",,,,,
+Region,Sex,"Neurons, 10^9","Volume, cm3","NV, 10^6/cm3","t, mm"
+Frontal,M,7.82 (0.25),213 (0.18),36.7 (0.18),2.88 (0.14)
+,F,6.59 (0.24),184 (0.20),35.9 (0.15),2.79 (0.21)
+Temporal,M,4.89 (0.22),120 (0.17),59.8 (0.17),2.84 (0.21)
+,F,4.28 (0.28),102 (0.20),51.0 (0.20),2.78 (0.17)
+Parietal,M,5.51 (0.28),117 (0.20),47.3 (0.19),2.64 (0.18)
+,F,4.50 (0.28),100 (0.22),45.2 (0.19),2.47 (0.17)
+Occipital,M,4.21 (0.34),64 (0.29),66.9 (0.19),2.28 (0.13)
+,F,3.59 (0.31),51 (0.23),70.9 (0.20),2.16 (0.18)
+"1Geometric mean and CV (in parentheses) are shown for total regional neuron number; cortical volume; the numerical density of neurons, NV; and the cortical thickness, t. The sex differences are consistent for all regions and for all variables except for the numerical density.",,,,,

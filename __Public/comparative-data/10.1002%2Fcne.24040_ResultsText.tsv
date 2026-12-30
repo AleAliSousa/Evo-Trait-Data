@@ -1,0 +1,16 @@
+record_id	species_as_published	structure	sex	measure	stat	n	value	unit	value_as_printed	unit_as_printed	sd_as_printed	sd	range_low_as_printed	range_high_as_printed	percent_as_printed	qualifier	source_page	source_locator	source
+r0001	Homo sapiens	Whole brain		GNR	bound		1	ratio	1	ratio						less than	p. 3865	Abstract	vonBartheld_etal_2016_ResultsText
+r0002	Homo sapiens	Whole brain		GlialCells	bound		1e+05	million cells	100	billion cells						less than	p. 3865	Abstract	vonBartheld_etal_2016_ResultsText
+r0003	Homo sapiens	Whole brain		GNR	value		1	ratio	1	ratio						histological data always supported	p. 3865	Abstract	vonBartheld_etal_2016_ResultsText
+r0004	Homo sapiens	Whole brain		GlialCells	range			million cells		billion cells			40	130			p. 3865	Abstract	vonBartheld_etal_2016_ResultsText
+r0005	Homo sapiens	Cerebral cortex		Neurons	range			million cells		billion cells			10	20		majority of studies	p. 3870	Text at Table 1	vonBartheld_etal_2016_ResultsText
+r0006	Homo sapiens	Cerebral cortex gray matter		GNR	value		1.5	ratio	1.5	ratio						confirmed by numerous subsequent investigations	p. 3872	Text at Table 2	vonBartheld_etal_2016_ResultsText
+r0007	Homo sapiens	Cerebellum		GranuleCells	range			million cells		billion cells			50	70		most plausible range	p. 3875	Text at Table 4	vonBartheld_etal_2016_ResultsText
+r0008	Homo sapiens	Cerebellum		GNR	value		0.05	ratio	0.05	ratio						about	p. 3875	Text at Table 4	vonBartheld_etal_2016_ResultsText
+r0009	Homo sapiens	Cerebellum		GlialCells	value		3000	million cells	3	billion cells						about	p. 3875	Text at Table 4	vonBartheld_etal_2016_ResultsText
+r0010	Homo sapiens	Cerebellum		GNR	value		0.23	ratio	0.23	ratio						maximal	p. 3875	Text at Table 4	vonBartheld_etal_2016_ResultsText
+r0011	Homo sapiens	Cerebral cortex and cerebellum		GNR	range			ratio		ratio			0.8	0.9			p. 3875	Text at Table 4	vonBartheld_etal_2016_ResultsText
+r0012	Homo sapiens	Whole brain without cerebellum		GNR	bound		4	ratio	4	ratio						at most	p. 3876	Text following Table 4	vonBartheld_etal_2016_ResultsText
+r0013	Homo sapiens	Whole brain		Neurons	range			million cells		billion cells			67	86		isotropic fractionator studies	p. 3877	Text, entire human brain	vonBartheld_etal_2016_ResultsText
+r0014	Homo sapiens	Whole brain		GlialCells	bound		85000	million cells	85	billion cells						well below	p. 3877	Text, entire human brain	vonBartheld_etal_2016_ResultsText
+r0015	Homo sapiens	Whole brain		Neurons	range	23		million cells		billion cells			10	100		20 of 23 authors surveyed	p. 3880	Text at Table 6	vonBartheld_etal_2016_ResultsText

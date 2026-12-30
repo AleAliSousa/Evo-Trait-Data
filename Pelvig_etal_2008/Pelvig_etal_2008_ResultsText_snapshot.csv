@@ -1,0 +1,52 @@
+record_id,journal_page,section,structure_as_printed,group_as_printed,measure_as_printed,mean_as_printed,sd_as_printed,unit_as_printed,n_as_printed,range_as_printed,percent_as_printed,r_as_printed,p_as_printed,qualifier_as_printed,source_wording
+r01,1758,Results,neocortex,females,number of oligodendrocytes,21.0,,billion cells,,,,,,not corrected for age,sha256:af1a1c420be743c5
+r02,1758,Results,neocortex,males,number of oligodendrocytes,28.8,,billion cells,,,,,,not corrected for age,sha256:af1a1c420be743c5
+r03,1758,Results,neocortex,females,number of astrocytes,4.8,,billion cells,,,,,,not corrected for age,sha256:af1a1c420be743c5
+r04,1758,Results,neocortex,males,number of astrocytes,7.8,,billion cells,,,,,,not corrected for age,sha256:af1a1c420be743c5
+r05,1758,Results,neocortex,females,number of microglia,1.8,,billion cells,,,,,,not corrected for age,sha256:af1a1c420be743c5
+r06,1758,Results,neocortex,males,number of microglia,2.0,,billion cells,,,,,,not corrected for age,sha256:af1a1c420be743c5
+r07,1758,Results,neocortex,females,total number of glial cells,27.9,,billion cells,,,,,,not corrected for age,sha256:96170a37157826bc
+r08,1758,Results,neocortex,males,total number of glial cells,38.9,,billion cells,,,,,,not corrected for age,sha256:96170a37157826bc
+r09,1758,Results,neocortex,females,total number of neurons,21.4,,billion cells,,,,,,not corrected for age,sha256:96170a37157826bc
+r10,1758,Results,neocortex,males,total number of neurons,26.3,,billion cells,,,,,,not corrected for age,sha256:96170a37157826bc
+r11,1758,Results,neocortex,females,total number of neurons and glial cells,49.3,,billion cells,,,,,,not corrected for age,sha256:96170a37157826bc
+r12,1758,Results,neocortex,males,total number of neurons and glial cells,65.2,,billion cells,,,,,,not corrected for age,sha256:96170a37157826bc
+r13,1758,Results,neocortex,females,share of glial cells (oligodendrocytes),,,percent,,,75.6,,,not corrected for age,sha256:8b0ece7072bd4212
+r14,1758,Results,neocortex,females,share of glial cells (astrocytes),,,percent,,,17.3,,,not corrected for age,sha256:8b0ece7072bd4212
+r15,1758,Results,neocortex,females,share of glial cells (microglia),,,percent,,,6.5,,,not corrected for age,sha256:8b0ece7072bd4212
+r16,1758,Results,neocortex,males,share of glial cells (oligodendrocytes),,,percent,,,74.6,,,not corrected for age,sha256:8b0ece7072bd4212
+r17,1758,Results,neocortex,males,share of glial cells (astrocytes),,,percent,,,20.2,,,not corrected for age,sha256:8b0ece7072bd4212
+r18,1758,Results,neocortex,males,share of glial cells (microglia),,,percent,,,5.2,,,not corrected for age,sha256:8b0ece7072bd4212
+r19,1758,Results,neocortex,females,correlation of oligodendrocyte number with age,,,,,,,−0.30,0.12,non-significant,sha256:59c509b51fc71ed7
+r20,1758,Results,neocortex,males,correlation of oligodendrocyte number with age,,,,,,,−0.53,0.018,,sha256:59c509b51fc71ed7
+r21,1759,Results,neocortex,both sexes,correlation of oligodendrocyte number with age,,,,,,,−0.40,0.015,"females and males as one group, residuals from means",sha256:8672fea97617b565
+r22,1759,Results,neocortex,females,correlation of microglia number with age,,,,,,,,,reported as significantly correlated with age; r and P are printed only in Figure 3,sha256:92ac12fb8f9b6abd
+r23,1759,Results,neocortex,both sexes,correlation of astrocyte number with age,,,,,,,,,reported as not significantly correlated with age in either sex; r and P are printed only in Figure 3,sha256:92ac12fb8f9b6abd
+r24,1759,Results,neocortex,females,correlation of oligodendrocyte number with neuron number,,,,,,,0.70,0.0007,,sha256:0f8d106e4c106ea9
+r25,1759,Results,neocortex,males,correlation of oligodendrocyte number with neuron number,,,,,,,0.57,0.02,,sha256:0f8d106e4c106ea9
+r26,1759,Results,neocortex,both sexes,correlation of oligodendrocyte number with neuron number,,,,,,,0.63,0.0001,"females and males grouped, residuals from means",sha256:237c2d8352adf26b
+r27,1759,Results,neocortex,males vs females,difference between the sexes in the oligodendrocyte-neuron correlation,,,percent,,,13,,,difference between females and males in the correlation of oligodendrocyte number with neuron number,sha256:65c59fa71dd4b39d
+r28,1759,Results,neocortex,females,correlation of neuron number with neocortical volume,,,,,,,0.85,0.000004,,sha256:3481042cd104b546
+r29,1759,Results,neocortex,males,correlation of neuron number with neocortical volume,,,,,,,0.83,0.0002,,sha256:3481042cd104b546
+r30,1760,Results,neocortex,females,correlation of oligodendrocyte number with neocortical volume,,,,,,,0.71,0.0005,,sha256:184c7e3315a0678b
+r31,1760,Results,neocortex,males,correlation of oligodendrocyte number with neocortical volume,,,,,,,0.46,0.058,not significant,sha256:184c7e3315a0678b
+r32,1760,Discussion,neocortex,females,glia/neuron ratio,1.32,,ratio,,,,,,over adult life,sha256:1cb032afd1ca1997
+r33,1760,Discussion,neocortex,males,glia/neuron ratio,1.49,,ratio,,,,,,over adult life,sha256:1cb032afd1ca1997
+r34,1761,Discussion,neocortex,males vs females,sex difference in total glial cell number,,,percent,,,28,,,males higher than females,sha256:99d491eec49d25eb
+r35,1761,Discussion,neocortex,males vs females,sex difference in neuron number,,,percent,,,19,,,males higher than females,sha256:99d491eec49d25eb
+r36,1761,Discussion,neocortex,males vs females,sex difference in total number of neurons and glial cells,,,percent,,,24,,,"difference between the sexes, with a high biological variance",sha256:70005ed2086ac405
+r37,1760,Discussion,neocortex,both sexes,change in oligodendrocyte number over adult life,,,percent,,,27,,,decrease from 20 to 90 years,sha256:a951cd6877f94107
+r38,1755,Materials,subjects,both sexes,number of subjects,31,,subjects,31,,,,,"37 brains selected, 6 excluded for preparation artifacts; 18 females and 13 males",sha256:ea0387846789e3a7
+r39,1755,Materials,subjects,females,age,65.1,,years,18,18–93,,,,,sha256:ea0387846789e3a7
+r40,1755,Materials,subjects,males,age,57.4,,years,13,19–87,,,,,sha256:ea0387846789e3a7
+r41,1755,Materials,subjects,both sexes,postmortem interval to fixation,29.5,,hours,,7–72,,,,four cases were autopsied 84 to 96 h post-mortem; the remaining brains were fixed within 72 h,sha256:ca8dd6cbeff29a64
+r42,1756,Methods,neocortex,both sexes,volumetric shrinkage,,,percent,,,3.6,,,SVmean; not adjusted for,sha256:6455c427e9346da0
+r43,1758,Methods,neocortex,females,coefficient of error of the oligodendrocyte estimate,0.084,,CE,,,,,,,sha256:cc84bd211baaf7e2
+r44,1758,Methods,neocortex,males,coefficient of error of the oligodendrocyte estimate,0.074,,CE,,,,,,,sha256:cc84bd211baaf7e2
+r45,1758,Methods,neocortex,females,coefficient of error of the astrocyte estimate,0.11,,CE,,,,,,,sha256:cc84bd211baaf7e2
+r46,1758,Methods,neocortex,males,coefficient of error of the astrocyte estimate,0.10,,CE,,,,,,,sha256:cc84bd211baaf7e2
+r47,1758,Methods,neocortex,females,coefficient of error of the microglia estimate,0.13,,CE,,,,,,,sha256:cc84bd211baaf7e2
+r48,1758,Methods,neocortex,males,coefficient of error of the microglia estimate,0.14,,CE,,,,,,,sha256:cc84bd211baaf7e2
+r49,1758,Methods,neocortex,females,coefficient of error of the neuron estimate,0.079,,CE,,,,,,,sha256:cc84bd211baaf7e2
+r50,1758,Methods,neocortex,males,coefficient of error of the neuron estimate,0.076,,CE,,,,,,,sha256:cc84bd211baaf7e2
+r51,1758,Methods,neocortex,both sexes,coefficient of error of the per-lobe oligodendrocyte estimate,,,,,0.12–0.17,,,,range across the four lobes,sha256:9c2b83299df3fd0c

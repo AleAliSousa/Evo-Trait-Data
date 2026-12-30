@@ -1,0 +1,13 @@
+"TABLE 3. Simple Bivariate Correlations Between Sex, Body Height, and the Major Structural Quantities of the Human Brain1",,,,,,,,,,
+,"Central gray volume [V(centr)]","Archicortex volume [V(archi)]","White matter volume [V(white)]","Neocortical thickness [t(cort)]","Pial surface area [S(cort)]","Neocortical volume [V(cort)]","Total number of neurons [N(neu)]",Brain weight (Br.w.),Height,Sex
+Sex,0.32,—,0.35,—,0.39,0.47,0.41,0.47,0.56,
+Height,0.41,—,0.39,—,0.38,0.35,0.30,0.41,,0.56
+Br.w.,0.42,—,0.72,—,0.73,0.69,0.56,,0.41,0.47
+N(neu),0.41,—,0.50,—,0.65,0.71,,0.56,0.30,0.41
+V(cort),0.47,0.22,0.47,0.51,0.72,,0.71,0.69,0.35,0.47
+S(cort),0.45,—,0.63,-0.22,,0.72,0.65,0.73,0.38,0.39
+t(cort),—,—,—,,-0.22,0.51,—,—,—,—
+V(white),0.32,—,,—,0.63,0.47,0.50,0.72,0.39,0.35
+V(archi),-0.26,,—,—,—,0.22,—,—,—,—
+V(centr),,-0.26,0.32,—,0.45,0.47,0.41,0.42,0.41,0.32
+"1Only coefficients of correlation more extreme than the two-sided 0.05 limit of significance of r = |0.20| are shown. All relationships are corrected for any dependency to age.",,,,,,,,,,

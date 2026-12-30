@@ -1,0 +1,2 @@
+variant_name,accepted_name,source_publication,collection,ncbi_taxid,basis,note
+Homo sapiens,Homo sapiens,Pakkenberg_Gundersen_1997,,9606,verbatim,"Proposed for completeness of the paper's reference tables (adoption into _keys/ is an owner step). The paper's only taxon: 94 human subjects. Homo sapiens is already keyed in _keys/General/species_key.csv and other collections; this paper's team is Pakkenberg (as in Karlsen_Pakkenberg_2011, whose registry records also leave Collection blank) and no Pakkenberg collection key exists."

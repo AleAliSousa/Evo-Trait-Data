@@ -1,0 +1,29 @@
+"cell_type","number_printed","number_million","number_million_min","number_million_max","method","author_and_year","species_as_published","Species","footnote_1","references","data_role","source_row"
+"Purkinje cells","14 × 10^6",14,14,14,"Histology","Kreuzfuchs, 1902","Homo sapiens","Homo sapiens",FALSE,"Kreuzfuchs, 1902","secondary",4
+"Purkinje cells","25-26 × 10^6",25.5,25,26,"Histology","Lojda, 1955","Homo sapiens","Homo sapiens",FALSE,"Lojda, 1955","secondary",5
+"Purkinje cells","15 × 10^6",15,15,15,"Histology","Braitenberg & Atwood, 1958","Homo sapiens","Homo sapiens",FALSE,"Braitenberg & Atwood, 1958","secondary",6
+"Purkinje cells","15.4 × 10^6",15.4,15.4,15.4,"Stereology","Nairn et al., 1989","Homo sapiens","Homo sapiens",FALSE,"Nairn et al., 1989","secondary",7
+"Purkinje cells","0.88 × 10^6",0.88,0.88,0.88,"Histology","Riedel et al., 1989","Homo sapiens","Homo sapiens",FALSE,"Riedel et al., 1989","secondary",8
+"Purkinje cells","15.6 × 10^6",15.6,15.6,15.6,"Stereology","Mayhew et al., 1990","Homo sapiens","Homo sapiens",FALSE,"Mayhew et al., 1990","secondary",9
+"Purkinje cells","30.5 × 10^6",30.5,30.5,30.5,"Stereology","Andersen et al., 1992","Homo sapiens","Homo sapiens",FALSE,"Andersen et al., 1992","secondary",10
+"Purkinje cells","30.5 × 10^6",30.5,30.5,30.5,"Stereology","Korbo and Andersen, 1995","Homo sapiens","Homo sapiens",FALSE,"Korbo and Andersen, 1995","secondary",11
+"Purkinje cells","28.5 × 10^6",28.5,28.5,28.5,"Stereology","Andersen & Pakkenberg, 2003","Homo sapiens","Homo sapiens",FALSE,"Andersen & Pakkenberg, 2003","secondary",12
+"Purkinje cells","28 × 10^6",28,28,28,"Stereology","Andersen et al., 2003","Homo sapiens","Homo sapiens",FALSE,"Andersen et al., 2003","secondary",13
+"Purkinje cells","22.3 × 10^6",22.3,22.3,22.3,"Stereology","Agashiwala et al., 2008","Homo sapiens","Homo sapiens",FALSE,"Agashiwala et al., 2008","secondary",14
+"Purkinje cells","26 × 10^6",26,26,26,"Stereology","Andersen et al., 2012","Homo sapiens","Homo sapiens",FALSE,"Andersen et al., 2012","secondary",15
+"Purkinje cells","26 × 10^6",26,26,26,"Stereology","Kiessling et al., 2014","Homo sapiens","Homo sapiens",TRUE,"Kiessling et al., 2014","secondary",16
+"Granule cells (granule neurons)","10-100 × 10^9",55000,10000,1e+05,"Histology","Braitenberg & Atwood, 1958","Homo sapiens","Homo sapiens",FALSE,"Braitenberg & Atwood, 1958","secondary",18
+"Granule cells (granule neurons)","19.8 × 10^9",19800,19800,19800,"Histology","Riedel et al., 1989","Homo sapiens","Homo sapiens",FALSE,"Riedel et al., 1989","secondary",19
+"Granule cells (granule neurons)","101 × 10^9",101000,101000,101000,"Stereology","Andersen et al., 1992","Homo sapiens","Homo sapiens",FALSE,"Andersen et al., 1992","secondary",20
+"Granule cells (granule neurons)","112.3 × 10^9",112300,112300,112300,"Stereology","Andersen & Pakkenberg, 2003","Homo sapiens","Homo sapiens",FALSE,"Andersen & Pakkenberg, 2003","secondary",21
+"Granule cells (granule neurons)","109 × 10^9",109000,109000,109000,"Stereology","Andersen et al., 2003","Homo sapiens","Homo sapiens",FALSE,"Andersen et al., 2003","secondary",22
+"Granule cells (granule neurons)","70 × 10^9",70000,70000,70000,"Stereology","Andersen et al., 2012","Homo sapiens","Homo sapiens",FALSE,"Andersen et al., 2012","secondary",23
+"Granule cells (granule neurons)","75.2 × 10^9",75200,75200,75200,"Stereology","Kiessling et al., 2014","Homo sapiens","Homo sapiens",FALSE,"Kiessling et al., 2014","secondary",24
+"Total neurons","65-70 × 10^9",67500,65000,70000,"Histology","Lange, 1975; Williams & Herrup, 1988","Homo sapiens","Homo sapiens",FALSE,"Lange, 1975; Williams & Herrup, 1988","secondary",26
+"Total neurons","50 × 10^9",50000,50000,50000,"Stereology","Haug, 1986","Homo sapiens","Homo sapiens",FALSE,"Haug, 1986","secondary",27
+"Total neurons","105 × 10^9",105000,105000,105000,"Stereology","Andersen et al., 1992","Homo sapiens","Homo sapiens",FALSE,"Andersen et al., 1992","secondary",28
+"Total neurons","69 × 10^9",69000,69000,69000,"Isotropic Fractionator","Azevedo et al., 2009","Homo sapiens","Homo sapiens",FALSE,"Azevedo et al., 2009","secondary",29
+"Total neurons","54 × 10^9",54000,54000,54000,"Isotropic Fractionator","Andrade-Moraes et al., 2013","Homo sapiens","Homo sapiens",FALSE,"Andrade-Moraes et al., 2013","secondary",30
+"Glial cells","3 × 10^9",3000,3000,3000,"Stereology","Andersen et al., 1992","Homo sapiens","Homo sapiens",FALSE,"Andersen et al., 1992","secondary",32
+"Non-neuronal cells","16 × 10^9",16000,16000,16000,"Isotropic Fractionator","Azevedo et al., 2009","Homo sapiens","Homo sapiens",FALSE,"Azevedo et al., 2009","secondary",34
+"Non-neuronal cells","15.4 × 10^9",15400,15400,15400,"Isotropic Fractionator","Andrade-Moraes et al., 2013","Homo sapiens","Homo sapiens",FALSE,"Andrade-Moraes et al., 2013","secondary",35

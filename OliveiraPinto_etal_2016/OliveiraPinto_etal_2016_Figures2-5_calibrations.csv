@@ -1,0 +1,21 @@
+figure,panel,axis,method,tick_values,tick_positions_px,max_tick_deviation_from_straight_line_units
+Figure 2,A,y,piecewise linear through detected tick marks,3.0;2.0;1.0;0.0,15.5;167.5;323.0;475.0,0.0068
+Figure 2,B,y,piecewise linear through detected tick marks,50;40;30;20;0,14.0;121.5;239.5;355.5;473.5,3.9524
+Figure 3,A,y,piecewise linear through detected tick marks,150;100;50;0,13.5;165.5;318.5;467.0,0.5606
+Figure 3,B,y,piecewise linear through detected tick marks,180;120;60,96.5;253.5;390.5,2.7169
+Figure 4,A,y,piecewise linear through detected tick marks,2.5;2.0;1.5;1.0;0.5;0.0,13.0;99.0;181.5;262.0;338.5;413.5,0.0292
+Figure 4,A,x,piecewise linear through detected tick marks,20;40;60;80,238.5;359.0;479.5;600.0,0.0000
+Figure 4,B,y,piecewise linear through detected tick marks,2.5;2.0;1.5;1.0;0.5;0.0,13.0;99.0;181.5;262.0;338.5;413.5,0.0292
+Figure 4,B,x,piecewise linear through detected tick marks,20;40;60;80,1015.0;1135.5;1256.0;1376.5,0.0000
+Figure 4,C,y,piecewise linear through detected tick marks,2.5;2.0;1.5;1.0;0.5;0.0,613.5;700.0;782.5;863.0;940.0;1015.0,0.0299
+Figure 4,C,x,piecewise linear through detected tick marks,20;40;60;80,236.5;357.0;477.0;598.0,0.0581
+Figure 4,D,y,piecewise linear through detected tick marks,45;30;15;0,614.0;746.0;880.0;1015.0,0.1008
+Figure 4,D,x,piecewise linear through detected tick marks,20;40;60;80,1015.0;1135.5;1256.0;1376.5,0.0000
+Figure 5,A,y,piecewise linear through detected tick marks,120;80;40;0,11.0;142.0;274.0;405.0,0.0913
+Figure 5,A,x,piecewise linear through detected tick marks,20;40;60;80,235.0;353.0;471.5;590.0,0.0338
+Figure 5,B,y,piecewise linear through detected tick marks,120;80;40;0,11.0;142.0;274.0;405.0,0.0913
+Figure 5,B,x,piecewise linear through detected tick marks,20;40;60;80,1023.5;1142.0;1260.0;1378.5,0.0254
+Figure 5,C,y,piecewise linear through detected tick marks,120;80;40;0,577.0;708.0;840.0;970.5,0.1523
+Figure 5,C,x,piecewise linear through detected tick marks,20;40;60;80,235.0;353.0;471.5;590.0,0.0338
+Figure 5,D,y,piecewise linear through detected tick marks,180;150;120;90,578.5;697.5;817.0;934.0,0.2400
+Figure 5,D,x,piecewise linear through detected tick marks,20;40;60;80,1016.0;1134.0;1252.5;1371.0,0.0338

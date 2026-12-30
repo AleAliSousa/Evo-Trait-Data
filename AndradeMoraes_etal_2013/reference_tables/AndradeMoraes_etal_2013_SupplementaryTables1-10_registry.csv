@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Andrade-Moraes, C. H., Oliveira-Pinto, A. V., Castro-Fonseca, E., da Silva, C. G., Guimarães, D. M., Szczupak, D., Parente-Bruno, D. R., Carvalho, L. R. B., Polichiso, L., Gomes, B. V., Oliveira, L. M., Rodriguez, R. D., Leite, R. E. P., Ferretti-Rebustini, R. E. L., Jacob-Filho, W., Pasqualucci, C. A., Grinberg, L. T., & Lent, R. (2013). Cell number changes in Alzheimer's disease relate to dementia, not to plaques and tangles. Brain, 136(12), 3738–3752. https://doi.org/10.1093/brain/awt273"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Supplementary Tables 1-10
+1st Author,AndradeMoraes
+other author(s),etal
+year,2013
+Publication name,AndradeMoraes_etal_2013
+DOI (or Alt),10.1093%2Fbrain%2Fawt273
+Item name,AndradeMoraes_etal_2013_SupplementaryTables1-10
+Item encoded,10.1093%2Fbrain%2Fawt273_SupplementaryTables1-10
+DOI URL,https://doi.org/10.1093/brain/awt273
+Item full original title,Supplementary Tables 1-10: quantitative data obtained from cerebellum; hippocampal formation + amygdala; frontal gray matter; frontal white matter; gray matter of the remaining cortex; white matter of the other lobes; entire cerebral cortex; subcortical white matter; remaining regions; whole brain
+"Source format (table, figure, text; legibility notes)",table (ten tables in one supplementary Word document; group means with one-way ANOVA and Tukey multiple-comparison results; fully legible after LibreOffice conversion; the tables print means only -- the standard deviations appear only as the error bars of Figures 3-6)
+"Source filetype (pdf, xlsx, csv…)",doc (legacy Word supplementary data file brain-2012-01920-File003.doc; obtained from Oxford University Press by the owner on 23 Dec 2026)
+N.B.,"Group means for control (n=5), ASYMAD (n=4) and demented Alzheimer's disease (n=5) for ten structures: the seven dissection regions, entire cerebral cortex (= cortical grey matter only: Supplementary Tables 3 + 5), total subcortical white matter (= Supplementary Tables 4 + 6) and the whole brain. All counts are bilateral (left hemisphere x 2). Table 10 has no '% Total brain mass' row."
+Progress stage,"Built 2026-12-23 (AI assistant): snapshot script (LibreOffice conversion + HTML parse) + frozen snapshot CSV (10 tables, 109 measure rows), R reader, analysis CSV (327 rows), public TSV, definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-23
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),Supplementary Data at Brain online via the article DOI (file: brain-2012-01920-File003.doc)
+Flags pre-addressed,"Internal check in internal_checks/ (429 checks across the item set): all 65 Results-prose means and all 34 printed percent comparisons agree with these tables; digitized Figures 3-6 bar heights agree within 5% for 137 of 162 bars (19 bars under 15 px tall are not readable more closely; 6 differ by 5-8%, incl. Figure 4C's AD non-neuronal/total bars, drawn about 8% above the printed means). Component sums reproduce within rounding except Table 7 ASYMAD total cells (printed 30.32 vs component sum 30.30) and Table 10 AD mass (printed 1263.80 g vs component sum 1263.84 g); Table 10's AD mass mean also differs from Table 1's per-case mean (1255.82 g). All values kept as printed."
+Flags possible,"The '% Neurons' and '% Non-neuronal cells' rows of Tables 2 (control, AD) and 3 (control) do not sum to 100 (99.25, 99.66, 100.08); the derived rows were evidently computed and rounded independently of the printed means."
+Flags active (skips),
+Topic,human brain cell numbers; Alzheimer's disease; ageing
+Taxon,Homo sapiens
+Main Trait(s),"group means of mass, absolute cell numbers (total, neuronal, non-neuronal), cell densities, neuronal/non-neuronal percentages and ratio, by brain structure and diagnostic group; ANOVA and Tukey results as printed"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem human brain tissue
+Method,isotropic fractionator
+Measure type,cell count; density (million cells/g); mass (g); percent; ratio
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

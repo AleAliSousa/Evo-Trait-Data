@@ -1,0 +1,39 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+record_id,Local row identifier in retained item order (Tables 1 then 2 then 3; source order within each table); not a subject identity,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Common constructed-matrix layout,Tables 1-3 (pp. 315-316)
+table,Printed table the row comes from,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,Tables 1-3
+species_as_published,Species of the sample,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,The tables print no species column; the sample is named in the title and Materials,Homo sapiens
+region,"Neocortical region (Table 2 only): Frontal, Temporal, Parietal, Occipital",,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Printed once per region pair of rows in Table 2; carried on both sex rows by the reader,Table 2
+variable,Variable the row reports (printed label),,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Table 3: the row variable of the correlation matrix,Variables are defined by the measure-code rows below
+variable_code,Measure code of the variable (see the measure rows below),,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,
+group,"Group of the statistic: All (94 brains), Male or Female (Tables 1-2); empty in Table 3",,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Table 1 prints All / M / F,Table 1; Table 2
+column_variable,"Column variable of the correlation matrix (Table 3 only), printed header text",,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,The matrix is printed in full (both triangles) and is symmetric,Table 3
+stat,"Statistic reported: geometric mean (Tables 1-2) or Pearson correlation coefficient corrected for age dependency (Table 3)",,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,"All continuous variables except age were analysed after logarithmic transformation, so the reported means are geometric means (Statistical design, p. 314)",Statistical design; Table 3 footnote
+n,"Number of brains behind the statistic: 94 in all, 62 males and 32 females",,n,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,Materials and Methods (p. 313)
+value,"Value in project units: neuron numbers in millions (printed 10^9 x 1000); all other values in their printed units; Table 3 values are correlation coefficients",,,,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Empty for Table 3 cells the paper does not show (printed dash) and for the blank diagonal,Tables 1-3
+unit,Unit of value,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,
+value_as_printed,Value exactly as printed (thousands commas kept),,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,"Table 3: a printed dash (—) marks a correlation not more extreme than |r| = 0.20; the diagonal is blank",Tables 1-3
+unit_as_printed,Unit as printed,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,
+cv_as_printed,"Printed coefficient of variation, CV = SD/mean computed from the log-transformed data as exp(SD(ln x)) - 1 (Tables 1-2)",,CV,cv,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Table 2 prints the CV in parentheses after each mean,Statistical design (p. 314); Tables 1-2
+sex_diff_percent_as_printed,"Table 1, All rows only: printed sex difference in percent, (male - female)/male, computed independent of age; NS = nonsignificant difference",,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Does not recompute exactly from the printed rounded means because it was computed from unrounded values independent of age (see the reader's table checks),Table 1 and its footnote
+age_effect_percent_as_printed,"Table 1, All rows only: printed age effect in percent over the observed age range, for both sexes; a negative value is an increase with age (ventricular volume, -50.1); NS = nonsignificant",,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,Table 1 and its footnote
+source_page,Printed page of the table,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,
+source_locator,Table the row comes from,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,
+source,Item that reports the value,,,,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,
+NeuronNumber,Total number of neocortical neurons (both hemispheres),,N(neu).n,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Optical disector estimate; Table 3 code N(neu),Tables 1-3
+NeuronalDensity,Neocortical neuronal density NV,,NV.density,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,Table 1
+SurfaceArea,Neocortical (pial) surface area,,S(cort).area,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Table 3 code S(cort),Tables 1 and 3
+NeocorticalVolume,Neocortical volume,,V(cort).volume,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Cavalieri estimate; Table 3 code V(cort),Tables 1 and 3
+NeocorticalThickness,Neocortical thickness t,,t(cort).thickness,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Computed as V(cort)/S(cort); Table 3 code t(cort),Tables 1 and 3
+ArchicortexVolume,Archicortex volume (uncus, hippocampus, parahippocampal gyrus, gyrus cinguli, subcallosal area, amygdala),,V(archi).volume,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Table 3 code V(archi),Tables 1 and 3; Materials and Methods
+WhiteMatterVolume,White matter volume,,V(white).volume,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Table 3 code V(white),Tables 1 and 3
+CentralGreyVolume,Central grey nuclei volume,,V(centr).volume,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Table 3 code V(centr),Tables 1 and 3
+BrainWeight,Brain weight,,Br.w..mass,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Table 3 code Br.w.,Tables 1 and 3
+VentricularVolume,Ventricular volume,,Ventricular.volume,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,Table 1
+RegionalNeurons,Total neuron number of the region,,N(neu).n,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,Table 2
+RegionalVolume,Volume of the region,,V.volume,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,Table 2
+RegionalDensity,Numerical density of neurons NV in the region,,NV.density,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,Table 2
+RegionalThickness,Cortical thickness t of the region,,t.thickness,geometric mean,primary,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,Table 2
+Sex,Sex as a variable of the correlation matrix,,Sex,correlation,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,Table 3
+Height,Body height as a variable of the correlation matrix,,Height,correlation,info,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,Table 3
+Method:observation_level,"One row per printed statistic: Table 1 variable x group (30), Table 2 region x sex x measure (32), Table 3 matrix cell (100). Group statistics of the 94 brains, not individual measurements",,,,method,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,Individual values are in the Figure 2 item,Tables 1-3
+Method:units,"Neuron numbers converted to millions (printed 10^9 x 1000); densities already printed in 10^6/cm3 = million cells/cm3; volumes cm3, surface cm2, thickness mm, brain weight g, correlations unitless",,,,method,Homo sapiens,Pakkenberg_Gundersen_1997_Tables1-3,,Tables 1-3

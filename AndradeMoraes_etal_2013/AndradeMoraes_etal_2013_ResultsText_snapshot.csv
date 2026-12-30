@@ -1,0 +1,105 @@
+record_id,journal_page,section,structure_as_printed,group_as_printed,measure_as_printed,mean_as_printed,sd_as_printed,unit_as_printed,n_as_printed,range_as_printed,percent_as_printed,r_as_printed,p_as_printed,qualifier_as_printed,source_wording
+t0001,3742,Results,Cerebellum,all groups (range),share of total brain mass,,,%,,8.1–9.1,,,,,sha256:57ebacfbed22a869
+t0002,3742,Results,Cerebellum,all groups (range),share of all brain neurons,,,%,,77.5–79.8,,,,"as printed; the range matches Supplementary Table 1's '% Neurons' row (neurons as a share of cerebellar cells), not the computed share of whole-brain neurons",sha256:57ebacfbed22a869
+t0003,3743,Results,Hippocampal formation and amygdala,control subjects,absolute neuronal number,270,,million,,,,,,bilateral (left hemisphere x 2),sha256:ae4b89e5c796cb78
+t0004,3743,Results,Hippocampal formation and amygdala,asymptomatic Alzheimer’s disease,absolute neuronal number,220,,million,,,,,,bilateral (left hemisphere x 2),sha256:ae4b89e5c796cb78
+t0005,3743,Results,Hippocampal formation and amygdala,demented Alzheimer’s disease,absolute neuronal number,110,,million,,,,,,bilateral (left hemisphere x 2),sha256:ae4b89e5c796cb78
+t0006,3743,Results,Frontal lobe grey matter,control subjects,absolute neuronal number,4.17,,billion,,,,,,bilateral (left hemisphere x 2),sha256:fd000d6c515c8278
+t0007,3743,Results,Frontal lobe grey matter,demented Alzheimer’s disease,absolute neuronal number,2.46,,billion,,,,,,bilateral (left hemisphere x 2),sha256:fd000d6c515c8278
+t0008,3743,Results,Frontal lobe grey matter,demented Alzheimer’s disease vs control subjects,absolute neuronal number (percent difference),,,,,,∼41% reduction,,,,sha256:be1789b9c62624d3
+t0009,3743,Results,Frontal lobe grey matter,demented Alzheimer’s disease vs control subjects,neuronal density (percent difference),,,,,,34% reduction,,,,sha256:43f2e6da7ff7c007
+t0010,3743,Results,Frontal lobe grey matter,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,neuronal density (percent difference),,,,,,26% reduction,,,,sha256:43f2e6da7ff7c007
+t0011,3743,Results,Frontal lobe grey matter,control subjects,absolute non-neuronal cell number,7.48,,billion,,,,,,bilateral (left hemisphere x 2),sha256:626fb354915777ff
+t0012,3743,Results,Frontal lobe grey matter,asymptomatic Alzheimer’s disease,absolute non-neuronal cell number,7.34,,billion,,,,,,bilateral (left hemisphere x 2),sha256:626fb354915777ff
+t0013,3743,Results,Frontal lobe grey matter,demented Alzheimer’s disease,absolute non-neuronal cell number,10.97,,billion,,,,,,bilateral (left hemisphere x 2),sha256:626fb354915777ff
+t0014,3743,Results,Frontal lobe grey matter,demented Alzheimer’s disease vs control subjects,absolute non-neuronal cell number (percent difference),,,,,,47% increase,,,,sha256:626fb354915777ff
+t0015,3743,Results,Frontal lobe grey matter,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,absolute non-neuronal cell number (percent difference),,,,,,49% increase,,,,sha256:626fb354915777ff
+t0016,3743,Results,Frontal lobe grey matter,control subjects,non-neuronal cell density,28.79,,million/g,,,,,,,sha256:8edcf015d6599cc5
+t0017,3743,Results,Frontal lobe grey matter,asymptomatic Alzheimer’s disease,non-neuronal cell density,30.98,,million/g,,,,,,,sha256:8edcf015d6599cc5
+t0018,3743,Results,Frontal lobe grey matter,demented Alzheimer’s disease,non-neuronal cell density,47.26,,million/g,,,,,,,sha256:8edcf015d6599cc5
+t0019,3743,Results,Frontal lobe grey matter,demented Alzheimer’s disease vs control subjects,non-neuronal cell density (percent difference),,,,,,64% increase,,,,sha256:8edcf015d6599cc5
+t0020,3743,Results,Frontal lobe grey matter,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,non-neuronal cell density (percent difference),,,,,,52% increase,,,,sha256:8edcf015d6599cc5
+t0021,3744,Results,Frontal lobe white matter,control subjects,non-neuronal cell density,65.66,,million/g,,,,,,,sha256:0a70be632a2e39d5
+t0022,3744,Results,Frontal lobe white matter,asymptomatic Alzheimer’s disease,non-neuronal cell density,72.61,,million/g,,,,,,,sha256:0a70be632a2e39d5
+t0023,3744,Results,Frontal lobe white matter,demented Alzheimer’s disease,non-neuronal cell density,86.68,,million/g,,,,,,,sha256:0a70be632a2e39d5
+t0024,3744,Results,Frontal lobe white matter,demented Alzheimer’s disease vs control subjects,non-neuronal cell density (percent difference),,,,,,32% increase,,,,sha256:0a70be632a2e39d5
+t0025,3744,Results,Frontal lobe white matter,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,non-neuronal cell density (percent difference),,,,,,19% increase,,,,sha256:0a70be632a2e39d5
+t0026,3744,Results,Other lobes grey matter,control subjects,absolute neuronal number,7.62,,billion,,,,,,bilateral (left hemisphere x 2),sha256:3df8243e685f6277
+t0027,3744,Results,Other lobes grey matter,asymptomatic Alzheimer’s disease,absolute neuronal number,7.69,,billion,,,,,,bilateral (left hemisphere x 2),sha256:3df8243e685f6277
+t0028,3744,Results,Other lobes grey matter,demented Alzheimer’s disease,absolute neuronal number,5.91,,billion,,,,,,bilateral (left hemisphere x 2),sha256:3df8243e685f6277
+t0029,3744,Results,Other lobes grey matter,demented Alzheimer’s disease vs control subjects,absolute neuronal number (percent difference),,,,,,∼22% reduction,,,,sha256:acd699cc919ab317
+t0030,3744,Results,Other lobes grey matter,demented Alzheimer’s disease vs control subjects,neuronal density (percent difference),,,,,,24% reduction,,,,sha256:ba7e14be2b7b8060
+t0031,3744,Results,Other lobes grey matter,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,neuronal density (percent difference),,,,,,almost 36% reduction,,,,sha256:ba7e14be2b7b8060
+t0032,3744,Results,Other lobes grey matter,control subjects,absolute non-neuronal cell number,11.93,,billion,,,,,,bilateral (left hemisphere x 2),sha256:957c6eb569e6ab50
+t0033,3744,Results,Other lobes grey matter,asymptomatic Alzheimer’s disease,absolute non-neuronal cell number,11.85,,billion,,,,,,bilateral (left hemisphere x 2),sha256:957c6eb569e6ab50
+t0034,3744,Results,Other lobes grey matter,demented Alzheimer’s disease,absolute non-neuronal cell number,17.35,,billion,,,,,,bilateral (left hemisphere x 2),sha256:957c6eb569e6ab50
+t0035,3744,Results,Other lobes grey matter,demented Alzheimer’s disease vs control subjects,absolute non-neuronal cell number (percent difference),,,,,,45% increase,,,the text states the same proportion against the asymptomatic group,sha256:957c6eb569e6ab50
+t0036,3744,Results,Other lobes grey matter,control subjects,non-neuronal cell density,38.47,,million/g,,,,,,,sha256:4693b6dc90461754
+t0037,3744,Results,Other lobes grey matter,asymptomatic Alzheimer’s disease,non-neuronal cell density,44.58,,million/g,,,,,,,sha256:4693b6dc90461754
+t0038,3744,Results,Other lobes grey matter,demented Alzheimer’s disease,non-neuronal cell density,54.59,,million/g,,,,,,,sha256:4693b6dc90461754
+t0039,3744,Results,Other lobes grey matter,demented Alzheimer’s disease vs control subjects,non-neuronal cell density (percent difference),,,,,,42% increase,,,,sha256:4693b6dc90461754
+t0040,3744,Results,Other lobes white matter,control subjects,absolute non-neuronal cell number,20.93,,billion,,,,,,bilateral (left hemisphere x 2),sha256:04322e882cb4e9bf
+t0041,3744,Results,Other lobes white matter,asymptomatic Alzheimer’s disease,absolute non-neuronal cell number,20.92,,billion,,,,,,bilateral (left hemisphere x 2),sha256:04322e882cb4e9bf
+t0042,3744,Results,Other lobes white matter,demented Alzheimer’s disease,absolute non-neuronal cell number,26.4,,billion,,,,,,bilateral (left hemisphere x 2),sha256:04322e882cb4e9bf
+t0043,3744,Results,Other lobes white matter,demented Alzheimer’s disease vs control subjects,absolute non-neuronal cell number (percent difference),,,,,,26% increase,,,the text states the same proportion against the asymptomatic group,sha256:04322e882cb4e9bf
+t0044,3744,Results,Other lobes white matter,control subjects,non-neuronal cell density,76.71,,million/g,,,,,,the supporting sentence is split by the figure pages: it begins on p. 3744 and resumes on p. 3746,sha256:65c0ac3d1247dd17
+t0045,3744,Results,Other lobes white matter,demented Alzheimer’s disease,non-neuronal cell density,99.92,,million/g,,,,,,the supporting sentence is split by the figure pages: it begins on p. 3744 and resumes on p. 3746,sha256:65c0ac3d1247dd17
+t0046,3746,Results,Other lobes white matter,asymptomatic Alzheimer’s disease,non-neuronal cell density,78.17,,million/g,,,,,,"the value falls on p. 3746, where the sentence that began on p. 3744 resumes after the figure pages",sha256:73cab3a38c6d50d2
+t0047,3744,Results,Other lobes white matter,demented Alzheimer’s disease vs control subjects,non-neuronal cell density (percent difference),,,,,,30% increase,,,the supporting sentence is split by the figure pages: it begins on p. 3744 and resumes on p. 3746,sha256:65c0ac3d1247dd17
+t0048,3744,Results,Other lobes white matter,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,non-neuronal cell density (percent difference),,,,,,28% increase,,,the supporting sentence is split by the figure pages: it begins on p. 3744 and resumes on p. 3746,sha256:65c0ac3d1247dd17
+t0049,3746,Results,Cerebral cortex (grey + white),control subjects,share of brain mass,,,,,,∼82%,,,control subjects; the paper's 'cerebral cortex as a whole' = Supplementary Tables 7 + 8,sha256:c4b35752adeb6e64
+t0050,3746,Results,Cerebral cortex (grey + white),control subjects,absolute neuronal number,12.7,,billion,,,19%,,,"bilateral (left hemisphere x 2); the percent is the neurons' share of all cortical cells, as printed",sha256:c4b35752adeb6e64
+t0051,3746,Results,Cerebral cortex (grey + white),control subjects,absolute non-neuronal cell number,54.9,,billion,,,81%,,,"bilateral (left hemisphere x 2); the percent is the non-neuronal cells' share of all cortical cells, as printed",sha256:c4b35752adeb6e64
+t0052,3746,Results,Cerebral cortex grey matter,control subjects,absolute neuronal number,11.8,,billion,,,,,,bilateral (left hemisphere x 2),sha256:e8b77b0248bb3b42
+t0053,3746,Results,Cerebral cortex grey matter,asymptomatic Alzheimer’s disease,absolute neuronal number,11.12,,billion,,,,,,bilateral (left hemisphere x 2),sha256:e8b77b0248bb3b42
+t0054,3746,Results,Cerebral cortex grey matter,demented Alzheimer’s disease,absolute neuronal number,8.38,,billion,,,,,,bilateral (left hemisphere x 2),sha256:e8b77b0248bb3b42
+t0055,3746,Results,Cerebral cortex grey matter,demented Alzheimer’s disease vs control subjects,absolute neuronal number (percent difference),,,,,,29% reduction,,,,sha256:e8b77b0248bb3b42
+t0056,3746,Results,Cerebral cortex grey matter,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,absolute neuronal number (percent difference),,,,,,25% reduction,,,,sha256:e8b77b0248bb3b42
+t0057,3746,Results,Cerebral cortex grey matter,control subjects,absolute non-neuronal cell number,19.4,,billion,,,,,,bilateral (left hemisphere x 2),sha256:dd46963d146d5a08
+t0058,3746,Results,Cerebral cortex grey matter,asymptomatic Alzheimer’s disease,absolute non-neuronal cell number,19.2,,billion,,,,,,bilateral (left hemisphere x 2),sha256:dd46963d146d5a08
+t0059,3746,Results,Cerebral cortex grey matter,demented Alzheimer’s disease,absolute non-neuronal cell number,28.32,,billion,,,,,,bilateral (left hemisphere x 2),sha256:dd46963d146d5a08
+t0060,3746,Results,Cerebral cortex grey matter,demented Alzheimer’s disease vs control subjects,absolute non-neuronal cell number (percent difference),,,,,,∼46% increase,,,,sha256:dd46963d146d5a08
+t0061,3746,Results,Cerebral cortex grey matter,control subjects,non-neuronal cell density,34.04,,million/g,,,,,,,sha256:92c6edcac1b5b017
+t0062,3746,Results,Cerebral cortex grey matter,asymptomatic Alzheimer’s disease,non-neuronal cell density,38.19,,million/g,,,,,,,sha256:92c6edcac1b5b017
+t0063,3746,Results,Cerebral cortex grey matter,demented Alzheimer’s disease,non-neuronal cell density,51.49,,million/g,,,,,,,sha256:92c6edcac1b5b017
+t0064,3746,Results,Cerebral cortex grey matter,demented Alzheimer’s disease vs control subjects,non-neuronal cell density (percent difference),,,,,,51% increase,,,,sha256:92c6edcac1b5b017
+t0065,3746,Results,Cerebral cortex grey matter,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,non-neuronal cell density (percent difference),,,,,,35% increase,,,,sha256:92c6edcac1b5b017
+t0066,3746,Results,Cerebral cortex grey matter,control subjects,neuronal density,20.7,,million/g,,,,,,,sha256:1af8ebefdae7fdb5
+t0067,3746,Results,Cerebral cortex grey matter,asymptomatic Alzheimer’s disease,neuronal density,22.12,,million/g,,,,,,,sha256:1af8ebefdae7fdb5
+t0068,3746,Results,Cerebral cortex grey matter,demented Alzheimer’s disease,neuronal density,15.24,,million/g,,,,,,,sha256:1af8ebefdae7fdb5
+t0069,3746,Results,Cerebral cortex grey matter,demented Alzheimer’s disease vs control subjects,neuronal density (percent difference),,,,,,26% reduction,,,,sha256:1af8ebefdae7fdb5
+t0070,3746,Results,Cerebral cortex grey matter,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,neuronal density (percent difference),,,,,,∼31% reduction,,,,sha256:1af8ebefdae7fdb5
+t0071,3746,Results,Subcortical white matter,control subjects,absolute non-neuronal cell number,35.51,,billion,,,,,,bilateral (left hemisphere x 2),sha256:0170730ce86c94d5
+t0072,3746,Results,Subcortical white matter,asymptomatic Alzheimer’s disease,absolute non-neuronal cell number,40.88,,billion,,,,,,bilateral (left hemisphere x 2),sha256:0170730ce86c94d5
+t0073,3746,Results,Subcortical white matter,demented Alzheimer’s disease,absolute non-neuronal cell number,44.97,,billion,,,,,,bilateral (left hemisphere x 2),sha256:0170730ce86c94d5
+t0074,3746,Results,Subcortical white matter,demented Alzheimer’s disease vs control subjects,absolute non-neuronal cell number (percent difference),,,,,,almost 27% increase,,,,sha256:0170730ce86c94d5
+t0075,3746,Results,Subcortical white matter,control subjects,non-neuronal cell density,71.75,,million/g,,,,,,,sha256:03ed10130bc3c0e4
+t0076,3746,Results,Subcortical white matter,asymptomatic Alzheimer’s disease,non-neuronal cell density,75.36,,million/g,,,,,,,sha256:03ed10130bc3c0e4
+t0077,3746,Results,Subcortical white matter,demented Alzheimer’s disease,non-neuronal cell density,94,,million/g,,,,,,,sha256:03ed10130bc3c0e4
+t0078,3746,Results,Subcortical white matter,demented Alzheimer’s disease vs control subjects,non-neuronal cell density (percent difference),,,,,,∼31% increase,,,,sha256:03ed10130bc3c0e4
+t0079,3746,Results,Subcortical white matter,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,non-neuronal cell density (percent difference),,,,,,25% increase,,,,sha256:03ed10130bc3c0e4
+t0080,3747,Results,Remaining regions,control subjects,absolute neuronal number,600,,million,,,,,,bilateral (left hemisphere x 2),sha256:248735b73d65d04b
+t0081,3747,Results,Remaining regions,asymptomatic Alzheimer’s disease,absolute neuronal number,620,,million,,,,,,bilateral (left hemisphere x 2),sha256:248735b73d65d04b
+t0082,3747,Results,Remaining regions,demented Alzheimer’s disease,absolute neuronal number,330,,million,,,,,,bilateral (left hemisphere x 2),sha256:248735b73d65d04b
+t0083,3747,Results,Remaining regions,demented Alzheimer’s disease vs control subjects,absolute neuronal number (percent difference),,,,,,45% reduction,,,,sha256:248735b73d65d04b
+t0084,3747,Results,Remaining regions,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,absolute neuronal number (percent difference),,,,,,47% reduction,,,,sha256:248735b73d65d04b
+t0085,3747,Results,Remaining regions,control subjects,neuronal density,6,,million/g,,,,,,,sha256:84486b9b9de3f548
+t0086,3747,Results,Remaining regions,asymptomatic Alzheimer’s disease,neuronal density,6.5,,million/g,,,,,,,sha256:84486b9b9de3f548
+t0087,3747,Results,Remaining regions,demented Alzheimer’s disease,neuronal density,3.3,,million/g,,,,,,,sha256:84486b9b9de3f548
+t0088,3747,Results,Remaining regions,demented Alzheimer’s disease vs control subjects,neuronal density (percent difference),,,,,,45% reduction,,,,sha256:84486b9b9de3f548
+t0089,3747,Results,Remaining regions,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,neuronal density (percent difference),,,,,,49% reduction,,,,sha256:84486b9b9de3f548
+t0090,3747,Results,Whole brain,control subjects,absolute neuronal number,67.31,,billion,,,,,,bilateral (left hemisphere x 2),sha256:6133469b1a4c1674
+t0091,3747,Results,Whole brain,asymptomatic Alzheimer’s disease,absolute neuronal number,63.16,,billion,,,,,,bilateral (left hemisphere x 2),sha256:6133469b1a4c1674
+t0092,3747,Results,Whole brain,demented Alzheimer’s disease,absolute neuronal number,67.82,,billion,,,,,,bilateral (left hemisphere x 2),sha256:6133469b1a4c1674
+t0093,3747,Results,Whole brain,control subjects,neuronal density,52.13,,million/g,,,,,,,sha256:6133469b1a4c1674
+t0094,3747,Results,Whole brain,asymptomatic Alzheimer’s disease,neuronal density,49.83,,million/g,,,,,,,sha256:6133469b1a4c1674
+t0095,3747,Results,Whole brain,demented Alzheimer’s disease,neuronal density,53.66,,million/g,,,,,,,sha256:6133469b1a4c1674
+t0096,3747,Results,Whole brain,control subjects,absolute non-neuronal cell number,78.6,,billion,,,,,,bilateral (left hemisphere x 2),sha256:154daf729bded854
+t0097,3747,Results,Whole brain,asymptomatic Alzheimer’s disease,absolute non-neuronal cell number,81.9,,billion,,,,,,bilateral (left hemisphere x 2),sha256:154daf729bded854
+t0098,3747,Results,Whole brain,demented Alzheimer’s disease,absolute non-neuronal cell number,96.8,,billion,,,,,,bilateral (left hemisphere x 2),sha256:154daf729bded854
+t0099,3747,Results,Whole brain,demented Alzheimer’s disease vs control subjects,absolute non-neuronal cell number (percent difference),,,,,,23% increase,,,,sha256:154daf729bded854
+t0100,3747,Results,Whole brain,control subjects,non-neuronal cell density,60.86,,million/g,,,,,,,sha256:f63775ce2fc48f08
+t0101,3747,Results,Whole brain,asymptomatic Alzheimer’s disease,non-neuronal cell density,64.6,,million/g,,,,,,,sha256:f63775ce2fc48f08
+t0102,3747,Results,Whole brain,demented Alzheimer’s disease,non-neuronal cell density,76.6,,million/g,,,,,,,sha256:f63775ce2fc48f08
+t0103,3747,Results,Whole brain,demented Alzheimer’s disease vs control subjects,non-neuronal cell density (percent difference),,,,,,26% increase,,,,sha256:f63775ce2fc48f08
+t0104,3747,Results,Whole brain,demented Alzheimer’s disease vs asymptomatic Alzheimer’s disease,non-neuronal cell density (percent difference),,,,,,∼18% increase,,,,sha256:f63775ce2fc48f08

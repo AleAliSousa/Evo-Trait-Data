@@ -1,0 +1,16 @@
+record_id,row_type,source_page,source_section,species_as_published,structure,sex,measure,stat,n,value_as_printed,unit_as_printed,sd_as_printed,range_low_as_printed,range_high_as_printed,p_value_as_printed,percent_as_printed,qualifier,source_wording,locator
+r0001,data,p. 3865,Abstract,Homo sapiens,Whole brain,,GNR,bound,,1,ratio,,,,,,less than,sha256:ead9525a45d2bc99,Abstract
+r0002,data,p. 3865,Abstract,Homo sapiens,Whole brain,,GlialCells,bound,,100,billion cells,,,,,,less than,sha256:ead9525a45d2bc99,Abstract
+r0003,data,p. 3865,Abstract,Homo sapiens,Whole brain,,GNR,value,,1,ratio,,,,,,histological data always supported,sha256:9cba156c58aa1e43,Abstract
+r0004,data,p. 3865,Abstract,Homo sapiens,Whole brain,,GlialCells,range,,,billion cells,,40,130,,,,sha256:9cba156c58aa1e43,Abstract
+r0005,data,p. 3870,Cerebral cortex,Homo sapiens,Cerebral cortex,,Neurons,range,,,billion cells,,10,20,,,majority of studies,sha256:451cb57749b5affd,Text at Table 1
+r0006,data,p. 3872,Cerebral cortex,Homo sapiens,Cerebral cortex gray matter,,GNR,value,,1.5,ratio,,,,,,confirmed by numerous subsequent investigations,sha256:2ebf8ee6c159d1b2,Text at Table 2
+r0007,data,p. 3875,Cerebellum,Homo sapiens,Cerebellum,,GranuleCells,range,,,billion cells,,50,70,,,most plausible range,sha256:5a95b6e511de40e0,Text at Table 4
+r0008,data,p. 3875,Cerebellum,Homo sapiens,Cerebellum,,GNR,value,,0.05,ratio,,,,,,about,sha256:a7aac6997780af9a,Text at Table 4
+r0009,data,p. 3875,Cerebellum,Homo sapiens,Cerebellum,,GlialCells,value,,3,billion cells,,,,,,about,sha256:0364d039ff2e22b2,Text at Table 4
+r0010,data,p. 3875,Cerebellum,Homo sapiens,Cerebellum,,GNR,value,,0.23,ratio,,,,,,maximal,sha256:aed65f0c1bf78c3b,Text at Table 4
+r0011,data,p. 3875,Cerebellum,Homo sapiens,Cerebral cortex and cerebellum,,GNR,range,,,ratio,,0.8,0.9,,,,sha256:7993e73347afee5e,Text at Table 4
+r0012,data,p. 3876,Entire human brain,Homo sapiens,Whole brain without cerebellum,,GNR,bound,,4,ratio,,,,,,at most,sha256:8030c0a87c209c79,Text following Table 4
+r0013,data,p. 3877,Entire human brain,Homo sapiens,Whole brain,,Neurons,range,,,billion cells,,67,86,,,isotropic fractionator studies,sha256:7ef91ebf63434568,"Text, entire human brain"
+r0014,data,p. 3877,Entire human brain,Homo sapiens,Whole brain,,GlialCells,bound,,85,billion cells,,,,,,well below,sha256:bdf685d2afb1e5ef,"Text, entire human brain"
+r0015,data,p. 3880,Discussion of Table 6,Homo sapiens,Whole brain,,Neurons,range,23,,billion cells,,10,100,,,20 of 23 authors surveyed,sha256:a99d29c4ee308d32,Text at Table 6

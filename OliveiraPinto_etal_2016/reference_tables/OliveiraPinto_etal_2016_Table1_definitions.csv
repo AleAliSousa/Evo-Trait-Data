@@ -1,0 +1,19 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+species_as_published,"Species of every case, from the paper's title and sample (the table itself prints no species name)",,,,info,Homo sapiens,OliveiraPinto_etal_2016_Table1,Single-species paper; the name is carried on every row so the table can enter merges,Table 1 (printed p. 3549); Methods
+case_no,Case number as printed (1-33),,,,info,Homo sapiens,OliveiraPinto_etal_2016_Table1,Women are cases 1-16 and men cases 17-33 as printed,Table 1
+sex,Sex as printed (F/M); the printed mean row carries 'Mean' in this column,,,,info,Homo sapiens,OliveiraPinto_etal_2016_Table1,,Table 1
+age_years,Age at death in years,,Age,,primary,Homo sapiens,OliveiraPinto_etal_2016_Table1,Printed mean row holds the printed mean (see printed_mean_note),Table 1
+brain_weight_g,Brain weight in grams,WholeBrain,Mass.g,,primary,Homo sapiens,OliveiraPinto_etal_2016_Table1,Whole brain as weighed at dissection (Methods),Table 1
+cbl_weight_g,Cerebellum weight in grams,Cerebellum,Mass.g,,primary,Homo sapiens,OliveiraPinto_etal_2016_Table1,"Printed NA for cases 4 and 14 (cerebellum not available); the cerebellum was processed whole, so no doubling applies",Table 1
+mtl_weight_g,"Medial temporal lobe weight in grams, single dissected (left) side",Medial temporal lobe,Mass.g,,primary,Homo sapiens,OliveiraPinto_etal_2016_Table1,"Printed NA for case 20. Single-side weight: the Results text mass means are bilateral (left x 2) and are not this column. 'Medial temporal lobe' is the paper's dissection unit (hippocampal formation + amygdala + parahippocampal gyrus); it has no entry in _keys/anatomy_reference.csv",Table 1
+cdr_as_printed,Clinical Dementia Rating as printed,,,,info,Homo sapiens,OliveiraPinto_etal_2016_Table1,"Case 1 prints 'NA*' (footnote: NA not available)",Table 1
+iqcode_as_printed,IQCODE score as printed,,,,info,Homo sapiens,OliveiraPinto_etal_2016_Table1,Case 1 prints 'NA',Table 1
+braak_as_printed,Braak stage as printed,,,,info,Homo sapiens,OliveiraPinto_etal_2016_Table1,"Case 23 prints '<3' (symbol-font glyph; the PDF text layer garbles it)",Table 1
+cerad_as_printed,CERAD score as printed (0/A/B/C),,,,info,Homo sapiens,OliveiraPinto_etal_2016_Table1,,Table 1
+ap_diagnostic_as_printed,"Alzheimer/argyrophilic-grain diagnostic category as printed (Normal, ASYMAD, ASYMAD**, AGD***)",,,,info,Homo sapiens,OliveiraPinto_etal_2016_Table1,"Footnotes as printed: ** ASYMAD 2 asymptomatic Alzheimer's disease; *** AGD argyrophilic grain disease",Table 1
+time_from_death_to_fixation_as_printed,"Time from death to fixation as printed, with the tissue pH at fixation in parentheses",,,,info,Homo sapiens,OliveiraPinto_etal_2016_Table1,"Some cells print no 'min' (cases 5 and 15) and case 33 prints no pH parenthesis; all kept as printed",Table 1
+cause_of_death_as_printed,Cause of death as printed,,,,info,Homo sapiens,OliveiraPinto_etal_2016_Table1,"Case 10 prints 'Stroke pulmonary' as printed; case 21 wraps as 'Bilateral caseous broncho-pneumonia'",Table 1
+row_type,"data = a printed case row; printed_mean = the table's printed mean row",,,,info,Homo sapiens,OliveiraPinto_etal_2016_Table1,,Table 1
+printed_mean_note,"For the printed_mean row only: the mean row's cells exactly as printed, including the parenthetical values and the time cell's superscript '2'",,,,note,Homo sapiens,OliveiraPinto_etal_2016_Table1,,Table 1
+Method:observation_level,"One row per individual case (33), plus the printed mean row; not species means",,,,method,Homo sapiens,OliveiraPinto_etal_2016_Table1,Pool across cases before any species-level use,Table 1; Methods
+Method:units,"Ages in years and weights in grams as printed; no conversion",,,,method,Homo sapiens,OliveiraPinto_etal_2016_Table1,,Table 1

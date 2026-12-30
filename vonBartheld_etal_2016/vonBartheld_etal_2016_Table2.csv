@@ -1,0 +1,23 @@
+"GNR_printed","GNR","GNR_min","GNR_max","GNR_approx","nNNR_printed","nNNR","nNNR_min","nNNR_max","comments","author","year","species_as_published","Species","footnote_1","references","data_role","source_row"
+"~2",2,2,2,TRUE,"",,,,"adult: 1.04-2.3, newborn: 0.14-0.2","Muhlmann","1936","Homo sapiens","Homo sapiens",FALSE,"Muhlmann, 1936","secondary",3
+"1.2-2.1",1.65,1.2,2.1,FALSE,"",,,,"Adult Superior Frontal Gyrus, all layers","Arutyunova","1938","Homo sapiens","Homo sapiens",FALSE,"Arutyunova, 1938","secondary",4
+"1.24-1.98",1.61,1.24,1.98,FALSE,"",,,,"Human Cortex","Friede","1953","Homo sapiens","Homo sapiens",FALSE,"Friede, 1953","secondary",5
+"1.24-1.98",1.61,1.24,1.98,FALSE,"",,,,"Human Cortex, layers II-VI","Friede","1954","Homo sapiens","Homo sapiens",FALSE,"Friede, 1954","secondary",6
+"1.78",1.78,1.78,1.78,FALSE,"",,,,"Human cortex, layers II-VI","Hawkins & Olszewski","1957","Homo sapiens","Homo sapiens",FALSE,"Hawkins & Olszewski, 1957","secondary",7
+"2.9-3.5",3.2,2.9,3.5,FALSE,"4.4-5.2",4.8,4.4,5.2,"Striate cortex, GM+WM","Nurnberger & Gordon","1957","Homo sapiens","Homo sapiens",FALSE,"Nurnberger & Gordon, 1957","secondary",8
+"0.74-6.6",3.67,0.74,6.6,FALSE,"",,,,"tabulated by Blinkov and Glezer, 1968 (p. 416)","Schlote","1959","Homo sapiens","Homo sapiens",FALSE,"Schlote, 1959","secondary",9
+"10",10,10,10,FALSE,"",,,,"No primary data or reference provided","Hyden & Pigon","1960","Homo sapiens","Homo sapiens",FALSE,"Hyden & Pigon, 1960","secondary",10
+"2",2,2,2,FALSE,"",,,,"“Human Cortex”","Cragg","1968","Homo sapiens","Homo sapiens",FALSE,"Cragg, 1968","secondary",11
+"2.3",2.3,2.3,2.3,FALSE,"",,,,"Frontal cortex","Hess & Thalheimer","1971","Homo sapiens","Homo sapiens",FALSE,"Hess & Thalheimer, 1971","secondary",12
+"0.49-0.57",0.53,0.49,0.57,FALSE,"",,,,"Frontal/parietal cortex (control)","Diamond et al.","1985","Homo sapiens","Homo sapiens",FALSE,"Diamond et al., 1985","secondary",13
+"0.86-1.09",0.975,0.86,1.09,FALSE,"",,,,"Frontal/parietal cortex (Albert Einstein)","Diamond et al.","1985","Homo sapiens","Homo sapiens",FALSE,"Diamond et al., 1985","secondary",14
+"1-1.5",1.25,1,1.5,FALSE,"",,,,"Visual cortex","Leuba & Garey","1989","Homo sapiens","Homo sapiens",FALSE,"Leuba & Garey, 1989","secondary",15
+"1.56-2.02",1.79,1.56,2.02,FALSE,"",,,,"Males and Females, 18-98 years old","Pakkenberg et al.","2003","Homo sapiens","Homo sapiens",FALSE,"Pakkenberg et al., 2003","secondary",16
+"1.37",1.37,1.37,1.37,FALSE,"",,,,"Neocortex without archicortex, 60-98 years old","Pelvig et al.","2003","Homo sapiens","Homo sapiens",FALSE,"Pelvig et al., 2003","secondary",17
+"1.65",1.65,1.65,1.65,FALSE,"",,,,"Frontal cortex, layers II/III","Sherwood et al.","2006","Homo sapiens","Homo sapiens",FALSE,"Sherwood et al., 2006","secondary",18
+"1.32-1.49",1.405,1.32,1.49,FALSE,"",,,,"Females-Males, 18-93 years old","Pelvig et al.","2008","Homo sapiens","Homo sapiens",FALSE,"Pelvig et al., 2008","secondary",19
+"1.48-1.05¹",1.265,1.05,1.48,FALSE,"3.72",3.72,3.72,3.72,"in GM only","Azevedo et al.","2009","Homo sapiens","Homo sapiens",TRUE,"Azevedo et al., 2009","secondary",20
+"2.48",2.48,2.48,2.48,FALSE,"",,,,"in GM+WM","Azevedo et al.","2009","Homo sapiens","Homo sapiens",FALSE,"Azevedo et al., 2009","secondary",21
+"1.64-1.15¹",1.395,1.15,1.64,FALSE,"4.31",4.31,4.31,4.31,"in GM only","Andrade-Moraes et al.","2013","Homo sapiens","Homo sapiens",TRUE,"Andrade-Moraes et al., 2013","secondary",22
+"3.01",3.01,3.01,3.01,FALSE,"",,,,"in GM+WM","Andrade-Moraes et al.","2013","Homo sapiens","Homo sapiens",FALSE,"Andrade-Moraes et al., 2013","secondary",23
+"",,,,FALSE,"1.2-3.6",2.4,1.2,3.6,"for GM, not including WM","Ribeiro et al.","2013","Homo sapiens","Homo sapiens",FALSE,"Ribeiro et al., 2013","secondary",24

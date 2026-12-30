@@ -1,0 +1,30 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+record_id,Local row identifier in retained item order; not a subject identity,,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,Common constructed-matrix layout,Results text (printed p. 535)
+species_as_published,Species of the sample,,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,,Results; title
+structure,"Structure the observation belongs to: Whole brain, Cerebral cortex, Cerebellum, Rest of brain, or a named cortical sub-part",,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,"Rest of brain (RoB): basal ganglia, diencephalon and brainstem. Cerebral cortex includes subcortical white matter",Results
+sex,Sex group of the observation (all four donors are men),,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,,Methods; Results
+measure,Measure code of the observation (see the measure rows below),,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,,Results
+stat,"Statistic reported: mean (printed as mean +/- SD), percent, or ratio",,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,All data reported are mean +/- SD (Data analysis),Results; Data analysis
+n,"Number of cases (four male brains, ages 50, 51, 54 and 71 years)",,n,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,Results opens: aged ~50 years (n = 3) or 70 years (n = 1); individual ages in Methods,Results; Methods
+value,"Value in project units: cell numbers in millions, mass in grams, percentages and ratios as printed",,,,primary,Homo sapiens,Azevedo_etal_2009_ResultsText,Converted from value_as_printed (billion cells x 1000); all other printed units already match the project unit,Results
+unit,Unit of value,,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,,Results
+value_as_printed,Value exactly as printed,,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,,Results
+unit_as_printed,Unit as printed (billion cells / g / % / ratio),,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,,Results
+sd_as_printed,"Printed standard deviation, in the printed unit",,SD,sd,info,Homo sapiens,Azevedo_etal_2009_ResultsText,,Results
+sd,Standard deviation in project units (billion cells x 1000 for cell numbers; otherwise as printed),,SD,sd,info,Homo sapiens,Azevedo_etal_2009_ResultsText,,Results
+range_low_as_printed,Printed lower bound of the range of individual values (whole-brain Neurons row only),,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,"78.82 billion neurons, the smallest of the four brains","Results, second paragraph"
+range_high_as_printed,Printed upper bound of the range of individual values (whole-brain Neurons row only),,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,"95.40 billion neurons, the largest of the four brains","Results, second paragraph"
+percent_as_printed,"Printed percentage belonging to the observation, where the text prints one (a share of a whole-brain total, or of mass)",,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,Kept as printed text so that a bound such as <1 is preserved,Results
+qualifier,"Qualifier printed in, or directly carried by, the supporting passage",,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,,Results
+source_page,Printed page of the supporting passage,,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,All rows: p. 535,Results
+source_locator,Paragraph locator of the supporting passage,,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,The verbatim wording is in the private snapshot (Evo-Trait-Data-sources); the public snapshot carries its sha256 token,Results
+source,Item that reports the value,,,,info,Homo sapiens,Azevedo_etal_2009_ResultsText,,
+Mass,Mass of the structure,Whole brain,Mass.g,mean,primary,Homo sapiens,Azevedo_etal_2009_ResultsText,"Whole-brain mass only: the text prints no per-structure mass means, only mass percentages (see MassPercent)","Results, first paragraph"
+TotalCells,Total number of cells (neurons + non-neuronal cells),,C.n,mean,primary,Homo sapiens,Azevedo_etal_2009_ResultsText,,"Results, first paragraph"
+Neurons,Number of neurons (NeuN-positive nuclei),,N.n,mean,primary,Homo sapiens,Azevedo_etal_2009_ResultsText,Whole-brain row carries the printed range of the four individual values,Results
+NonNeuronalCells,Number of non-neuronal cells (total minus neurons),,O.n,mean,primary,Homo sapiens,Azevedo_etal_2009_ResultsText,The paper's 'nonneuronal cells' are the Herculano-Houzel lineage's 'other cells',Results
+NeuronsPercent,"Printed percentage of all brain neurons in the structure, where no mean is printed (Rest of brain only)",,N.pct,percent,info,Homo sapiens,Azevedo_etal_2009_ResultsText,"Printed as fewer than 1%; the RoB neuron mean (0.69 billion) is in Table 1, not in the Results text","Results, second paragraph"
+MassPercent,Printed percentage of total brain mass in the structure,,Mass.pct,percent,info,Homo sapiens,Azevedo_etal_2009_ResultsText,,"Results, second paragraph"
+NonNeuronalNeuronalRatio,Ratio of non-neuronal to neuronal cells,,O/N,ratio,primary,Homo sapiens,Azevedo_etal_2009_ResultsText,,Results
+Method:observation_level,"One row per structure x measure printed statement; group means of the four donors, not individual measurements and not species means beyond this sample",,,,method,Homo sapiens,Azevedo_etal_2009_ResultsText,"The printed whole-brain neuron range is carried on the Neurons row, not as individual data rows",Results
+Method:units,"Cell numbers converted to millions (billion x 1000, SD likewise); mass in grams; percentages and ratios as printed",,,,method,Homo sapiens,Azevedo_etal_2009_ResultsText,,Results
