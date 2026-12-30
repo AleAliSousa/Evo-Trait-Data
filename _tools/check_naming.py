@@ -38,13 +38,17 @@ ROOT = os.environ.get("EVOM1_ROOT") or os.path.dirname(os.path.dirname(os.path.a
 # ---------------------------------------------------------------- editable allowances
 # (file, line) pairs that quote a wrong spelling ON PURPOSE, e.g. to document the mismatch.
 DELIBERATE = {
-    ('PUB', 'Armstrong__1979/Armstrong__1979_Tables1-9.R', 52),
-    ('PUB', 'Armstrong__1979/Armstrong__1979_Tables1-9.R', 84),
-    ('PUB', 'Armstrong__1979/Armstrong__1979_Tables1-9.R', 107),
-    ('PUB', '_keys/build_variable_definitions.R', 217),
     ('PUB', 'Weaver__2001/Weaver__2001_TableA-15.README.md', 11),
     ('PUB', '_keys/specimen_crosswalk/IDENTIFIER_JOIN_PASS_METHOD.md', 61),
     ('RES', 'specimen_registry/derived/RESTRICTED_identifier_join_results.md', 92),
+}
+# Step 54b: (repo, file, spelling) that a file quotes ON PURPOSE on any line. Line numbers move when a file is edited
+# (the four entries that stood above for these two files pointed at lines 52, 84, 107 and 217; the lines are 72, 104,
+# 127 and 221 today), so these are written by spelling: a value of the printed source in the Armstrong script, and
+# one name in a list of the key builder.
+DELIBERATE_SPELLING = {
+    ('PUB', 'Armstrong__1979/Armstrong__1979_Tables1-9.R', 'Armstrong_1979'),
+    ('PUB', '_keys/build_variable_definitions.R', 'Wiafe_2019'),
 }
 # snapshot filenames that legitimately depart from the convention
 SNAPSHOT_EXCEPTIONS = set()          # e.g. {'SomePaper_2001/odd_snapshot_name.xlsx'}
@@ -192,6 +196,26 @@ GENERATED_NAME = ('variable_catalog', 'packages_used', 'MIGRATED_INDEX',
                   'script_execution_log', 'script_failures_only')
 
 
+def allowed_spellings(root):
+    """Step 54b: the spellings that the owner allows inside ONE paper folder -> {paper folder: {spelling}}.
+    They are the lines of kind 'stem' of _tools/registry/file_name_exceptions.csv: the files of the items of
+    Nowak 1999 and Schlenska 1974 keep ONE underscore after the author (owner's decision of 27 December 2026,
+    step 54, answer 5). A FILE NAME with such a spelling inside that paper folder is reported at P4 with this reason
+    and never fails the check; a mention of the spelling inside the files of that folder is counted and not
+    listed. Anywhere else the same spelling is judged as before."""
+    out = collections.defaultdict(set)
+    p = os.path.join(root, '_tools', 'registry', 'file_name_exceptions.csv')
+    if os.path.isfile(p):
+        with open(p, encoding='utf-8', newline='') as fh:
+            for r in csv.DictReader(fh):
+                path, stem = (r.get('path') or '').strip(), (r.get('file_stem') or '').strip()
+                if (r.get('kind') or '').strip() == 'stem' and stem and '/' in path:
+                    pp = pubportion(stem.split('_'))
+                    if pp:
+                        out[unicodedata.normalize('NFC', path.split('/')[0])].add(pp[0])
+    return out
+
+
 def is_generated(rel):
     base = os.path.basename(rel)
     return rel.startswith(GENERATED_PREFIX) or any(n in base for n in GENERATED_NAME)
@@ -228,6 +252,7 @@ def main():
         repos.append(('RES', args.restricted))
 
     reg = read_registry(ROOT)
+    allowed = allowed_spellings(ROOT)          # step 54b
 
     # ---- canonical spellings: registry publication names + item-name prefixes + folder names
     canon = set()
@@ -275,8 +300,12 @@ def main():
         return None
 
     findings = []
+    n_allowed = [0]          # step 54b: mentions of an allowed spelling inside the files of its own paper folder
 
     def add(sev, kind, lab, path, line, found, canonical, note):
+        if lab == 'PUB' and found and found in allowed.get(path.split('/')[0], ()):          # step 54b
+            sev, note = 'P4', ('allowed spelling in this paper folder (_tools/registry/file_name_exceptions.csv) -- '
+                               'left as-is on purpose; ' + note)
         if path.startswith(HISTORICAL_PREFIX) or HISTORICAL_DATED.search(path) or '_snapshot.' in path:
             sev, note = 'P4', 'dated/archived copy -- left as-is on purpose; ' + note
         findings.append(dict(severity=sev, kind=kind, repo=lab, path=path, line=line,
@@ -361,6 +390,11 @@ def main():
                         r = check_token(m.group(1))
                         if not r:
                             continue
+                        if (lab, rel, r[1]) in DELIBERATE_SPELLING:          # step 54b
+                            continue
+                        if lab == 'PUB' and r[1] in allowed.get(rel.split('/')[0], ()):
+                            n_allowed[0] += 1          # step 54b: counted, not listed (the file NAMES are listed at P4)
+                            continue
                         if is_code:
                             sev = 'P4' if re.match(r'\s*#', line) else 'P2'
                             kind = 'code_comment' if sev == 'P4' else 'code_string'
@@ -403,6 +437,8 @@ def main():
         print("findings           : %d in scope, %d skipped as source/comparison files"
               % (sum(1 for f in findings if f['in_scope'] == 'yes'),
                  sum(1 for f in findings if f['in_scope'] == 'no')))
+        print("allowed spellings  : %d mention(s) inside the files of their own paper folder, not listed "
+              "(_tools/registry/file_name_exceptions.csv)" % n_allowed[0])          # step 54b
         by = collections.Counter((f['severity'], f['kind']) for f in findings if f['in_scope'] == 'yes')
         for (sev, kind), n in sorted(by.items()):
             print("   %-3s %-22s %d" % (sev, kind, n))
