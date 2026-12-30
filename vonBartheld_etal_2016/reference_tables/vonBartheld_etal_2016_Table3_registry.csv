@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"von Bartheld, C. S., Bahney, J., & Herculano-Houzel, S. (2016). The search for true numbers of neurons and glial cells in the human brain: A review of 150 years of cell counting. Journal of Comparative Neurology, 524(18), 3865–3895. https://doi.org/10.1002/cne.24040"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,vonBartheld
+other author(s),etal
+year,2016
+Publication name,vonBartheld_etal_2016
+DOI (or Alt),10.1002%2Fcne.24040
+Item name,vonBartheld_etal_2016_Table3
+Item encoded,10.1002%2Fcne.24040_Table3
+DOI URL,https://doi.org/10.1002/cne.24040
+Item full original title,Table 3. Types of Glial Cells Contributing to the Total Number of Glia in the Human Brain
+"Source format (table, figure, text; legibility notes)",table (printed p. 3874; fully legible; transcribed from the publisher PDF and cross-checked against the PMC XML; row shading read from the page render)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Rows shaded in gray in print report the cited study’s own primary data (printed footnote); the reader carries this as the per-row data_role. The Glees 1955 entry has a printed continuation line (""Review of Kryspin-Exner’s work""), kept as its own snapshot row and merged into the Glees record’s comments by the reader."
+Progress stage,"Built 2026-12-27 (AI assistant): snapshot in printed form, R reader, analysis CSV (23 rows), public TSV, definitions, references, README"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-27
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC5063692/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,glial cell types
+Taxon,Homo sapiens
+Main Trait(s),glial cell type proportions (percent of glial cells)
+Other Trait(s),oligodendrocyte share; astrocyte share; microglia share
+"Material type (e.g. histological, MRI)",compiled literature (human postmortem brain counts)
+Method,"literature compilation (histology, as reported)"
+Measure type,percent
+Team,von Bartheld
+Collection,General
+Data role (primary/secondary/both),both
+Source (if secondary),"Compilation: per-row Authors and Year columns -> reference_tables/vonBartheld_etal_2016_Table3_references.csv (15 keys); shaded rows are the cited studies’ own data, the rest compiled claims"
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

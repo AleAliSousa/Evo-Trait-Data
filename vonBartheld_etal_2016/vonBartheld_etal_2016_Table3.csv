@@ -1,0 +1,24 @@
+"oligodendrocytes_printed","oligodendrocytes_pct","oligodendrocytes_pct_min","oligodendrocytes_pct_max","oligodendrocytes_bound","astrocytes_printed","astrocytes_pct","astrocytes_pct_min","astrocytes_pct_max","astrocytes_bound","microglia_printed","microglia_pct","microglia_pct_min","microglia_pct_max","microglia_bound","comments","authors","year","species_as_published","Species","footnote_1","footnote_2","primary_data_shaded","references","data_role","source_row"
+"29%",29,29,29,"","61.5%",61.5,61.5,61.5,"","9.5%",9.5,9.5,9.5,"","Visual Cortex","Kryspin-Exner","1952","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Kryspin-Exner, 1952","primary",3
+"40%",40,40,40,"","54%",54,54,54,"","",,,,"","Caudatum","Kryspin-Exner","1952","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Kryspin-Exner, 1952","primary",4
+"57%",57,57,57,"","",,,,"","",,,,"","Pallidum","Kryspin-Exner","1952","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Kryspin-Exner, 1952","primary",5
+"52-74%",63,52,74,"","30-40%",35,30,40,"","6-8%",7,6,8,"","Thalamus","Kryspin-Exner","1952","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Kryspin-Exner, 1952","primary",6
+"77.5%",77.5,77.5,77.5,"","",,,,"","",,,,"","Nucleus ruber","Kryspin-Exner","1952","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Kryspin-Exner, 1952","primary",7
+"62%",62,62,62,"","",,,,"","",,,,"","Substantia nigra, pc","Kryspin-Exner","1952","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Kryspin-Exner, 1952","primary",8
+"29-77.5%",53.25,29,77.5,"","30-61.5%",45.75,30,61.5,"","6-9.5%",7.75,6,9.5,"","various regions; Review of Kryspin-Exner’s work","Glees","1955","Homo sapiens","Homo sapiens",FALSE,FALSE,FALSE,"Glees, 1955","secondary",9
+"51%",51,51,51,"","40%",40,40,40,"","9%",9,9,9,"","Motor Cortex, layer V","Brownson","1956","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Brownson, 1956","primary",11
+"45%",45,45,45,"","45%",45,45,45,"","10%",10,10,10,"","GM","Pope","1958","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Pope, 1958","primary",12
+"<67%",67,67,67,"<",">23%",23,23,23,">","10%",10,10,10,"","WM","Pope","1958","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Pope, 1958","primary",13
+"52%",52,52,52,"","39%",39,39,39,"","9%",9,9,9,"","Motor Cortex","Windle (Brownson)","1958","Homo sapiens","Homo sapiens",FALSE,FALSE,FALSE,"Windle (Brownson), 1958","secondary",14
+"45%",45,45,45,"","45%",45,45,45,"","10%",10,10,10,"","GM","Windle (Pope)","1958","Homo sapiens","Homo sapiens",FALSE,FALSE,FALSE,"Windle (Pope), 1958","secondary",15
+"67%",67,67,67,"","",,,,"","",,,,"","WM","Windle (Pope)","1958","Homo sapiens","Homo sapiens",FALSE,FALSE,FALSE,"Windle (Pope), 1958","secondary",16
+"36.6%",36.6,36.6,36.6,"","46.5%",46.5,46.5,46.5,"","16.8%",16.8,16.8,16.8,"","Frontal Cortex GM","Pope","1959","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Pope, 1959","primary",17
+"69%",69,69,69,"","24%",24,24,24,"","6.9%",6.9,6.9,6.9,"","Frontal Cortex WM","Pope","1959","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Pope, 1959","primary",18
+"50.9%¹",50.9,50.9,50.9,"","40.8%¹",40.8,40.8,40.8,"","16.7%²",16.7,16.7,16.7,"","Frontal Cortex","Schlote","1959","Homo sapiens","Homo sapiens",TRUE,TRUE,TRUE,"Schlote, 1959","primary",19
+"45%",45,45,45,"","45%",45,45,45,"","10%",10,10,10,"","Cortex","Blinkov & Glezer","1968","Homo sapiens","Homo sapiens",FALSE,FALSE,FALSE,"Blinkov & Glezer, 1968","secondary",20
+"24.5-69.2%¹",46.85,24.5,69.2,"","25.6-63.2%¹",44.4,25.6,63.2,"","9-28.1%²",18.55,9,28.1,"","Data: Schlote, 1959","Hess & Thalheimer","1971","Homo sapiens","Homo sapiens",TRUE,TRUE,FALSE,"Hess & Thalheimer, 1971","secondary",21
+"75%",75,75,75,"","19%",19,19,19,"","",,,,"","Neocortex GM","Pelvig et al.","2003","Homo sapiens","Homo sapiens",FALSE,FALSE,FALSE,"Pelvig et al., 2003","secondary",22
+"5%",5,5,5,"","80%",80,80,80,"","10-15%",12.5,10,15,"","CNS","Verkhratsky & Butt","2007","Homo sapiens","Homo sapiens",FALSE,FALSE,FALSE,"Verkhratsky & Butt, 2007","secondary",23
+"74.6-75.6%",75.1,74.6,75.6,"","17.3-20.2%",18.75,17.3,20.2,"","5.2-6.5%",5.85,5.2,6.5,"","Males, females Neocortex (GM)","Pelvig et al.","2008","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Pelvig et al., 2008","primary",24
+"",,,,"","",,,,"","15-18%",16.5,15,18,"","Males, Neocortex","Lyck et al.","2009","Homo sapiens","Homo sapiens",FALSE,FALSE,TRUE,"Lyck et al., 2009","primary",25
+"75%",75,75,75,"","20%",20,20,20,"","5%",5,5,5,"","Neocortex (GM)","Verkhratsky & Butt","2013","Homo sapiens","Homo sapiens",FALSE,FALSE,FALSE,"Verkhratsky & Butt, 2013","secondary",26

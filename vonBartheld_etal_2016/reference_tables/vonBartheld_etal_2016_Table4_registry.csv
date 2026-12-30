@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"von Bartheld, C. S., Bahney, J., & Herculano-Houzel, S. (2016). The search for true numbers of neurons and glial cells in the human brain: A review of 150 years of cell counting. Journal of Comparative Neurology, 524(18), 3865–3895. https://doi.org/10.1002/cne.24040"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,vonBartheld
+other author(s),etal
+year,2016
+Publication name,vonBartheld_etal_2016
+DOI (or Alt),10.1002%2Fcne.24040
+Item name,vonBartheld_etal_2016_Table4
+Item encoded,10.1002%2Fcne.24040_Table4
+DOI URL,https://doi.org/10.1002/cne.24040
+Item full original title,Table 4. Estimates of Cell Numbers in the Human Cerebellum (Both Sides Together)
+"Source format (table, figure, text; legibility notes)",table (printed p. 3875; fully legible; transcribed from the publisher PDF and cross-checked against the PMC XML)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,The five printed section headings (Purkinje cells; Granule cells (granule neurons); Total neurons; Glial cells; Non-neuronal cells) are kept as snapshot rows and carried as the CSV’s cell_type column. The Kiessling et al. 2014 Purkinje-cell row carries the printed footnote 1 (data from 10-11-month-old infants). Printed superscripts are written as ^6/^9 in the snapshot.
+Progress stage,"Built 2026-12-27 (AI assistant): snapshot in printed form, R reader, analysis CSV (28 rows), public TSV, definitions, references, README"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-27
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pmc.ncbi.nlm.nih.gov/articles/PMC5063692/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human cerebellum cell numbers
+Taxon,Homo sapiens
+Main Trait(s),cerebellar cell numbers (Purkinje cells; granule cells; total neurons)
+Other Trait(s),glial cell number; non-neuronal cell number
+"Material type (e.g. histological, MRI)",compiled literature (human postmortem brain counts)
+Method,"literature compilation (histology, stereology and isotropic fractionator, as reported)"
+Measure type,cell count
+Team,von Bartheld
+Collection,General
+Data role (primary/secondary/both),secondary
+Source (if secondary),Compilation: per-row Author and Year column -> reference_tables/vonBartheld_etal_2016_Table4_references.csv (18 keys); no row is this review’s own measurement
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
