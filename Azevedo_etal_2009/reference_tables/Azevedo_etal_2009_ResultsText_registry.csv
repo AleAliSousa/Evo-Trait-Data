@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Azevedo, F. A. C., Carvalho, L. R. B., Grinberg, L. T., Farfel, J. M., Ferretti, R. E. L., Leite, R. E. P., Jacob Filho, W., Lent, R., & Herculano-Houzel, S. (2009). Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain. Journal of Comparative Neurology, 513(5), 532–541. https://doi.org/10.1002/cne.21974"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Azevedo
+other author(s),etal
+year,2009
+Publication name,Azevedo_etal_2009
+DOI (or Alt),10.1002%2Fcne.21974
+Item name,Azevedo_etal_2009_ResultsText
+Item encoded,10.1002%2Fcne.21974_ResultsText
+DOI URL,https://doi.org/10.1002/cne.21974
+Item full original title,"Results text: cellular composition of the human brain (whole brain, cerebral cortex, cerebellum, rest of brain)"
+"Source format (table, figure, text; legibility notes)","text (Results, printed p. 535; two-column layout reconstructed in reading order; all values verified against the rendered page image)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Mean +/- SD values reported in the Results text for the four male donors: 21 observations (structure totals, neuronal and non-neuronal counts, printed percentages, nonneuronal/neuronal ratios, and the cortical white-matter sub-analysis), including the printed range of whole-brain neuron numbers (78.82-95.40 billion). Constructed snapshot: the public file is the redacted twin (source wording hashed); the unredacted snapshot is in Evo-Trait-Data-sources at the same path. The Expected values of the scaling-rules paragraph are predictions from Herculano-Houzel et al. (2007), not this paper's data, and are not captured. Goriely (2025) reconstituted individual values are not entered as data rows."
+Progress stage,"Built 2026-12-25 (AI assistant): constructed snapshot (redacted twin), R reader, analysis CSV (21 rows), public TSV, definitions, internal check"
+Snapshot frozen date (script is frozen OR no script / manual),2026-12-25
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://pubmed.ncbi.nlm.nih.gov/19226510/
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human brain cell numbers
+Taxon,"Homo sapiens (4 male brains, ages 50, 51, 54 and 71 years)"
+Main Trait(s),"absolute cell numbers (total, neuronal, non-neuronal), mass, printed percentages and nonneuronal/neuronal ratios of the whole brain, cerebral cortex, cerebellum and rest of brain"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem human brain tissue
+Method,isotropic fractionator
+Measure type,cell count; mass (g); percent; ratio
+Team,HH
+Collection,HH
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
