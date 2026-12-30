@@ -23,7 +23,7 @@ Group means (with CV, p-value and percent change) of **total cell numbers** and 
 (SN; pigmented neurons only, no glia), putamen (PU), caudate nucleus (CN), globus pallidus (GP), subthalamic
 nucleus (STN), red nucleus (RN). There are 42 printed rows (21 per section) × 2 groups, giving **84 analysis rows**.
 `n_subjects` comes from Table 1 (11 per group for PU/CN/GP; 10 for SN/STN/RN). Regional **volumes** are not in
-this table: see sibling item `Salvesen_etal_2015_text`.
+this table: see sibling item `Salvesen_etal_2015_Text`.
 
 Precision caveat (authors, p. 108): CE exceeded CV/2 for **microglia in general** and for **MSA red-nucleus
 astrocytes**. These rows are flagged in `note`.

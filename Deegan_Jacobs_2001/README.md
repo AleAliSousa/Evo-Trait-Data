@@ -1,4 +1,4 @@
-Build status update, 2026-10-21 (supersedes earlier pending inventory below): all scoped items in this folder are built and wired to the source browser: Deegan_Jacobs_2001_TextResults. Individual item READMEs describe grain, definitions and species-merge eligibility. Registry owner paste and printed-source visual sign-off remain pending.
+Build status update, 2026-10-21 (supersedes earlier pending inventory below): all scoped items in this folder are built and wired to the source browser: Deegan_Jacobs_2001_ResultsText. Individual item READMEs describe grain, definitions and species-merge eligibility. Registry owner paste and printed-source visual sign-off remain pending.
 
 # Deegan & Jacobs 2001
 

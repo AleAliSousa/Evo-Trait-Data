@@ -1,4 +1,4 @@
-Build status update, 2026-10-21 (supersedes earlier pending inventory below): all scoped items in this folder are built and wired to the source browser: Hiwatashi_etal_2011_TextResults. Individual item READMEs describe grain, definitions and species-merge eligibility. Registry owner paste and printed-source visual sign-off remain pending.
+Build status update, 2026-10-21 (supersedes earlier pending inventory below): all scoped items in this folder are built and wired to the source browser: Hiwatashi_etal_2011_ResultsText. Individual item READMEs describe grain, definitions and species-merge eligibility. Registry owner paste and printed-source visual sign-off remain pending.
 
 # Hiwatashi et al. 2011
 

@@ -23,7 +23,7 @@ SN/STN/RN: Controls n = 10, MSA n = 10) and the separate qRT-PCR tissue set (Con
 For each: age mean [range], male/female, post-mortem interval mean [range], left/right hemisphere and fixed
 hemisphere weight mean [range] (g). Footnote a: some samples were omitted from some assessments for
 technical artifacts or lack of tissue. This table is the source of the `n_subjects` used by
-`Salvesen_etal_2015_Table4` and `Salvesen_etal_2015_text`.
+`Salvesen_etal_2015_Table4` and `Salvesen_etal_2015_Text`.
 
 ## Pipeline
 

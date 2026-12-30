@@ -14,7 +14,7 @@
 ## Writes (frozen; the build scripts READ these and never regenerate them):
 ##   Salvesen_etal_2015_Table4_snapshot.xlsx  (sheet "Table4", 50 rows x 8 cols)
 ##   Salvesen_etal_2015_Table1_snapshot.xlsx  (sheet "Table1", 13 rows x 7 cols)
-##   Salvesen_etal_2015_text_snapshot.csv     (constructed: Results-text volumes)
+##   Salvesen_etal_2015_Text_snapshot.csv     (constructed: Results-text volumes)
 ##
 ## Frozen-file guard: if a snapshot exists and the extraction differs, the new
 ## capture is written to *_snapshot_NEW.<ext> and the run stops.
