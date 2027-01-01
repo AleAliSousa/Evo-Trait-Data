@@ -1,0 +1,14 @@
+# Andersen et al. 2003 — human cerebellar ageing
+
+Andersen, B. B., Gundersen, H. J. G., & Pakkenberg, B. (2003). Aging of the human cerebellum: A stereological study. Journal of Comparative Neurology, 466, 356–365. https://doi.org/10.1002/cne.10884
+
+Primary design-based stereology (Cavalieri volumes, optical disector counts, nucleator/rotator cell volumes) in 19 normal Danish men, 19-84 y, cerebella collected 1987-1991 at Bispebjerg, Copenhagen. Four regions: anterior lobe, posterior lobe, vermis, flocculonodular lobe. Individual cell numbers/volumes are plotted only (Figures 3-7), not tabulated; Table 1 is individual.
+
+**Counted once:** five brains (age 69-78 y) were previously included in Andersen et al. 1992 (held as Andersen_etal_1992_Table4-Table7). The 2003 estimates use doubled rod sampling and mostly the rotator (first five cerebella nucleator, as in 1992); the paper notes newer results mostly correspond to 1992 except flocculonodular layer volumes, first estimated too low. Do not pool 1992 and 2003 as independent samples; for the five shared brains the 2003 values supersede in precision but both are kept as printed. **Copenhagen collection caveat:** same Bispebjerg collection tradition as Pelvig 2008, Kjær 2017/Sigaard 2016 and Nykjær 2017; this cohort is adult men collected 1987-1991, ages disjoint from the developmental pair. Overlap with other adult Copenhagen control groups is not documented in the paper and was not assumed - never pool as independent without a cohort check.
+
+Items: Table1 (20 rows), Table2 (15), Table3 (10), Table4 (10), Table5 (25), Figure3 (56 points), Figure4 (38), Figure5 (37), Figure6 (37), Figure7 (36), Figure8 (47), ResultsText (27 records).
+Non-itemised: Figures 1-2 are photographs/methods images with no quantitative item data.
+Printed faults: Table 5 volume header mm3 for cm3 values; abstract totals/CVs differ from Table 4; decimal commas in Results (26,1% / 26,9%); fixation counts inconsistent (Methods 16/19 within 24 h vs Table 1 showing 15 at 1.0 day or less; Results "three brains with longer fixation delay"). See `reference_tables/Andersen_etal_2003_errata.csv`.
+Source: `Andersen_etal_2003/Andersen_etal_2003_article.pdf` in Evo-Trait-Data-sources (262,311 bytes, sha256 3a0142838d33a153584893b2c1faf9dd5070e162bcc85b55b104de4ce9c9a84f). Species-key proposal in reference_tables; adoption into `_keys/` is an owner step.
+
+All items primary, Team Pakkenberg, **Pending human RA**. Printed/drawn values kept as printed/drawn. Figure digitization: template correlation on extracted 1-bit figure rasters, piecewise calibration through printed ticks (calibrations files), occluded markers adjudicated (adjudications files; n=18 series kept without inventing values). Readers/replots/internal checks are R; run with `LC_ALL=C.UTF-8 Rscript --vanilla <item>.R`. validate_dataset_item() may be unavailable where R package fs is missing.
