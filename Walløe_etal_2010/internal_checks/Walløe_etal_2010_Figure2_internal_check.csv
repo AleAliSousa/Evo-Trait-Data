@@ -1,0 +1,15 @@
+check_id,basis,observed,printed,difference,tolerance,status,note
+A_harp_mean_vs_bar,Figure 2 digitized dot mean vs drawn mean bar,6.06694,6.063,0.003940000000000055,0.22126,agree,
+A_harp_mean_vs_table2,Figure 2 digitized mean vs Table 2 mean,6.06694,6.1,0.03305999999999987,0.222,agree,
+A_harp_cv_vs_table2,Figure 2 digitized CV vs Table 2 CV,0.130735,0.49,0.3592646986615481,0.05,reported,"Printed CV irreproducible from figure spread; reported, kept as printed."
+A_porpoise_mean_vs_bar,Figure 2 digitized dot mean vs drawn mean bar,14.9569,14.9804,0.023519999999997765,0.39960799999999996,agree,
+A_porpoise_mean_vs_table2,Figure 2 digitized mean vs Table 2 mean,14.9569,14.9,0.056880000000001374,0.398,agree,
+A_porpoise_cv_vs_table2,Figure 2 digitized CV vs Table 2 CV,0.0483837,0.34,0.2916162693539137,0.05,reported,"Printed CV irreproducible from figure spread; reported, kept as printed."
+B_harp_mean_vs_bar,Figure 2 digitized dot mean vs drawn mean bar,68.5363,68.7059,0.1695799999999963,1.474118,agree,
+B_porpoise_mean_vs_bar,Figure 2 digitized dot mean vs drawn mean bar,90.6588,90.8235,0.1646599999999978,1.9164700000000001,agree,
+C_harp_mean_vs_bar,Figure 2 digitized dot mean vs drawn mean bar,92.9965,92.9412,0.05527999999999622,1.9588240000000001,agree,
+C_harp_mean_vs_table2,Figure 2 digitized mean vs Table 2 mean,92.9965,93.1,0.10352000000000317,1.962,agree,
+C_harp_cv_vs_table2,Figure 2 digitized CV vs Table 2 CV,0.212337,0.31,0.09766302469833865,0.05,reported,"Printed CV irreproducible from figure spread; reported, kept as printed."
+C_porpoise_mean_vs_bar,Figure 2 digitized dot mean vs drawn mean bar,166.118,166.274,0.15683999999998832,3.42549,agree,
+C_porpoise_mean_vs_table2,Figure 2 digitized mean vs Table 2 mean,166.118,166,0.11766000000000076,3.4200000000000004,agree,
+C_porpoise_cv_vs_table2,Figure 2 digitized CV vs Table 2 CV,0.0873403,0.4,0.3126597499998735,0.05,reported,"Printed CV irreproducible from figure spread; reported, kept as printed."

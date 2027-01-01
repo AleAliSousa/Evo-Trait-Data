@@ -1,0 +1,12 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+individual,Animal number as printed in Table 1,,identifier,,info,,Mortensen_etal_2014_Table1,,"Table 1, article p. 3"
+hemisphere,Hemisphere used for the stereological estimates (chosen at random per animal),brain,,,info,Globicephala melas,Mortensen_etal_2014_Table1,,"Table 1, article p. 3"
+sex,"Sex of the animal, spelled out",whole animal,sex,,info,Globicephala melas,Mortensen_etal_2014_Table1,,"Table 1, article p. 3"
+sex_as_printed,Sex as printed (F or M),whole animal,sex,,info,Globicephala melas,Mortensen_etal_2014_Table1,,"Table 1, article p. 3"
+length_m,Body length in metres,whole animal,length,,primary,Globicephala melas,Mortensen_etal_2014_Table1,,"Table 1, article p. 3"
+sexual_maturity,Sexual maturity class as printed (juvenile or adult),whole animal,maturity,,info,Globicephala melas,Mortensen_etal_2014_Table1,,"Table 1, article p. 3"
+total_brain_weight_g,Total brain weight in grams,brain,mass,,primary,Globicephala melas,Mortensen_etal_2014_Table1,Mean of the 10 printed weights is 3608.2 g; the adult mean is 3889 g.,"Table 1, article p. 3"
+species_as_published,Species name as published,,,,info,,Mortensen_etal_2014_Table1,,Title/abstract
+observation_level,Level of the observation,,,,info,,Mortensen_etal_2014_Table1,,
+source_locator,Where in the paper the value is printed,,,,info,,Mortensen_etal_2014_Table1,,
+Method:cohort,10 long-finned pilot whales from a Faroe Islands hunt overseen by local authorities and NAMMCO; all healthy; brains in 4.5% formalin for 4 months; one hemisphere chosen at random per animal.,,,,info,Globicephala melas,Mortensen_etal_2014_Table1,,"Materials and Methods, article pp. 2-3"

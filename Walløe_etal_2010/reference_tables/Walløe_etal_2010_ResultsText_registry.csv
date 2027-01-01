@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Walløe, S., Eriksen, N., Dabelsteen, T., & Pakkenberg, B. (2010). A neurological comparative study of the harp seal (Pagophilus groenlandicus) and harbor porpoise (Phocoena phocoena) brain. The Anatomical Record, 293(12), 2129–2135. https://doi.org/10.1002/ar.21295"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Walløe
+other author(s),etal
+year,2010
+Publication name,Walløe_etal_2010
+DOI (or Alt),10.1002%2Far.21295
+Item name,Walløe_etal_2010_ResultsText
+Item encoded,10.1002%2Far.21295_ResultsText
+DOI URL,https://doi.org/10.1002/ar.21295
+Item full original title,Results text: group values in prose
+"Source format (table, figure, text; legibility notes)","text snapshot, wording redacted"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"t/p qualifiers, ratios, r2 as printed."
+Progress stage,Built 2027-01-01 (AI assistant): snapshot CSV; R reader; analysis CSV (20 rows); public TSV; definitions
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,seal/porpoise neocortex stereology
+Taxon,Cetaceans; Carnivora
+Main Trait(s),prose group values
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,design-based stereology
+Measure type,values as printed/drawn
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

@@ -1,0 +1,21 @@
+record_id,journal_page,section,structure_as_printed,group_as_printed,measure_as_printed,mean_as_printed,sd_as_printed,cv_as_printed,unit_as_printed,n_as_printed,range_as_printed,percent_as_printed,r_as_printed,r2_as_printed,slope_as_printed,intercept_as_printed,slope_ci_as_printed,intercept_ci_as_printed,p_as_printed,qualifier_as_printed,source_wording
+r01,2,Materials and Methods,subjects,both sexes,number of subjects,10,,,subjects,10,,,,,,,,,,Faroe Islands hunt; NAMMCO oversight; healthy; juvenile/adult by sexual maturity,sha256:9ae35c1f113e21e8
+r02,2,Materials and Methods,brain,both sexes,formalin fixation,4.5,,,% formalin,10,,,,,,,,,,4 months; one hemisphere at random,sha256:6648ba41b997b700
+r03,5,Results,neocortex,all,total number of neurons,37.2,,,10^9 cells,10,29.1–46.3,,,,,,,,,mean,sha256:236ca6ffbd667f66
+r04,5,Results,neocortex,all,total number of glial cells,127,,,10^9 cells,10,99.9–183,,,,,,,,,mean,sha256:5462b35f2e632e40
+r05,5,Results,neocortex,all,glial cell/neuron ratio,3.4,,,ratio,10,,,,,,,,,,printed 3.4/1,sha256:caf27e96d429b25a
+r06,5,Results,auditory cortex,all,total number of neurons,2.3,,,10^9 cells,10,,,,,,,,,,mean,sha256:71f858cb0a977459
+r07,5,Results,auditory cortex,all,total number of glial cells,8.3,,,10^9 cells,10,,,,,,,,,,mean,sha256:945532be68175d81
+r08,5,Results,visual cortex,all,total number of neurons,2.3,,,10^9 cells,10,,,,,,,,,,mean,sha256:050792c9d184a914
+r09,5,Results,visual cortex,all,total number of glial cells,7.6,,,10^9 cells,10,,,,,,,,,,mean,sha256:66e9fdc9669360d0
+r10,5,Results,neocortex,all,neuron density,30.9,,,10^6 cells/cm3,10,,,,,,,,,,mean,sha256:fe0f03cf7c5edfa8
+r11,5,Results,auditory cortex,all,neuron density,27.4,,,10^6 cells/cm3,10,,,,,,,,,,mean,sha256:2aef5dbcec7fee25
+r12,5,Results,visual cortex,all,neuron density,32.3,,,10^6 cells/cm3,10,,,,,,,,,,mean,sha256:a6eee2ee3c2bf3f4
+r13,5,Results,neocortex,all,glial cell density,105,,,10^6 cells/cm3,10,,,,,,,,,,mean,sha256:0b631d108f4ff16a
+r14,5,Results,auditory cortex,all,glial cell density,97.3,,,10^6 cells/cm3,10,,,,,,,,,,mean,sha256:73a71f8f48c8bb50
+r15,5,Results,visual cortex,all,glial cell density,107,,,10^6 cells/cm3,10,,,,,,,,,,mean,sha256:775788875046ce14
+r16,5,Results,neocortex,both sexes,sexual dimorphism qualifier,,,,,10,,,,,,,,,,"no sexual dimorphism in cell number, neocortical volume or neuron density",sha256:416cdabe27f0d6aa
+r17,5,Results,neocortex,all,correlation qualifier,,,,,10,,,,,,,,,,no significant correlations: brain weight vs total cell number; volume vs neuron number; brain weight vs density; volume vs density,sha256:a025e83da14d4483
+r18,5,Results,auditory vs visual cortex,all,volume difference p-value,,,,,10,,,,,,,,,0.018,auditory volume greater than visual; Wilcoxon,sha256:d6de7f63317bfec8
+r19,5,Results,auditory vs visual cortex,all,cell number difference qualifier,,,,,10,,,,,,,,,,no significant difference in neuron or glial number,sha256:d55ff5949f71f1ab
+r20,5,Results,neocortex,all,correlation r2 as printed,,,,,10,,,,0.6,,,,,0.08,"printed r2 = 0.6, P = 0.08, Spearman; notation as printed",sha256:8a4f0fd68166c770

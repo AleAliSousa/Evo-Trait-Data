@@ -1,0 +1,19 @@
+check_id,basis,observed,printed,difference,tolerance,status,note
+A_neurons_left_right_maxdiff,"Figure 5 left vs right panel same values, max abs difference (plotted units)",0.5233,0,0.5233000000000008,0.6,agree,Same five y-values plotted twice.
+A_glial_left_right_maxdiff,"Figure 5 left vs right panel same values, max abs difference (plotted units)",0.5819,0,0.5819000000000045,0.6,agree,Same five y-values plotted twice.
+B_neurons_left_right_maxdiff,"Figure 5 left vs right panel same values, max abs difference (plotted units)",0.1562,0,0.15620000000000012,0.6,agree,Same five y-values plotted twice.
+B_glial_left_right_maxdiff,"Figure 5 left vs right panel same values, max abs difference (plotted units)",0,0,0.0,0.6,agree,Same five y-values plotted twice.
+C_neurons_left_right_maxdiff,"Figure 5 left vs right panel same values, max abs difference (plotted units)",0.0633,0,0.06329999999999991,0.6,agree,Same five y-values plotted twice.
+C_glial_left_right_maxdiff,"Figure 5 left vs right panel same values, max abs difference (plotted units)",0,0,0,0.6,agree,Same five y-values plotted twice.
+A_neurons_mean,"Figure 5 digitized mean (left panel, plotted units) vs Table 3 (converted)",12.4306,12.8,0.36941999999999986,1.224,agree,B/C panels plotted in 10^8 cells.
+A_neurons_cv,Figure 5 digitized CV vs Table 3,0.195928,0.1,0.09592825054419984,0.09,CHECK,
+A_glial_mean,"Figure 5 digitized mean (left panel, plotted units) vs Table 3 (converted)",98.0706,98.2,0.12940000000000396,8.056000000000001,agree,B/C panels plotted in 10^8 cells.
+A_glial_cv,Figure 5 digitized CV vs Table 3,0.19497,0.17,0.024969886612007386,0.09,agree,
+B_neurons_mean,"Figure 5 digitized mean (left panel, plotted units) vs Table 3 (converted)",4.53126,4.7,0.16873999999999967,0.5760000000000001,agree,B/C panels plotted in 10^8 cells.
+B_neurons_cv,Figure 5 digitized CV vs Table 3,0.33164,0.21,0.12164037906941114,0.09,CHECK,
+B_glial_mean,"Figure 5 digitized mean (left panel, plotted units) vs Table 3 (converted)",37.8485,38.8,0.9514999999999958,3.304,agree,B/C panels plotted in 10^8 cells.
+B_glial_cv,Figure 5 digitized CV vs Table 3,0.250166,0.25,0.00016632736448224383,0.09,agree,
+C_neurons_mean,"Figure 5 digitized mean (left panel, plotted units) vs Table 3 (converted)",2.18988,2.3,0.11011999999999977,0.384,agree,B/C panels plotted in 10^8 cells.
+C_neurons_cv,Figure 5 digitized CV vs Table 3,0.258981,0.27,0.0110186231693718,0.09,agree,
+C_glial_mean,"Figure 5 digitized mean (left panel, plotted units) vs Table 3 (converted)",17.3875,17.4,0.01249999999999929,1.5919999999999999,agree,B/C panels plotted in 10^8 cells.
+C_glial_cv,Figure 5 digitized CV vs Table 3,0.119391,0.14,0.020609436791265118,0.09,agree,

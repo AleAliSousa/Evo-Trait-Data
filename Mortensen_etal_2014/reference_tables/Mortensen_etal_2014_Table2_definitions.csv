@@ -1,0 +1,16 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+structure,"Brain structure (neocortex, primary auditory cortex, primary visual cortex)",,,,info,Globicephala melas,Mortensen_etal_2014_Table2,Auditory/visual areas identified macroscopically from assumed odontocete arrangement.,"Table 2, article p. 4"
+measure,"Quantity measured, normalised wording",,,,info,Globicephala melas,Mortensen_etal_2014_Table2,,"Table 2, article p. 4"
+measure_as_printed,Block heading exactly as printed,,,,info,Globicephala melas,Mortensen_etal_2014_Table2,"Glial number heading omits ', 10^9' as printed.","Table 2, article p. 4"
+sex_group,"Sex group, spelled out (female n=3, male n=7, all n=10)",,sex,,info,Globicephala melas,Mortensen_etal_2014_Table2,,"Table 2, article p. 4"
+group_as_printed,"Group label as printed (F, M, All)",,sex,,info,Globicephala melas,Mortensen_etal_2014_Table2,,"Table 2, article p. 4"
+mean,Printed group mean in the printed unit,neocortex/auditory/visual cortex,"cell number, density, volume or ratio",mean,primary,Globicephala melas,Mortensen_etal_2014_Table2,"Bilateral totals (one hemisphere counted, doubled).","Table 2, article p. 4"
+ce,"Coefficient of error of the stereological estimate, as printed in CE (CV)",neocortex/auditory/visual cortex,,CE,info,Globicephala melas,Mortensen_etal_2014_Table2,Not printed for density and ratio blocks.,"Table 2, article p. 4"
+cv,"Coefficient of variation (SD/mean), as printed in CE (CV)",neocortex/auditory/visual cortex,,CV,info,Globicephala melas,Mortensen_etal_2014_Table2,Not printed for density and ratio blocks.,"Table 2, article p. 4"
+unit,"Unit of the mean as printed (10^9 cells, 10^6/cm3, cm3, ratio)",,,,info,Globicephala melas,Mortensen_etal_2014_Table2,,"Table 2, article p. 4"
+n,Animals in the group,,,,info,Globicephala melas,Mortensen_etal_2014_Table2,,Table 1
+species_as_published,Species name as published,,,,info,,Mortensen_etal_2014_Table2,,Title/abstract
+observation_level,Level of the observation,,,,info,,Mortensen_etal_2014_Table2,,
+source_locator,Where in the paper the value is printed,,,,info,,Mortensen_etal_2014_Table2,,
+note,Printed-fault and reading notes,,,,info,Globicephala melas,Mortensen_etal_2014_Table2,,
+Method:stereology,"Optical fractionator on one randomly chosen hemisphere, totals doubled; shrinkage under 5% treated as negligible; counting frames 4500 um2 (neurons) and 1200 um2 (glia).",,,,info,Globicephala melas,Mortensen_etal_2014_Table2,,"Materials and Methods, article pp. 2-3"

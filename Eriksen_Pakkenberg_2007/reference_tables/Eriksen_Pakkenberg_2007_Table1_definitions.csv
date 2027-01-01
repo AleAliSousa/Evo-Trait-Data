@@ -1,0 +1,11 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+animal,Animal.,,,,info,Balaenoptera acutorostrata,Eriksen_Pakkenberg_2007_Table1,,"Table 1, journal p. 85"
+length_cm,Length cm.,,,,info,Balaenoptera acutorostrata,Eriksen_Pakkenberg_2007_Table1,,"Table 1, journal p. 85"
+sex,Sex.,,,,info,Balaenoptera acutorostrata,Eriksen_Pakkenberg_2007_Table1,,"Table 1, journal p. 85"
+sex_as_printed,Sex as printed.,,,,info,Balaenoptera acutorostrata,Eriksen_Pakkenberg_2007_Table1,,"Table 1, journal p. 85"
+hemisphere_intact,Hemisphere intact.,,,,info,Balaenoptera acutorostrata,Eriksen_Pakkenberg_2007_Table1,,"Table 1, journal p. 85"
+hemisphere_weight_g,Hemisphere weight g.,,,,info,Balaenoptera acutorostrata,Eriksen_Pakkenberg_2007_Table1,,"Table 1, journal p. 85"
+species_as_published,Species as published.,,,,info,Balaenoptera acutorostrata,Eriksen_Pakkenberg_2007_Table1,,"Table 1, journal p. 85"
+observation_level,Observation level.,,,,info,Balaenoptera acutorostrata,Eriksen_Pakkenberg_2007_Table1,,"Table 1, journal p. 85"
+source_locator,Source locator.,,,,info,Balaenoptera acutorostrata,Eriksen_Pakkenberg_2007_Table1,,"Table 1, journal p. 85"
+note,Note.,,,,info,Balaenoptera acutorostrata,Eriksen_Pakkenberg_2007_Table1,,"Table 1, journal p. 85"

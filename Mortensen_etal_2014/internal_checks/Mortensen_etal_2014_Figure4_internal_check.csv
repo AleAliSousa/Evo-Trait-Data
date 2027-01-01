@@ -1,0 +1,13 @@
+check_id,basis,observed,printed,difference,tolerance,status,note
+neurons_mean,Figure 4 digitized mean vs Table 2/text,38.248,37.2,1.0480400000000003,1.5,reported,Figure/table inconsistency; see errata.
+neurons_cv,Figure 4 digitized CV vs Table 2,0.174602,0.14,0.034602268720495044,0.03,reported,Figure/table inconsistency; see errata.
+neurons_range_low,Figure 4 digitized minimum vs caption/text range,29.7384,29.1,0.6383999999999972,1.0,reported,Figure/table inconsistency; see errata.
+neurons_range_high,Figure 4 digitized maximum vs caption/text range,50.6485,46.3,4.348500000000001,1.5,reported,Figure/table inconsistency; see errata.
+neurons_mean_female,Figure 4 digitized sex mean (Table 1 sex) vs Table 2,36.7028,36.9,0.19719999999999516,1.5,reported,Figure/table inconsistency; see errata.
+neurons_mean_male,Figure 4 digitized sex mean (Table 1 sex) vs Table 2,38.9103,37.4,1.5102857142857147,1.5,reported,Figure/table inconsistency; see errata.
+glial_mean,Figure 4 digitized mean vs Table 2/text,127.209,127,0.20861999999999625,1.5,agree,
+glial_cv,Figure 4 digitized CV vs Table 2,0.201519,0.2,0.0015185220611569628,0.03,agree,
+glial_range_low,Figure 4 digitized minimum vs caption/text range,99.7297,99.9,0.17030000000001166,1.0,agree,
+glial_range_high,Figure 4 digitized maximum vs caption/text range,183.316,183,0.31620000000000914,1.5,agree,
+glial_mean_female,Figure 4 digitized sex mean (Table 1 sex) vs Table 2,123.813,124,0.18710000000000093,1.5,agree,
+glial_mean_male,Figure 4 digitized sex mean (Table 1 sex) vs Table 2,128.664,128,0.6639285714285847,1.5,agree,

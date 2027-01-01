@@ -1,0 +1,22 @@
+record_id,journal_page,section,structure_as_printed,group_as_printed,measure_as_printed,mean_as_printed,sd_as_printed,cv_as_printed,unit_as_printed,n_as_printed,range_as_printed,percent_as_printed,r_as_printed,r2_as_printed,slope_as_printed,intercept_as_printed,slope_ci_as_printed,intercept_ci_as_printed,p_as_printed,qualifier_as_printed,source_wording
+r01,85,Materials and Methods,subjects,both sexes,number of subjects,5,,,subjects,5,,,,,,,,,,"2 females, 3 males; mature by length; Barents Sea",sha256:10aafb6f916d0c80
+r02,85,Materials and Methods,brain,both sexes,formalin fixation,10,,,% formalin,5,,,,,,,,,,brain bank 1-2 years; best-preserved hemisphere,sha256:cb3479ce86e34c57
+r03,85,Materials and Methods,neocortex,both sexes,shrinkage,50.5,,,%,5,,,,,,,,,,mean; formalin-fixed to paraffin; used to correct volume and surface area,sha256:414800fbdb007395
+r04,90,Results,neocortex,all,total number of neurons,12.8,,,10^9 cells,5,,,,,,,,,,mean; stereology estimate - see method-conflict note,sha256:bfb7c8d44a060b4c
+r05,90,Results,neocortex,all,total number of glial cells,98.2,,,10^9 cells,5,,,,,,,,,,mean,sha256:d343b85276219b27
+r06,90,Results,auditory cortex,all,total number of neurons,0.465,,,10^9 cells,5,,,,,,,,,,Results text 4.65 x 10^8; Table 3 All 0.47 x 10^9 - discrepancy kept as printed,sha256:e1d8a04269076838
+r07,90,Results,auditory cortex,all,total number of glial cells,3.8,,,10^9 cells,5,,,,,,,,,,Results text; Table 3 All 3.88 x 10^9 - discrepancy kept as printed,sha256:54950b5b93887e91
+r08,90,Results,visual cortex,all,total number of neurons,0.228,,,10^9 cells,5,,,,,,,,,,Results text 2.28 x 10^8; Table 3 All 0.23 x 10^9,sha256:bd8f5a29cb3829e9
+r09,90,Results,visual cortex,all,total number of glial cells,1.74,,,10^9 cells,5,,,,,,,,,,matches Table 3,sha256:e69a1ffc0edcfe69
+r10,90,Results,brain,all,gyrification level,2.2,,,ratio,5,,,,,,,,,,surface area / brain weight as printed,sha256:868694282d1eda18
+r11,90,Results,brain,both sexes,brain weight sex correlation,,,,,5,,,0.99,,,,,,,females larger,sha256:83abfdd6667c8bfe
+r12,90,Results,brain,all,brain weight length correlation,,,,,5,,,0.7,,,,,,,total body length,sha256:6a081fb66044f818
+r13,90,Results,neocortex,both sexes,sexual dimorphism qualifier,,,,,5,,,,,,,,,,"no significant sex differences in cell number, density or volume",sha256:36773e9847a2001d
+r14,90,Results,auditory cortex,both sexes,sexual dimorphism qualifier,,,,,5,,,,,,,,,,females significantly more glial cells and larger volume; no significant neuron-number or density difference,sha256:b6e0bee5ec14cc61
+r15,90,Results,visual cortex,both sexes,sexual dimorphism qualifier,,,,,5,,,,,,,,,,"males significantly higher neuron density; no significant total number, glial density or volume difference",sha256:6fdc2fb1614d944a
+r16,90,Results,cortical regions,all,neuron density region difference p-value,,,,,5,,,,,,,,,0.68,no significant density difference between cortical regions,sha256:05bac615a9b65f17
+r17,90,Results,cortical regions,all,glial density region difference p-value,,,,,5,,,,,,,,,0.94,no significant density difference between cortical regions,sha256:2c86b86c51305903
+r18,90,Results,auditory vs visual cortex,all,neuron number difference p-value,,,,,5,,,,,,,,,0.01,auditory significantly more neurons than visual,sha256:682885e0840ac6f4
+r19,90,Results,auditory vs visual cortex,all,glial number difference p-value,,,,,5,,,,,,,,,0.001,auditory significantly more glial cells than visual,sha256:5fc9e02f80dff723
+r20,92,Discussion,neocortex,all,glial cell/neuron ratio,7.7,,,ratio,5,,,,,,,,,,printed 7.7/1,sha256:bd84edc9a6a23ea2
+r21,92,Discussion,auditory cortex,all,percent of neocortex,,,,,5,,3.5,,,,,,,,primary auditory cortex only 3.5% of entire neocortex,sha256:cab40d0319eed21e

@@ -1,0 +1,11 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+case,Case.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_Table1,,"Table 1, journal p. 2131"
+species_group,Species group.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_Table1,,"Table 1, journal p. 2131"
+total_brain_weight_g,Total brain weight g.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_Table1,,"Table 1, journal p. 2131"
+total_brain_weight_note,Total brain weight note.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_Table1,,"Table 1, journal p. 2131"
+hemisphere_weight_g,Hemisphere weight g.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_Table1,,"Table 1, journal p. 2131"
+hemisphere_used,Hemisphere used.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_Table1,,"Table 1, journal p. 2131"
+species_as_published,Species as published.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_Table1,,"Table 1, journal p. 2131"
+observation_level,Observation level.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_Table1,,"Table 1, journal p. 2131"
+source_locator,Source locator.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_Table1,,"Table 1, journal p. 2131"
+note,Note.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_Table1,,"Table 1, journal p. 2131"

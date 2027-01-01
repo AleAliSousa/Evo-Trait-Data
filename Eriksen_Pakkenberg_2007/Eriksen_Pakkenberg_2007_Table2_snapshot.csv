@@ -1,0 +1,9 @@
+c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12
+Table 2. Stereological parameters.,,,,,,,,,,,
+,BA (µm),1/ssf,Σsect,a(frame) (µm²),"Stepsize x,y (µm)",1/asf,Σdis,hdis (µm),tq− (µm),1/hsf,ΣQ−
+Neurons: Neocortex,40,306,11,4493,15000,50074.4,125,5–25,41.4,2.0,215
+Neurons: Auditory cortex,40,270,11,4493,3600,2663.7,96,5–25,40.5,1.9,167
+Neurons: Visual cortex,40,270,8,4493,2400,1553.5,106,5–25,40.2,1.9,177
+Glial cells: Neocortex,40,306,11,670,15000,335820.9,125,5–25,41.4,2.0,247
+Glial cells: Auditory cortex,40,270,11,670,3600,19343.3,96,5–25,40.5,1.9,192
+Glial cells: Visual cortex,40,270,8,670,2400,8597,106,5–25,40.2,1.9,210

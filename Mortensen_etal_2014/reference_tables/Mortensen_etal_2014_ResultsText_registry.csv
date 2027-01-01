@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Mortensen, H. S., Pakkenberg, B., Dam, M., Dietz, R., Sonne, C., Mikkelsen, B., & Eriksen, N. (2014). Quantitative relationships in delphinid neocortex. Frontiers in Neuroanatomy, 8, 132. https://doi.org/10.3389/fnana.2014.00132"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Mortensen
+other author(s),etal
+year,2014
+Publication name,Mortensen_etal_2014
+DOI (or Alt),10.3389%2Ffnana.2014.00132
+Item name,Mortensen_etal_2014_ResultsText
+Item encoded,10.3389%2Ffnana.2014.00132_ResultsText
+DOI URL,https://doi.org/10.3389/fnana.2014.00132
+Item full original title,Results text: group values in prose
+"Source format (table, figure, text; legibility notes)","text snapshot, wording redacted"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Prose means/ranges/qualifiers; private twin in sources.
+Progress stage,Built 2027-01-01 (AI assistant): snapshot CSV; R reader; analysis CSV (20 rows); public TSV; definitions
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,pilot whale neocortex stereology
+Taxon,Cetaceans
+Main Trait(s),prose group values
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,design-based stereology
+Measure type,values as printed/drawn
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

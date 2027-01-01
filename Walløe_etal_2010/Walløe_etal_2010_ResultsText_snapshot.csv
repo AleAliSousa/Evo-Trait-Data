@@ -1,0 +1,21 @@
+record_id,journal_page,section,structure_as_printed,group_as_printed,measure_as_printed,mean_as_printed,sd_as_printed,cv_as_printed,unit_as_printed,n_as_printed,range_as_printed,percent_as_printed,r_as_printed,r2_as_printed,slope_as_printed,intercept_as_printed,slope_ci_as_printed,intercept_ci_as_printed,p_as_printed,qualifier_as_printed,source_wording
+r01,2131,Materials and Methods,subjects,both species,number of subjects,10,,,subjects,10,,,,,,,,,,"5 harp seals + 5 harbor porpoises; Nuuk, Greenland, early 1990s; adults, well nourished; sex/age/size/weight unavailable",sha256:e32162b99f910e20
+r02,2131,Materials and Methods,brain,both species,formalin fixation,4.5,,,% formalin,10,,,,,,,,,,one hemisphere systematically at random,sha256:e95165524d5d0a63
+r03,2132,Results,neocortex,harbor porpoise,total number of neurons,14.9,,,10^9 cells,5,,,,,,,,,,mean,sha256:4e533c6922e54cfc
+r04,2132,Results,neocortex,harbor porpoise,total number of glial cells,34.8,,,10^9 cells,5,,,,,,,,,,mean,sha256:be9c0720543b434f
+r05,2132,Results,neocortex,harp seal,total number of neurons,6.1,,,10^9 cells,5,,,,,,,,,,mean,sha256:ba4953d66b8943cd
+r06,2132,Results,neocortex,harp seal,total number of glial cells,17.5,,,10^9 cells,5,,,,,,,,,,mean,sha256:92d5090900524f90
+r07,2133,Results,auditory vs visual cortex,harbor porpoise,neuron number difference qualifier,,,,,5,,,,,,,,,<0.001,"t=15.47, df=4; auditory more neurons than visual",sha256:8422ac308d1d218d
+r08,2133,Results,auditory vs visual cortex,harbor porpoise,glial number difference qualifier,,,,,5,,,,,,,,,<0.05,"t=5.98, df=8 as printed",sha256:04861f85aa544ae8
+r09,2133,Results,auditory vs visual cortex,harbor porpoise,neuron density difference qualifier,,,,,5,,,,,,,,,>0.05,"t=0.76, df=4; not significant",sha256:67eac3fd55c94669
+r10,2133,Results,auditory vs visual cortex,harbor porpoise,glial density difference qualifier,,,,,5,,,,,,,,,>0.05,"t=0.03, df=4; not significant",sha256:a3e1eb4a6ce02cd2
+r11,2133,Results,visual vs auditory cortex,harp seal,neuron number difference qualifier,,,,,5,,,,,,,,,<0.05,"t=3.94, df=4; visual more neurons than auditory",sha256:9bfea64f06ac0d2b
+r12,2133,Results,visual vs auditory cortex,harp seal,glial number difference qualifier,,,,,5,,,,,,,,,<0.05,"t=3.46, df=4",sha256:636c7bec197ed19c
+r13,2133,Results,visual vs auditory cortex,harp seal,neuron density difference qualifier,,,,,5,,,,,,,,,>0.05,"t=0.97, df=4; not significant",sha256:149cb4f9fb8fda06
+r14,2133,Results,visual vs auditory cortex,harp seal,glial density difference qualifier,,,,,5,,,,,,,,,>0.05,"t=0.16, df=4; not significant",sha256:d1fff5065772ce3a
+r15,2133,Results,neocortex,harbor porpoise,glial cell/neuron ratio,2.3,,,ratio,5,,,,,,,,,,average; printed 2.3/1,sha256:940f610704b533fe
+r16,2133,Results,neocortex,harp seal,glial cell/neuron ratio,2.8,,,ratio,5,,,,,,,,,,average; printed 2.8/1,sha256:1c98a200f5528b93
+r17,2133,Results,neocortex,harbor porpoise,glial neuron index brain weight correlation,,,,,5,,,,0.18,,,,,>0.05,r2 as printed; nonsignificant,sha256:5daa170a6004dbed
+r18,2133,Results,neocortex,harp seal,glial neuron index brain weight correlation,,,,,5,,,,0.08,,,,,>0.05,r2 as printed; nonsignificant,sha256:a0cde0bbf405695f
+r19,2134,Discussion,auditory cortex,harbor porpoise,volume comparison qualifier,,,,,5,,,,,,,,,,porpoise auditory cortical volume nine times harp seal,sha256:d303c1b66a755ad2
+r20,2134,Discussion,auditory cortex,harbor porpoise,total number of neurons,1.5,,,10^9 cells,5,,,,,,,,,,Discussion sentence; Table 2 mean 1.56 - kept as printed,sha256:6a258cbfeec73364
