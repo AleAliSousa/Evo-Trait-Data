@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kjær, M., Fabricius, K., Sigaard, R. K., & Pakkenberg, B. (2017). Neocortical development in brain of young children—A stereological study. Cerebral Cortex, 27(12), 5477–5484. https://doi.org/10.1093/cercor/bhw314"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 2
+1st Author,Kjær
+other author(s),etal
+year,2017
+Publication name,Kjær_etal_2017
+DOI (or Alt),10.1093%2Fcercor%2Fbhw314
+Item name,Kjær_etal_2017_Table2
+Item encoded,10.1093%2Fcercor%2Fbhw314_Table2
+DOI URL,https://doi.org/10.1093/cercor/bhw314
+Item full original title,"Table 2: The gender, the glia/neuron ratio, the bilateral surface area, and bilateral subcortical volumes"
+"Source format (table, figure, text; legibility notes)","table (journal p. 5479; born-digital PDF; transcribed from the rendered page and cross-checked against the PDF text layer; printed Mean, Range and CV rows kept)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Ten child rows plus printed Mean, Range and CV summary rows. The second row is printed as Newborn although it is the 14-day-old female of Table 1 (row order, sex and the Sigaard et al. 2016 table); the snapshot keeps the printed label and the reader records the inferred subject age separately. Volumes and surface area are shrinkage-affected."
+Progress stage,"Built 2027-01-01 (AI assistant): snapshot CSV; R reader; analysis CSV (13 rows); public TSV; definitions; table checks on printed Mean, Range and CV"
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Second age label printed Newborn for the 14-day-old child (errata file).
+Flags active (skips),
+Topic,human neocortical development; neuron and glial cell numbers in young children
+Taxon,Humans
+Main Trait(s),"sex; glia/neuron ratio; bilateral neocortex, archicortex, white-matter, central gray matter and ventricular volumes; neocortical surface area"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,"Cavalieri volume and surface estimation on one sampled hemisphere, doubled to bilateral values"
+Measure type,"per-subject values as printed, with printed group Mean, Range and CV rows"
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

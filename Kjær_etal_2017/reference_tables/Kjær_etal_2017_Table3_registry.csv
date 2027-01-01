@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kjær, M., Fabricius, K., Sigaard, R. K., & Pakkenberg, B. (2017). Neocortical development in brain of young children—A stereological study. Cerebral Cortex, 27(12), 5477–5484. https://doi.org/10.1093/cercor/bhw314"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Kjær
+other author(s),etal
+year,2017
+Publication name,Kjær_etal_2017
+DOI (or Alt),10.1093%2Fcercor%2Fbhw314
+Item name,Kjær_etal_2017_Table3
+Item encoded,10.1093%2Fcercor%2Fbhw314_Table3
+DOI URL,https://doi.org/10.1093/cercor/bhw314
+Item full original title,Table 3: The mean total number of neurons and glia cells in males and females in neocortex
+"Source format (table, figure, text; legibility notes)",table (journal p. 5482; born-digital PDF; transcribed from the rendered page and cross-checked against the PDF text layer)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Mean total neocortical cell numbers (10^9) with CV, for 6 males, 4 females and both sexes, with sex-difference P values (blank for total cells as printed)."
+Progress stage,"Built 2027-01-01 (AI assistant): snapshot CSV; R reader; analysis CSV (18 rows, long form); public TSV; definitions; table checks on sex-weighted means and component sums"
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Printed female astrocyte mean is not reproduced by the Figure 2 digitization (errata file).
+Flags active (skips),
+Topic,human neocortical development; neuron and glial cell numbers in young children
+Taxon,Humans
+Main Trait(s),"mean total numbers of neurons, astrocytes, oligodendrocytes, microglia, total glia and total cells in neocortex, by sex"
+Other Trait(s),CV; sex-difference P value
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,"optical disector stereology; one hemisphere counted, doubled"
+Measure type,group mean with CV and P value
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

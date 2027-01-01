@@ -1,0 +1,14 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+area_as_printed,"Row label of Table 3 exactly as printed (Neurons, Astrocytes, Oligodendrocytes, Microglia, Total glia, Total cells (neuron plus glial cells))",Neocortex,,,info,Homo sapiens,Kjær_etal_2017_Table3,,"Table 3, journal p. 5482"
+structure,Anatomical structure: Neocortex for every row,Neocortex,,,info,Homo sapiens,Kjær_etal_2017_Table3,,Table 3 title
+cell_type,"Cell type standardised from the printed row label (neurons, astrocytes, oligodendrocytes, microglia, total glia, total cells)",Neocortex,,,info,Homo sapiens,Kjær_etal_2017_Table3,,"Table 3, journal p. 5482"
+sex_group,"Sex group of the mean: male, female or both sexes",Neocortex,,,info,Homo sapiens,Kjær_etal_2017_Table3,,Table 3 column headings
+group_as_printed,"Printed column heading of the group (Mean males, Mean females, Mean males + females)",Neocortex,,,info,Homo sapiens,Kjær_etal_2017_Table3,,"Table 3, journal p. 5482"
+mean_1e9_cells,Mean total bilateral cell number in 10^9 cells as printed,Neocortex,cell count,mean,primary,Homo sapiens,Kjær_etal_2017_Table3,,"Table 3, journal p. 5482"
+cv,Coefficient of variation (SD/mean) printed in parentheses after the mean,Neocortex,,CV,primary,Homo sapiens,Kjær_etal_2017_Table3,,"Table 3, journal p. 5482"
+p_value_sex_difference,"Printed P value for the sex difference; carried on the both-sexes row of each area, blank for total cells as printed and on the single-sex rows",Neocortex,,P value,primary,Homo sapiens,Kjær_etal_2017_Table3,,"Table 3, journal p. 5482"
+n_subjects,"Number of children in the group (6 males, 4 females, 10 both sexes; Materials and Methods)",Subjects,,n,info,Homo sapiens,Kjær_etal_2017_Table3,,"Materials and Methods, journal p. 5478"
+species_as_published,Species of every subject (paper title and Methods),,,,info,Homo sapiens,Kjær_etal_2017_Table3,,Paper title; Materials and Methods
+observation_level,Observation level of the row: group summary,,,,info,Homo sapiens,Kjær_etal_2017_Table3,,"Table 3, journal p. 5482"
+source_locator,Where the row is printed: table and journal page,,,,info,Homo sapiens,Kjær_etal_2017_Table3,,"Table 3, journal p. 5482"
+Method:cohort,"Ten children newborn to 33 months; nine are the Sigaard et al. 2016 cohort (same brains, different structure). Means are bilateral totals (one hemisphere doubled), not corrected for age; the sex groups differ in age composition.",,,,method,Homo sapiens,Kjær_etal_2017_Table3,,"Materials and Methods; Results, journal p. 5480"

@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kjær, M., Fabricius, K., Sigaard, R. K., & Pakkenberg, B. (2017). Neocortical development in brain of young children—A stereological study. Cerebral Cortex, 27(12), 5477–5484. https://doi.org/10.1093/cercor/bhw314"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Kjær
+other author(s),etal
+year,2017
+Publication name,Kjær_etal_2017
+DOI (or Alt),10.1093%2Fcercor%2Fbhw314
+Item name,Kjær_etal_2017_Table1
+Item encoded,10.1093%2Fcercor%2Fbhw314_Table1
+DOI URL,https://doi.org/10.1093/cercor/bhw314
+Item full original title,"Table 1: Cause of death, fixed brain weight, and time in fixative for all brains"
+"Source format (table, figure, text; legibility notes)",table (journal p. 5478; born-digital PDF; transcribed from the rendered page and cross-checked against the PDF text layer)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"One row per child (10 children, newborn to 33 months) in printed order. The table prints no sex column; sex is in Table 2. Nine of these children are the Sigaard et al. 2016 cohort (same brains, white matter); the 17-month-old male is Kjær-only. Never pool the two papers as independent samples."
+Progress stage,Built 2027-01-01 (AI assistant): snapshot CSV; R reader; analysis CSV (10 rows); public TSV; definitions
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human neocortical development; neuron and glial cell numbers in young children
+Taxon,Humans
+Main Trait(s),age; cause of death; fixed brain weight; time in fixative (one row per child)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,design-based stereology cohort (this table is its subject data)
+Measure type,per-subject values as printed
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

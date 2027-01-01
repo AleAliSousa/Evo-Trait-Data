@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Kjær, M., Fabricius, K., Sigaard, R. K., & Pakkenberg, B. (2017). Neocortical development in brain of young children—A stereological study. Cerebral Cortex, 27(12), 5477–5484. https://doi.org/10.1093/cercor/bhw314"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 2
+1st Author,Kjær
+other author(s),etal
+year,2017
+Publication name,Kjær_etal_2017
+DOI (or Alt),10.1093%2Fcercor%2Fbhw314
+Item name,Kjær_etal_2017_Figure2
+Item encoded,10.1093%2Fcercor%2Fbhw314_Figure2
+DOI URL,https://doi.org/10.1093/cercor/bhw314
+Item full original title,"Figure 2: Total bilateral number of neuron and glial cells in the neocortex of all 10 children, and percent distribution"
+"Source format (table, figure, text; legibility notes)","figure (journal p. 5481; one 1346 x 1695 grayscale raster image in the publisher PDF, no vector commands; digitized from the pixels by template correlation with per-panel tick calibration; panel f segment boundaries adjudicated)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Individual cell numbers are not tabulated; this figure is their only printed source. 50 scatter points (panels a-e) and 40 stacked-bar segments (panel f). Caption states open symbols are females and solid males, but the four oldest children symbols are drawn reversed in every scatter panel; identity and sex follow Tables 1-2 and Table 3, plot_symbol records the symbol as drawn."
+Progress stage,"Built 2027-01-01 (AI assistant): snapshot script (template correlation, adjudications applied); frozen snapshot CSV (90 data rows); R reader; analysis CSV; public TSV; replot; definitions; internal check"
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Symbol reversal for the four oldest children; panel b printed regression equation disagrees with the Results text and the digitized points (errata file).
+Flags active (skips),
+Topic,human neocortical development; neuron and glial cell numbers in young children
+Taxon,Humans
+Main Trait(s),"per-child total bilateral numbers of neurons, total glia, oligodendrocytes, astrocytes and microglia in neocortex against age; percentage distribution by cell type"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,optical disector stereology; per-child values digitized from Figure 2
+Measure type,per-subject values digitized from the printed figure (raster digitization); bar segment percentages
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
