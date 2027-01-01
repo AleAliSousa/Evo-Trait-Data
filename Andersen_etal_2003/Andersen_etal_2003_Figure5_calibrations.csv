@@ -1,0 +1,4 @@
+figure,panel,axis,method,tick_values,tick_positions_px
+Figure5,,x,piecewise linear interpolation through printed tick positions,0;25;50;75;100,123.5;277.5;431.5;586.5;741.5
+Figure5,,yL (Purkinje),piecewise log interpolation through printed tick positions,8;4;2,249.5;399.5;547.5
+Figure5,,yR (granule),piecewise log interpolation through printed tick positions,20000;10000;5000,58;223.5;379.5
