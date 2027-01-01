@@ -1,0 +1,9 @@
+figure,panel,action,subject_age_months,x_px,y_px,reason
+Figure 2,a,set_center,0,93,151,"Newborn open square overlaps the 14-day square in x; centre read on an enlarged crop (isolated component centroid)."
+Figure 2,a,set_center,0.46,97,197,"14-day open square overlaps the newborn square in x; centre read on an enlarged crop (isolated component centroid)."
+Figure 2,b,set_center,0,553,270,"Newborn open diamond merges with the 14-day diamond into one component; centre read on an enlarged crop."
+Figure 2,b,set_center,0.46,558,269,"14-day open diamond merges with the newborn diamond into one component; centre read on an enlarged crop."
+Figure 2,c,set_center,0,93,649,"Newborn open circle overlaps the 14-day circle in x; centre read on an enlarged crop (isolated component centroid)."
+Figure 2,c,set_center,0.46,96,608,"14-day open circle overlaps the newborn circle in x and the regression line; centre read on an enlarged crop."
+Figure 2,d,set_center,0,554,654,"Newborn open triangle overlaps the 14-day triangle in x; centre read on an enlarged crop."
+Figure 2,d,set_center,0.46,557,638,"14-day open triangle overlaps the newborn triangle in x; centre read on an enlarged crop."

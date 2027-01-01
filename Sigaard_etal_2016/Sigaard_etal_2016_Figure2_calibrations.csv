@@ -1,0 +1,9 @@
+figure,panel,axis,method,tick_values,tick_positions_px
+Figure 2,a,x,piecewise linear through printed tick positions,0;10;20;30;40,93;172;250.5;329;408
+Figure 2,a,y,piecewise linear through printed tick positions,1;0.8;0.6;0.4;0.2;0,103;143.5;184;224.5;265;305.5
+Figure 2,b,x,piecewise linear through printed tick positions,0;10;20;30;40,553.5;632;711;789.5;868.5
+Figure 2,b,y,piecewise linear through printed tick positions,1;0.8;0.6;0.4;0.2;0,103;143.5;184;224.5;265;305.5
+Figure 2,c,x,piecewise linear through printed tick positions,0;10;20;30;40,93;172;250.5;329;408
+Figure 2,c,y,piecewise linear through printed tick positions,40;30;20;10;0,482.5;533;583.5;634;684.5
+Figure 2,d,x,piecewise linear through printed tick positions,0;10;20;30;40,553.5;632;711;789.5;868.5
+Figure 2,d,y,piecewise linear through printed tick positions,10;8;6;4;2;0,482;522.5;563;603.5;644;684
