@@ -1,0 +1,6 @@
+"animal"	"length_cm"	"sex"	"sex_as_printed"	"hemisphere_intact"	"hemisphere_weight_g"	"species_as_published"	"observation_level"	"source_locator"	"note"
+1	802	"female"	"Female"	"right"	1142	"Balaenoptera acutorostrata"	"individual animal"	"Table 1, journal p. 85"	"Animal number is Table 1 column order; the table prints no animal IDs."
+2	780	"female"	"Female"	"left"	1079	"Balaenoptera acutorostrata"	"individual animal"	"Table 1, journal p. 85"	"Animal number is Table 1 column order; the table prints no animal IDs."
+3	771	"male"	"Male"	"left"	1119	"Balaenoptera acutorostrata"	"individual animal"	"Table 1, journal p. 85"	"Animal number is Table 1 column order; the table prints no animal IDs."
+4	756	"male"	"Male"	"right"	1033	"Balaenoptera acutorostrata"	"individual animal"	"Table 1, journal p. 85"	"Animal number is Table 1 column order; the table prints no animal IDs."
+5	678	"male"	"Male"	"left"	974	"Balaenoptera acutorostrata"	"individual animal"	"Table 1, journal p. 85"	"Animal number is Table 1 column order; the table prints no animal IDs."
