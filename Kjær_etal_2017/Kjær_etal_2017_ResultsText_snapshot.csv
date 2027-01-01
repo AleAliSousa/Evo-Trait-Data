@@ -1,0 +1,31 @@
+record_id,journal_page,section,structure_as_printed,group_as_printed,measure_as_printed,mean_as_printed,sd_as_printed,cv_as_printed,unit_as_printed,n_as_printed,range_as_printed,percent_as_printed,r_as_printed,r2_as_printed,slope_as_printed,intercept_as_printed,slope_ci_as_printed,intercept_ci_as_printed,p_as_printed,qualifier_as_printed,source_wording
+r01,5478,Materials and Methods,subjects,both sexes,number of subjects,10,,,subjects,10,,,,,,,,,,4 girls and 6 boys; collected 1983-1991,sha256:26752320a3cdddf9
+r02,5478,Materials and Methods,subjects,both sexes,age range,,,,months,10,0–33,,,,,,,,,neonate to 33 months in Table 1,sha256:0b3a3ec1e2b1e7ae
+r03,5478,Materials and Methods,subjects,both sexes,cohort overlap with Sigaard et al. 2016,,,,,,,,,,,,,,,same brains as the white-matter study; one neonate also in Larsen et al. 2006,sha256:20897c322d393970
+r04,5480,Results,neocortex,both sexes,total number of neocortical cells,36.8,,0.21,10^9 cells,10,26.8–48.3,,,,,,,,,,sha256:6512fb70ff5e960e
+r05,5480,Results,neocortex,both sexes,total number of neurons,20.7,,0.11,10^9 cells,10,18.0–24.8,,,,,,,,,,sha256:fa6c58d3fd117527
+r06,5480,Results,neocortex,both sexes,total number of glial cells,16.2,,0.39,10^9 cells,10,8.3–24.4,,,,,,,,,,sha256:af2db05dc3736c4e
+r07,5480,Results,neocortex,both sexes,number of oligodendrocytes,10.5,,0.40,10^9 cells,10,5.0–16.0,,,,,,,,,,sha256:52269654a110c1d0
+r08,5480,Results,neocortex,both sexes,number of astrocytes,5.3,,0.39,10^9 cells,10,2.7–8.3,,,,,,,,,,sha256:02f1f72eb63db65e
+r09,5480,Results,neocortex,both sexes,number of microglia,0.32,,0.31,10^9 cells,10,0.15–0.43,,,,,,,,,,sha256:633c78f37addfa0b
+r10,5480,Results,neocortex,both sexes,number of children subdivided into lobes,9,,,subjects,10,,,,,,,,,,child #10 not subdivided; identity not named in the paper,sha256:d21b8cf79870aa0a
+r11,5480,Results,neocortex,males vs females,sex difference in cell numbers,,,,,,,,,,,,,,,no significant sex differences; P values in Table 3,sha256:765c64a23e252324
+r12,5480,Results,neocortex,both sexes,regression of oligodendrocyte number on age,,,,10^9 cells,10,,,,0.77,0.35,6.06,0.19–0.51,3.50–8.63,0.0009,slope in 10^9 cells per month; intercept in 10^9 cells,sha256:29ac442bd95e8064
+r13,5480,Results,neocortex,both sexes,regression of astrocyte number on age,,,,10^9 cells,10,,,,0.57,0.15,3.39,0.04–0.25,1.68–5.10,0.011,slope in 10^9 cells per month; intercept in 10^9 cells,sha256:108db51ff99f9252
+r14,5480,Results,neocortex,both sexes,regression of total glial cell number on age,,,,10^9 cells,10,,,,0.72,0.50,9.74,0.25–0.76,5.58–13.9,0.002,slope in 10^9 cells per month; intercept in 10^9 cells,sha256:eaf72b0850486cf2
+r15,5480,Results,neocortex,both sexes,regression of neuron number on age,,,,10^9 cells,10,,,,,,,,,,slope not significantly different from zero; slope and P not printed,sha256:47844b006bb63579
+r16,5480,Results,neocortex,both sexes,regression of microglia number on age,,,,10^9 cells,10,,,,,,,,,,slope not significantly different from zero; slope and P not printed,sha256:47844b006bb63579
+r17,5480,Materials and Methods,neocortex,both sexes,points counted on neocortical volume,485,,,points,,338–636,,,,,,,,,CE(P) = 0.061,sha256:23d1651b9a90acf1
+r18,5480,Materials and Methods,neocortex,both sexes,coefficient of error of the volume estimate,0.061,,,CE,,,,,,,,,,,,sha256:0e5dd92b791c2afa
+r19,5480,Materials and Methods,neocortex,both sexes,neurons counted per brain,810,,,cells counted,,593–942,,,,,,,,,mean 282 disectors,sha256:dbfc9c1eff554733
+r20,5480,Materials and Methods,neocortex,both sexes,glial cells counted per brain,673,,,cells counted,,253–1000,,,,,,,,,,sha256:8dd87731e902ed18
+r21,5480,Materials and Methods,neocortex,both sexes,oligodendrocytes counted per brain,437,,,cells counted,,154–666,,,,,,,,,,sha256:f235460b0ec550d7
+r22,5480,Materials and Methods,neocortex,both sexes,astrocytes counted per brain,222,,,cells counted,,87–347,,,,,,,,,,sha256:0f72a2442cdb1e85
+r23,5480,Materials and Methods,neocortex,both sexes,microglia counted per brain,13,,,cells counted,,7–22,,,,,,,,,,sha256:771a81cb5d08df1f
+r24,5480,Materials and Methods,neocortex,both sexes,coefficient of error of the neuron estimate,0.071,,,CE(Q−),,,,,,,,,,,,sha256:3a15773c70f1f1c9
+r25,5480,Materials and Methods,neocortex,both sexes,coefficient of error of the glial cell estimate,0.064,,,CE(Q−),,,,,,,,,,,,sha256:71ce68ff56c326b4
+r26,5480,Materials and Methods,neocortex,both sexes,coefficient of error of the oligodendrocyte estimate,0.063,,,CE(Q−),,,,,,,,,,,,sha256:c288d68c052a95e5
+r27,5480,Materials and Methods,neocortex,both sexes,coefficient of error of the astrocyte estimate,0.058,,,CE(Q−),,,,,,,,,,,,sha256:65310e9b9a7773da
+r28,5480,Materials and Methods,neocortex,both sexes,coefficient of error of the microglia estimate,0.23,,,CE(Q−),,,,,,,,,,,,sha256:d256444ac4bc6710
+r29,5479,Materials and Methods,neocortex,both sexes,bilateral multiplication factor,2,,,factor,,,,,,,,,,,one sampled hemisphere doubled,sha256:777c18764566a017
+r30,5479,Materials and Methods,neocortex,both sexes,shrinkage qualifier,,,,,,,,,,,,,,,volumes and surface areas shrinkage-affected; total cell numbers not,sha256:75fecf933483d537
