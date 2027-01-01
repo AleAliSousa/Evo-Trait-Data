@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Andersen, B. B., Gundersen, H. J. G., & Pakkenberg, B. (2003). Aging of the human cerebellum: A stereological study. Journal of Comparative Neurology, 466, 356–365. https://doi.org/10.1002/cne.10884"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Andersen
+other author(s),etal
+year,2003
+Publication name,Andersen_etal_2003
+DOI (or Alt),10.1002%2Fcne.10884
+Item name,Andersen_etal_2003_Table1
+Item encoded,10.1002%2Fcne.10884_Table1
+DOI URL,https://doi.org/10.1002/cne.10884
+Item full original title,TABLE 1. Summary of Clinical Data
+"Source format (table, figure, text; legibility notes)",table (journal p. 357)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,19 men individually + printed Mean (CV) row; two missing cells as printed. Five brains (69-78 y) previously in Andersen et al. 1992 - counted once; Copenhagen collection caveat (see paper README).
+Progress stage,Built 2027-01-01 (AI assistant): snapshot CSV; R reader; analysis CSV (20 rows); public TSV; definitions; table checks in reader
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human cerebellar ageing stereology
+Taxon,Primates
+Main Trait(s),individual characteristics; brain and cerebellum weight
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,"design-based stereology (Cavalieri, optical disector, nucleator/rotator)"
+Measure type,values as printed/drawn
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

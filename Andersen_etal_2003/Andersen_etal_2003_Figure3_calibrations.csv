@@ -1,0 +1,3 @@
+figure,panel,axis,method,tick_values,tick_positions_px
+Figure3,,x,piecewise linear interpolation through printed tick positions,0;25;50;75;100,199.5;378.5;557;734;910
+Figure3,,y,piecewise log interpolation through printed tick positions,200;100;50;25,85.5;255.5;425.5;600.5

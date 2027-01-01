@@ -1,0 +1,24 @@
+c1,c2,c3,c4,c5,c6,c7
+TABLE 1. Summary of Clinical Data,,,,,,
+Age years,Height (cm),Body weight (kg),Brain weight (g),Cerebellum weight (g),Time from death to fixation days,Cause of death
+19,175,68,1460,152,1.0,CO-poisoning
+21,183,76,1485,143,4.0,Suicide
+21,179,120,1600,148,2.5,Asthma
+28,180,76,1400,150,0.5,Accident
+37,182,76,1620,141,2.0,AMI
+38,180,96,1390,135,1.0,AMI
+41,174,81,1432,150,1.0,Cardiomyopathy
+43,175,82,1560,154,1.0,AMI
+44,185,88,1570,129,1.0,Pulmonary emboly
+48,186,110,1290,129,1.0,AMI
+60,175,73,1500,135,1.0,AMI
+65,173,85,1420,134,1.0,AMI
+69,165,60,–,113,0.5,AMI
+71,161,71,1580,132,0.4,AMI
+74,174,84,1290,120,0.5,Aortic aneurysm
+76,167,78,1390,146,1.0,AMI
+77,166,–,1310,127,1.0,Myelomatosis
+81,176,75,1390,126,0.5,Ventricular ulcer
+84,166,56,1205,108,1.0,Pleural infection
+Mean1,52.5 (0.42),174.8 (0.04),80.8 (0.18),1438 (0.08),135.4 (0.1),1.2 (0.7),
+1 Coefficient of variation is shown in parenthesis after mean number AMI: Acute Myocardial Infarction,,,,,,

@@ -1,0 +1,2 @@
+variant_name,accepted_name,source_publication,collection,ncbi_taxid,basis,note
+Homo sapiens,Homo sapiens,Andersen_etal_2003,,9606,verbatim,"Proposed for completeness of the paper's reference tables (adoption into _keys/ is an owner step). The paper's only taxon: 19 human subjects. Homo sapiens is already keyed in _keys/General/species_key.csv and other collections; the team is Pakkenberg and no Pakkenberg collection key exists, so collection is left blank following Kjær_etal_2017."

@@ -1,0 +1,37 @@
+c1,c2,c3,c4
+"TABLE 5. Volume and Thickness of Molecular and Granular Layer, and Cerebellar Surface in Male Cerebella Age 19–84 Years1",,,
+,Geometric mean,CV/RCV,Age effect %
+VOLUME (mm3),,,
+Molecular layer,,,
+Anterior lobe,5.3,0.24,−26.1 (0.06)
+Posterior lobe,42.9,0.17,−7.5 (0.51)
+Flocculonodular lobe,0.3,0.29,−10.0 (0.6)
+Vermis,4.0,0.19,+14.8 (0.3)
+Total,52.7,0.16,−8.1 (0.45)
+Granular layer,,,
+Anterior lobe,3.6,0.24,−32.4 (0.03)2
+Posterior lobe,30.7,0.17,−14.2 (0.19)
+Flocculonodular lobe,0.28,0.31,−4.6 (0.83)
+Vermis,3.2,0.22,+12.7 (0.44)
+Total,37.8,0.16,−14.2 (0.17)
+THICKNESS (µm),,,
+Molecular layer,,,
+Anterior lobe,633,0.13,+1.0 (0.92)
+Posterior lobe,615,0.14,−3.7 (0.71)
+Flocculonodular lobe,431,0.34,−7.4 (0.75)
+Vermis,635,0.17,−6.2 (0.6)
+Total,615,0.12,−3.1 (0.72)
+Granular layer,,,
+Anterior lobe,421,0.15,−7.5 (0.48)
+Posterior lobe,440,0.23,−10.7 (0.48)
+Flocculonodular lobe,397,0.31,−1.8 (0.93)
+Vermis,510,0.18,−8.0 (0.53)
+Total,443,0.19,−9.3 (0.48)
+SURFACE (cm2),,,
+Anterior lobe,84.5,0.24,−26.9 (0.053)
+Posterior lobe,696.5,0.21,−3.9 (0.79)
+Flocculonodular lobe,7.0,0.38,−2.8 (0.92)
+Vermis,63.2,0.27,+2.1 (0.31)
+Total,856.6,0.19,−5.2 (0.69)
+"1 Estimations in 4 regions in 19 human cerebella are shown. CV or RCV, the relative variation around the significant regression line, is reported. P values in brackets after age effect.",,,
+2 Significant at the level of 0.05 (two-sided test).,,,
