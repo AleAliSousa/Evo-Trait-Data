@@ -1,0 +1,17 @@
+c1,c2,c3,c4
+TABLE 3. Mean Perikaryon and Nucleus Volume of Purkinje Cells in the Human Cerebellum with Age1,,,
+,Geometric mean (µm3),Coefficient of variation (CV/RCV),Age effect %
+Perikaryon volume,,,
+Anterior lobe,"14,000",0.2,−27.1 (0.04)2
+Posterior lobe,"13,800",0.11,−33.4 (0.001)2
+Flocculonodular lobe,"12,300",0.26,−5.9 (0.74)
+Vermis,"12,100",0.24,−32.4 (0.03)2
+Total,"13,700",0.11,−33.2 (0.0001)2
+Nucleus volume,,,
+Anterior lobe,1370,0.25,+12.0 (0.52)
+Posterior lobe,1330,0.19,−4.0 (0.76)
+Flocculonodular lobe,1310,0.3,+9.4 (0.67)
+Vermis,1180,0.27,−15.2 (0.39)
+Total,1320,0.19,−3.9 (0.77)
+"1 The geometric mean values of Purkinje cell perikaryon and nuclei volume in 4 regions in 19 human cerebella (age range 19–84 years). Coefficient of variation (CV) or the Residual CV (RCV), the relative variation around the significant regression line, is shown. RCV is reported when the age effect is significant. The age effect is shown with the P values in brackets.",,,
+2 Significant at the level of 0.05 (two-sided test).,,,
