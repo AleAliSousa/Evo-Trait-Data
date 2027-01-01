@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Andersen, B. B., Gundersen, H. J. G., & Pakkenberg, B. (2003). Aging of the human cerebellum: A stereological study. Journal of Comparative Neurology, 466, 356–365. https://doi.org/10.1002/cne.10884"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 4
+1st Author,Andersen
+other author(s),etal
+year,2003
+Publication name,Andersen_etal_2003
+DOI (or Alt),10.1002%2Fcne.10884
+Item name,Andersen_etal_2003_Table4
+Item encoded,10.1002%2Fcne.10884_Table4
+DOI URL,https://doi.org/10.1002/cne.10884
+Item full original title,"TABLE 4. Mean Granule and Purkinje Cell Number and Age Effect in 19 Cerebella, Age 19-84 Years"
+"Source format (table, figure, text; legibility notes)",table (journal p. 363)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Geometric means (10^6) by region; CV/RCV; age effect % with P. Abstract totals differ (28 x 10^6 CV 0.16; 109 x 10^9 CV 0.17) - kept as printed, see errata. Five brains (69-78 y) previously in Andersen et al. 1992 - counted once; Copenhagen collection caveat (see paper README)."
+Progress stage,Built 2027-01-01 (AI assistant): snapshot CSV; R reader; analysis CSV (10 rows); public TSV; definitions
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human cerebellar ageing stereology
+Taxon,Primates
+Main Trait(s),granule/Purkinje total cell number; age effect
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,"design-based stereology (Cavalieri, optical disector, nucleator/rotator)"
+Measure type,values as printed/drawn
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

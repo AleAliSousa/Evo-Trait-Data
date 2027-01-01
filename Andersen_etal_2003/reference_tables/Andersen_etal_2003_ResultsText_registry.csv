@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Andersen, B. B., Gundersen, H. J. G., & Pakkenberg, B. (2003). Aging of the human cerebellum: A stereological study. Journal of Comparative Neurology, 466, 356–365. https://doi.org/10.1002/cne.10884"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Andersen
+other author(s),etal
+year,2003
+Publication name,Andersen_etal_2003
+DOI (or Alt),10.1002%2Fcne.10884
+Item name,Andersen_etal_2003_ResultsText
+Item encoded,10.1002%2Fcne.10884_ResultsText
+DOI URL,https://doi.org/10.1002/cne.10884
+Item full original title,"Results text (Abstract, Materials and Methods, Results, Discussion claims)"
+"Source format (table, figure, text; legibility notes)","text (journal pp. 356-364); public redacted twin, wording hashed"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,27 records; abstract totals differ from Table 4; decimal commas and fixation-count inconsistency kept as printed. Five brains (69-78 y) previously in Andersen et al. 1992 - counted once; Copenhagen collection caveat (see paper README).
+Progress stage,Built 2027-01-01 (AI assistant): snapshot CSV redacted twin (27 records); R reader; analysis CSV; public TSV; definitions
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human cerebellar ageing stereology
+Taxon,Primates
+Main Trait(s),age effects; totals; cohort/method claims
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,"design-based stereology (Cavalieri, optical disector, nucleator/rotator)"
+Measure type,values as printed/drawn
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
