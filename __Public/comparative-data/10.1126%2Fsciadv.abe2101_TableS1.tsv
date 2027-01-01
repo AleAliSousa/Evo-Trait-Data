@@ -1,0 +1,116 @@
+record_id	clade_as_printed	source_order_within_clade	source_label_as_printed	reference_number	source_year_as_printed	source
+r0001	Monotremata	1	Archer et al., 1992 (58)	58	1992	Smaers_etal_2021_TableS1
+r0002	Monotremata	2	Macrini et al., 2006 (59)	59	2006	Smaers_etal_2021_TableS1
+r0003	Marsupials	1	Ashwell, 2008 (60)	60	2008	Smaers_etal_2021_TableS1
+r0004	Marsupials	2	Forasiepi et al., 2019 (61)	61	2019	Smaers_etal_2021_TableS1
+r0005	Marsupials	3	Quiroga & Dozo, 1988 (62)	62	1988	Smaers_etal_2021_TableS1
+r0006	Marsupials	4	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0007	Marsupials	5	Weisbecker & Goswami (18)	18		Smaers_etal_2021_TableS1
+r0008	Zalambdalestoidea	1	Kielan-Jaworska, 1984 (64)	64	1984	Smaers_etal_2021_TableS1
+r0009	Afrosoricids	1	Benoit et al., 2013 (65)	65	2013	Smaers_etal_2021_TableS1
+r0010	Afrosoricids	2	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0011	Afrosoricids	3	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0012	Macroscelidae	1	Benoit et al., 2013 (65)	65	2013	Smaers_etal_2021_TableS1
+r0013	Macroscelidae	2	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0014	Tubulidentata (aardvarks)	1	Benoit et al., 2013 (65)	65	2013	Smaers_etal_2021_TableS1
+r0015	Tubulidentata (aardvarks)	2	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0016	Tubulidentata (aardvarks)	3	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0017	Sirenia	1	Benoit et al., 2013 (65)	65	2013	Smaers_etal_2021_TableS1
+r0018	Sirenia	2	Benoit et al., 2019 (67)	67	2019	Smaers_etal_2021_TableS1
+r0019	Sirenia	3	Domning, 2018 (68)	68	2018	Smaers_etal_2021_TableS1
+r0020	Sirenia	4	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0021	Sirenia	5	Pirlot & Kamiya, 1985 (69)	69	1985	Smaers_etal_2021_TableS1
+r0022	Sirenia	6	Savage et al., 1994 (70)	70	1994	Smaers_etal_2021_TableS1
+r0023	Sirenia	7	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0024	Hyracoidea	1	Benoit et al., 2013 (65)	65	2013	Smaers_etal_2021_TableS1
+r0025	Hyracoidea	2	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0026	Hyracoidea	3	Shoshani et al., 2006 (71)	71	2006	Smaers_etal_2021_TableS1
+r0027	Hyracoidea	4	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0028	Elephants	1	Benoit et al., 2019 (67)	67	2019	Smaers_etal_2021_TableS1
+r0029	Elephants	2	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0030	Elephants	3	Palkopoulou et al., 2018 (72)	72	2018	Smaers_etal_2021_TableS1
+r0031	Elephants	4	Shoshani et al., 2006 (71)	71	2006	Smaers_etal_2021_TableS1
+r0032	Elephants	5	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0033	Pilosa	1	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0034	Pilosa	2	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0035	Cingulata	1	Delsuc et al., 2016 (73)	73	2016	Smaers_etal_2021_TableS1
+r0036	Cingulata	2	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0037	Scandentia	1	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0038	Scandentia	2	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0039	Lagomorpha	1	Harel et al., 1972 (74)	74	1972	Smaers_etal_2021_TableS1
+r0040	Lagomorpha	2	Herculano-Houzel et al., 2011 (75)	75	2011	Smaers_etal_2021_TableS1
+r0041	Lagomorpha	3	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0042	Lagomorpha	4	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0043	Rodentia	1	Herculano-Houzel et al., 2011 (75)	75	2011	Smaers_etal_2021_TableS1
+r0044	Rodentia	2	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0045	Rodentia	3	Pirlot & Kamiya, 1982 (76)	76	1982	Smaers_etal_2021_TableS1
+r0046	Rodentia	4	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0047	Dermoptera	1	Pirlot & Kamiya, 1982 (76)	76	1982	Smaers_etal_2021_TableS1
+r0048	Primates	1	Beaudet et al 2016 (77)	77	2016	Smaers_etal_2021_TableS1
+r0049	Primates	2	Bloch, 2007 (78)	78	2007	Smaers_etal_2021_TableS1
+r0050	Primates	3	Burney et al., 2004 (79)	79	2004	Smaers_etal_2021_TableS1
+r0051	Primates	4	Delson et al., 2000 (80)	80	2000	Smaers_etal_2021_TableS1
+r0052	Primates	5	Gomez & Verdu, 2012 (81)	81	2012	Smaers_etal_2021_TableS1
+r0053	Primates	6	Gonzales 2015 (82)	82	2015	Smaers_etal_2021_TableS1
+r0054	Primates	7	Grabowski et al. 2015 (83)	83	2015	Smaers_etal_2021_TableS1
+r0055	Primates	8	Grabowski & Jungers 2017 (84)	84	2017	Smaers_etal_2021_TableS1
+r0056	Primates	9	Halenar et al 2017 (85)	85	2017	Smaers_etal_2021_TableS1
+r0057	Primates	10	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0058	Primates	11	Isler et al., 2008 (86)	86	2008	Smaers_etal_2021_TableS1
+r0059	Primates	12	Kappelman, 1996 (87)	87	1996	Smaers_etal_2021_TableS1
+r0060	Primates	13	Kirk & Simons, 2001 (88)	88	2001	Smaers_etal_2021_TableS1
+r0061	Primates	14	Kordos 2000 (89)	89	2000	Smaers_etal_2021_TableS1
+r0062	Primates	15	Marino, 1998 (90)	90	1998	Smaers_etal_2021_TableS1
+r0063	Primates	16	Martin & Martin, 1990 (91)	91	1990	Smaers_etal_2021_TableS1
+r0064	Primates	17	Montgomery et al., 2010 (92)	92	2010	Smaers_etal_2021_TableS1
+r0065	Primates	18	Parr et al., 2011 (93)	93	2011	Smaers_etal_2021_TableS1
+r0066	Primates	19	Schwartz et al., 2005 (94)	94	2005	Smaers_etal_2021_TableS1
+r0067	Primates	20	Sears et al., 2008 (95)	95	2008	Smaers_etal_2021_TableS1
+r0068	Primates	21	Shoshani et al., 2006 (71)	71	2006	Smaers_etal_2021_TableS1
+r0069	Primates	22	Silcox et al., 2009 (96)	96	2009	Smaers_etal_2021_TableS1
+r0070	Primates	23	Simons, 2001 (97)	97	2001	Smaers_etal_2021_TableS1
+r0071	Primates	24	Strait, 2001 (98)	98	2001	Smaers_etal_2021_TableS1
+r0072	Primates	25	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0073	Eulipotyphla	1	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0074	Eulipotyphla	2	Orihuela, 2014 (99)	99	2014	Smaers_etal_2021_TableS1
+r0075	Eulipotyphla	3	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0076	Chiroptera	1	Baron et al. 1996 (100)	100	1996	Smaers_etal_2021_TableS1
+r0077	Chiroptera	2	Norberg, 1987 (101)	101	1987	Smaers_etal_2021_TableS1
+r0078	Chiroptera	3	Simmons et al., 1996 (102)	102	1996	Smaers_etal_2021_TableS1
+r0079	Chiroptera	4	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0080	Artiodactyla	1	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0081	Artiodactyla	2	Pirlot & Kamiya, 1985 (69)	69	1985	Smaers_etal_2021_TableS1
+r0082	Artiodactyla	3	Radinsky 1978 (103)	103	1978	Smaers_etal_2021_TableS1
+r0083	Artiodactyla	4	Shoshani et al., 2006 (71)	71	2006	Smaers_etal_2021_TableS1
+r0084	Artiodactyla	5	Shultz & Dunbar, 2006 (2)	2	2006	Smaers_etal_2021_TableS1
+r0085	Artiodactyla	6	Spaulding et al., 2009 (104)	104	2009	Smaers_etal_2021_TableS1
+r0086	Artiodactyla	7	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0087	Artiodactyla	8	Zanazzi et al., 2009 (105)	105	2009	Smaers_etal_2021_TableS1
+r0088	Cetacea	1	Geisler et al., 2011 (106)	106	2011	Smaers_etal_2021_TableS1
+r0089	Cetacea	2	Lloyd & Slater (107)	107		Smaers_etal_2021_TableS1
+r0090	Cetacea	3	Manger, 2006 (108)	108	2006	Smaers_etal_2021_TableS1
+r0091	Cetacea	4	Marino, 1998 (90)	90	1998	Smaers_etal_2021_TableS1
+r0092	Cetacea	5	Marino et al., 2004 (54)	54	2004	Smaers_etal_2021_TableS1
+r0093	Cetacea	6	Marino et al., 2007 (109)	109	2007	Smaers_etal_2021_TableS1
+r0094	Cetacea	7	Montgomery et al., 2013 (53)	53	2013	Smaers_etal_2021_TableS1
+r0095	Cetacea	8	Pirlot & Kamiya, 1985 (69)	69	1985	Smaers_etal_2021_TableS1
+r0096	Cetacea	9	Ridgway & Hanson, 2014 (110)	110	2014	Smaers_etal_2021_TableS1
+r0097	Cetacea	10	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0098	Cetacea	11	Uhen, 2004 (111)	111	2004	Smaers_etal_2021_TableS1
+r0099	Perissodactyla	1	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0100	Perissodactyla	2	Pirlot & Kamiya, 1985 (69)	69	1985	Smaers_etal_2021_TableS1
+r0101	Perissodactyla	3	Radinsky 1976 (112)	112	1976	Smaers_etal_2021_TableS1
+r0102	Perissodactyla	4	Radinsky 1978 (103)	103	1978	Smaers_etal_2021_TableS1
+r0103	Perissodactyla	5	Shultz & Dunbar, 2006 (2)	2	2006	Smaers_etal_2021_TableS1
+r0104	Perissodactyla	6	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0105	Perissodactyla	7	Dubied et al., 2019 (113)	113	2019	Smaers_etal_2021_TableS1
+r0106	Pholidota	1	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0107	Pholidota	2	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0108	Carnivora	1	Dubied et al., 2019 (113)	113	2019	Smaers_etal_2021_TableS1
+r0109	Carnivora	2	Finarelli & Flynn, 2009 (17)	17	2009	Smaers_etal_2021_TableS1
+r0110	Carnivora	3	Hunt, 1984 (114)	114	1984	Smaers_etal_2021_TableS1
+r0111	Carnivora	4	Isler & van Schaik, 2012 (66)	66	2012	Smaers_etal_2021_TableS1
+r0112	Carnivora	5	Radinsky 1978 (103)	103	1978	Smaers_etal_2021_TableS1
+r0113	Carnivora	6	Shoshani et al., 2006 (71)	71	2006	Smaers_etal_2021_TableS1
+r0114	Carnivora	7	Tambusso & Farina, 2015 (63)	63	2015	Smaers_etal_2021_TableS1
+r0115	Carnivora	8	Tomiya & Tseng 2016 (115)	115	2016	Smaers_etal_2021_TableS1

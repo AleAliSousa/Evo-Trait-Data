@@ -1,0 +1,17 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+record_id,Row identifier in Data S1 order,,,,info,Mammalia,Smaers_etal_2021_DataS1,stable within this item; not a source identifier,
+species_label_as_published,Species label exactly as published in Data S1 (underscores and any Fossil_ prefix retained),,,,info,Mammalia,Smaers_etal_2021_DataS1,printed label preserved verbatim,Species
+taxon_as_published,Taxon name with the Fossil_ prefix removed and underscores replaced by spaces; not harmonised,,,,info,Mammalia,Smaers_etal_2021_DataS1,join candidate only; synonymy not resolved here,
+taxon_rank_as_published,Rank implied by the form of the published label (species binomial; genus-level label; family-level label),,,,info,Mammalia,Smaers_etal_2021_DataS1,nine fossil labels are not binomials,
+extinct_status_as_published,Extinct status from the Fossil_ prefix in the published label,,,,info,Mammalia,Smaers_etal_2021_DataS1,107 extinct and 1311 extant rows as stated in the article,
+Body_as_published,Body value exactly as published in Data S1,Body,,,info,Mammalia,Smaers_etal_2021_DataS1,character form retained for audit,Body
+Brain_as_published,Brain value exactly as published in Data S1,Brain,,,info,Mammalia,Smaers_etal_2021_DataS1,character form retained for audit,Brain
+Body_ln_g,Body mass as published: natural log of mass in grams,Body,ln.Mass.g,mean,secondary,Mammalia,Smaers_etal_2021_DataS1,ln(grams) stated in Figure 2 axis labels (article p. 4); Data S1 file and legend print no units,Body
+Brain_ln_g,Brain mass as published: natural log of mass in grams,Brain,ln.Mass.g,mean,secondary,Mammalia,Smaers_etal_2021_DataS1,ln(grams) stated in Figure 2 axis labels (article p. 4); brain tissue mass and endocranial-volume proxy estimates are mixed in the compilation,Brain
+Body_Mass.g,Body mass derived as exp(Body_ln_g),Body,Mass.g,mean,secondary,Mammalia,Smaers_etal_2021_DataS1,secondary compilation value; count once against its literature source,g
+Brain_Mass.g,Brain mass derived as exp(Brain_ln_g),Brain,Mass.g,mean,secondary,Mammalia,Smaers_etal_2021_DataS1,secondary compilation value; count once against its literature source,g
+Brain_Mass.mg,Brain mass derived as 1000 x exp(Brain_ln_g) (project unit),Brain,Mass.mg,mean,secondary,Mammalia,Smaers_etal_2021_DataS1,secondary compilation value; count once against its literature source,mg
+source,Item name,,,,info,Mammalia,Smaers_etal_2021_DataS1,,
+Method:observation_level,"One row per taxon in Data S1 (species mean as gleaned by the authors; nine fossil rows are genus- or family-level). Rows are secondary compilation values, not new measurements, and must not be pooled with their primary/intermediate sources as independent observations.",,,,method,Mammalia,Smaers_etal_2021_DataS1,,
+Method:units,"Data S1 and its legend print no units; Figure 2 axis labels (article p. 4) state ln brain mass (g) and ln body mass (g) for the analysed data, and exponentiation returns the expected round gram masses across the file (e.g. Homo sapiens 65000 g body, 1330 g brain). Derived gram/milligram columns are exponentiations of the published values; the published log values are retained.",,,,method,Mammalia,Smaers_etal_2021_DataS1,,
+Method:provenance,"Brain and body size were gleaned from the literature. Supplementary Table S1 lists sources by clade only; no per-species source attribution is published, so a row cannot be bound to one cited source from the paper alone.",,,,method,Mammalia,Smaers_etal_2021_DataS1,,

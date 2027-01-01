@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Smaers, J. B., Rothman, R. S., Hudson, D. R., Balanoff, A. M., Beatty, B., Dechmann, D. K. N., de Vries, D., Dunn, J. C., Fleagle, J. G., Gilbert, C. C., Goswami, A., Iwaniuk, A. N., Jungers, W. L., Kerney, M., Ksepka, D. T., Manger, P. R., Mongle, C. S., Rohlf, F. J., Smith, N. A., Soligo, C., Weisbecker, V., & Safi, K. (2021). The evolution of mammalian brain size. Science Advances, 7(18), eabe2101. https://doi.org/10.1126/sciadv.abe2101"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Data S1
+1st Author,Smaers
+other author(s),etal
+year,2021
+Publication name,Smaers_etal_2021
+DOI (or Alt),10.1126%2Fsciadv.abe2101
+Item name,Smaers_etal_2021_DataS1
+Item encoded,10.1126%2Fsciadv.abe2101_DataS1
+DOI URL,https://doi.org/10.1126/sciadv.abe2101
+Item full original title,Data S1: All data used in the analysis
+"Source format (table, figure, text; legibility notes)","digital supplement data file (born-digital tab-delimited text; untouched download kept byte-for-byte as the item snapshot; original filename abe2101_data_s1.txt in Evo-Trait-Data-sources; 1,418 species/taxon rows)"
+"Source filetype (pdf, xlsx, csv…)",txt
+N.B.,"Compilation: brain and body size quantified as mass and gleaned from the literature; Table S1 lists sources by clade, not by species. Data S1 values are natural logs of grams: the file and its legend print no units, but Figure 2 axis labels (article p. 4) state ln brain/body mass (g), confirmed numerically across the file. Fossil rows are prefixed Fossil_ in the Species label; nine fossil labels are genus- or family-level, not binomials."
+Progress stage,"Built 2027-01-01 (AI assistant): untouched Data S1 frozen input; R reader; analysis CSV (1,418 rows); public TSV; definitions; internal checks; species-key proposal"
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",txt
+Source URL (if not DOI URL),https://www.science.org/doi/10.1126/sciadv.abe2101
+Flags pre-addressed,
+Flags possible,Units/transformation stated only in Figure 2 axis labels (article p. 4): Body and Brain are ln(mass in grams); Data S1 and its legend print no units. Per-species source attribution is not given; Table S1 is clade-level only. Brain size mixes brain tissue mass and endocranial-volume proxy estimates across the literature compilation.
+Flags active (skips),
+Topic,mammalian brain-body allometry; extant and fossil species
+Taxon,"Mammalia (1,311 extant and 107 extinct taxa)"
+Main Trait(s),brain mass; body mass
+Other Trait(s),
+"Material type (e.g. histological, MRI)",literature compilation; brain tissue mass and endocranial-volume proxy estimates
+Method,literature compilation (species means as gleaned by the authors); values published as natural logs
+Measure type,species mean mass (natural log grams as published; grams and milligrams derived by exponentiation)
+Team,Smaers
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"Literature sources listed by clade in Supplementary Table S1 (references 2, 17, 18 and 58-115); no per-species source attribution is published"
+recommendation,"Do not merge as new primary observations. Count once against the primary/intermediate sources; use for breadth, fossil coverage and provenance auditing."
+Human visual check of snapshot,Pending human RA
+Data series,brain-body mass compilation
+Series role,secondary compilation
+"role other than data (metadata, internal check, cross-check)",
