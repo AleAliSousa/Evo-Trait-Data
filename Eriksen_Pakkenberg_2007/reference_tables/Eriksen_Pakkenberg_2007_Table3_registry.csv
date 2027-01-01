@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Eriksen, N., & Pakkenberg, B. (2007). Total neocortical cell number in the mysticete brain. The Anatomical Record, 290(1), 83–95. https://doi.org/10.1002/ar.20404"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 3
+1st Author,Eriksen
+other author(s),Pakkenberg
+year,2007
+Publication name,Eriksen_Pakkenberg_2007
+DOI (or Alt),10.1002%2Far.20404
+Item name,Eriksen_Pakkenberg_2007_Table3
+Item encoded,10.1002%2Far.20404_Table3
+DOI URL,https://doi.org/10.1002/ar.20404
+Item full original title,Table 3: Major structural components of the Minke whale brain
+"Source format (table, figure, text; legibility notes)",table (journal p. 90)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Glial densities factor-of-10 low as printed; footnotes apparently swapped; stereology 12.8e9 vs fractionator 3.2e9, never pool."
+Progress stage,Built 2027-01-01 (AI assistant): snapshot CSV; R reader; analysis CSV (54 rows); public TSV; definitions
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,minke whale neocortex stereology
+Taxon,Cetaceans
+Main Trait(s),"neuron/glial number, density, volume, surface, thickness, ratio"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,design-based stereology
+Measure type,values as printed/drawn
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
