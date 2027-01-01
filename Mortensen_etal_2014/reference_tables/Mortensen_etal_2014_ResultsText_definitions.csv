@@ -1,0 +1,32 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+record_id,Record id.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+journal_page,Journal page.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+section,Section.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+structure,Structure.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+structure_as_printed,Structure as printed.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+sex_group,Sex group.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+group_as_printed,Group as printed.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+measure,Measure.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+measure_as_printed,Measure as printed.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+mean,Mean.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+sd,Sd.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+cv,Cv.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+unit,Unit.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+n,N.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+range_low,Range low.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+range_high,Range high.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+percent,Percent.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+r,R.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+r2,R2.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+slope,Slope.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+intercept,Intercept.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+slope_ci_low,Slope ci low.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+slope_ci_high,Slope ci high.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+intercept_ci_low,Intercept ci low.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+intercept_ci_high,Intercept ci high.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+p_value,P value.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+p_value_as_printed,P value as printed.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+qualifier_as_printed,Qualifier as printed.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+species_as_published,Species as published.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+observation_level,Observation level.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
+source_locator,Source locator.,,,,info,Globicephala melas,Mortensen_etal_2014_ResultsText,,Results text
