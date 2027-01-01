@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Smaers, J. B., Rothman, R. S., Hudson, D. R., Balanoff, A. M., Beatty, B., Dechmann, D. K. N., de Vries, D., Dunn, J. C., Fleagle, J. G., Gilbert, C. C., Goswami, A., Iwaniuk, A. N., Jungers, W. L., Kerney, M., Ksepka, D. T., Manger, P. R., Mongle, C. S., Rohlf, F. J., Smith, N. A., Soligo, C., Weisbecker, V., & Safi, K. (2021). The evolution of mammalian brain size. Science Advances, 7(18), eabe2101. https://doi.org/10.1126/sciadv.abe2101"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table S1
+1st Author,Smaers
+other author(s),etal
+year,2021
+Publication name,Smaers_etal_2021
+DOI (or Alt),10.1126%2Fsciadv.abe2101
+Item name,Smaers_etal_2021_TableS1
+Item encoded,10.1126%2Fsciadv.abe2101_TableS1
+DOI URL,https://doi.org/10.1126/sciadv.abe2101
+Item full original title,Table S1: List of sources from which the data was taken
+"Source format (table, figure, text; legibility notes)","supplementary table (printed table in publisher supplement PDF; transcribed as printed, 23 clade rows)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Provenance table for Data S1: sources are listed by clade only, with no per-species, per-trait or brain-versus-body attribution. The list mixes size-data compilations, single-taxon fossil papers and phylogeny/placement sources. Perissodactyla row ends with a trailing semicolon as printed."
+Progress stage,Built 2027-01-01 (AI assistant): snapshot CSV transcribed from supplement p. 5; R reader; analysis CSV (115 clade-source rows); public TSV; definitions; references lookup (63 cited works)
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),https://www.science.org/doi/10.1126/sciadv.abe2101
+Flags pre-addressed,
+Flags possible,Table S1 citation slips kept as printed (Archer et al. 1992 for reference 58 dated 1993 in the bibliography; Weisbecker & Goswami and Lloyd & Slater without years; Simmons et al. for single-author reference 102; Kielan-Jaworska spelling). Perissodactyla trailing semicolon may mark a dropped source.
+Flags active (skips),
+Topic,provenance of mammalian brain-body mass compilation
+Taxon,Mammalia
+Main Trait(s),literature sources for brain mass and body mass compilation
+Other Trait(s),
+"Material type (e.g. histological, MRI)",literature compilation provenance
+Method,clade-level source list
+Measure type,source citation by clade
+Team,Smaers
+Collection,
+Data role (primary/secondary/both),secondary
+Source (if secondary),"References 2, 17, 18, 53, 54 and 58-115 as listed by clade"
+recommendation,Provenance only; do not merge as trait observations. Use to trace Data S1 rows to candidate literature sources at clade level.
+Human visual check of snapshot,Pending human RA
+Data series,brain-body mass compilation
+Series role,provenance
+"role other than data (metadata, internal check, cross-check)",metadata
