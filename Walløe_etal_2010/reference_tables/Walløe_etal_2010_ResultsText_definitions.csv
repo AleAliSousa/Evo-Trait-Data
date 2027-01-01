@@ -1,0 +1,32 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+record_id,Record id.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+journal_page,Journal page.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+section,Section.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+structure,Structure.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+structure_as_printed,Structure as printed.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+sex_group,Sex group.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+group_as_printed,Group as printed.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+measure,Measure.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+measure_as_printed,Measure as printed.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+mean,Mean.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+sd,Sd.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+cv,Cv.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+unit,Unit.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+n,N.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+range_low,Range low.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+range_high,Range high.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+percent,Percent.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+r,R.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+r2,R2.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+slope,Slope.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+intercept,Intercept.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+slope_ci_low,Slope ci low.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+slope_ci_high,Slope ci high.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+intercept_ci_low,Intercept ci low.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+intercept_ci_high,Intercept ci high.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+p_value,P value.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+p_value_as_printed,P value as printed.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+qualifier_as_printed,Qualifier as printed.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+species_as_published,Species as published.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+observation_level,Observation level.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text
+source_locator,Source locator.,,,,info,Pagophilus groenlandicus; Phocoena phocoena,Walløe_etal_2010_ResultsText,,Results text

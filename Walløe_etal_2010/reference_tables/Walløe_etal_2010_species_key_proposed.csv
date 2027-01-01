@@ -1,0 +1,3 @@
+variant_name,accepted_name,source_publication,collection,ncbi_taxid,basis,note
+Pagophilus groenlandicus,Phoca groenlandica,Walløe_etal_2010,,39089,verbatim variant,"Paper publishes Pagophilus groenlandicus; repo species_reference.csv gives accepted name Phoca groenlandica, taxid 39089. Adoption into _keys/ is owner step; team Pakkenberg; no Pakkenberg collection key."
+Phocoena phocoena,Phocoena phocoena,Walløe_etal_2010,,9742,verbatim,"Phocoenidae, Artiodactyla per repo species_reference.csv. Adoption into _keys/ is owner step."
