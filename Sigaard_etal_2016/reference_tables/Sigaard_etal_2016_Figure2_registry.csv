@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sigaard, R. K., Kjær, M., & Pakkenberg, B. (2016). Development of the cell population in the brain white matter of young children. Cerebral Cortex, 26(1), 89–95. https://doi.org/10.1093/cercor/bhu178"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 2
+1st Author,Sigaard
+other author(s),etal
+year,2016
+Publication name,Sigaard_etal_2016
+DOI (or Alt),10.1093%2Fcercor%2Fbhu178
+Item name,Sigaard_etal_2016_Figure2
+Item encoded,10.1093%2Fcercor%2Fbhu178_Figure2
+DOI URL,https://doi.org/10.1093/cercor/bhu178
+Item full original title,Figure 2: Total bilateral number of cells in the subcortical white matter by age (n = 9)
+"Source format (table, figure, text; legibility notes)","figure (journal p. 92; one 878 x 750 grayscale raster image in the publisher PDF, no vector commands; digitized from the pixels by template correlation with per-panel tick calibration)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,Individual white-matter cell numbers are not tabulated; this figure is their only printed source. 36 points (9 infants x 4 cell types). The gray microglia symbol is the 23-month-old male who died from meningitis; the printed microglia summary excludes that point without saying so.
+Progress stage,"Built 2027-01-01 (AI assistant): snapshot script (template correlation, adjudications applied); frozen snapshot CSV (36 data rows); R reader; analysis CSV; public TSV; replot; definitions; internal check"
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,"Printed microglia mean, range and CV exclude the gray meningitis point unstated (errata file)."
+Flags active (skips),
+Topic,human white-matter development; cell numbers in young children
+Taxon,Humans
+Main Trait(s),"per-infant total bilateral numbers of neurons, microglia, oligodendrocytes and astrocytes in subcortical white matter against age"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,optical disector stereology; per-infant values digitized from Figure 2
+Measure type,per-subject values digitized from the printed figure (raster digitization)
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

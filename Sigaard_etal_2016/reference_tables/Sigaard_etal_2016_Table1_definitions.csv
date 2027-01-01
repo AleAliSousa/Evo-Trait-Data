@@ -1,0 +1,13 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+subject_order,"Row order of the infant in printed Table 1 (1 = newborn, 9 = 33 months); not a subject identifier used by the paper",,,,info,Homo sapiens,Sigaard_etal_2016_Table1,,"Table 1, journal p. 90"
+age_as_printed,"Age label exactly as printed in Table 1, including Newborn (6 min)",,,,info,Homo sapiens,Sigaard_etal_2016_Table1,,"Table 1, journal p. 90"
+age_months,"Age in months derived from the printed label in the reader (Newborn = 0, 14 days = 0.46, otherwise the printed month count)",Subjects,Age,value,info,Homo sapiens,Sigaard_etal_2016_Table1,Derived; the printed label is age_as_printed,"Table 1, journal p. 90"
+sex,"Sex of the infant (female/male), standardised from the printed Sex column",,,,info,Homo sapiens,Sigaard_etal_2016_Table1,,"Table 1, journal p. 90"
+sex_as_printed,Sex exactly as printed (F/M),,,,info,Homo sapiens,Sigaard_etal_2016_Table1,,"Table 1, journal p. 90"
+species_as_published,Species of every subject (paper title and Methods; the table prints no species column),,,,info,Homo sapiens,Sigaard_etal_2016_Table1,,Paper title; Materials and Methods
+cause_of_death_as_printed,"Cause of death exactly as printed, including Mb. Cordis congenitalis and Diatesis hemorrhagica",,,,primary,Homo sapiens,Sigaard_etal_2016_Table1,,"Table 1, journal p. 90"
+fixed_brain_weight_g,"Fixed brain weight in grams as printed; fixatives and storage times differed, so weights are not directly comparable (Methods)",Brain,Mass.g,value,primary,Homo sapiens,Sigaard_etal_2016_Table1,See time_in_fixative_years,"Table 1, journal p. 90"
+time_in_fixative_years,Time in fixative in years as printed,Brain,,value,primary,Homo sapiens,Sigaard_etal_2016_Table1,,"Table 1, journal p. 90"
+observation_level,Observation level of the row: individual subject,,,,info,Homo sapiens,Sigaard_etal_2016_Table1,,"Table 1, journal p. 90"
+source_locator,Where the row is printed: table and journal page,,,,info,Homo sapiens,Sigaard_etal_2016_Table1,,"Table 1, journal p. 90"
+Method:cohort,"Nine infants (4 female, 5 male), newborn to 33 months, hemispheres obtained post-mortem 1983-1991, Bispebjerg Hospital brain bank; 5 left and 4 right hemispheres sampled, individual sides not printed. These are nine of the ten Kjær et al. 2017 children (same brains, different structure); never pool the two papers as independent samples.",,,,method,Homo sapiens,Sigaard_etal_2016_Table1,,"Materials and Methods, journal p. 90"

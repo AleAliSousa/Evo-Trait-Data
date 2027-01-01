@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sigaard, R. K., Kjær, M., & Pakkenberg, B. (2016). Development of the cell population in the brain white matter of young children. Cerebral Cortex, 26(1), 89–95. https://doi.org/10.1093/cercor/bhu178"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Results Text
+1st Author,Sigaard
+other author(s),etal
+year,2016
+Publication name,Sigaard_etal_2016
+DOI (or Alt),10.1093%2Fcercor%2Fbhu178
+Item name,Sigaard_etal_2016_ResultsText
+Item encoded,10.1093%2Fcercor%2Fbhu178_ResultsText
+DOI URL,https://doi.org/10.1093/cercor/bhu178
+Item full original title,"Results text: white-matter cell numbers, age regressions, cell distribution and stereological precision in young children (group values as printed)"
+"Source format (table, figure, text; legibility notes)","text (Materials and Methods and Results prose, journal pp. 90-92; constructed snapshot; verbatim wording in the private copy, public snapshot carries a sha256 hash of each wording)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"Only the authors own infant values, each once. The unpublished adult comparison values in the Discussion (3 adults in their 70s) are not captured as primary records; see the paper README. Per-infant values are in Figure 2 and Figure 3 items."
+Progress stage,Built 2027-01-01 (AI assistant): constructed text snapshot (31 records) frozen privately; public redacted twin; R reader; analysis CSV (31 rows); public TSV; definitions; table checks on printed totals
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,Printed microglia summary excludes the meningitis outlier unstated; printed total mean is not the sum of the printed neuron and glia means (errata file).
+Flags active (skips),
+Topic,human white-matter development; cell numbers in young children
+Taxon,Humans
+Main Trait(s),"mean total white-matter numbers of neurons, glial subtypes, total glia and total cells with range and CV; linear regressions on age; mean cell distribution; counted cells and coefficients of error"
+Other Trait(s),"cohort size, ages, hemisphere sides and meningitis case; sampling fractions; unidentified cells; bilateral multiplication"
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,"optical disector stereology; one hemisphere counted, doubled"
+Measure type,"group mean with range and CV; regression slope, intercept, R2, confidence intervals and P value; percentage; coefficient of error"
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

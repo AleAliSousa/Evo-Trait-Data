@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sigaard, R. K., Kjær, M., & Pakkenberg, B. (2016). Development of the cell population in the brain white matter of young children. Cerebral Cortex, 26(1), 89–95. https://doi.org/10.1093/cercor/bhu178"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Figure 3
+1st Author,Sigaard
+other author(s),etal
+year,2016
+Publication name,Sigaard_etal_2016
+DOI (or Alt),10.1093%2Fcercor%2Fbhu178
+Item name,Sigaard_etal_2016_Figure3
+Item encoded,10.1093%2Fcercor%2Fbhu178_Figure3
+DOI URL,https://doi.org/10.1093/cercor/bhu178
+Item full original title,"Figure 3: Cell distribution in 4 infants (newborn, 8, 19 and 33 months)"
+"Source format (table, figure, text; legibility notes)","figure (journal p. 93; one 1051 x 675 colour raster image; percentages printed in the pie legends and transcribed exactly, slice angles not digitized)"
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"20 printed legend percentages (4 infants x neurons, oligodendrocytes, astrocytes, microglia, unidentified cells). Percentages are the distribution of counted cells and need not equal shares of the Figure 2 estimated totals exactly."
+Progress stage,"Built 2027-01-01 (AI assistant): snapshot script (legend transcription, image size verified); frozen snapshot CSV (20 data rows); R reader; analysis CSV; public TSV; replot; definitions"
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human white-matter development; cell numbers in young children
+Taxon,Humans
+Main Trait(s),"percentage distribution of counted white-matter cells by type, including unidentified cells, for 4 infants"
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,optical disector stereology; printed legend percentages transcribed
+Measure type,per-subject printed percentages
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",

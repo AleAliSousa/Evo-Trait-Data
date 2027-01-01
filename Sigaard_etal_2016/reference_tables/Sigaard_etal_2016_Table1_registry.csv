@@ -1,0 +1,44 @@
+field,value
+record_version,1
+registry_table,main
+Citation (APA 7th-Annotated),"Sigaard, R. K., Kjær, M., & Pakkenberg, B. (2016). Development of the cell population in the brain white matter of young children. Cerebral Cortex, 26(1), 89–95. https://doi.org/10.1093/cercor/bhu178"
+sequence,
+DOI if different from article or doi Alt,
+Item number,Table 1
+1st Author,Sigaard
+other author(s),etal
+year,2016
+Publication name,Sigaard_etal_2016
+DOI (or Alt),10.1093%2Fcercor%2Fbhu178
+Item name,Sigaard_etal_2016_Table1
+Item encoded,10.1093%2Fcercor%2Fbhu178_Table1
+DOI URL,https://doi.org/10.1093/cercor/bhu178
+Item full original title,Table 1: Subject characteristics
+"Source format (table, figure, text; legibility notes)",table (journal p. 90; born-digital PDF; transcribed from the rendered page and cross-checked against the PDF text layer; printed spellings kept)
+"Source filetype (pdf, xlsx, csv…)",pdf
+N.B.,"One row per infant (9 infants, newborn to 33 months) in printed order. These are nine of the ten Kjær et al. 2017 children (same brains, neocortex there, white matter here); never pool the two papers as independent samples."
+Progress stage,Built 2027-01-01 (AI assistant): snapshot CSV; R reader; analysis CSV (9 rows); public TSV; definitions
+Snapshot frozen date (script is frozen OR no script / manual),2027-01-01
+Snashot locked,frozen
+Snapshot filename (only if not <Item name>_snapshot),
+"Snapshot filetype (csv, xlsx, tsv…)",csv
+Source URL (if not DOI URL),
+Flags pre-addressed,
+Flags possible,
+Flags active (skips),
+Topic,human white-matter development; cell numbers in young children
+Taxon,Humans
+Main Trait(s),age; sex; cause of death; fixed brain weight; time in fixative (one row per infant)
+Other Trait(s),
+"Material type (e.g. histological, MRI)",postmortem brain tissue (histological)
+Method,design-based stereology cohort (this table is its subject data)
+Measure type,per-subject values as printed
+Team,Pakkenberg
+Collection,
+Data role (primary/secondary/both),primary
+Source (if secondary),
+recommendation,
+Human visual check of snapshot,Pending human RA
+Data series,
+Series role,
+"role other than data (metadata, internal check, cross-check)",
