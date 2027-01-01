@@ -1,0 +1,23 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+record_id,Local row identifier in retained item order; not a subject/specimen identity and not a cross-item join key,,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,Common figure-matrix layout; see _keys/README_figure_matrix_format.md,"Figure 3, journal p. 93"
+row_type,Record role: data = an extracted plotted point or bar segment; summary = a drawn mean/SEM line (Figure 3 only). Caption/units snapshot rows are not carried into the analysis CSV,,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+figure,Figure the value was extracted from,,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+panel,Panel of the figure as printed (blank for the single-panel Figure 3 of Kjær et al. 2017; pie title for Sigaard et al. 2016 Figure 3),,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+structure,Anatomical structure: Subcortical white matter for every row,,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+measure,Printed quantity: cell distribution as percent of counted white-matter cells,,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+series_as_printed,"Plotted series in the figure terms (cell type, sex, or Mean/SEM line)",,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+sex,"Sex of the matched subject from the paper tables (female/male); blank on summary rows. In Kjær Figure 2 the four oldest symbols are drawn reversed relative to the caption, so sex does not follow the symbol there",,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+subject_age_months,"Age in months of the matched subject (newborn = 0, 14 days = 0.46); blank on summary rows",Subjects,Age,value,info,Homo sapiens,Sigaard_etal_2016_Figure3,Matching is recorded in the row note,Table 1 of the paper
+species_as_published,Species of every plotted subject (paper title and Methods),,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,Paper title; Materials and Methods
+plot_symbol,"Symbol as drawn (open/solid/gray shape, stacked bar segment, pie slice, or mean/SEM line)",,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+detection,"How the value was extracted: template correlation, visual adjudication, axis line run, or printed legend transcription",,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,Reading provenance per point,Snapshot script
+source_x_px,Centre x of the marker or bar segment in the figure embedded raster image (pixels); blank where no coordinate was extracted (printed legend percentages),,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,Publisher PDF
+source_y_px,"Centre y of the marker, bar segment or summary line in the figure embedded raster image (pixels); blank where no coordinate was extracted",,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,Publisher PDF
+x_value,Infant age in months from the pie title,,,,primary,Homo sapiens,Sigaard_etal_2016_Figure3,Calibration per panel in the calibrations file,"Figure 3, journal p. 93"
+x_unit,Unit of x_value as printed on the axis,,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+y_value,Printed legend percentage exactly as printed (not digitized from slice angles),,,,primary,Homo sapiens,Sigaard_etal_2016_Figure3,"Calibration per panel in the calibrations file; digitized estimates, not tabulated values","Figure 3, journal p. 93"
+y_unit,Unit of y_value as printed on the axis,,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+observation_level,"Observation level: individual subject, or group summary on drawn mean/SEM rows",,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+source_locator,Where the value is printed: figure and journal page,,,,info,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+note,"Per-point note: subject match, adjudication reason, and printed faults affecting the point",,,,note,Homo sapiens,Sigaard_etal_2016_Figure3,,"Figure 3, journal p. 93"
+Method:observation_level,One row per printed legend percentage (4 infants x 5 cell types including unidentified cells). Percentages are the distribution of counted cells and need not equal shares of the Figure 2 estimated totals exactly.,,,,method,Homo sapiens,Sigaard_etal_2016_Figure3,"Reading precision is a property of the digitization, not biological uncertainty","Figure 3, journal p. 93"

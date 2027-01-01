@@ -1,0 +1,11 @@
+Code,Definition,Structure,Measure,Stat,role,taxon,Reference,Note,Source Note
+subject_order,"Row order of the child in printed Table 1 (1 = newborn, 10 = 33 months); not a subject identifier used by the paper",,,,info,Homo sapiens,Kjær_etal_2017_Table1,,"Table 1, journal p. 5478"
+age_as_printed,Age label exactly as printed in Table 1,,,,info,Homo sapiens,Kjær_etal_2017_Table1,,"Table 1, journal p. 5478"
+age_months,"Age in months derived from the printed label in the reader (Newborn = 0, 14 days = 0.46, otherwise the printed month count)",Subjects,Age,value,info,Homo sapiens,Kjær_etal_2017_Table1,Derived; the printed label is age_as_printed,"Table 1, journal p. 5478"
+species_as_published,Species of every subject (paper title and Methods; the table prints no species column),,,,info,Homo sapiens,Kjær_etal_2017_Table1,,Paper title; Materials and Methods
+cause_of_death_as_printed,Cause of death exactly as printed in Table 1,,,,primary,Homo sapiens,Kjær_etal_2017_Table1,,"Table 1, journal p. 5478"
+fixed_brain_weight_g,"Fixed brain weight in grams as printed; fixatives and storage times differed, so weights are not directly comparable (Methods)",Brain,Mass.g,value,primary,Homo sapiens,Kjær_etal_2017_Table1,See time_in_fixative_years,"Table 1, journal p. 5478"
+time_in_fixative_years,Time in fixative in years as printed,Brain,,value,primary,Homo sapiens,Kjær_etal_2017_Table1,,"Table 1, journal p. 5478"
+observation_level,Observation level of the row: individual subject,,,,info,Homo sapiens,Kjær_etal_2017_Table1,,"Table 1, journal p. 5478"
+source_locator,Where the row is printed: table and journal page,,,,info,Homo sapiens,Kjær_etal_2017_Table1,,"Table 1, journal p. 5478"
+Method:cohort,"Ten children (4 girls, 6 boys; sex in Table 2), newborn to 33 months, hemispheres collected post-mortem 1983-1991 and preserved at the Bispebjerg Hospital Brain Bank. Nine are the Sigaard et al. 2016 white-matter cohort (same brains); the 17-month-old male is Kjær-only. Never pool the two papers as independent samples.",,,,method,Homo sapiens,Kjær_etal_2017_Table1,,"Materials and Methods, journal p. 5478"
