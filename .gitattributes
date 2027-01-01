@@ -95,3 +95,4 @@
 /_SOURCE_DISPOSITION/decision_history/*.csv text eol=lf
 /_SOURCE_DISPOSITION/register_frame.md text eol=lf
 /_SOURCE_DISPOSITION_REGISTER.md text eol=lf
+/Smaers_etal_2021/Smaers_etal_2021_DataS1_snapshot.txt -text whitespace=cr-at-eol
