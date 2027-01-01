@@ -1,0 +1,13 @@
+figure,panel,axis,method,tick_values,tick_positions_px
+Figure 5,A-left,x,piecewise linear through printed tick positions,950;1000;1050;1100;1150;1200;1250,49.0;95.0;140.0;186.0;232.0;278.0;323.0
+Figure 5,A-left,y,piecewise linear through printed tick positions,125;100;75;50;25;0,61.0;98.0;134.0;171.0;207.0;243.0
+Figure 5,A-right,x,piecewise linear through printed tick positions,625;675;725;775;825,520.5;581.5;642.5;703.0;764.5
+Figure 5,A-right,y,piecewise linear through printed tick positions,125;100;75;50;25;0,62.0;98.0;134.0;171.0;207.0;242.5
+Figure 5,B-left,x,piecewise linear through printed tick positions,900;950;1000;1050;1100;1150;1200,48.0;94.0;139.5;185.0;231.0;276.0;322.0
+Figure 5,B-left,y,piecewise linear through printed tick positions,50;40;30;20;10;0,404.0;437.0;470.0;503.0;536.0;568.0
+Figure 5,B-right,x,piecewise linear through printed tick positions,625;675;725;775;825,521.5;582.0;643.0;703.5;764.5
+Figure 5,B-right,y,piecewise linear through printed tick positions,50;40;30;20;10;0,403.0;436.0;469.0;502.0;535.0;567.0
+Figure 5,C-left,x,piecewise linear through printed tick positions,900;950;1000;1050;1100;1150;1200,46.0;91.5;137.0;183.0;228.0;274.0;319.0
+Figure 5,C-left,y,piecewise linear through printed tick positions,20;15;10;5;0,729.0;769.0;809.0;849.0;888.5
+Figure 5,C-right,x,piecewise linear through printed tick positions,625;675;725;775;825,526.0;587.0;648.0;708.5;769.0
+Figure 5,C-right,y,piecewise linear through printed tick positions,20;15;10;5;0,729.0;769.0;809.0;849.0;888.5
