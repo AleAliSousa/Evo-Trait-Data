@@ -1,0 +1,7 @@
+"check_id","basis","observed","printed","difference","tolerance","status","note"
+"molecular_geomean","Table 5 molecular anterior lobe",5.3196,5.3,0.0196,0.318,"agree",""
+"molecular_cv","Table 5 molecular anterior lobe",0.2526,0.24,0.0126,0.06,"agree",""
+"molecular_age_effect","Table 5 molecular anterior lobe",-27.7096,-26.1,-1.6096,9,"agree",""
+"granular_geomean","Table 5 granular anterior lobe (CV printed is RCV)",3.5657,3.6,-0.0343,0.216,"agree",""
+"granular_cv","Table 5 granular anterior lobe (CV printed is RCV)",0.2583,0.24,0.0183,0.06,"agree",""
+"granular_age_effect","Table 5 granular anterior lobe (CV printed is RCV)",-29.4459,-32.4,2.9541,9,"agree",""

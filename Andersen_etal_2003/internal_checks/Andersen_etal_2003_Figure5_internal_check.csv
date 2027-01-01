@@ -1,0 +1,7 @@
+"check_id","basis","observed","printed","difference","tolerance","status","note"
+"granule_geomean","Table 4 granule anterior lobe (CV printed is RCV)",9714.0531,9830,-115.9469,589.8,"agree",""
+"granule_cv","Table 4 granule anterior lobe (CV printed is RCV)",0.3055,0.26,0.0455,0.06,"agree",""
+"granule_age_effect","Table 4 granule anterior lobe (CV printed is RCV)",-34.125,-40.6,6.475,9,"agree",""
+"purkinje_geomean","Table 4 Purkinje anterior lobe (CV printed is RCV)",3.0311,3,0.0311,0.18,"agree",""
+"purkinje_cv","Table 4 Purkinje anterior lobe (CV printed is RCV)",0.2781,0.26,0.0181,0.06,"agree",""
+"purkinje_age_effect","Table 4 Purkinje anterior lobe (CV printed is RCV)",-34.3412,-40.9,6.5588,9,"agree",""

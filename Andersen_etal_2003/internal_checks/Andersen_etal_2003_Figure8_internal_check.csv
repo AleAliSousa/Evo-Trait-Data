@@ -1,0 +1,5 @@
+"check_id","basis","observed","printed","difference","tolerance","status","note"
+"young_perikaryon_class_sum","Table 4 Purkinje Total geometric mean 28.6 x 10^6 (19 men); Figure 8 is 3-man subsets",31.757,28.6,3.157,9,"agree","Subset mean need not equal 19-man geometric mean."
+"old_perikaryon_class_sum","Table 4 Purkinje Total geometric mean 28.6 x 10^6 (19 men); Figure 8 is 3-man subsets",22.841,28.6,-5.759,9,"agree","Subset mean need not equal 19-man geometric mean."
+"young_nucleus_class_sum","Table 4 Purkinje Total geometric mean 28.6 x 10^6 (19 men); Figure 8 is 3-man subsets",30.516,28.6,1.916,9,"agree","Subset mean need not equal 19-man geometric mean."
+"old_nucleus_class_sum","Table 4 Purkinje Total geometric mean 28.6 x 10^6 (19 men); Figure 8 is 3-man subsets",24.713,28.6,-3.887,9,"agree","Subset mean need not equal 19-man geometric mean."
